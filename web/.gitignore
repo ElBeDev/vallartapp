@@ -1,0 +1,8 @@
+public/maplibre-gl-worker.mjs
+.env*
+!.env.example
+.vercel
+.next
+node_modules
+next-env.d.ts
+*.tsbuildinfo

@@ -215,16 +215,16 @@ MainTabView
 ### Seed Scripts (reference — data already live in DB)
 | Script                        | What it seeds                              |
 |-------------------------------|--------------------------------------------|
-| `scripts/seed_restaurants.mjs`| 50 restaurants                             |
-| `scripts/seed_bars.mjs`       | 33 bars & nightlife                        |
-| `scripts/seed_hotels.mjs`     | 31 hotels                                  |
-| `scripts/seed_activities.mjs` | 52 activities                              |
-| `scripts/seed_yachts.mjs`     | 20 yacht rentals                           |
-| `scripts/seed_vehicles.mjs`   | 19 car & moto rentals                      |
-| `scripts/seed_beaches.mjs`    | 24 beaches                                 |
-| `scripts/seed_shopping.mjs`   | 24 shopping                                |
-| `scripts/seed_spas.mjs`       | 22 spas & wellness                         |
-| `scripts/seed_events.mjs`     | 35 events                                  |
+| `web-admin/scripts/seed_restaurants.mjs`| 50 restaurants                             |
+| `web-admin/scripts/seed_bars.mjs`       | 33 bars & nightlife                        |
+| `web-admin/scripts/seed_hotels.mjs`     | 31 hotels                                  |
+| `web-admin/scripts/seed_activities.mjs` | 52 activities                              |
+| `web-admin/scripts/seed_yachts.mjs`     | 20 yacht rentals                           |
+| `web-admin/scripts/seed_vehicles.mjs`   | 19 car & moto rentals                      |
+| `web-admin/scripts/seed_beaches.mjs`    | 24 beaches                                 |
+| `web-admin/scripts/seed_shopping.mjs`   | 24 shopping                                |
+| `web-admin/scripts/seed_spas.mjs`       | 22 spas & wellness                         |
+| `web-admin/scripts/seed_events.mjs`     | 35 events                                  |
 
 ### Images
 - Every listing and event has Unsplash photos matched to specific venue/type
@@ -431,9 +431,9 @@ export SUPABASE_SERVICE_KEY=your_service_key_here
 
 | Script                        | What it does                                  |
 |-------------------------------|-----------------------------------------------|
-| `node scripts/seed.mjs`       | Clears and re-seeds all listings + events     |
-| `node scripts/fix_coordinates.mjs` | Corrects coordinates for specific listings |
-| `node scripts/upload_images.mjs`   | Downloads + uploads real photos to Storage |
+| `node web-admin/scripts/seed.mjs`       | Clears and re-seeds all listings + events     |
+| `node web-admin/scripts/fix_coordinates.mjs` | Corrects coordinates for specific listings |
+| `node web-admin/scripts/upload_images.mjs`   | Downloads + uploads real photos to Storage |
 
 ---
 

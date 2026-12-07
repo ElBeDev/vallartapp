@@ -23,7 +23,7 @@
 - [x] Borrar el proyecto duplicado `vallartapp-4kx5` en Vercel.
 
 ## 3. App iOS
-- [x] Panel en Vercel: https://vallartapp.vercel.app (proyecto `vallartapp`). Si compras dominio, cambiar `webBaseURL` en `VallartApp/AppConfig.swift`.
+- [x] Panel en Vercel: https://vallartapp.vercel.app (proyecto `vallartapp`). Si compras dominio, cambiar `webBaseURL` en `ios/VallartApp/AppConfig.swift`.
 - [x] Correo de soporte: elbedev90@gmail.com.
 - [ ] Reemplazar el ícono provisional (`Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png`, 1024×1024 sin transparencia).
 - [x] Xcode → Product → Archive → Distribute → App Store Connect.
@@ -37,8 +37,8 @@
 - [x] Categoría Travel · Precio Gratis · Export compliance ya declarado (sin cifrado propio).
 
 ## Cambiar el nombre después
-`AppConfig.swift` (appName), build setting `APP_DISPLAY_NAME`, `src/lib/site.ts` y el nombre en App Store Connect.
+`AppConfig.swift` (appName), build setting `APP_DISPLAY_NAME`, `web-admin/src/lib/site.ts`, `web/lib/site.ts` y el nombre en App Store Connect.
 
 ## Estado
 - 2026-10-20: VallartApp 1.0 (build 29875683) enviada a revisión; sale sola al aprobarse.
-- Próximas versiones: `scripts/ios_upload.sh`, `scripts/app_store.py build --de-verdad`, `scripts/app_store.py enviar --de-verdad`.
+- Próximas versiones: `ios/scripts/ios_upload.sh`, `ios/scripts/app_store.py build --de-verdad`, `ios/scripts/app_store.py enviar --de-verdad`.

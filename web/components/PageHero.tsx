@@ -1,0 +1,65 @@
+import Image from 'next/image';
+import Link from 'next/link';
+import { photo, type PhotoKey } from '@/lib/photos';
+
+/** Encabezado de páginas internas: foto con esquinas redondeadas abajo, migas y título. */
+export function PageHero({
+  photoKey,
+  title,
+  kicker,
+  lead,
+  crumbs = [],
+  children,
+}: {
+  photoKey: PhotoKey;
+  title: string;
+  kicker?: string;
+  lead?: string;
+  crumbs?: { label: string; href: string }[];
+  children?: React.ReactNode;
+}) {
+  const p = photo(photoKey);
+  return (
+    <section className="relative isolate flex min-h-[62vh] items-end overflow-hidden rounded-b-[var(--radius-hero)] bg-noche pb-12 pt-32 text-white">
+      <Image src={p.src} alt={p.alt} fill priority sizes="100vw" className="hero-zoom -z-10 object-cover" />
+      <span className="absolute inset-0 -z-10 bg-gradient-to-t from-noche/90 via-noche/35 to-noche/20" />
+      <div className="wrap">
+        {crumbs.length > 0 && (
+          <nav aria-label="Migas" className="mb-4 flex flex-wrap gap-2 text-sm text-white/80">
+            <Link href="/" className="hover:text-white">
+              Inicio
+            </Link>
+            {crumbs.map((c) => (
+              <span key={c.href} className="flex gap-2">
+                <span aria-hidden>/</span>
+                <Link href={c.href} className="hover:text-white">
+                  {c.label}
+                </Link>
+              </span>
+            ))}
+          </nav>
+        )}
+        {kicker && <p className="eyebrow mb-3 text-mango">{kicker}</p>}
+        <h1 className="max-w-4xl text-4xl font-extrabold leading-[1.02] sm:text-6xl">{title}</h1>
+        {lead && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/85">{lead}</p>}
+        {children}
+      </div>
+      <p className="absolute bottom-3 right-6 text-[0.65rem] text-white/60">
+        Foto: {p.author} · {p.license}
+      </p>
+    </section>
+  );
+}
+
+/** Título de sección con texto opcional y acción a la derecha. */
+export function SectionTitle({ title, lead, action, light = false }: { title: string; lead?: string; action?: React.ReactNode; light?: boolean }) {
+  return (
+    <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 className="text-3xl font-extrabold sm:text-[2.6rem] sm:leading-[1.05]">{title}</h2>
+        {lead && <p className={`mt-3 max-w-xl text-[1.05rem] ${light ? 'text-white/75' : 'text-tinta'}`}>{lead}</p>}
+      </div>
+      {action}
+    </div>
+  );
+}
