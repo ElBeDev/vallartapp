@@ -45,7 +45,8 @@ VallartApp/
     ├── PROYECTO.md         # ← este archivo
     ├── lanzamiento.md      # Checklist de lanzamiento de la app 1.0
     ├── app-ios/            # roadmap.md y workflow.md de la app
-    ├── infra/vps.md        # El VPS: mudanza, carpetas, cómo publicar
+    ├── datos/plan-de-fichas.md  # Cómo llenar la base: campos, fotos, enlaces de afiliado, lotes
+    ├── infra/              # vps.md (sitio y panel en el VPS) y backend-vps.md (base, login, fotos)
     └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, cambio-de-dominio.md, afiliados-urls-2026-12-06.md
 ```
 
@@ -281,7 +282,7 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 - [ ] **SMTP para GoTrue** (enlace mágico, código y recuperar contraseña). Mientras tanto las cuentas con correo y contraseña se confirman solas.
 - [ ] **Llave `.p8` de APNs** para los avisos push (`/etc/vallarta/push.env`). Sin ella los avisos solo se guardan en la bandeja de la app.
 - [ ] **Revocar el token personal de Supabase** (`sbp_33ff…`) que estuvo escrito en `web-admin/scripts/seed_*.mjs` y sigue en el historial de git. Después se puede borrar el proyecto o la cuenta de Supabase.
-- [ ] Volver a capturar en el panel los hoteles, actividades, playas, yates, spas, tiendas y autos que se perdieron.
+- [ ] Llenar la base con fichas reales y sus enlaces de afiliado: plan en [`datos/plan-de-fichas.md`](datos/plan-de-fichas.md) (meta ~255 fichas; hoteles y tours primero).
 
 ### Sitio público
 
