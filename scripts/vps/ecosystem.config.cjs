@@ -21,5 +21,14 @@ module.exports = {
       max_memory_restart: '500M',
       time: true,
     },
+    {
+      // Avisos push (reemplaza la Edge Function de Supabase). Ver scripts/vps/push/server.mjs.
+      name: 'vallarta-push',
+      cwd: '/var/www/vallarta/push',
+      script: 'server.mjs',
+      env: { NODE_ENV: 'production' },
+      max_memory_restart: '150M',
+      time: true,
+    },
   ],
 };

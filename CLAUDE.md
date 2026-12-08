@@ -1,6 +1,6 @@
 # VallartApp — monorepo
 
-App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`) sobre una sola base de Supabase. El registro completo del proyecto está en [`docs/PROYECTO.md`](docs/PROYECTO.md): actualízalo cuando cambie algo importante (piezas, decisiones, pendientes).
+App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`) sobre una sola base: nuestro backend en el VPS, compatible con Supabase (`https://api.puertovallartamagico.com`, ver `docs/infra/backend-vps.md`). Supabase hospedado ya no se usa. El registro completo del proyecto está en [`docs/PROYECTO.md`](docs/PROYECTO.md): actualízalo cuando cambie algo importante (piezas, decisiones, pendientes).
 
 ## Convenciones
 - Cada app tiene su propio `package.json` y `node_modules`: corre los comandos dentro de `web/` o `web-admin/`, nunca en la raíz.
@@ -9,7 +9,8 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 
 ## Puntos no obvios
 - `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí con `vallartapp.vercel.app`: Apple revisa esas URLs. Ese proyecto de Vercel ahora solo redirige (308, misma ruta) a `panel.puertovallartamagico.com`; no lo borres.
-- La web (`web/`) solo lee Supabase con la llave pública. Si Supabase no responde, `lib/data.ts` devuelve listas vacías y el sitio sale con el contenido editorial; no lances errores desde ahí.
+- La web (`web/`) solo lee la API con la llave `anon`. Si no responde, `lib/data.ts` devuelve listas vacías y el sitio sale con el contenido editorial; no lances errores desde ahí.
+- El esquema de la base es `supabase/schema/vps-schema.sql` (idempotente; se aplica como `supabase_admin` en el contenedor `db` de `/opt/vallarta-backend`). Las migraciones viejas y `seed.sql` son solo historia. Los secretos del backend están en `/opt/vallarta-backend/.env` del VPS, nunca en el repo.
 - `category` en `listings` es el rawValue del enum de Swift (`"Hotels"`, `"Bars & Nightlife"`…), y `neighborhood` puede venir como rawValue (`"zonaRomantica"`) o como nombre (`"Zona Romántica"`). `web/lib/data.ts` normaliza ambos.
 - En las páginas de `web/`, `export const revalidate` tiene que ser un número literal (300); si se importa de una constante el build falla con "Invalid segment configuration export".
 - Las fotos editoriales de `web/` son solo de Wikimedia Commons con licencia libre, con autor y licencia en `web/lib/photos.ts` (salen en `/creditos`).

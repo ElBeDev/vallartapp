@@ -52,7 +52,8 @@ async function run() {
   let ok = 0, skip = 0, fail = 0
 
   for (const l of listings) {
-    if (l.photos && l.photos.length > 0 && l.photos[0].includes('supabase')) {
+    // Solo los que no tienen foto (antes revisaba si la primera era de Supabase; desde el VPS ya no aplica).
+    if (l.photos && l.photos.length > 0) {
       console.log('  SKIP: ' + l.name)
       skip++
       continue

@@ -37,7 +37,7 @@ PM2 phpcontrol-backend        │                    PM2 vallarta-panel
 | Sitio público | `puertovallartamagico.com` (+ `www`, `vallartamagico.tech`, `www.vallartamagico.tech` → 301) | `vallarta-web` | 3010 |
 | Panel | `panel.puertovallartamagico.com` | `vallarta-panel` | 3011 |
 
-- Los datos siguen en **Supabase**: la app iOS depende de su login y su base. En el VPS no hay base de Vallarta.
+- Los datos están **en el mismo VPS** desde el 7 dic 2026: backend compatible con Supabase en Docker, publicado en `https://api.puertovallartamagico.com` (ver [`backend-vps.md`](backend-vps.md)).
 - Las apps escuchan solo en `127.0.0.1`: desde fuera solo se llega por nginx.
 
 ### Carpetas en el VPS

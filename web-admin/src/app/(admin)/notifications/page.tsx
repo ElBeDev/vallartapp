@@ -57,7 +57,7 @@ export default function NotificationsPage() {
     try {
       const { data: { session } } = await supabase.auth.getSession()
       const res = await fetch(
-        'https://nvubaobivraevlnlpsjr.supabase.co/functions/v1/send-push-notification',
+        `${process.env.NEXT_PUBLIC_SUPABASE_URL}/functions/v1/send-push-notification`,
         {
           method: 'POST',
           headers: {

@@ -12,10 +12,10 @@ Una guía en español (y en inglés en la web) de toda la Bahía de Banderas (Pu
 
 | Pieza | Qué es | Dónde vive | Estado |
 | --- | --- | --- | --- |
-| **App iOS** | VallartApp, SwiftUI + Supabase | `ios/` | En App Store ([enlace](https://apps.apple.com/mx/app/vallartapp/id6825114276)) |
+| **App iOS** | VallartApp, SwiftUI + supabase-swift (contra nuestro backend) | `ios/` | En App Store ([enlace](https://apps.apple.com/mx/app/vallartapp/id6825114276)) |
 | **Panel** | Administración de lugares, eventos, negocios y avisos; también sirve privacidad, términos y soporte de la app | `web-admin/` | En el VPS: **https://panel.puertovallartamagico.com** (desde el 7 dic 2026). `vallartapp.vercel.app` redirige ahí |
 | **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://puertovallartamagico.com**, en el VPS (desde el 7 dic 2026; antes en Vercel y en `vallartamagico.tech`) |
-| **Base de datos** | Supabase (Postgres + Auth + Storage) | `supabase/` (migraciones y seed) | ⚠️ Ver sección 8 |
+| **Base de datos** | Backend propio en el VPS, compatible con Supabase: Postgres + GoTrue (login) + PostgREST + Storage, en Docker. **Ya no se usa Supabase hospedado** | `supabase/schema/vps-schema.sql`, `scripts/vps/backend/` | En línea: **https://api.puertovallartamagico.com** (desde el 7 dic 2026). Ver [`infra/backend-vps.md`](infra/backend-vps.md) |
 
 El modelo copia a Tequis Mágico (`/Volumes/work/tequisMagico`): app + panel + sitio público en un solo repo, y el sitio lee los mismos datos que la app para no capturar nada dos veces.
 
@@ -40,7 +40,7 @@ VallartApp/
 │   └── scripts/            # Seeds y utilidades de datos (.mjs, usan el node_modules del panel)
 ├── web/                    # Sitio público Next.js 16.3 (ver sección 4)
 ├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (nginx y PM2 del VPS)
-├── supabase/               # migrations/, functions/send-push-notification, seed.sql
+├── supabase/               # schema/vps-schema.sql (esquema completo, el que se usa), migrations/ y seed.sql (historia), functions/ (la original de push)
 └── docs/
     ├── PROYECTO.md         # ← este archivo
     ├── lanzamiento.md      # Checklist de lanzamiento de la app 1.0
@@ -56,7 +56,7 @@ Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode ta
 ## 3. Cómo se conectan
 
 ```
-                ┌──────────────── Supabase ────────────────┐
+                ┌──── api.puertovallartamagico.com (VPS) ───┐
                 │  listings · events · profiles · reviews   │
                 │  notifications · business_owners · Storage│
                 └───────▲───────────────▲──────────────▲────┘
@@ -70,7 +70,8 @@ Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode ta
 ```
 
 - **Una sola fuente de datos.** Lo que se edita en el panel aparece en la app al instante y en la web en máximo 5 minutos (ISR, `revalidate = 300`).
-- **La web solo lee**, con la llave pública (publishable). Las políticas RLS (`supabase/migrations/20261020_rls_hardening.sql`) dejan leer `listings` y `events` a cualquiera; escribir solo a admins.
+- **El backend es nuestro** (VPS, desde el 7 dic 2026): las mismas piezas de código abierto de Supabase, así que la app, el panel y la web siguen usando sus librerías de Supabase; solo cambió la URL y la llave. Detalle en [`infra/backend-vps.md`](infra/backend-vps.md).
+- **La web solo lee**, con la llave pública (`anon`). Las políticas RLS (`supabase/schema/vps-schema.sql`) dejan leer `listings`, `events` y `reviews` a cualquiera; escribir solo a admins.
 - **El panel sirve las páginas legales de la app.** `ios/VallartApp/AppConfig.swift` apunta a `https://vallartapp.vercel.app/privacy`, `/terms`, `/support` y `/business/login`. Apple revisa esas URLs: no se pueden romper. Desde el 7 dic 2026 el proyecto `vallartapp` de Vercel solo es una **redirección 308** a `https://panel.puertovallartamagico.com` con la misma ruta. En la próxima versión de la app hay que cambiar esa URL (ver [`infra/vps.md`](infra/vps.md)).
 
 ---
@@ -140,7 +141,7 @@ Mismo esquema que Tequis Mágico. Desde el 6 dic 2026 todo el sitio está en los
 | Archivo | Para qué |
 | --- | --- |
 | `lib/site.ts` | Nombre, URL, enlace a la App Store, URL del panel, correo de contacto |
-| `lib/data.ts` | Lectura de Supabase, categorías, mapeo de zonas → destinos, slugs |
+| `lib/data.ts` | Lectura de la base (API del VPS), categorías, mapeo de zonas → destinos, slugs |
 | `lib/destinations.ts` | Los 23 destinos (texto, foto, cómo llegar, coordenadas) |
 | `lib/articles.ts` | Guías, rutas, "Planea tu viaje" y la tabla de clima |
 | `lib/photos.ts` | Catálogo de fotos con autor y licencia |
@@ -173,13 +174,13 @@ Sin plantilla los enlaces funcionan pero no pagan comisión.
 
 | Variable | Para qué |
 | --- | --- |
-| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Leer la base (la misma llave pública de la app) |
+| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Leer la base: `https://api.puertovallartamagico.com` y la llave `anon` (la misma de la app) |
 | `NEXT_PUBLIC_SITE_URL` | Dominio del sitio (canónicas, sitemap, robots). Hoy `https://puertovallartamagico.com` |
 | `NEXT_PUBLIC_SITE_NAME` | Nombre del sitio; cambia logo, títulos y textos de golpe |
 | `NEXT_PUBLIC_PANEL_URL` | Dónde está el panel (aviso de privacidad, portal de negocios). Hoy `https://panel.puertovallartamagico.com` |
 | `AFFILIATE_BOOKING`, `AFFILIATE_EXPEDIA`, `AFFILIATE_CIVITATIS`, `AFFILIATE_GETYOURGUIDE`… | Plantillas de afiliado (formato en `web/plan-afiliados.md`) |
 
-### Si Supabase no responde
+### Si la API no responde
 
 Cada lectura falla en silencio (lo registra en el log como `[datos] Supabase no responde`) y devuelve listas vacías. El sitio se arma solo con el contenido editorial: destinos, guías, rutas, mapa con los 23 destinos y buscador de hoteles siguen funcionando. Así se probó el build del 6 dic 2026.
 
@@ -249,6 +250,7 @@ Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 | Fecha | Decisión | Por qué |
 | --- | --- | --- |
 | 6 dic 2026 | Monorepo `ios/` + `web-admin/` + `web/` + `supabase/` + `docs/` | Igual que Tequis Mágico; cada pieza con su propio `package.json` |
+| 7 dic 2026 | **Fuera de Supabase hospedado: backend propio en el VPS** (Postgres, GoTrue, PostgREST, Storage en Docker) | El proyecto de Supabase dejó de responder el 6 dic y el dueño no quiere depender de él. Se usan las mismas piezas de código abierto para no reescribir la app ni el panel |
 | 6 dic 2026 | La web lee directo de Supabase con la llave pública | Es la misma base de la app; no hace falta un API intermedio como en Tequis (allá la base está en un VPS sin API pública) |
 | 6 dic 2026 | **La marca es Vallarta Mágico; el lugar es Puerto Vallarta** (igual que Tequis Mágico / Tequisquiapan). El nombre va en una sola variable (`NEXT_PUBLIC_SITE_NAME`) | Decisión del dueño. Sigue el riesgo de la operadora de tours que ya usa "Vallarta Mágico" y su dominio (ver plan): revisar el IMPI antes del logo final |
 | 6 dic 2026 | Español primero, sin prefijo de idioma | El público principal es el turista mexicano |
@@ -268,15 +270,22 @@ Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 
 ## 8. Pendientes y alertas
 
-### ⚠️ Urgente: la base de datos no responde
+### Backend en el VPS (7 dic 2026)
 
-El 6 dic 2026 el dominio del proyecto de Supabase (`nvubaobivraevlnlpsjr.supabase.co`) no resuelve en DNS (NXDOMAIN, probado con 1.1.1.1 y 8.8.8.8). Lo más probable es que el proyecto esté **pausado** por inactividad (plan gratis). Mientras siga así, **la app publicada en la App Store no carga lugares ni eventos**, el panel no puede leer ni escribir y la web sale solo con el contenido editorial.
+Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, el login y las fotos están en el VPS**: [`infra/backend-vps.md`](infra/backend-vps.md).
 
-Qué hacer: entrar a supabase.com → el proyecto → *Restore/Resume*. Los proyectos gratis pausados se pueden restaurar durante un tiempo limitado, así que conviene hacerlo pronto. Para que no vuelva a pasar: plan Pro, o una tarea programada que haga una lectura cada pocos días.
+- [x] API en `https://api.puertovallartamagico.com` con 122 lugares y 6 eventos recuperados de los scripts del repo. Lo demás que había en Supabase (cuentas, reseñas, el resto de hoteles y actividades) no tenía copia.
+- [x] Web y panel conectados a la API nueva. Respaldo diario (2:30) en `/var/backups/vallarta`.
+- [ ] **App iOS: versión nueva** con la API nueva (`SupabaseService.swift`) y la URL del panel (`AppConfig.swift`), ya cambiadas en el código. La versión publicada apunta al Supabase muerto.
+- [ ] **Cuenta de admin del panel:** el correo ya está en `admin_users`; falta crear la cuenta con contraseña (desde la app nueva, o con SMTP para el código por correo).
+- [ ] **SMTP para GoTrue** (enlace mágico, código y recuperar contraseña). Mientras tanto las cuentas con correo y contraseña se confirman solas.
+- [ ] **Llave `.p8` de APNs** para los avisos push (`/etc/vallarta/push.env`). Sin ella los avisos solo se guardan en la bandeja de la app.
+- [ ] **Revocar el token personal de Supabase** (`sbp_33ff…`) que estuvo escrito en `web-admin/scripts/seed_*.mjs` y sigue en el historial de git. Después se puede borrar el proyecto o la cuenta de Supabase.
+- [ ] Volver a capturar en el panel los hoteles, actividades, playas, yates, spas, tiendas y autos que se perdieron.
 
 ### Sitio público
 
-- [ ] Restaurar Supabase y revisar el sitio con datos reales (fichas, categorías, mapa con todos los lugares).
+- [x] El sitio ya sale con datos reales de la API del VPS (fichas, categorías, mapa con 114 lugares con coordenadas).
 - [ ] Revisar si las descripciones de la base están en español o en inglés: la web las muestra tal cual **en las dos versiones** (no se traducen). Si conviene, agregar descripciones en inglés a la base o un archivo de traducciones por id, como `lib/i18n/data-en.ts` de Tequis.
 - [x] Nombre: **Vallarta Mágico** (6 dic 2026).
 - [x] Dominio provisional: **vallartamagico.tech** (Hostinger, comprado el 6 dic 2026, vence el 7 dic 2027).
@@ -287,9 +296,8 @@ Qué hacer: entrar a supabase.com → el proyecto → *Restore/Resume*. Los proy
 - [ ] Google Search Console: propiedad de dominio `puertovallartamagico.com` (registro TXT en Hostinger) y sitemap.
 - [x] Sitio y panel en el VPS (7 dic 2026); Vercel desconectado de GitHub.
 - [ ] Quitar `puertovallartamagico.com` y `vallartamagico.tech` de la cuenta de Vercel (Vercel → Domains). El CLI pide que lo apruebe una persona. No afecta el tráfico: el DNS ya apunta al VPS.
-- [ ] App iOS: en la próxima versión, `AppConfig.webBaseURL` → `https://panel.puertovallartamagico.com` y la URL de privacidad y soporte en App Store Connect.
-- [ ] Supabase (cuando vuelva): agregar `https://panel.puertovallartamagico.com` en Auth → URL Configuration.
-- [ ] Afiliados: registrar `https://puertovallartamagico.com` en Civitatis, GetYourGuide, CJ y Expedia (cuentas de Tequis), darse de alta en Viator y poner las plantillas. Orden y enlaces en [`web/plan-afiliados.md`](web/plan-afiliados.md).
+- [x] `AppConfig.webBaseURL` → `https://panel.puertovallartamagico.com` en el código (falta la versión nueva y la URL de privacidad y soporte en App Store Connect).
+- [x] Afiliados: Booking, Suntransfers, Expedia, Civitatis, GetYourGuide y Viator cobrando (7 dic 2026). Falta Discover Cars (pendiente en CJ). Ver [`web/plan-afiliados.md`](web/plan-afiliados.md).
 - [ ] Analítica (Umami como en Tequis) y conteo de clics en `/ir/` y `/reservar`.
 - [ ] Google Search Console y Bing Webmaster con el sitemap (trae las dos versiones).
 - [x] Versión en inglés de todo el sitio (6 dic 2026).

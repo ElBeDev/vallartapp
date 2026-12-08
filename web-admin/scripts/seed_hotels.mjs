@@ -5,7 +5,7 @@
 
 import https from 'https'
 
-const PAT = 'sbp_33ff0e0b274a2874adec1c91fba377cedd11ff39'
+const PAT = process.env.SUPABASE_PAT // token personal: ya no se usa (backend en el VPS)
 
 function query(sql) {
   return new Promise((resolve, reject) => {

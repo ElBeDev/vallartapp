@@ -9,7 +9,7 @@ import { cache } from 'react';
 import type { Lang } from './i18n';
 import { slugify } from './text';
 
-const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.NEXT_PUBLIC_SUPABASE_URL ?? 'https://nvubaobivraevlnlpsjr.supabase.co';
+const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.NEXT_PUBLIC_SUPABASE_URL ?? 'https://api.puertovallartamagico.com';
 const SUPABASE_KEY = process.env.SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? '';
 
 /** Cada cuántos segundos se vuelve a pedir a Supabase (ISR). Lo que se edite en el panel tarda como mucho esto. */
