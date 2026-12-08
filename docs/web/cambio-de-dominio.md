@@ -53,5 +53,6 @@ Por qué este dominio (comparación del 7 dic 2026): es `.com` (lo que más conf
 | --- | --- |
 | 7 dic 2026 | Se compró `puertovallartamagico.com` en Hostinger y se escribió este plan |
 | 7 dic 2026 | Pasos 1 a 6 hechos: dominio y `www` en Vercel, DNS en Hostinger (`A` 216.198.79.1 / 64.29.17.1, `CNAME www`), `NEXT_PUBLIC_SITE_URL` en Production, `vallartamagico.tech` y su `www` redirigiendo con 308. Se volvió a publicar la versión en línea para que tomara la variable. Comprobado: HTTPS, redirecciones con ruta, canónica, `robots.txt` y `sitemap.xml` con el dominio nuevo |
-| 7 dic 2026 | El código (valor por defecto en `web/lib/site.ts` y `.env.example`) y los docs ya dicen `puertovallartamagico.com`, junto con la versión en inglés del sitio; falta el commit y el push a `main` |
+| 7 dic 2026 | El código (valor por defecto en `web/lib/site.ts` y `.env.example`) y los docs ya dicen `puertovallartamagico.com`, junto con la versión en inglés del sitio |
+| 7 dic 2026 | Commit `c347b81` en `main`: el sitio en inglés y el dominio nuevo en producción. Comprobado en línea: `/en` con sus canónicas y `hreflang`, Civitatis en inglés con `aid`, el `.tech` redirigiendo con ruta y el panel sin cambios |
 | 7 dic 2026 | Afiliados: el dominio nuevo quedó registrado en Civitatis y su plantilla está activa en Vercel. CJ, GetYourGuide y Expedia esperan a que el dueño inicie sesión; el alta de Viator quedó abierta en el navegador |
