@@ -13,9 +13,17 @@ import { toast } from 'sonner'
 import { Loader2, Trash2, Upload, X, MapPin } from 'lucide-react'
 import { useDropzone } from 'react-dropzone'
 import Image from 'next/image'
+import ListingLinksEditor from '@/components/ListingLinksEditor'
 
-const CATEGORIES = ['restaurants', 'bars', 'hotels', 'activities', 'yachts', 'rentals', 'events', 'beaches', 'shopping', 'spas']
-const NEIGHBORHOODS = ['centro', 'zonaRomantica', 'marina', 'hotelZone', 'puntaMita', 'sayulita', 'sanPancho', 'bucerías', 'nuevaVallarta', 'yelapa']
+// category = rawValue del enum ListingCategory de la app (ios/VallartApp/Models.swift): la app y la web
+// (web/lib/data.ts) solo reconocen estos valores.
+const CATEGORIES = ['Hotels', 'Activities', 'Yacht Rentals', 'Beaches', 'Restaurants', 'Bars & Nightlife', 'Spas & Wellness', 'Shopping', 'Car & Moto Rental']
+// neighborhood = rawValue del enum Neighborhood de la app. Las de la segunda línea solo las entiende la
+// web (la app las muestra como Centro hasta su próxima versión). Lista en data/fichas/LEEME.md.
+const NEIGHBORHOODS = [
+  'centro', 'zonaRomantica', 'marina', 'hotelZone', 'nuevaVallarta', 'bucerías', 'laCruz', 'puntaMita', 'sayulita', 'sanPancho', 'yelapa', 'mismaloya',
+  'bocaDeTomatlan', 'lasAnimas', 'quimixto', 'majahuitas', 'islasMarietas', 'loDeMarcos', 'guayabitos', 'sanSebastian', 'mascota', 'talpa', 'elTuito', 'sierra',
+]
 const PRICE_RANGES = [
   { value: '0', label: 'Free' },
   { value: '1', label: '$ Budget' },
@@ -40,20 +48,24 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
 
   const [form, setForm] = useState({
     name:             (initialData?.name as string)            ?? '',
-    category:         (initialData?.category as string)        ?? 'restaurants',
+    category:         (initialData?.category as string)        ?? 'Restaurants',
     neighborhood:     (initialData?.neighborhood as string)    ?? 'centro',
     address:          (initialData?.address as string)         ?? '',
     latitude:         String(initialData?.latitude             ?? '20.6534'),
     longitude:        String(initialData?.longitude            ?? '-105.2253'),
     description:      (initialData?.description as string)     ?? '',
+    description_es:   (initialData?.description_es as string)  ?? '',
+    description_en:   (initialData?.description_en as string)  ?? '',
+    operator:         (initialData?.operator as string)        ?? '',
+    facebook:         (initialData?.facebook as string)        ?? '',
     phone:            (initialData?.phone as string)           ?? '',
     website:          (initialData?.website as string)         ?? '',
     instagram:        (initialData?.instagram as string)       ?? '',
     open_hours:       (initialData?.open_hours as string)      ?? '',
     price_range:      String(initialData?.price_range          ?? '2'),
-    rating:           String(initialData?.rating               ?? '0'),
-    review_count:     String(initialData?.review_count         ?? '0'),
     is_open:          Boolean(initialData?.is_open             ?? true),
+    content_verified: Boolean(initialData?.content_verified    ?? false),
+    verified_at:      (initialData?.verified_at as string)     ?? '',
     is_featured:      Boolean(initialData?.is_featured         ?? false),
     is_premium:       Boolean(initialData?.is_premium          ?? false),
     is_lgbt_friendly: Boolean(initialData?.is_lgbt_friendly    ?? false),
@@ -65,6 +77,11 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
     setForm(f => ({ ...f, [key]: e.target.value }))
   const toggle = (key: keyof typeof form) => () =>
     setForm(f => ({ ...f, [key]: !f[key as 'is_open'] }))
+  // Marcar como corroborada pone la fecha de hoy si no tenía.
+  const toggleVerified = () =>
+    setForm(f => ({ ...f, content_verified: !f.content_verified, verified_at: !f.content_verified && !f.verified_at ? new Date().toISOString().slice(0, 10) : f.verified_at }))
+  const refCode = initialData?.ref_code as string | undefined
+  const slug = initialData?.slug as string | undefined
 
   // Image upload via Supabase Storage
   const onDrop = useCallback(async (acceptedFiles: File[]) => {
@@ -109,13 +126,18 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
   const handleSave = async () => {
     if (!form.name.trim()) { toast.error('Name is required'); return }
     setSaving(true)
+    // rating y review_count no se mandan: salen de las reseñas (recalculate_rating). slug y ref_code
+    // los pone la base al crear la ficha y no cambian (son la URL y el código de los clics).
     const payload = {
       ...form,
+      description_es: form.description_es.trim() || null,
+      description_en: form.description_en.trim() || null,
+      operator:       form.operator.trim() || null,
+      facebook:       form.facebook.trim() || null,
+      verified_at:    form.verified_at || null,
       latitude:     parseFloat(form.latitude)    || 20.6534,
       longitude:    parseFloat(form.longitude)   || -105.2253,
       price_range:  parseInt(form.price_range)   || 2,
-      rating:       parseFloat(form.rating)      || 0,
-      review_count: parseInt(form.review_count)  || 0,
       updated_at:   new Date().toISOString(),
     }
 
@@ -199,8 +221,20 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
             <Input value={form.address} onChange={set('address')} placeholder="Guadalupe Sánchez 740, Centro" className="mt-1.5" />
           </div>
           <div>
-            <Label>Description</Label>
-            <Textarea value={form.description} onChange={set('description')} rows={4} placeholder="Write a compelling description..." className="mt-1.5" />
+            <Label>Descripción (español, la web)</Label>
+            <Textarea value={form.description_es} onChange={set('description_es')} rows={4} placeholder="2–4 frases escritas por nosotros: qué es, qué lo hace distinto, para quién. Sin precios ni horarios." className="mt-1.5" />
+          </div>
+          <div>
+            <Label>Description (English, the web)</Label>
+            <Textarea value={form.description_en} onChange={set('description_en')} rows={4} placeholder="The same, in natural English." className="mt-1.5" />
+          </div>
+          <div>
+            <Label>Description (app)</Label>
+            <Textarea value={form.description} onChange={set('description')} rows={3} placeholder="What the current iOS app shows. The web uses the two above." className="mt-1.5" />
+          </div>
+          <div>
+            <Label>Operator (tours & boats)</Label>
+            <Input value={form.operator} onChange={set('operator')} placeholder="Vallarta Adventures" className="mt-1.5" />
           </div>
         </div>
       </section>
@@ -220,7 +254,7 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
             <Input value={form.longitude} onChange={set('longitude')} placeholder="-105.2370" className="mt-1.5" />
           </div>
         </div>
-        <p className="text-xs text-slate-400">💡 Tip: Right-click any location in Google Maps → &quot;What&apos;s here&quot; to get coordinates</p>
+        <p className="text-xs text-slate-400">From OpenStreetMap (right-click → &quot;Show address&quot;) or the official website. Never copied from Google Maps: its terms forbid it.</p>
       </section>
 
       {/* Contact & Hours */}
@@ -243,13 +277,17 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
             <Label>Instagram</Label>
             <Input value={form.instagram} onChange={set('instagram')} placeholder="@handle" className="mt-1.5" />
           </div>
+          <div>
+            <Label>Facebook</Label>
+            <Input value={form.facebook} onChange={set('facebook')} placeholder="https://www.facebook.com/…" className="mt-1.5" />
+          </div>
         </div>
       </section>
 
       {/* Pricing & Rating */}
       <section className="bg-white rounded-xl border p-6 shadow-sm space-y-4">
         <h2 className="font-semibold text-slate-800 text-lg">Pricing & Rating</h2>
-        <div className="grid grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 gap-4">
           <div>
             <Label>Price Range</Label>
             <Select value={form.price_range} onValueChange={(v) => setForm(f => ({ ...f, price_range: v ?? f.price_range }))}>
@@ -260,12 +298,11 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
             </Select>
           </div>
           <div>
-            <Label>Rating (0–5)</Label>
-            <Input value={form.rating} onChange={set('rating')} type="number" min="0" max="5" step="0.1" className="mt-1.5" />
-          </div>
-          <div>
-            <Label>Review Count</Label>
-            <Input value={form.review_count} onChange={set('review_count')} type="number" min="0" className="mt-1.5" />
+            <Label>Rating</Label>
+            <p className="mt-3 text-sm text-slate-600">
+              {Number(initialData?.rating ?? 0).toFixed(1)} ({Number(initialData?.review_count ?? 0)} reviews)
+            </p>
+            <p className="text-xs text-slate-400">From our own reviews only. Never copied from Google or TripAdvisor.</p>
           </div>
         </div>
       </section>
@@ -278,6 +315,25 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
           <Toggle field="is_featured"      label="Featured" />
           <Toggle field="is_premium"       label="Premium" />
           <Toggle field="is_lgbt_friendly" label="🏳️‍🌈 LGBT+ Friendly" />
+        </div>
+        <div className="border-t pt-4 space-y-3">
+          <button
+            type="button"
+            onClick={toggleVerified}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg border text-sm font-medium transition-all ${
+              form.content_verified ? 'bg-green-600 text-white border-green-600' : 'bg-white text-slate-600 border-slate-200 hover:border-green-400'
+            }`}
+          >
+            {form.content_verified ? '✓' : '○'} Verified in the browser
+          </button>
+          <div className="flex items-center gap-3">
+            <Label htmlFor="verified_at" className="shrink-0">Verified on</Label>
+            <Input id="verified_at" type="date" value={form.verified_at} onChange={set('verified_at')} className="max-w-48" />
+          </div>
+          <p className="text-xs text-slate-400">
+            Only verified listings appear in Google and in &quot;Recomendados&quot;. Verify = website, socials, booking pages,
+            photos and map pin opened and checked in the browser (docs/datos/plan-de-fichas.md).
+          </p>
         </div>
       </section>
 
@@ -350,6 +406,10 @@ export default function ListingForm({ initialData, isEdit = false }: ListingForm
           </div>
         )}
       </section>
+
+      {isEdit && typeof initialData?.id === 'string' && (
+        <ListingLinksEditor listingId={initialData.id} category={form.category} slug={slug} refCode={refCode} />
+      )}
 
       {/* Action buttons */}
       <div className="flex items-center justify-between pb-12">

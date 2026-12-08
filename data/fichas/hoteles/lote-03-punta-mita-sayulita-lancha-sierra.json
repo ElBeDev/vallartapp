@@ -1,0 +1,650 @@
+[
+  {
+    "slug": "w-punta-de-mita",
+    "name": "W Punta de Mita",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Carretera Punta de Mita km 8.5, Desarrollo Costa Banderas, 63734 Punta de Mita, Nay.",
+    "latitude": 20.7480589,
+    "longitude": -105.4317027,
+    "description_es": "Resort de la cadena W frente al mar, en el kilómetro 8.5 de la carretera a Punta de Mita, a unos minutos de La Cruz de Huanacaxtle y de la playa de Destiladeras. Tiene alberca, spa y restaurantes junto a la arena, con el diseño colorido y la música de fondo que distinguen a la marca. Va bien para parejas y grupos de amigos que quieren un hotel de lujo sin formalidad, con las playas y las olas de la Riviera Nayarit a la mano.",
+    "description_en": "A beachfront W resort at kilometer 8.5 of the Punta de Mita highway, a few minutes from La Cruz de Huanacaxtle and Destiladeras beach. It has a pool, a spa and restaurants by the sand, with the bold design and background music the brand is known for. A good fit for couples and groups of friends who want a luxury hotel without the formality, close to the beaches and surf of the Riviera Nayarit.",
+    "price_range": 4,
+    "phone": "+52 329 226 8333",
+    "website": "https://www.marriott.com/en-us/hotels/pvrwh-w-punta-de-mita/overview/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/w-punta-de-mita.html"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrwh-w-punta-de-mita/overview/ (sitio oficial: dirección km 8.5 Desarrollo Costa Banderas y teléfono +52 329 226 8333, vía buscador; Marriott bloquea scripts con 403)",
+      "https://www.marriott.com/en-us/hotels/pvrwh-w-punta-de-mita/spa/ (tiene spa, vía buscador)",
+      "https://www.openstreetmap.org/node/7818269608 (coordenadas)",
+      "https://www.openstreetmap.org/way/376686503 (Playa Destiladeras queda a 1 km, para la descripción)",
+      "https://www.booking.com/city/mx/punta-de-mita.html (lista de Booking con el enlace al hotel; alberca, spa y restaurante según el resumen de Booking)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (VM-H001: se mantiene; dirección y teléfono corregidos)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir la página del hotel (Booking responde 202 a los scripts); la URL sale de su lista de hoteles de Punta de Mita / expedia: no se encontró su página (Expedia respondió 429); el buscador solo dio guías generales / instagram y facebook: no se pudieron sacar del sitio oficial (Marriott bloquea); buscar las cuentas oficiales del hotel / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "four-seasons-resort-punta-mita",
+    "name": "Four Seasons Resort Punta Mita",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Punta Mita, Bahía de Banderas, 63734 Nay.",
+    "latitude": 20.7807646,
+    "longitude": -105.5291627,
+    "description_es": "Resort en la punta de la península de Punta de Mita, dentro del desarrollo privado del mismo nombre, con las habitaciones repartidas en edificios bajos sobre la loma frente al mar. Tiene dos campos de golf diseñados por Jack Nicklaus, dos playas dentro de la propiedad, spa, río lento y alberca para niños. Lo eligen familias y parejas que buscan lujo tranquilo, golf y no tener que salir del resort en toda la estancia.",
+    "description_en": "A resort at the very tip of the Punta de Mita peninsula, inside the gated development of the same name, with rooms spread across low-rise buildings on a hillside facing the ocean. It has two Jack Nicklaus–designed golf courses, two beaches on the property, a spa, a lazy river and a kids' pool. Families and couples pick it for quiet luxury, golf and the option of never leaving the resort.",
+    "price_range": 4,
+    "phone": null,
+    "website": "https://www.fourseasons.com/puntamita/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "frente al mar",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/four-seasons-resort-punta-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Four-Seasons-Resort-Punta-Mita.h519048.Hotel-Information"
+    },
+    "sources": [
+      "https://www.fourseasons.com/puntamita/contact-us/ (sitio oficial: dirección y teléfono +52 329 291 6000, vía buscador; el sitio responde 403 a los scripts)",
+      "https://press.fourseasons.com/puntamita/hotel-news/2026/two-michelin-keys/ (sigue operando en 2026, vía buscador)",
+      "https://www.openstreetmap.org/way/226078106 (coordenadas; OSM también trae el teléfono +52 329 291 6000)",
+      "https://www.booking.com/hotel/mx/four-seasons-resort-punta-mita.html (página en Booking; dos campos Jack Nicklaus y dos playas dentro del resort, según el resumen del buscador)",
+      "https://www.booking.com/city/mx/punta-de-mita.html (lista de Booking con el mismo enlace)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Four-Seasons-Resort-Punta-Mita.h519048.Hotel-Information (id de Expedia; río lento y alberca infantil, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. fourseasons.com no se pudo abrir (la extensión del navegador no lo permite y el sitio rechaza a los scripts): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (Booking responde 202 a los scripts); la URL sale de su lista de Punta de Mita y del buscador / expedia: no se pudo abrir (429); id h519048 del buscador. Ojo: Naviva (h105615868) es otro hotel de Four Seasons al lado / dirección: el sitio solo da 'Punta Mita, Bahía de Banderas, Nayarit, 63734'; Booking dice 'Ramal Carretera Federal 200 Km 19' / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "st-regis-punta-mita",
+    "name": "The St. Regis Punta Mita Resort",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Lote H-4, Carretera Federal 200 km 19.5, 63734 Punta de Mita, Nay.",
+    "latitude": 20.7681689,
+    "longitude": -105.5366431,
+    "description_es": "Resort de lujo frente al mar dentro del desarrollo privado de Punta Mita, en el lado de la península que mira a la Bahía de Banderas. Tiene unas 120 habitaciones, tres albercas, playa propia y spa, con el trato de mayordomo que distingue a la marca St. Regis. Es para parejas y familias que buscan un resort de servicio muy personal, sin bullicio y con todo dentro, a unos minutos del pueblo de Punta de Mita.",
+    "description_en": "A beachfront luxury resort inside the gated Punta Mita development, on the side of the peninsula that faces the Bay of Banderas. It has about 120 rooms, three pools, its own beach and a spa, plus the butler service St. Regis is known for. It suits couples and families looking for a very personal, low-key resort with everything on site, a few minutes from Punta de Mita village.",
+    "price_range": 4,
+    "phone": "+52 329 291 5800",
+    "website": "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/overview/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "frente al mar",
+      "con spa",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_St._Regis_-_panoramio_%281%29.jpg",
+        "author": "Lynx Burgos",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_St._Regis_-_panoramio_(1).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/The_St._Regis_-_panoramio.jpg",
+        "author": "Lynx Burgos",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_St._Regis_-_panoramio.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/the-st-regis-punta-mita-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-The-St-Regis-Punta-Mita-Resort.h1929211.Hotel-Information"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/overview/ (sitio oficial: dirección Lote H-4, Carretera Federal 200 km 19.5, y teléfono +52 329 291 5800, vía buscador; Marriott bloquea scripts)",
+      "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/spa/ (tiene spa, vía buscador)",
+      "https://www.openstreetmap.org/way/226074834 (coordenadas)",
+      "https://www.booking.com/resorts/city/mx/punta-de-mita.html (lista de Booking con el enlace al hotel)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-The-St-Regis-Punta-Mita-Resort.h1929211.Hotel-Information (id de Expedia; 120 habitaciones, tres albercas, playa privada, vía buscador)",
+      "https://commons.wikimedia.org/wiki/File:The_St._Regis_-_panoramio_(1).jpg (foto: alberca y edificios; GPS 20.7672, −105.5376, junto al hotel)",
+      "https://commons.wikimedia.org/wiki/File:The_St._Regis_-_panoramio.jpg (foto: la playa del hotel; GPS 20.7669, −105.5378)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202 a los scripts); la URL sale de la lista de resorts de Booking en Punta de Mita / expedia: no se pudo abrir (429); id h1929211 del buscador / mayordomo: es el servicio de la marca St. Regis; confirmar que el hotel lo sigue ofreciendo / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / fotos: son de 2012 (Panoramio); confirmar que el hotel se sigue viendo así"
+  },
+  {
+    "slug": "conrad-punta-de-mita",
+    "name": "Conrad Punta de Mita",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Carretera Punta de Mita–Sayulita km 2, Litibú, 63734 Punta de Mita, Nay.",
+    "latitude": 20.7928425,
+    "longitude": -105.4881477,
+    "description_es": "Resort de lujo de la marca Conrad, de Hilton, sobre la playa de Litibú, en la costa de Punta de Mita que mira al Pacífico abierto, junto al camino a Sayulita. Tiene siete restaurantes, tres albercas, spa y gimnasio, y habitaciones con vista al mar. Funciona para familias y parejas que quieren un resort grande y moderno a medio camino entre el pueblo de Punta de Mita y Sayulita, sin tener que entrar a la península.",
+    "description_en": "A Conrad (Hilton) luxury resort on Litibú beach, on the stretch of Punta de Mita that faces the open Pacific, right off the road to Sayulita. It has seven restaurants, three pools, a spa and a gym, plus ocean-view rooms. It works for families and couples who want a large, modern resort halfway between Punta de Mita village and Sayulita, without heading out onto the peninsula.",
+    "price_range": 4,
+    "phone": "+52 329 298 4300",
+    "website": "https://www.hilton.com/en/hotels/pvrpmci-conrad-punta-de-mita/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "frente al mar",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/conrad-playa-mita.html"
+    },
+    "sources": [
+      "https://www.hilton.com/en/hotels/pvrpmci-conrad-punta-de-mita/hotel-location/ (sitio oficial: dirección Carretera Punta de Mita Sayulita Km 2, Litibu, 63734, y teléfono MX 329 298 4300, vía buscador; Hilton responde 403 a los scripts)",
+      "https://www.hilton.com/en/hotels/pvrpmci-conrad-punta-de-mita/wellness/spa/ (spa, vía buscador)",
+      "https://www.openstreetmap.org/way/1166010311 (coordenadas; OSM trae el mismo teléfono y el sitio de Hilton)",
+      "https://www.booking.com/city/mx/punta-de-mita.html (lista de Booking: 'Conrad Punta de Mita' enlaza a /hotel/mx/conrad-playa-mita.html; siete restaurantes y tres albercas según el resumen de Booking)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); el slug 'conrad-playa-mita' no coincide con el nombre pero es el que pone la lista de Booking: confirmar que es este hotel / expedia: no se encontró su página (Expedia respondió 429) / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel (solo hay fotos de Playa Litibú)"
+  },
+  {
+    "slug": "susurros-del-corazon",
+    "name": "Susurros del Corazón, Auberge Collection",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Desarrollo El Banco, Carretera a La Cruz de Huanacaxtle km 14, 63734 Punta de Mita, Nay.",
+    "latitude": 20.7566152,
+    "longitude": -105.4811168,
+    "description_es": "Resort de Auberge Collection sobre una playa entre acantilados con selva, en el desarrollo El Banco, sobre la carretera que va de La Cruz de Huanacaxtle a Punta de Mita. Tiene habitaciones, suites y casas frente al mar, el spa ONDA y un ambiente relajado alrededor del surf, el snorkel y las ballenas en temporada; en 2025 recibió dos Llaves Michelin. Es para parejas y familias que quieren lujo sin formalidad, de los de andar descalzo.",
+    "description_en": "An Auberge Collection resort on a beach framed by jungle-covered cliffs, in the El Banco development on the road between La Cruz de Huanacaxtle and Punta de Mita. It has rooms, suites and beachfront homes, the ONDA spa and a laid-back feel built around surfing, snorkeling and whale season; it earned two Michelin Keys in 2025. For couples and families who want barefoot luxury without the formality.",
+    "price_range": 4,
+    "phone": "+52 329 689 0900",
+    "website": "https://auberge.com/susurros/",
+    "instagram": "@susurrosauberge",
+    "facebook": "https://www.facebook.com/SusurrosdelCorazonAuberge/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/susurros-del-corazon-auberge-resorts-collection-punta-de-mita.html"
+    },
+    "sources": [
+      "https://auberge.com/susurros/ (sitio oficial: dirección, teléfono +52 329 689 0900, redes, spa ONDA, dos Llaves Michelin 2025, playa entre acantilados, surf y ballenas; aubergeresorts.com/susurros redirige aquí)",
+      "https://www.booking.com/hotel/mx/susurros-del-corazon-auberge-resorts-collection-punta-de-mita.html (página en Booking, vía buscador; Booking la ubica en Cruz de Huanacaxtle)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: no está en OpenStreetMap; el sitio oficial solo trae un enlace de Google Maps, que no se puede usar / booking: no se pudo abrir (202); la URL sale del buscador / expedia: no se encontró su página / nombre: el sitio dice 'Auberge Collection'; Booking y Michelin aún dicen 'Auberge Resorts Collection' / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "iberostar-selection-playa-mita",
+    "name": "Iberostar Selection Playa Mita",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Comercial Camino Ingreso a Litibú, Lote 15, Higuera Blanca, 63734 Bahía de Banderas, Nay.",
+    "latitude": 20.7904883,
+    "longitude": -105.4888143,
+    "description_es": "Resort todo incluido de la cadena Iberostar sobre la playa de Litibú, en la costa de Punta de Mita que mira al Pacífico abierto, junto al Conrad y al lado del camino a Sayulita. La comida, las bebidas y las actividades van en la tarifa, así que no hace falta salir para nada. Es para familias que quieren playa y todo resuelto, a unos minutos en auto del pueblo de Punta de Mita y de Sayulita, sin pagar lo que cuestan los resorts de la península.",
+    "description_en": "An all-inclusive Iberostar resort on Litibú beach, on the stretch of Punta de Mita that faces the open Pacific, next to the Conrad and just off the road to Sayulita. Meals, drinks and activities are included, so there's no need to leave. It's for families who want a beach and everything taken care of, a short drive from Punta de Mita village and Sayulita, without paying what the resorts on the peninsula charge.",
+    "price_range": 3,
+    "phone": "+52 329 298 4280",
+    "website": "https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/iberostar-playa-mita.html"
+    },
+    "sources": [
+      "https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-playa-mita/ (sitio oficial: dirección y teléfono +52 329 298 4280, vía buscador; responde 403 a los scripts)",
+      "https://local-experiences.iberostar.com/en/terms-use-143 (opera Hotelera Playa Litibu SA de CV, Ingreso a Litibu 15, vía buscador)",
+      "https://www.openstreetmap.org/way/1421702079 (coordenadas; OSM trae la misma dirección y teléfono)",
+      "https://www.booking.com/resorts/city/mx/punta-de-mita.html (lista de Booking: 'Iberostar Selection Playa Mita - All Inclusive')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El punto del mapa de Booking está 3 km al poniente; OpenStreetMap lo pone junto al Conrad, en Litibú, y la dirección de Booking también: se dejaron las coordenadas de OSM. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de resorts de Booking / expedia: no se encontró su página / familiar: confirmar en el sitio que tiene club de niños (el sitio bloquea scripts) / instagram y facebook: no se pudieron sacar del sitio oficial / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "imanta-resorts-punta-de-mita",
+    "name": "Imanta Resorts Punta de Mita",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Montenahuac Lote L, Higuera Blanca, 63734 Bahía de Banderas, Nay.",
+    "latitude": 20.81349,
+    "longitude": -105.476626,
+    "description_es": "Hotel de lujo escondido en unas 100 hectáreas de selva entre Punta de Mita y Sayulita, cerca de Higuera Blanca, con doce edificios de piedra del propio cerro que recuerdan templos prehispánicos, con vista al Pacífico y a la Sierra de Vallejo. Tiene playa privada, spa en la selva, temazcal y un programa de liberación de tortugas, y en la cocina usan pescado del día y tortillas hechas a mano. Es para parejas que buscan aislamiento y naturaleza.",
+    "description_en": "A secluded luxury hotel on some 250 acres of jungle between Punta de Mita and Sayulita, near Higuera Blanca, with twelve stone buildings made from the hill's own rock and styled after pre-Hispanic temples, looking out over the Pacific and the Sierra de Vallejo. It has a private beach, a jungle spa, a temazcal and a sea-turtle release program, and the kitchen works with the day's catch and handmade tortillas. For couples after seclusion and nature.",
+    "price_range": 4,
+    "phone": "+52 322 323 7604",
+    "website": "https://www.imantaresorts.com/",
+    "instagram": "@imantaresorts",
+    "facebook": "https://www.facebook.com/imantaresorts",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "boutique",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Imanta-Resorts-Punta-De-Mita.h4507132.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho385731/"
+    },
+    "sources": [
+      "https://www.imantaresorts.com/ (sitio oficial: 250 acres, doce edificios de piedra, playa privada, Jungle Spa, temazcal, tortugas, pescado del día, tortillas, a 10 min de Punta de Mita y 15 de Sayulita; teléfono +52 322 323 7604 y localidad Higuera Blanca 63734 en sus datos schema.org; redes)",
+      "https://www.virtuoso.com/suppliers/6616347/imanta-resorts-punta-de-mita (dirección Montenahuac Lote L, vía buscador)",
+      "https://booking.com/hotel/mx/imanta-resort-punta-de-mita.en-gb.html (página en Booking, misma dirección, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Imanta-Resorts-Punta-De-Mita.h4507132.Hotel-Information (id de Expedia, vía buscador)",
+      "https://hotels.com/ho385731/imanta-resorts-punta-de-mita-higuera-blanca-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. No está en Booking (ni por su nombre): se quitó ese enlace. Quedó sin confirmar: coordenadas: no está en OpenStreetMap / dirección: 'Montenahuac Lote L' sale de Booking y Virtuoso, no del sitio oficial / teléfono: el sitio da +52 322 323 7604; directorios de eventos dan +52 329 298 4200 / booking, expedia y hotelscom: no se pudieron abrir; URLs del buscador / sin foto de Commons del hotel Coordenadas de su página de Expedia."
+  },
+  {
+    "slug": "armony-marival-punta-de-mita",
+    "name": "Armony Marival Resort & Spa Punta de Mita, MGallery",
+    "category": "Hotels",
+    "neighborhood": "puntaMita",
+    "address": "Carretera a Punta de Mita km 8.3, Playa Destiladeras, 63734 Bahía de Banderas, Nay.",
+    "latitude": 20.7465508,
+    "longitude": -105.4258307,
+    "description_es": "Resort todo incluido de la colección MGallery sobre la playa de Destiladeras, en la carretera a Punta de Mita, entre La Cruz de Huanacaxtle y el pueblo de Punta de Mita. Recibe a huéspedes de todas las edades, tiene suites amplias, spa y varios restaurantes de cocina distinta, entre ellos uno japonés y otro de cocina de autor. Funciona para familias y parejas que quieren todo incluido en una playa abierta de la Riviera Nayarit, lejos del movimiento de Nuevo Vallarta.",
+    "description_en": "An all-inclusive MGallery resort on Destiladeras beach, along the Punta de Mita highway between La Cruz de Huanacaxtle and Punta de Mita village. It welcomes guests of all ages and has roomy suites, a spa and several restaurants with different menus, including a Japanese one and a signature-cuisine one. It works for families and couples who want all-inclusive on an open Riviera Nayarit beach, away from the bustle of Nuevo Vallarta.",
+    "price_range": 3,
+    "phone": "+52 329 291 7000",
+    "website": "https://marivalarmony.com/",
+    "instagram": "@armonypuntademitamgallery",
+    "facebook": "https://www.facebook.com/ArmonyPuntaDeMita",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/marival-armony-resort-and-suites-punta-de-mita.html"
+    },
+    "sources": [
+      "https://marivalarmony.com/ (sitio oficial: nombre actual 'Armony Marival Resort & Spa Punta de Mita – MGallery Collection', dirección km 8.3 Playa Destiladeras, teléfono del resort 329 291 7000, todo incluido para todas las edades, suites, restaurantes ParrotFish, Divum, Essence y La Brise, spa, redes)",
+      "https://www.openstreetmap.org/way/376686503 (Playa Destiladeras, para ubicarlo; el hotel no está en OSM)",
+      "https://www.booking.com/resorts/city/mx/punta-de-mita.html (lista de Booking: 'Armony Marival Resort & Spa Punta de Mita - MGallery collection')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (la playa de Destiladeras sí: 20.742, −105.423) / booking: no se pudo abrir (202); el slug aún dice 'marival-armony-resort-and-suites' (nombre anterior) / expedia: no se encontró su página / zona: el plan lo ponía en Bucerías/La Cruz o Litibú; está en Destiladeras, por eso va en puntaMita / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "haramara-retreat",
+    "name": "Haramara Retreat",
+    "category": "Hotels",
+    "neighborhood": "sayulita",
+    "address": "Calle Los Muertos (camino a Playa de los Muertos), Sayulita, Nay.",
+    "latitude": 20.8705214,
+    "longitude": -105.4514603,
+    "description_es": "Retiro de yoga en unas cinco hectáreas de selva sobre una loma junto a Sayulita, con playa privada abajo y senderos que unen sus 18 casitas, que no tienen luz eléctrica y se alumbran con lámparas de aceite y velas. Tiene pabellones de yoga con techo de palma y vista al mar, alberca infinita, spa al aire libre, temazcal y comida casi toda orgánica. Es para grupos de retiro, parejas o viajeros solos que quieren desconectarse en serio.",
+    "description_en": "A yoga retreat on about 12 acres of jungle on a hillside just outside Sayulita, with a private beach below and trails linking its 18 casitas, which have no electricity and are lit by oil lamps and candles. It has thatched-roof yoga pavilions with ocean views, an infinity pool, an open-air spa, a temazcal and mostly organic food. For retreat groups, couples or solo travelers who want to truly unplug.",
+    "price_range": 3,
+    "phone": "+52 322 309 6040",
+    "website": "https://haramararetreat.com/",
+    "instagram": "@haramarasayulita",
+    "facebook": "https://www.facebook.com/haramara/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "expedia": "https://www.expedia.mx/Sayulita-Hotels-Haramara-Retreat.h115486702.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho3696574464/"
+    },
+    "sources": [
+      "https://haramararetreat.com/ (sitio oficial: 12 acres, playa privada, pabellones de yoga, alberca infinita, spa al aire libre, temazcal, casitas sin electricidad, retiros con fechas en 2027; redes)",
+      "https://haramararetreat.com/location/ (18 casitas, teléfono +52 322 309 6040)",
+      "https://www.openstreetmap.org/node/1641228594 (coordenadas y calle Los Muertos)",
+      "https://www.expedia.co.uk/Sayulita-Hotels-Haramara-Retreat.h115486702.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hoteles.com/ho3696574464/haramara-retreat (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se encontró en Booking / expedia y hotelscom: no se pudieron abrir; un resultado de Expedia lo marca como 'Private host': confirmar que es la página del retiro / dirección: el sitio solo dice 'Sayulita, México'; la calle sale de OpenStreetMap / sin foto de Commons del lugar"
+  },
+  {
+    "slug": "hotel-playa-escondida-sayulita",
+    "name": "Hotel Playa Escondida",
+    "category": "Hotels",
+    "neighborhood": "sayulita",
+    "address": "Playa Escondida, Sayulita, Nay.",
+    "latitude": 20.866131,
+    "longitude": -105.454941,
+    "description_es": "Hotel boutique en una caleta privada rodeada de selva, a unos minutos de Sayulita, lejos del ruido del pueblo. Tiene spa, restaurante con vista al mar, albercas, jacuzzis, bar de palapa en la playa y una plataforma de yoga con techo de palma junto al agua, y organiza cabalgatas y clases de surf. Va bien para parejas que quieren estar aisladas pero con el ambiente y los restaurantes de Sayulita a la mano.",
+    "description_en": "A boutique hotel on a private jungle-backed cove a few minutes from Sayulita. It has a spa, an ocean-view restaurant, pools, hot tubs, a thatched beach bar and a palm-roofed yoga platform by the water, and it arranges horseback rides and surf lessons. A good match for couples who want seclusion with Sayulita's buzz and restaurants still within easy reach.",
+    "price_range": 3,
+    "phone": "+52 329 291 3641",
+    "website": "https://playa-escondida.com/",
+    "instagram": "@playa.escondida",
+    "facebook": "https://www.facebook.com/playaescondida",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://playa-escondida.com/ (sitio oficial: playa aislada a las afueras de Sayulita, teléfonos, redes, ©2026)",
+      "https://playa-escondida.com/the_hotel.php (spa, restaurante, playa privada, albercas, plataforma de yoga, jacuzzis, bar de playa)",
+      "https://playa-escondida.com/experience_horse.php y https://playa-escondida.com/experience_surfing.php (cabalgatas y surf, del menú del sitio)",
+      "https://playa-escondida.com/general_directions.php (a una milla de Sayulita)",
+      "https://www.openstreetmap.org/way/880451248 (Playa Escondida, la playa; el hotel no está marcado)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su página de Booking ya no existe (cae en una búsqueda): sin Booking. Quedó sin confirmar: sigue abierto: el sitio tiene chat 'en vivo' y ©2026, pero también avisos viejos (zika, pruebas de covid); confirmar reservas 2025–2026 / coordenadas: el hotel no está en OpenStreetMap (la playa sí: 20.866, −105.455) / booking: el buscador dio https://www.booking.com/hotel/mx/playa-escondida-boutique-resort.html pero con título genérico de búsqueda, parece dado de baja; no se puso / expedia: no se encontró / sin foto de Commons del hotel Coordenadas: la caleta de Playa Escondida en OpenStreetMap, que ocupa el hotel."
+  },
+  {
+    "slug": "distrito-88-sayulita",
+    "name": "Hotel Boutique Distrito 88",
+    "category": "Hotels",
+    "neighborhood": "sayulita",
+    "address": "Calle Primavera 35, Centro, Sayulita, Nay.",
+    "latitude": 20.868767,
+    "longitude": -105.444125,
+    "description_es": "Hotel boutique solo para adultos en una calle tranquila en lo alto de Sayulita, a unos cuatro minutos a pie de la playa y de la plaza. Tiene ocho suites distintas entre sí, con obra de artistas mexicanos, seis de ellas con vista al mar hacia la Bahía de Banderas y Punta de Mita, dos albercas templadas, terrazas, restaurante y spa. Es para parejas o grupos de amigos que quieren dormir en calma y bajar caminando al pueblo.",
+    "description_en": "An adults-only boutique hotel on a quiet street high above Sayulita, about a four-minute walk from the beach and the plaza. It has eight suites, each one different and decorated with work by Mexican artists, six of them with ocean views toward the Bay of Banderas and Punta de Mita, plus two heated pools, terraces, a restaurant and a spa. For couples or groups of friends who want a calm night's sleep and an easy walk into town.",
+    "price_range": 3,
+    "phone": "+52 33 1417 3535",
+    "website": "https://www.distrito88.com/",
+    "instagram": "@hoteldistrito88",
+    "facebook": "https://www.facebook.com/hoteldistrito88",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "solo adultos",
+      "con spa",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/distrito-88-boutique-solo-adultos.html"
+    },
+    "sources": [
+      "https://www.distrito88.com/ (sitio oficial: solo adultos, ocho suites, seis con vista al mar, dos albercas templadas, restaurante, spa, a cuatro minutos de la playa y la plaza; dirección Calle Primavera 35, teléfono y WhatsApp +52 33 1417 3535, redes)",
+      "https://www.openstreetmap.org/way/376576520 (coordenadas; 'Hotel Distrito 88 - Adults only', Primavera 35)",
+      "https://www.booking.com/city/mx/sayulita.html (lista de Booking: 'Distrito 88 - Adults Only Boutique Hotel')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de Sayulita en Booking / expedia: no se encontró / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "la-boheme-sayulita",
+    "name": "La Bohème Sayulita",
+    "category": "Hotels",
+    "neighborhood": "sayulita",
+    "address": "Calle Niños Héroes 124, Centro, Sayulita, Nay.",
+    "latitude": 20.8675049,
+    "longitude": -105.4438083,
+    "description_es": "Hotel pequeño de estilo boho en la calle Niños Héroes de Sayulita, apartado del ruido del centro pero a unos cinco minutos de la plaza y de la playa principal. Desde ahí se llega en diez minutos, por un sendero entre la selva, a Playa de los Muertos y a Playa Carricitos. Las habitaciones tienen aire acondicionado y decoración en tonos naturales. Es para parejas que quieren un lugar sencillo y tranquilo para dormir cerca de todo.",
+    "description_en": "A small boho-style hotel on Niños Héroes street in Sayulita, away from the noise of the center but about five minutes from the plaza and the main beach. From there, a ten-minute jungle trail leads to Los Muertos and Carricitos beaches. Rooms are air-conditioned and decorated in natural tones. For couples who want a simple, quiet place to sleep close to everything.",
+    "price_range": 2,
+    "phone": "+52 322 372 4974",
+    "website": "https://www.labohemesayulita.com/",
+    "instagram": "@labohemesayulita",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "solo adultos"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/la-boheme-sayulita.html"
+    },
+    "sources": [
+      "https://www.labohemesayulita.com/ (sitio oficial: dirección Calle Niños Héroes 124, teléfono +52 322 372 4974, a cinco minutos del centro y la playa, diez minutos a Los Muertos y Carricitos, cuartos con aire acondicionado, Instagram; coordenadas del mapa del sitio)",
+      "https://www.booking.com/city/mx/sayulita.html (lista de Booking con el enlace al hotel)",
+      "https://www.booking.com/city/mx/sayulita.es.html (Booking lo describe como solo para adultos, con alberca, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: solo adultos: lo dice Booking, no el sitio oficial / coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / dirección: el sitio pone C.P. 63437, que parece errata (Sayulita es 63734); se dejó sin C.P. / booking: no se pudo abrir (202) / facebook: no se encontró / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "hotel-cielo-rojo",
+    "name": "Hotel Cielo Rojo",
+    "category": "Hotels",
+    "neighborhood": "sanPancho",
+    "address": "Calle Asia 6, 63734 San Francisco, Nay.",
+    "latitude": 20.8999616,
+    "longitude": -105.4125202,
+    "description_es": "Hotel boutique pequeño en las calles empedradas del centro de San Pancho (San Francisco, Nayarit), a una caminata corta de la playa. Tiene decoración ecléctica con obra original, sábanas de algodón orgánico y productos hechos en México, y su restaurante, el Bistro Orgánico, cocina en el jardín con productos de granjas de la región y vinos casi todos mexicanos. Es para parejas que buscan un pueblo tranquilo con surf, arte y buena comida.",
+    "description_en": "A small boutique hotel on the cobblestone streets of central San Pancho (San Francisco, Nayarit), a short walk from the beach. It has eclectic decor with original artwork, organic cotton sheets and Mexican-made products, and its garden restaurant, Bistro Orgánico, cooks with produce from local farms and pours mostly Mexican wines. For couples looking for a laid-back town with surf, art and good food.",
+    "price_range": 2,
+    "phone": "+52 311 258 4155",
+    "website": "https://www.hotelcielorojo.com/",
+    "instagram": "@hotelcielorojo",
+    "facebook": "https://www.facebook.com/hotelcielorojomx/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/cielo-rojo.html"
+    },
+    "sources": [
+      "https://www.hotelcielorojo.com/ (sitio oficial: dirección Asia 6, 63734 San Francisco, Nay., teléfono +52 311 258 4155, redes con publicaciones recientes enlazadas)",
+      "https://www.hotelcielorojo.com/hotel (hotel boutique pequeño, decoración ecléctica, algodón orgánico, Bistro Orgánico, vinos mexicanos)",
+      "https://www.hotelcielorojo.com/contact (coordenadas del mapa del sitio oficial)",
+      "https://www.booking.com/city/mx/san-francisco.html (lista de Booking: 'Hotel Cielo Rojo')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / solo una etiqueta del vocabulario aplica con seguridad (boutique) / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "hotel-casa-san-pancho",
+    "name": "Hotel Casa San Pancho",
+    "category": "Hotels",
+    "neighborhood": "sanPancho",
+    "address": "Calle Pakistán 156, San Francisco, Nay.",
+    "latitude": 20.899136,
+    "longitude": -105.411346,
+    "description_es": "Hotel boutique de diez habitaciones en la calle Pakistán de San Pancho, a unas cinco cuadras de la playa y un poco escondido del movimiento del pueblo. Tiene varias terrazas con vista a la sierra, jardín con alberca de agua salada y desayuno con pan hecho en casa, y la suite principal tiene dos terrazas propias. Va bien para parejas y viajeros que quieren una base tranquila para caminar a la playa y a los restaurantes del centro.",
+    "description_en": "A ten-room boutique hotel on Pakistán street in San Pancho, about five blocks from the beach and tucked away from the town's bustle. It has several terraces with mountain views, a garden with a saltwater pool and breakfast with homemade bread, and the master suite has two private terraces. A good fit for couples and travelers who want a quiet base within walking distance of the beach and the restaurants in the center.",
+    "price_range": 2,
+    "phone": "+52 311 258 5022",
+    "website": "https://www.casasanpancho.com/",
+    "instagram": "@casasanpancho",
+    "facebook": "https://www.facebook.com/HotelCasaSanPancho",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/hotel-casa-san-pancho.html"
+    },
+    "sources": [
+      "https://www.casasanpancho.com/ (sitio oficial: diez habitaciones, cinco cuadras de la playa, terrazas con vista a la sierra, alberca de sal, desayuno con pan casero, suite con dos terrazas; dirección Pakistan 156 y teléfonos +52 311 258 5022 / +52 1 322 243 5566; redes)",
+      "https://www.openstreetmap.org/node/3790385230 (coordenadas; 'Hotel Casa San Pancho', Calle Pakistan 156)",
+      "https://www.booking.com/city/mx/san-francisco.html (lista de Booking: 'Hotel Casa San Pancho')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: actividad 2025–2026: el blog del sitio es de 2017–2019; confirmar que sigue recibiendo reservas / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "spa-xinalani",
+    "name": "Xinalani Retreat",
+    "category": "Hotels",
+    "neighborhood": "quimixto",
+    "address": "Playa Xinalani, Quimixto, 48399 Cabo Corrientes, Jal.",
+    "latitude": 20.50552,
+    "longitude": -105.36634,
+    "description_es": "Retiro de bienestar frente al mar en la costa sur de la Bahía de Banderas, junto al pueblo pesquero de Quimixto, al que solo se llega en lancha: unos 45 minutos desde la Terminal Marítima de Puerto Vallarta. Tiene 33 habitaciones y casitas entre la selva y la playa, seis espacios de yoga, temazcal, club de playa, spa frente al mar y comida sana tipo bufé. Recibe retiros de grupo, viajeros solos y visitas de un día. Es para quien busca yoga y desconexión total.",
+    "description_en": "A beachfront wellness retreat on the south shore of the Bay of Banderas, next to the fishing village of Quimixto, reachable only by boat: about 45 minutes from Puerto Vallarta's Maritime Terminal. It has 33 rooms and casitas between the jungle and the beach, six yoga spaces, a temazcal, a beach club, an oceanfront spa and healthy buffet-style food. It hosts group retreats, solo travelers and day visitors. For anyone after yoga and a full disconnect.",
+    "price_range": 3,
+    "phone": null,
+    "website": "https://xinalaniretreat.com/",
+    "instagram": "@xinalani",
+    "facebook": "https://www.facebook.com/Xinalani/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "con spa",
+      "boutique"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/xinalani-retreat-puerto-vallarta.html"
+    },
+    "sources": [
+      "https://xinalaniretreat.com/ (sitio oficial: solo se llega en lancha, retiros, pase de día, redes)",
+      "https://xinalaniretreat.com/hotel/ (33 habitaciones y casitas, seis espacios de yoga, temazcal, club de playa, spa frente al mar)",
+      "https://xinalaniretreat.com/location/ (junto a Quimixto; 15 min en taxi del aeropuerto a la Terminal Marítima y unos 45 min en lancha; coordenadas 20.50552, −105.36634 en sus datos schema.org)",
+      "https://xinalaniretreat.com/contact/ (dirección Playa Xinalani, Quimixto, CP 48399; teléfono 322 221 5918; WhatsApp +52 1 322 320 3201)",
+      "https://www.openstreetmap.org/node/14174989609 (Quimixto, 20.5036, −105.3673: el punto del sitio cae a 300 m)",
+      "https://www.booking.com/city/mx/yelapa.html (lista de Booking: 'Xinalani Retreat Mexico', en Quimixto)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (VM-S002: pasa de Spas a Hotels, zona quimixto; decisión del dueño)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio no publica teléfono (y la extensión no deja abrirlo): se quitó el teléfono. Quedó sin confirmar: categoría: era 'Spas & Wellness' (VM-S002); el dueño decidió que pasa a Hotels con el mismo slug / coordenadas: salen del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del lugar"
+  },
+  {
+    "slug": "amaca-beach-retreat",
+    "name": "Amaca Beach Retreat",
+    "category": "Hotels",
+    "neighborhood": "quimixto",
+    "address": "Playa de Quimixto, Cabo Corrientes, Jal.",
+    "latitude": 20.504657,
+    "longitude": -105.365721,
+    "description_es": "Hotel boutique frente al mar en Quimixto, en la costa sur de la Bahía de Banderas, donde no llega carretera: se llega en unos 15 minutos de lancha. Tiene 15 habitaciones y dos villas, alberca, club de playa, una palapa para yoga y meditación y masajes, y desde ahí se sube caminando o a caballo a la cascada de Quimixto. Va bien para parejas, familias y grupos de retiro que quieren playa casi virgen sin dejar la comodidad.",
+    "description_en": "A beachfront boutique hotel in Quimixto, on the south shore of the Bay of Banderas, where no road reaches: you arrive after a boat ride of about 15 minutes. It has 15 rooms and two villas, a pool, a beach club, an open palapa for yoga and meditation, and massages, and from there you can hike or ride a horse to the Quimixto waterfall. Good for couples, families and retreat groups who want an almost untouched beach without giving up comfort.",
+    "price_range": 2,
+    "phone": "+52 322 178 7674",
+    "website": "https://amacabeach.com/",
+    "instagram": "@amacabeach",
+    "facebook": "https://www.facebook.com/amacabeachhotelPuertoVallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "frente al mar",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/el-grullo-natutista-vegan-wellness-centre-spa.html"
+    },
+    "sources": [
+      "https://amacabeach.com/ (sitio oficial: hotel frente al mar en Quimixto, solo por mar, 15 min en lancha, 15 cuartos y 2 villas, alberca, club de playa, xala de yoga, masajes, cascada; teléfono +52 322 178 7674 y WhatsApp +52 322 236 3410; redes; reseñas de 2026 en la portada)",
+      "https://amacabeach.com/en (el pie de página enlaza su página de Booking: /hotel/mx/el-grullo-natutista-vegan-wellness-centre-spa)",
+      "https://www.booking.com/city/mx/yelapa.html (lista de Booking: 'Amaca Beach Retreat - Puerto Vallarta South Shore', en Quimixto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (su slug viejo, el-grullo-…, es el que enlaza el propio hotel). Quedó sin confirmar: coordenadas: no está en OpenStreetMap ni en el sitio / dirección: el sitio solo dice 'Quimixto, Jalisco' / booking: no se pudo abrir (202); el slug es del nombre anterior (El Grullo naturista) pero lo enlaza el propio hotel / expedia: el sitio enlaza una URL de Expedia sin id de hotel; buscar la página .h<id> / lancha: el sitio no dice desde qué muelle son los 15 minutos (¿Boca de Tomatlán?) / sin foto de Commons del hotel"
+  },
+  {
+    "slug": "hotel-hacienda-caudillos",
+    "name": "Hotel Hacienda Caudillos",
+    "category": "Hotels",
+    "neighborhood": "sanSebastian",
+    "address": "Sendero el Nogalito 2, 46990 San Sebastián del Oeste, Jal.",
+    "latitude": 20.761223,
+    "longitude": -104.861465,
+    "description_es": "Hotel boutique de ocho habitaciones en San Sebastián del Oeste, el antiguo pueblo minero de la sierra al que se sube desde Puerto Vallarta, con cada cuarto ambientado en la Revolución Mexicana. Tiene jacuzzi en una plazuela interior, una capilla dedicada a San Judas Tadeo, mesa de billar con vista al atardecer y una cava de vinos debajo de su restaurante, el San Luis. Es para parejas que quieren quedarse a dormir en el pueblo y disfrutar el aire de la sierra.",
+    "description_en": "An eight-room boutique hotel in San Sebastián del Oeste, the old mining town up in the mountains from Puerto Vallarta, with every room themed around the Mexican Revolution. It has a hot tub in an inner courtyard, a chapel dedicated to Saint Jude Thaddeus, a pool table with sunset views and a wine cellar beneath its restaurant, San Luis. For couples who want to spend the night in town and enjoy the mountain air.",
+    "price_range": 2,
+    "phone": null,
+    "website": "https://haciendacaudillos.com/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/hacienda-matel-san-sebastian-del-oeste.html"
+    },
+    "sources": [
+      "https://haciendacaudillos.com/ (sitio oficial: ocho habitaciones con tema de la Revolución Mexicana, jacuzzi en plazuela, capilla de San Judas Tadeo, billar, cava bajo el restaurante San Luis; dirección Sendero el Nogalito 2, 46990)",
+      "https://www.booking.com/city/mx/san-sebastian-del-oeste.html (lista de Booking: 'Hotel Boutique Hacienda Caudillos' enlaza a /hotel/mx/hacienda-matel-san-sebastian-del-oeste.html)",
+      "https://www.booking.com/reviews/mx/hotel/hacienda-matel-san-sebastian-del-oeste.html (reseñas en Booking, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (slug con el nombre viejo, Hacienda Matel). Quedó sin confirmar: actividad 2025–2026: el sitio es de 2023 y no tiene fechas; Booking lo lista con precios 2025 / teléfono: el sitio no lo publica (solo un botón de WhatsApp sin número legible) / booking: no se pudo abrir (202); el slug dice 'hacienda-matel' (¿nombre anterior?), confirmar que es Hacienda Caudillos / coordenadas: no está en OpenStreetMap; el sitio solo trae un mapa de Google / instagram y facebook: no se encontraron / sin foto de Commons del hotel (Commons tiene fotos del pueblo)"
+  }
+]

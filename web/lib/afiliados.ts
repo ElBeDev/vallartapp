@@ -57,6 +57,47 @@ export function cleanSrc(value: string | null): string {
   return (value ?? '').toLowerCase().replace(/[^a-z0-9:_-]/g, '').slice(0, 60) || 'web';
 }
 
+// ── Fechas del viaje (igual que Tequis, web-admin/lib/go.ts) ─────────────────
+// La ficha de un hotel tiene un selector de fechas (components/StayDates.tsx) que agrega ?ci=&co=&ad= a
+// los botones de /ir/. Booking solo paga si reservan en la misma sesión: con fechas, el enlace cae
+// directo en la disponibilidad del hotel. No se guardan en ningún lado.
+
+export type Stay = { checkin: string; checkout: string; adults: number };
+
+/** Las fechas de la URL, si tienen sentido (salida después de la llegada, máximo 30 noches, no en el pasado). */
+export function cleanStay(search: URLSearchParams, now = new Date()): Stay | null {
+  const ci = search.get('ci') ?? '';
+  const co = search.get('co') ?? '';
+  if (!DATE.test(ci) || !DATE.test(co)) return null;
+  const a = Date.parse(`${ci}T00:00:00Z`);
+  const b = Date.parse(`${co}T00:00:00Z`);
+  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const day = 86_400_000;
+  if (Number.isNaN(a) || Number.isNaN(b) || b <= a || b - a > 30 * day || a < today - day || a > today + 500 * day) return null;
+  const ad = Number(search.get('ad') ?? 2);
+  return { checkin: ci, checkout: co, adults: Number.isInteger(ad) && ad >= 1 && ad <= 10 ? ad : 2 };
+}
+
+/** Agrega las fechas a la página del hotel en la plataforma (antes de la plantilla de afiliado). Lo que una
+ *  plataforma no reconoce lo ignora: en el peor caso la página abre sin fechas. */
+export function withStay(platform: Platform, url: string, stay: Stay | null, lang: 'es' | 'en' = 'es'): string {
+  const u = new URL(url);
+  if (platform === 'booking') {
+    // Idioma y moneda como en el buscador de /reservar.
+    u.searchParams.set('lang', lang === 'en' ? 'en-us' : 'es');
+    u.searchParams.set('selected_currency', lang === 'en' ? 'USD' : 'MXN');
+  }
+  if (!stay) return u.toString();
+  const byPlatform: Partial<Record<Platform, Record<string, string>>> = {
+    booking: { checkin: stay.checkin, checkout: stay.checkout, group_adults: String(stay.adults), no_rooms: '1', group_children: '0' },
+    expedia: { chkin: stay.checkin, chkout: stay.checkout, rm1: `a${stay.adults}` },
+    hotelscom: { chkin: stay.checkin, chkout: stay.checkout, rm1: `a${stay.adults}` },
+    vrbo: { startDate: stay.checkin, endDate: stay.checkout, adults: String(stay.adults) },
+  };
+  for (const [k, v] of Object.entries(byPlatform[platform] ?? {})) u.searchParams.set(k, v);
+  return u.toString();
+}
+
 // ── Hoteles ──────────────────────────────────────────────────────────────────
 
 export type HotelSearch = {

@@ -2,17 +2,19 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Camera, Clock, Globe, MapPin, MessageCircle, Navigation, Phone, Star, Ticket } from 'lucide-react';
+import { Camera, Clock, Globe, Info, MapPin, MessageCircle, Navigation, Phone, Star, Ticket, Users } from 'lucide-react';
 import { PlaceGrid } from '@/components/Cards';
 import { PlacesMap } from '@/components/PlacesMap';
 import { SectionTitle } from '@/components/PageHero';
 import { placeCtas, type Channel } from '@/lib/cta';
-import { catText, getPlace, getPlaces, getPlacesBy, priceLabel } from '@/lib/data';
+import { catText, getPlace, getPlaces, getPlacesBy, placeDescription, priceLabel } from '@/lib/data';
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { destinationBySlug } from '@/lib/destinations';
 import { photo } from '@/lib/photos';
 import { TOURS_BY_DESTINATION } from '@/lib/enlaces';
 import { TourLinks } from '@/components/TourLinks';
+import { StayDates } from '@/components/StayDates';
+import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
 import { SITE_URL } from '@/lib/site';
 import { excerpt } from '@/lib/text';
 
@@ -30,13 +32,30 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
   const dest = p.destination ? destinationBySlug(p.destination, lang) : undefined;
   return {
     title: `${p.name}${dest ? `, ${dest.name}` : ''}`,
-    description: excerpt(p.description, 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`,
+    description: excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`,
     alternates: alternates(lang, `/lugar/${p.slug}`),
     openGraph: p.photos[0] ? { images: [p.photos[0]] } : undefined,
+    // Solo las fichas corroboradas van a Google (plan de fichas): las demás se ven, pero no se indexan.
+    robots: p.verified ? undefined : { index: false, follow: true },
   };
 }
 
-const ICONS: Record<Channel, typeof Globe> = { booking: Ticket, expedia: Ticket, whatsapp: MessageCircle, web: Globe, instagram: Camera, mapa: Navigation };
+const ICONS: Record<Channel, typeof Globe> = {
+  booking: Ticket,
+  expedia: Ticket,
+  hotelscom: Ticket,
+  vrbo: Ticket,
+  civitatis: Ticket,
+  getyourguide: Ticket,
+  viator: Ticket,
+  suntransfers: Ticket,
+  discovercars: Ticket,
+  whatsapp: MessageCircle,
+  web: Globe,
+  instagram: Camera,
+  facebook: Globe,
+  mapa: Navigation,
+};
 
 const SCHEMA_TYPE: Record<string, string> = { hoteles: 'Hotel', restaurantes: 'Restaurant', bares: 'BarOrPub', spas: 'DaySpa', compras: 'Store', playas: 'Beach', tours: 'TouristAttraction' };
 
@@ -50,6 +69,10 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
   const ct = catText(place.category, lang);
   const dest = place.destination ? destinationBySlug(place.destination, lang) : undefined;
   const ctas = placeCtas(place, lang);
+  // Hoteles: los botones de reserva (y el WhatsApp) van con el selector de fechas, como en Tequis.
+  const stayCtas = ctas.filter((c) => c.stay);
+  const otherCtas = ctas.filter((c) => !c.stay);
+  const stays = STAY_NEARBY_CATEGORIES.includes(place.category.key) ? staysNear(await getPlaces(), place.lat && place.lng ? { lat: place.lat, lng: place.lng } : null, place.id) : [];
   const related = (await getPlacesBy({ destination: place.destination ?? undefined, category: place.destination ? undefined : place.category.key }))
     .filter((p) => p.id !== place.id)
     .sort((a, b) => Number(b.category.key === place.category.key) - Number(a.category.key === place.category.key))
@@ -59,6 +82,8 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
   // de las plataformas de tours con alcohol).
   const tourKeys = ['tours', 'yates', 'playas'].includes(place.category.key) && place.destination ? (TOURS_BY_DESTINATION[place.destination] ?? []).filter((k) => !k.startsWith('dc-') && !k.startsWith('expedia-')) : [];
   const fallback = photo(dest?.photo ?? 'bahia-de-banderas', lang);
+  const description = placeDescription(place, lang);
+  const credits = place.photoCredits.filter((c) => place.photos.includes(c.url));
 
   return (
     <>
@@ -69,7 +94,7 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
             '@context': 'https://schema.org',
             '@type': SCHEMA_TYPE[place.category.key] ?? 'LocalBusiness',
             name: place.name,
-            description: place.description || undefined,
+            description: description || undefined,
             url: `${SITE_URL}${h(`/lugar/${place.slug}`)}`,
             image: place.photos.length ? place.photos : undefined,
             telephone: place.phone ?? undefined,
@@ -119,9 +144,15 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
 
       <div className="wrap grid gap-12 py-14 lg:grid-cols-[1fr_380px]">
         <div>
-          {place.description && (
+          {!place.verified && (
+            <p className="mb-6 flex gap-3 rounded-2xl bg-arena-2 p-4 text-sm text-tinta">
+              <Info aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-mango-2" />
+              {t('Estamos revisando esta ficha. Confirma horarios, precios y datos de contacto directamente con el lugar antes de ir.', 'We are still reviewing this listing. Please confirm hours, prices and contact details directly with the place before you go.')}
+            </p>
+          )}
+          {description && (
             <div className="prose-vm">
-              {place.description.split(/\n+/).map((p, i) => (
+              {description.split(/\n+/).map((p, i) => (
                 <p key={i} className="!text-lg">
                   {p}
                 </p>
@@ -135,6 +166,20 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
                 <img key={src} src={src} alt="" loading="lazy" className="aspect-[4/3] w-full rounded-2xl object-cover" />
               ))}
             </div>
+          )}
+          {credits.length > 0 && (
+            <p className="mt-4 text-xs text-tinta">
+              {t('Fotos', 'Photos')}:{' '}
+              {credits.map((c, i) => (
+                <span key={c.url}>
+                  {i > 0 && ' · '}
+                  <a href={c.source} target="_blank" rel="noopener" className="underline">
+                    {c.author}
+                  </a>{' '}
+                  ({c.license})
+                </span>
+              ))}
+            </p>
           )}
           {place.tags.length > 0 && (
             <div className="mt-8 flex flex-wrap gap-2">
@@ -154,8 +199,26 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
 
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="rounded-[var(--radius-xl2)] bg-white p-6 ring-1 ring-linea">
+            {stayCtas.length > 0 && (
+              <div className="mb-5 border-b border-linea pb-5">
+                <h2 className="mb-3 font-display text-xl font-bold">{t('Reserva tu estancia', 'Book your stay')}</h2>
+                <StayDates lang={lang}>
+                  <div className="space-y-3">
+                    {stayCtas.map((c) => {
+                      const Icon = ICONS[c.channel];
+                      return (
+                        // data-stay: StayDates le agrega las fechas del viaje. Sin noreferrer: las redes de afiliados revisan el origen.
+                        <a key={c.channel} href={c.href} data-stay="" target="_blank" rel={c.affiliate ? 'sponsored nofollow noopener' : 'noopener'} className={c.primary ? 'btn w-full' : 'btn-ghost w-full text-noche'}>
+                          <Icon aria-hidden className="h-4 w-4" /> {c.label}
+                        </a>
+                      );
+                    })}
+                  </div>
+                </StayDates>
+              </div>
+            )}
             <div className="space-y-3">
-              {ctas.map((c) => {
+              {otherCtas.map((c) => {
                 const Icon = ICONS[c.channel];
                 return (
                   <a key={c.channel} href={c.href} target="_blank" rel={c.affiliate ? 'sponsored nofollow noopener' : 'noopener'} className={c.primary ? 'btn w-full' : 'btn-ghost w-full text-noche'}>
@@ -165,6 +228,15 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
               })}
             </div>
             <dl className="mt-6 space-y-3 border-t border-linea pt-5 text-sm">
+              {place.operator && (
+                <div className="flex gap-3">
+                  <dt className="sr-only">{t('Operador', 'Operator')}</dt>
+                  <Users aria-hidden className="h-4 w-4 shrink-0 text-mango-2" />
+                  <dd>
+                    {t('Lo opera', 'Run by')} {place.operator}
+                  </dd>
+                </div>
+              )}
               {place.address && (
                 <div className="flex gap-3">
                   <dt className="sr-only">{t('Dirección', 'Address')}</dt>
@@ -209,6 +281,8 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
           <TourLinks lang={lang} keys={tourKeys} src={`ficha-${place.slug}`} title={t('Más tours para reservar en línea', 'More tours to book online')} lead={lang === 'en' ? `Other options in ${dest?.name ?? 'the area'}, with online payment and cancellation.` : `Otras opciones en ${dest?.name ?? 'la zona'}, con pago y cancelación en línea.`} />
         </div>
       )}
+
+      <StayNearby stays={stays} src={`ficha-${place.slug}`} lang={lang} />
 
       {related.length > 0 && (
         <section className="wrap">

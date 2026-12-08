@@ -4,10 +4,11 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Plus, Pencil, Star } from 'lucide-react'
 
+// Claves = rawValue de ListingCategory (lo que guarda la base).
 const CATEGORY_EMOJI: Record<string, string> = {
-  restaurants: '🍽️', bars: '🍹', hotels: '🏨', activities: '🏄',
-  yachts: '⛵', rentals: '🚗', events: '🎉', beaches: '🏖️',
-  shopping: '🛍️', spas: '💆',
+  'Restaurants': '🍽️', 'Bars & Nightlife': '🍹', 'Hotels': '🏨', 'Activities': '🏄',
+  'Yacht Rentals': '⛵', 'Car & Moto Rental': '🚗', 'Events': '🎉', 'Beaches': '🏖️',
+  'Shopping': '🛍️', 'Spas & Wellness': '💆',
 }
 
 export default async function ListingsPage() {
@@ -67,7 +68,11 @@ export default async function ListingsPage() {
                 {listings.map((listing) => (
                   <tr key={listing.id} className="hover:bg-slate-50 transition-colors">
                     <td className="px-4 py-3">
-                      <p className="font-medium text-slate-800">{listing.name}</p>
+                      <p className="font-medium text-slate-800">
+                        {listing.name}{' '}
+                        {listing.content_verified && <span title="Verified in the browser" className="text-green-600">✓</span>}
+                      </p>
+                      {listing.ref_code && <p className="text-xs text-slate-400 font-mono">{listing.ref_code}</p>}
                       <p className="text-xs text-slate-400 truncate max-w-xs">{listing.address}</p>
                     </td>
                     <td className="px-4 py-3">

@@ -4,7 +4,9 @@
 //
 // Todas las URLs se comprobaron el 6 dic 2026 (abriendo la página o en el buscador de la propia
 // plataforma); detalle y fuentes en docs/web/plan-afiliados.md. Si una plataforma quita un tour, su
-// enlace cae en una página de error de ellos: revisar estas URLs cada 3 meses.
+// enlace cae en una página de error de ellos: revisar estas URLs cada 3 meses, en el navegador (Viator
+// y Civitatis bloquean a los scripts). 7 dic 2026: los 6 de Viator se abrieron en el navegador; el de
+// Marietas daba 404 porque Viator le cambió el código (2736SEA → 2736SEA_WILD).
 //
 // Orden de preferencia en cada lista: Civitatis (cuenta ya activa, en español, 8 %; 12 % en traslados
 // hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (falta darse de alta; es donde vende
@@ -65,7 +67,7 @@ export const LINKS: Record<string, OutLink> = {
   'gyg-ritmos': { platform: 'getyourguide', url: `${GYG}/ritmos-de-la-noche-cena-espectaculo-en-puerto-vallarta-t43635/`, label: 'Ritmos de la Noche', note: 'Cena y espectáculo en Las Caletas.' },
   // ── Viator (Vallarta Adventures vende aquí) ──
   'via-pv': { platform: 'viator', url: 'https://www.viator.com/es-MX/Puerto-Vallarta/d630-ttd', label: 'Tours en Puerto Vallarta', note: 'Incluye los de Vallarta Adventures.', cta: 'Ver en Viator' },
-  'via-marietas-va': { platform: 'viator', url: `${VIA}/Marietas-Islands-Cavern-Swim-and-Snorkel-Cruise-from-Puerto-Vallarta/d630-2736SEA`, label: 'Islas Marietas con Vallarta Adventures', note: 'Nado en la caverna y snorkel.' },
+  'via-marietas-va': { platform: 'viator', url: `${VIA}/Marietas-Islands-Cavern-Swim-and-Snorkel-Cruise-from-Puerto-Vallarta/d630-2736SEA_WILD`, label: 'Islas Marietas con Vallarta Adventures', note: 'Crucero con kayak y snorkel en las islas.' },
   'via-yelapa-va': { platform: 'viator', url: `${VIA}/Yelapa-and-Majahuitas-Day-Tour-from-Puerto-Vallarta/d630-2736SEA_YEL`, label: 'Yelapa y Majahuitas con Vallarta Adventures' },
   'via-caletas-va': { platform: 'viator', url: `${VIA}/Las-Caletas-Day-Tour-from-Puerto-Vallarta/d630-2736SEA_LAS`, label: 'Las Caletas con Vallarta Adventures' },
   'via-ritmos-va': { platform: 'viator', url: `${VIA}/Puerto-Vallarta-Sunset-Cruise-and-Candlelight-Dinner-Show/d630-2736SEA_RHY`, label: 'Crucero al atardecer y cena show', note: 'Rhythms of the Night, de Vallarta Adventures.' },

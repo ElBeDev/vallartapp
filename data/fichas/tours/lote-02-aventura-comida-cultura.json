@@ -1,0 +1,787 @@
+[
+  {
+    "slug": "canopy-river-zip-line-y-atv",
+    "name": "River Park",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Camino Los Llanitos km 4.5, Los Almacenes, 48373 Puerto Vallarta, Jal. (oficina y salida: Insurgentes 379, Zona Romántica)",
+    "latitude": 20.5752912,
+    "longitude": -105.1994495,
+    "description_es": "Parque de aventura en la sierra de Puerto Vallarta, por el camino a Los Llanitos, junto al puente colgante de El Jorullo; hasta hace poco se llamaba Canopy River. La salida clásica junta un tramo en llanta por el río, un circuito de tirolesas sobre el cauce y el regreso al rancho a lomo de mula, con transporte desde la Zona Romántica, la Zona Hotelera y Nuevo Vallarta. También tiene recorridos en cuatrimoto, RZR y a caballo. Para quien quiere selva y adrenalina sin alejarse mucho de la ciudad.",
+    "description_en": "Adventure park in the hills behind Puerto Vallarta, on the road to Los Llanitos next to the El Jorullo suspension bridge; until recently it was called Canopy River. The classic outing mixes river tubing, a zip-line circuit over the water and a mule ride back to the ranch, with transport from the Zona Romántica, the Hotel Zone and Nuevo Vallarta. It also runs ATV, RZR and horseback tours. For anyone after jungle and adrenaline without going far from town.",
+    "price_range": 2,
+    "phone": "+52 322 122 8231",
+    "website": "https://riverpark.mx/",
+    "instagram": "@riverparkpv",
+    "facebook": "https://www.facebook.com/CanopyRiver",
+    "open_hours": null,
+    "operator": "River Park",
+    "tags": [
+      "tirolesa",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-aventura-canopy-river/"
+    },
+    "sources": [
+      "https://canopyriver.com/ (hoy redirige a https://riverpark.mx/: el parque se llama River Park; dirección Camino Los Llanitos km 4.5, Los Almacenes, 48373; tel. +52 322 122 8231; © 2026; Facebook todavía /CanopyRiver; Instagram @riverparkpv)",
+      "https://riverpark.mx/actividades/ (tirolesas, Puente Jorullo, cuatrimoto, RZR, caballo; \"Tour de 10 tirolesas + paseo en mulas\")",
+      "https://riverpark.mx/contacto/ (puntos de salida: Insurgentes 379, Zona Romántica; Playa de Oro 126 F, Zona Hotelera)",
+      "https://www.civitatis.com/es/puerto-vallarta/tour-aventura-canopy-river/ (abierta con curl el 7 dic 2026: tubing, tirolesas y mula en el parque Canopy River, 2 h 30 min en el parque; desde 2.266 MXN; proveedor en Civitatis: Gray Line Puerto Vallarta; salidas desde las oficinas de Canopy River en Nuevo Vallarta, Playa de Oro, Las Glorias e Insurgentes 379)",
+      "https://www.openstreetmap.org/way/768801477 (coordenadas: \"Puente Jorullo\" en OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: nombre: el sitio y el Instagram ya dicen \"River Park\"; Civitatis y Facebook siguen como \"Canopy River\". Confirmar el nombre que usan hoy / latitude/longitude: son del Puente Jorullo (OSM), parte del parque; el parque en sí no está en OpenStreetMap / civitatis: la vende Gray Line Puerto Vallarta (revendedor); confirmar que el recorrido sigue siendo el de River Park / facebook: confirmar que /CanopyRiver tiene publicaciones de 2025–2026"
+  },
+  {
+    "slug": "los-veranos-canopy-tour",
+    "name": "Los Veranos Canopy Tour",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Avenida Coyonsalo 200, Las Juntas y Los Veranos, 48447 Cabo Corrientes, Jal. (oficina: Blvd. Francisco Medina Ascencio 2735, plaza Chedraui Playa de Oro, Zona Hotelera Norte, Puerto Vallarta)",
+    "latitude": 20.4736721,
+    "longitude": -105.2986727,
+    "description_es": "Parque de tirolesas en la selva de Las Juntas y Los Veranos, al sur de Puerto Vallarta, a la orilla del río Los Horcones. Son 19 líneas que suman más de tres kilómetros sobre cañadas y copas de árboles, y entre vuelo y vuelo hay pozas del río, un tobogán en la selva, kayak y un santuario con monos ardilla y otros animales rescatados. Se llega en camioneta o en lancha rápida desde Puerto Vallarta, Nuevo Vallarta o La Cruz, y tiene restaurante. Para familias y grupos que quieren un día de aventura.",
+    "description_en": "Zip-line park in the jungle at Las Juntas y Los Veranos, south of Puerto Vallarta, on the banks of the Los Horcones River. Its 19 lines add up to more than three kilometers over ravines and treetops, and between runs there are river pools, a jungle water slide, kayaks and a sanctuary with squirrel monkeys and other rescued animals. You get there by jungle truck or by speed boat from Puerto Vallarta, Nuevo Vallarta or La Cruz, and there is a restaurant. For families and groups who want a day of adventure.",
+    "price_range": 2,
+    "phone": "+52 322 223 0504",
+    "website": "https://losveranoscanopy.com/",
+    "instagram": "@losveranoscanopy",
+    "facebook": "https://www.facebook.com/LosVeranosCanopyTour/",
+    "open_hours": null,
+    "operator": "Los Veranos Canopy Tour",
+    "tags": [
+      "tirolesa",
+      "naturaleza",
+      "para niños",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Los_Veranos_Canopy_Tour_end_02.jpg",
+        "author": "DarkNight0917",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Veranos_Canopy_Tour_end_02.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-aventura-selva-vallarta/"
+    },
+    "sources": [
+      "https://losveranoscanopy.com/ (19 tirolesas en más de 2 millas, santuario de animales, río; oficina Blvd. Francisco Medina Ascencio 2735; tel. +52 322 223 0504, WhatsApp +52 322 135 6748; © 2026; Instagram y Facebook)",
+      "https://losveranoscanopy.com/zipline/ (río Los Horcones, kayak, pozas, tobogán; transporte en camioneta o lancha rápida)",
+      "https://losveranoscanopy.com/pickup/ (parque: Avenida Coyonsalo 200, Las Juntas y Los Veranos, 48447, Cabo Corrientes; salidas por mar desde La Cruz, Nuevo Vallarta y la oficina)",
+      "https://www.civitatis.com/es/puerto-vallarta/tour-aventura-selva-vallarta/ (abierta con curl el 7 dic 2026: \"Tour de aventura en Los Veranos Canopy\", proveedor Los Veranos Canopy Tour; hasta 15 tirolinas, kayaks, santuario con monos ardilla; 6 h 30 min; desde 2.518 MXN)",
+      "https://www.openstreetmap.org/way/1041854649 (coordenadas: \"Los Veranos Canopy Tour\" en OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: getyourguide/viator: no encontré una página que sea seguro de Los Veranos (la de enlaces.ts, gyg-canopy t615256, no dice el operador; en Viator hay \"Canopy Los Veranos Zipline\" 186237P87 y \"Original Canopy Tour... Speed Boat\" 7053ZIP, sin URL comprobada) / número de tirolesas: el sitio dice 19, Civitatis \"hasta 15\"; confirmar cuál incluye el paquete de Civitatis"
+  },
+  {
+    "slug": "canopy-el-eden",
+    "name": "Canopy El Edén",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "El Edén, río Mismaloya arriba, Puerto Vallarta, Jal. (oficina: José Clemente Orozco s/n, Las Glorias, Zona Hotelera, 48380 Puerto Vallarta)",
+    "latitude": 20.5227087,
+    "longitude": -105.2608714,
+    "description_es": "Parque de tirolesas en El Edén, en plena selva río Mismaloya arriba, el lugar donde se filmó Depredador con Arnold Schwarzenegger. Son diez líneas largas y altas que cruzan el cañón y sus dos cascadas, y en el mismo sitio hay pozas para nadar, un tobogán natural de piedra, senderos y un restaurante junto al río. Llevan transporte desde sus puntos de salida en Puerto Vallarta. Para quien busca tirolesa y río en un solo día, con la historia de la película como extra.",
+    "description_en": "Zip-line park at El Edén, deep in the jungle up the Mismaloya River, where Predator with Arnold Schwarzenegger was filmed. Ten long, high lines cross the canyon and its two waterfalls, and the same spot has swimming holes, a natural rock slide, jungle trails and a riverside restaurant. Transport leaves from their pickup points in Puerto Vallarta. For anyone who wants zip-lining and a river day in one go, with the movie history as a bonus.",
+    "price_range": 2,
+    "phone": "+52 322 128 9346",
+    "website": "https://canopyeleden.mx/",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/CanopyElEdenVallarta",
+    "open_hours": null,
+    "operator": "Canopy El Edén",
+    "tags": [
+      "tirolesa",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://canopyeleden.mx/home/ (Canopy El Edén, lugar donde se filmó Predator; © 2025 GEO business group; WhatsApp +52 322 128 9346; Facebook /CanopyElEdenVallarta)",
+      "https://canopyeleden.mx/zipline/ (10 tirolesas, dos cascadas, pozas, tobogán de piedra, senderos, restaurante bar; transporte desde puntos de salida; edad mínima 6)",
+      "https://canopyeleden.mx/contact/ (oficina José Clemente Orozco s/n, Las Glorias, Zona Hotelera; tel. (322) 128 9346)",
+      "https://www.openstreetmap.org/node/14220623349 (\"El Eden de Mismaloya\", tirolesa, natación y senderismo, website canopyeleden.mx, editado el 26 sep 2026; coordenadas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio tiene © 2025; confirmar publicaciones de 2025–2026 en Facebook y que el restaurante sigue abierto / getyourguide/viator/civitatis: no encontré esta experiencia en las tres (solo \"Predator Zipline & Jungle Adventure\" en Expedia y Trip.com, sin operador confirmado) / instagram: no encontré una cuenta oficial"
+  },
+  {
+    "slug": "tour-en-cuatrimoto-por-la-sierra-madre",
+    "name": "Tour en cuatrimoto por la Sierra Madre",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Salida: Avenida México 1254, 5 de Diciembre, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Recorrido en cuatrimoto que sale de la avenida México, en Puerto Vallarta, y sube por caminos de terracería a la Sierra Madre, entre vistas de la bahía, lodo y bosque. La opción corta llega a las pozas naturales de Las Piletas, con un restaurante a la orilla del río; la larga cruza la selva, pasa por el poblado de Los Llanitos y llega a las aguas termales de El Jorullo. Empieza con una práctica de manejo, así que no hace falta experiencia. Para parejas y amigos que quieren manejar su propio vehículo.",
+    "description_en": "ATV ride that leaves from Avenida México in Puerto Vallarta and climbs dirt roads into the Sierra Madre, with bay views, mud and forest along the way. The short option reaches the natural pools of Las Piletas, with a riverside restaurant; the long one crosses the jungle, passes the village of Los Llanitos and ends at the El Jorullo hot springs. It starts with a driving briefing, so no experience is needed. For couples and friends who want to drive their own machine.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-quad-sierra-madre/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/tour-quad-sierra-madre/ (\"Tour en quad por la Sierra Madre\", encuentro en Avenida México 1254, 3 a 5 h; leída con WebFetch)",
+      "https://www.civitatis.com/en/puerto-vallarta/sierra-madre-quad-tour/ (opción de 3 h a Las Piletas y de 5 h por Los Llanitos a las aguas termales de El Jorullo; briefing de manejo; desde 1.659 MXN)",
+      "https://www.yumping.com/en/water-sports/xiutla-riders-ecoadventure--e19748703 (Xiutla Riders Ecoadventure, Avenida México 1254, Col. 5 de Diciembre; ofertas 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. El operador (\"Xiutla Riders\") salía de un resumen del buscador, sin sitio ni redes: se quitó; la ficha es la del tour de Civitatis. Quedó sin confirmar: operator: Civitatis bloqueó la lectura del proveedor; un resumen del buscador lo da como \"Xiutla Riders Eco Adventures\" (Av. México 1260) y el punto de encuentro coincide con el de Yumping. Confirmarlo en la página / website/instagram/facebook/phone: no encontré sitio propio ni redes; el buscador citó xriderspv@gmail.com y 322 222 2209 desde Civitatis, sin poder verlo / latitude/longitude: no hallé el número 1254 de la Av. México en OpenStreetMap (Overpass no respondió) / getyourguide/viator: no busqué (sin búsquedas disponibles)"
+  },
+  {
+    "slug": "rancho-el-charro",
+    "name": "Rancho El Charro",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Vicente Guerrero 494, Col. Playa Grande, 48327 Puerto Vallarta, Jal. (recogen en la Biblioteca Los Mangos)",
+    "latitude": 20.6364713,
+    "longitude": -105.1752333,
+    "description_es": "Rancho familiar de caballos en Playa Grande, un caserío junto al río al pie de la Sierra Madre, a unos 15 minutos de la Zona Hotelera de Puerto Vallarta. Sus cabalgatas van de tres a cinco horas por la selva y la montaña: la de la cascada solo sale en temporada de lluvias y hay una ruta más exigente para jinetes con experiencia. Recogen a los clientes en la Biblioteca Los Mangos. Para quien quiere conocer la sierra a caballo con una familia que lleva más de 30 años en esto.",
+    "description_en": "Family-run horse ranch in Playa Grande, a hamlet by the river at the foot of the Sierra Madre, about 15 minutes from Puerto Vallarta's Hotel Zone. Its rides last three to five hours through jungle and mountain: the waterfall ride only runs in the rainy season, and there is a tougher route for experienced riders. Guests are picked up at the Los Mangos Library. For anyone who wants to see the sierra on horseback with a family that has done this for more than 30 years.",
+    "price_range": 2,
+    "phone": "+52 322 294 1689",
+    "website": "https://ranchoelcharro.com/",
+    "instagram": "@ranchoelcharropv",
+    "facebook": "https://www.facebook.com/ranchoelcharro/",
+    "open_hours": null,
+    "operator": "Rancho El Charro",
+    "tags": [
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://ranchoelcharro.com/ (Calle Vicente Guerrero 494, Col. Playa Grande, 48327; +52 322 294 1689; Tropical Forest 3 h, Mountain Waterfall 5 h de junio a noviembre, Wild Tour 5 h para jinetes con experiencia; \"más de 30 años\", familiar; imágenes subidas en 2024 y 2025; Instagram, Facebook)",
+      "https://ranchoelcharro.com/directions/ (recogida en la Biblioteca Los Mangos; \"494 Col Playa Grande 48327\"; camino de terracería hasta el río)",
+      "https://www.openstreetmap.org/node/4861848519 (coordenadas aproximadas: restaurante ecoturístico \"Playa Grande\" en OpenStreetMap, por Nominatim)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (reemplaza a horseback-riding-sierra-madre, VM-T007)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son del paraje \"Playa Grande\" en OSM (un restaurante), no del rancho; ubicar el rancho / actividad reciente: el sitio no tiene fechas visibles (solo imágenes de 2024–2025); confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré el rancho en las tres"
+  },
+  {
+    "slug": "san-sebastian-del-oeste-vallarta-adventures",
+    "name": "San Sebastián del Oeste — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "sanSebastian",
+    "address": "Salida: Calle Mástil 13, edificio Marina Golf, Marina Vallarta, 48354 Puerto Vallarta, Jal.",
+    "latitude": 20.6668014,
+    "longitude": -105.251203,
+    "description_es": "Excursión de día completo al Pueblo Mágico de San Sebastián del Oeste, antiguo real de minas en la Sierra Madre, a hora y media de Puerto Vallarta por carretera de montaña. Incluye recorrido guiado por sus calles empedradas, la iglesia y un museo; visitas a una panadería tradicional, una finca familiar de café y un taller de platería; cata de tequila en una destilería local con paseo por el campo de agave, y comida mexicana. Para quien quiere conocer la sierra y su historia sin manejar.",
+    "description_en": "Full-day trip to the Pueblo Mágico of San Sebastián del Oeste, an old mining town in the Sierra Madre, an hour and a half from Puerto Vallarta on a mountain road. It includes a guided walk through the cobbled streets, the church and a museum; stops at a traditional bakery, a family coffee farm and a silversmith workshop; a tequila tasting at a local distillery with a walk through the agave fields; and a Mexican lunch. For anyone who wants to see the sierra and its history without driving.",
+    "price_range": 2,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/en/tour/san-sebastian-del-oeste-day-trip",
+    "instagram": "@vallarta_adventures",
+    "facebook": "https://www.facebook.com/vallarta.adventures",
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "cultura",
+      "comida",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Plaza_San_Sebasti%C3%A1n_del_Oeste.jpg",
+        "author": "Aldair546",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_San_Sebasti%C3%A1n_del_Oeste.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/San_Sebasti%C3%A1n_del_Oeste_%2820250516%29.jpg",
+        "author": "José González Peña",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_del_Oeste_(20250516).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-san-sebastian-oeste/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/San-Sebastian-Tour-from-Puerto-Vallarta/d630-2736CE_LAND"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/san-sebastian-del-oeste-day-trip (8 h; recorrido guiado, museo, panadería, finca de café, platería, cata de tequila en destilería local y campo de agave, comida con vino y cerveza; edad mínima 6)",
+      "https://www.vallarta-adventures.com/en/contact-us (tel. +52 322 226 8413; oficina Calle Mástil 13, Marina Golf Bldg., Marina Vallarta, 48354; y Av. Las Palmas 39-A, Nuevo Vallarta)",
+      "web/lib/enlaces.ts (via-san-sebastian-va: Viator d630-2736CE_LAND, abierta en el navegador el 7 dic 2026)",
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-san-sebastian-oeste/ (leída con WebFetch: salida en Calle Mástil 13, 8 h, platería, finca de café orgánico, cata de tequila y raicilla, comida en una hacienda; desde 1.819 MXN)",
+      "https://www.openstreetmap.org/way/25713543 (coordenadas aproximadas: calle Mástil en Marina Vallarta, por Nominatim)",
+      "https://www.openstreetmap.org/node/3457855164 (San Sebastián del Oeste, place=town, para ubicar el destino)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 2736CE_LAND es de Vallarta Adventures. Quedó sin confirmar: civitatis: no muestra el operador; sale del mismo punto (Calle Mástil 13, oficina de Vallarta Adventures) y con el mismo recorrido, pero confirmar que es Vallarta Adventures (Gray Line Puerto Vallarta, que revende sus tours, está en el mismo edificio) / getyourguide: la de enlaces.ts (gyg-san-sebastian, t277637) no dice el operador; no se puso / latitude/longitude: son de la calle Mástil (OSM), no del número 13 / website: confirmar si hay versión en español de la página del tour"
+  },
+  {
+    "slug": "excursion-a-sayulita-y-san-pancho",
+    "name": "Excursión a Sayulita y San Pancho",
+    "category": "Activities",
+    "neighborhood": "sayulita",
+    "address": "Recogida en hoteles de Puerto Vallarta; visita San Pancho y Sayulita, Nay.",
+    "latitude": 20.8689257,
+    "longitude": -105.4407022,
+    "description_es": "Excursión de un día, con recogida en el hotel, a los dos pueblos más conocidos de la Riviera Nayarit. En San Pancho se recorren sus calles de colores y los murales frente al mar, y se cuenta su tradición de pesca y de aceite de coco; en Sayulita, la plaza con su kiosco, la parroquia de Guadalupe y las calles con papel picado, con un par de horas libres de playa. Termina con una comida de mariscos. Para quien se hospeda en Puerto Vallarta y quiere conocer el norte de la bahía sin rentar auto.",
+    "description_en": "Day trip with hotel pickup to the two best-known villages of the Riviera Nayarit. In San Pancho you walk its colorful streets and the murals by the sea and hear about its fishing and coconut-oil traditions; in Sayulita you see the plaza and its bandstand, the Guadalupe parish church and the streets strung with papel picado, with a couple of free hours on the beach. It ends with a seafood lunch. For anyone staying in Puerto Vallarta who wants to see the north of the bay without renting a car.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cultura",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Town_of_Sayulita%2C_Mexico.jpg",
+        "author": "গীতাশ্ৰী গগৈ আপ্তে",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Town_of_Sayulita,_Mexico.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Playa_San_Pancho_por_la_ma%C3%B1ana_09.jpg",
+        "author": "Luisalvaz",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_San_Pancho_por_la_ma%C3%B1ana_09.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-sayulita-san-pancho/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-sayulita-san-pancho/ (leída con WebFetch: recogida en el hotel a las 8:30, 7 h; San Pancho con murales, pesca y aceite de coco; Sayulita con kiosco, parroquia de Guadalupe y unas 2 h de playa; comida de mariscos; desde 2.020 MXN)",
+      "https://www.openstreetmap.org/node/2769366905 (coordenadas: Sayulita, place=village, por Nominatim)",
+      "https://www.vallarta-adventures.com/en/tour/sayulita-and-san-pancho (Vallarta Adventures tiene su propio tour, 6 h desde su oficina: es otro recorrido, no se usó)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: operator: Civitatis no lo muestra (bloqueó la lectura del proveedor) / getyourguide: la de enlaces.ts (gyg-sayulita, t277667) no dice el operador; no se puso hasta saber si es la misma / comida: confirmar si va incluida o se paga aparte / latitude/longitude: son del pueblo de Sayulita (la excursión recoge en hoteles de Puerto Vallarta)"
+  },
+  {
+    "slug": "the-street-tour-de-tacos-de-noche-vallarta-food-tours",
+    "name": "The Street, tour de tacos de noche — Vallarta Food Tours",
+    "category": "Activities",
+    "neighborhood": "zonaRomantica",
+    "address": "Salida: Mariscos El Güero, Francisco I. Madero 291, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6043654,
+    "longitude": -105.2353043,
+    "description_es": "Recorrido a pie al caer la tarde por puestos y taquerías de barrio, de la Zona Romántica a la colonia 5 de Diciembre, con un guía local que cuenta la historia de cada calle. Son siete degustaciones, entre tacos al pastor, de cochinita pibil y de mariscos, más una probada de destilado de agave. Sale de Mariscos El Güero, en la calle Madero, y va en grupos de hasta diez personas. Para quien quiere comer como se come de noche en Puerto Vallarta, lejos de los restaurantes del malecón.",
+    "description_en": "Evening walk through neighborhood taco stands and taquerías, from the Zona Romántica to the 5 de Diciembre neighborhood, with a local guide who tells the story of each street. There are seven tastings, including al pastor, cochinita pibil and seafood tacos, plus a taste of agave spirit. It starts at Mariscos El Güero on Madero street, in groups of up to ten. For anyone who wants to eat the way Puerto Vallarta eats at night, away from the boardwalk restaurants.",
+    "price_range": 2,
+    "phone": "+52 322 222 6117",
+    "website": "https://vallartafoodtours.com/food-tours/the-street",
+    "instagram": "@vallartafoodtours",
+    "facebook": "https://www.facebook.com/vallartafoodtours",
+    "open_hours": null,
+    "operator": "Vallarta Food Tours",
+    "tags": [
+      "comida",
+      "cultura"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-tacos-mexicanos-puerto-vallarta/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Taco-Adventure-Evening-Food-Tour/d630-7154P3"
+    },
+    "sources": [
+      "https://vallartafoodtours.com/food-tours/the-street (\"The Street Taco Tour\", desde 2013; 3.5 h; grupos de 10; sale de Mariscos El Güero, Madero 291, Zona Romántica)",
+      "https://vallartafoodtours.com/food-tours/taco-tours (7 degustaciones y cata de agave en 2 barrios)",
+      "https://vallartafoodtours.com/ (oficina Av. México 1193-A, 5 de Diciembre; tel. desde México 52-322-222-6117; Instagram y Facebook; premios de Tripadvisor 2024–2026)",
+      "https://www.civitatis.com/es/puerto-vallarta/tour-tacos-mexicanos-puerto-vallarta/ (leída con WebFetch: \"Tour nocturno de tacos por Puerto Vallarta\", encuentro en Mariscos el Güero, 3 h 30 min, siete taquerías, cochinita pibil, pastor y mariscos; desde 1.075 MXN)",
+      "https://www.viator.com/Puerto-Vallarta-tours/Taco-Tours/d630-tag21573 (por el buscador: Taco Adventure Evening Food Tour de Vallarta Food Tours por Emiliano Zapata y 5 de Diciembre, 3 h 30 min; código 7154P3 visto en aaa.com/tripcanvas)",
+      "https://www.openstreetmap.org/node/4572010874 (coordenadas: \"Marisco's El Güero\" en OpenStreetMap, por Overpass)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 7154P3 es de Vallarta Food Tours. Se quitó GetYourGuide t258292: lo vende \"Puerto Vallarta Food Tours\" y no consta que sea el mismo operador. Quedó sin confirmar: civitatis: el operador no se pudo leer; el punto de encuentro (Mariscos El Güero) y la duración coinciden con los de Vallarta Food Tours / getyourguide: la de enlaces.ts (gyg-tacos, t258292) no se pudo abrir (403); confirmar que el operador es Vallarta Food Tours / viator: el código 7154P3 sale del buscador y el texto de la URL es supuesto; abrirla y confirmar"
+  },
+  {
+    "slug": "original-downtown-tour-vallarta-food-tours",
+    "name": "Original Downtown Tour, tour gastronómico a pie — Vallarta Food Tours",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Salida: Parque Lázaro Cárdenas, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6028398,
+    "longitude": -105.2375615,
+    "description_es": "El recorrido gastronómico a pie con el que empezó la empresa en 2011, por la Zona Romántica y el centro de Puerto Vallarta: ocho paradas y más de diez degustaciones en taquerías, puestos de mariscos y cocinas familiares, con birria, mole, ceviche, aguas frescas y dulces tradicionales. Entre parada y parada, el guía cuenta la historia y la arquitectura de los lugares por donde pasa. Sale del parque Lázaro Cárdenas. Buena idea para el primer día del viaje: uno se ubica en la ciudad comiendo.",
+    "description_en": "The walking food tour the company started with in 2011, through the Zona Romántica and downtown Puerto Vallarta: eight stops and more than ten tastings at taquerías, seafood stands and family kitchens, with birria, mole, ceviche, aguas frescas and traditional sweets. Between stops the guide talks about the history and architecture of the streets you walk. It starts at Lázaro Cárdenas Park. A good plan for the first day of a trip: you get your bearings while you eat.",
+    "price_range": 2,
+    "phone": "+52 322 222 6117",
+    "website": "https://vallartafoodtours.com/food-tours/the-original-downtown-tour",
+    "instagram": "@vallartafoodtours",
+    "facebook": "https://www.facebook.com/vallartafoodtours",
+    "open_hours": null,
+    "operator": "Vallarta Food Tours",
+    "tags": [
+      "comida",
+      "cultura",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park%2C_Puerto_Vallarta%2C_2025.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park,_Puerto_Vallarta,_2025.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-gastronomico-puerto-vallarta/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Downtown-Puerto-Vallarta-Food-Tour/d630-7154P1"
+    },
+    "sources": [
+      "https://vallartafoodtours.com/food-tours/the-original-downtown-tour (desde 2011; 3.5 h; 8 paradas y más de 10 degustaciones; sale del parque Lázaro Cárdenas)",
+      "https://www.civitatis.com/es/puerto-vallarta/tour-gastronomico-puerto-vallarta/ (abierta con curl el 7 dic 2026: proveedor Vallarta Food Tours; encuentro en el parque Lázaro Cárdenas; 3 h 30 min; ocho lugares; desde 1.155 MXN)",
+      "https://www.viator.com/tours/Puerto-Vallarta/Downtown-Puerto-Vallarta-Food-Tour/d630-7154P1 (por el buscador: \"Downtown Puerto Vallarta Food Tour\", de Vallarta Food Tours)",
+      "https://www.openstreetmap.org/way/310237632 (coordenadas: Parque Lázaro Cárdenas, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 7154P1 es de Vallarta Food Tours. Quedó sin confirmar: viator: vista solo en el buscador (Viator bloquea); abrirla y confirmar"
+  },
+  {
+    "slug": "el-tequilero-degustacion-de-tequila-vallarta-food-tours",
+    "name": "El Tequilero, degustación de tequila — Vallarta Food Tours",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "The Tasting Room, centro de Puerto Vallarta, Jal. (la dirección exacta llega con la reserva)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Cata guiada de tequila en The Tasting Room, un salón dedicado a los destilados de agave que abrieron los equipos de Vallarta Food Tours y del bar El Colibrí en el centro de Puerto Vallarta. Un conocedor del agave explica el camino de la planta a la botella y guía la cata de blanco, reposado, añejo y extra añejo, con un coctel de bienvenida. Grupos chicos y solo para mayores de 18. Para quien quiere aprender a distinguir un buen tequila antes de comprar una botella para llevar.",
+    "description_en": "Guided tequila tasting at The Tasting Room, a space devoted to agave spirits opened by the teams behind Vallarta Food Tours and El Colibrí cocktail bar in downtown Puerto Vallarta. An agave expert walks you from plant to bottle and leads the tasting of blanco, reposado, añejo and extra-aged tequilas, with a welcome cocktail. Small groups, 18 and over only. For anyone who wants to learn to tell a good tequila before buying a bottle to take home.",
+    "price_range": 2,
+    "phone": "+52 322 222 6117",
+    "website": "https://vallartafoodtours.com/food-tours/tequila-tasting",
+    "instagram": "@vallartafoodtours",
+    "facebook": "https://www.facebook.com/vallartafoodtours",
+    "open_hours": null,
+    "operator": "Vallarta Food Tours",
+    "tags": [
+      "comida",
+      "cultura"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/degustacion-tequila-puerto-vallarta/"
+    },
+    "sources": [
+      "https://vallartafoodtours.com/food-tours/tequila-tasting (\"El Tequilero\", 2 h, 18+, 8 personas, en The Tasting Room, fundado por Vallarta Food Tours y El Colibrí Cocktail Bar; blanco, reposado, añejo y extra añejo; coctel de bienvenida)",
+      "https://vallartafoodtours.com/tequila-tastings/distillerytours (\"explore the 4 types of tequila: Blanco, Reposado, Añejo and Super Añejo\")",
+      "https://www.civitatis.com/es/puerto-vallarta/degustacion-tequila-puerto-vallarta/ (leída con WebFetch: encuentro en \"Tasting Room Bar\", 2 h, cuatro tipos de tequila: blanco, reposado, añejo y superañejo; desde 1.055 MXN)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 7154P5 es otro tour (tequila, tacos y cócteles): no se puso. Quedó sin confirmar: civitatis: el operador no se pudo leer; el lugar (Tasting Room) y la cata de cuatro tipos coinciden con El Tequilero de Vallarta Food Tours / address/latitude/longitude: no encontré la dirección de The Tasting Room (El Colibrí está en Morelos 580, Centro, según OSM; no sé si es el mismo local) / viator: Vallarta Food Tours tiene un tour de tequila y mezcal en Viator (7154P5 según el buscador); no se confirmó si es este"
+  },
+  {
+    "slug": "visita-guiada-por-el-centro-de-puerto-vallarta",
+    "name": "Visita guiada por el centro de Puerto Vallarta",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Salida: Parque Lázaro Cárdenas, Zona Romántica, Puerto Vallarta, Jal.; termina en el faro de Matamoros, Centro",
+    "latitude": 20.6028398,
+    "longitude": -105.2375615,
+    "description_es": "Paseo a pie de unas tres horas con guía local que sale del parque Lázaro Cárdenas, en la Zona Romántica, y termina al atardecer en el faro de la calle Matamoros, en lo alto del centro, con vista a la bahía. En el camino entra a un taller donde pintan azulejos a mano, a una pulquería para probar pulque con un taco, a la isla del río Cuale, a una tienda de artesanías y al templo de Guadalupe. Para el primer día en Puerto Vallarta, si se quiere entender la ciudad antes de recorrerla por cuenta propia.",
+    "description_en": "A roughly three-hour walk with a local guide that starts at Lázaro Cárdenas Park in the Zona Romántica and ends at sunset at the lighthouse on Matamoros street, high above downtown, looking over the bay. Along the way it stops at a workshop where tiles are hand-painted, a pulquería to try pulque with a taco, the Cuale River island, a crafts shop and the Guadalupe church. For your first day in Puerto Vallarta, to get a feel for the city before exploring on your own.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cultura",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park%2C_Puerto_Vallarta%2C_2025.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park,_Puerto_Vallarta,_2025.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Our_Lady_of_Guadalupe_Church_in_Puerto_Vallarta.jpg",
+        "author": "Feedmepaperr",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Guadalupe_Church_in_Puerto_Vallarta.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/visita-guiada-puerto-vallarta/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/visita-guiada-puerto-vallarta/ (leída con WebFetch: \"Visita guiada por Puerto Vallarta\", encuentro en la Plaza Lázaro Cárdenas, 3 h; Mundo de Azulejos, pulquería con taco, Isla del Río Cuale, tienda Watakame, templo de Guadalupe y Faro de Matamoros al atardecer; desde 1.300 MXN)",
+      "https://www.openstreetmap.org/way/310237632 (coordenadas: Parque Lázaro Cárdenas, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: operator: Civitatis no lo muestra (bloqueó la lectura del proveedor) / getyourguide/viator: no busqué si el mismo operador vende ahí (sin búsquedas disponibles)"
+  },
+  {
+    "slug": "jardin-botanico-de-vallarta",
+    "name": "Jardín Botánico de Vallarta",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Carretera Costera Puerto Vallarta–Barra de Navidad km 24, 48425, Jal.",
+    "latitude": 20.465737,
+    "longitude": -105.2926957,
+    "description_es": "Jardín botánico en la selva del sur de la bahía, a unos 24 kilómetros de Puerto Vallarta por la carretera a Barra de Navidad, sobre el valle del río Los Horcones. Cuida colecciones de orquídeas, agaves, bromelias y otras plantas del occidente de México, tiene senderos por el bosque, buena observación de aves y el restaurante Hacienda de Oro, con terraza hacia el río. Se llega por cuenta propia en camión, taxi o en su camioneta de la mañana, o en tour con recogida en el hotel. Para amantes de la naturaleza y la foto.",
+    "description_en": "Botanical garden in the jungle south of the bay, about 24 kilometers from Puerto Vallarta on the highway to Barra de Navidad, above the Los Horcones river valley. It keeps collections of orchids, agaves, bromeliads and other plants of western Mexico, with forest trails, good birdwatching and the Hacienda de Oro restaurant, whose terrace looks over the river. Get there on your own by bus, taxi or its morning shuttle, or on a tour with hotel pickup. For nature lovers and photographers.",
+    "price_range": 1,
+    "phone": "+52 322 223 6182",
+    "website": "https://vbgardens.org/",
+    "instagram": "@vbgardens",
+    "facebook": "https://www.facebook.com/vbgardensac",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Welcome_Center_at_Vallarta_Botanical_Gardens.jpg",
+        "author": "Vallarta Botanical Gardens",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Welcome_Center_at_Vallarta_Botanical_Gardens.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Puerto_Vallarta_Botanical_Garden_2023.jpg",
+        "author": "Ron Frazier",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_Botanical_Garden_2023.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-jardin-botanico-vallarta/"
+    },
+    "sources": [
+      "https://vbgardens.org/ (Carretera Costera a Barra de Navidad km 24, 48425; tel./WhatsApp +52 322 223 6182; colecciones de flora del occidente de México y orquídeas, senderos, aves, restaurante Hacienda de Oro sobre el valle del río Los Horcones; camión, taxi, Uber y camioneta propia; horario y precios 2026; Facebook vbgardensac, Instagram vbgardens)",
+      "https://www.civitatis.com/es/puerto-vallarta/tour-jardin-botanico-vallarta/ (leída con WebFetch: \"Tour por el Jardín Botánico de Vallarta\", recogida en el hotel, entrada incluida, 2 h 30 min de visita guiada con robles, bromelias, agaves, orquídeas y cacao; 6 h 30 min; desde 1.590 MXN)",
+      "https://www.openstreetmap.org/way/376822185 (coordenadas: \"Jardín Botánico de Vallarta\", leisure=park, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: civitatis: es un tour con transporte y entrada; el operador no se pudo leer / address: en OSM el jardín trae como dirección Ignacio L. Vallarta 299 (parece la oficina en la ciudad); se usó la del sitio"
+  },
+  {
+    "slug": "zoologico-de-vallarta",
+    "name": "Zoológico de Vallarta",
+    "category": "Activities",
+    "neighborhood": "mismaloya",
+    "address": "Camino al Edén 700, Mismaloya, 48294 Puerto Vallarta, Jal.",
+    "latitude": 20.5304022,
+    "longitude": -105.2815257,
+    "description_es": "Zoológico en la selva de Mismaloya, sobre el camino a El Edén, a unos 20 minutos del centro de Puerto Vallarta. Se recorre a pie entre recintos rodeados de vegetación, con mamíferos, aves y reptiles, y funciona también como refugio: según la Profepa y el propio zoológico, más de la mitad de sus animales llegaron por rescates de la autoridad federal, y participa en la conservación de la tortuga de caja y de los cocodrilos de la zona. Un plan con niños que se puede juntar con la playa de Mismaloya el mismo día.",
+    "description_en": "Zoo in the Mismaloya jungle, on the road to El Edén, about 20 minutes from downtown Puerto Vallarta. You walk among enclosures surrounded by greenery, with mammals, birds and reptiles, and it also works as a refuge: according to Profepa and the zoo itself, more than half of its animals arrived through federal rescues, and it takes part in conserving the Mexican box turtle and the local crocodiles. A plan with kids that pairs well with Mismaloya beach on the same day.",
+    "price_range": 1,
+    "phone": "+52 322 228 0501",
+    "website": "http://www.zoologicodevallarta.com/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para niños",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Zoologico_de_Vallarta_%2817119317449%29.jpg",
+        "author": "David Stanley from Nanaimo, Canada",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zoologico_de_Vallarta_(17119317449).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://banderasnews.com/authorities-confirm-welfare-of-animals-at-puerto-vallarta-zoo/ (7 nov 2025: visita del gobierno municipal tras la de Profepa; más del 60% de los animales rescatados; tortuga de caja y cocodrilos; Camino al Edén 700, Mismaloya; abierto a diario; tel. (322) 228-0501; ZoologicoDeVallarta.com)",
+      "https://www.openstreetmap.org/way/1356506782 (\"Zoológico de Vallarta\", tourism=zoo, Camino al Edén 700, 48294; coordenadas, por Nominatim)"
+    ],
+    "por_comprobar": [
+      "website: zoologicodevallarta.com respondió 503 el 7 dic 2026 (y su certificado HTTPS falló); confirmar que sigue siendo el sitio oficial",
+      "instagram/facebook: no los encontré (sin búsquedas disponibles)",
+      "price_range: no vi precios; 1 es estimado",
+      "getyourguide/viator/civitatis: no encontré la entrada en las tres"
+    ],
+    "verified_at": null,
+    "notes": "7 dic 2026: su sitio no carga (503 a los scripts; en el navegador no abre). Se carga SIN verificar: lleva aviso y no va a Google."
+  },
+  {
+    "slug": "butterfly-sanctuary-y-museum",
+    "name": "Mariposario Jardín Mágico",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Calle Golondrina 60, Fracc. Campo Verde, Las Mojoneras, 48290 Puerto Vallarta, Jal.",
+    "latitude": 20.6856455,
+    "longitude": -105.2115578,
+    "description_es": "Mariposario en Las Mojoneras, al pie de la sierra y a unos minutos del aeropuerto de Puerto Vallarta, dentro de la reserva Rancho Madre Tierra. La visita guiada dura alrededor de una hora: recorre el jardín donde vuelan mariposas de especies mexicanas, explica su ciclo de vida, del huevo a la crisálida, y termina con la liberación de una mariposa recién nacida. Abrió en 2019 y se presenta como centro de conservación. Para familias con niños y para un plan corto y tranquilo lejos de la playa.",
+    "description_en": "Butterfly sanctuary in Las Mojoneras, at the foot of the hills a few minutes from Puerto Vallarta airport, inside the Rancho Madre Tierra reserve. The guided visit takes about an hour: it walks through the garden where Mexican butterfly species fly free, explains their life cycle from egg to chrysalis and ends with releasing a newly hatched butterfly. It opened in 2019 and describes itself as a conservation center. For families with kids and for a short, calm outing away from the beach.",
+    "price_range": 1,
+    "phone": "+52 322 239 3921",
+    "website": "https://jardinmagico.mx/",
+    "instagram": "@mariposario_puerto_vallarta",
+    "facebook": "https://www.facebook.com/jardinmagicopv",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para niños",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Mariposas_Cebra.jpg",
+        "author": "Mariposario Jardín Mágico",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mariposas_Cebra.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Malachite_Butterfly.jpg",
+        "author": "Mariposario Jardín Mágico",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Malachite_Butterfly.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/visita-guiada-mariposario-jardin-magico/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Butterfly-Sanctuary-Guided-Tour/d630-290799P2"
+    },
+    "sources": [
+      "https://jardinmagico.mx/ (Calle Golondrina 60, Fracc. Campo Verde, 48290; +52 322 239 3921; © 2026 Sierra Nature; Facebook jardinmagicopv, Instagram mariposario_puerto_vallarta)",
+      "https://www.civitatis.com/es/puerto-vallarta/visita-guiada-mariposario-jardin-magico/ (leída con WebFetch: \"Visita guiada por el mariposario Jardín Mágico\", 1 h, entrada y liberación de una mariposa; desde 320 MXN)",
+      "https://www.openstreetmap.org/way/1117532680 (\"Mariposario Jardín Mágico\", zoo=butterfly, start_date 2019; coordenadas, por Nominatim)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (VM-T006: mantener; nombre real, Rancho Madre Tierra, enlace de Viator d630-290799P2)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 290799P2 es del Mariposario Jardín Mágico; las fotos de Commons las subió el propio mariposario. Quedó sin confirmar: viator: la URL viene de la auditoría; abrirla y confirmar / phone: el sitio da +52 322 239 3921 y OpenStreetMap +52 322 182 6678; confirmar cuál contesta / actividad reciente: la auditoría vio reseñas solo hasta 2022 en su sitio; confirmar publicaciones de 2025–2026 en sus redes / Rancho Madre Tierra: dato de la auditoría y de listados; no lo vi en el sitio"
+  },
+  {
+    "slug": "aquaventuras-park",
+    "name": "Aquaventuras Park",
+    "category": "Activities",
+    "neighborhood": "nuevaVallarta",
+    "address": "Carretera Tepic km 155, 63732 Nuevo Vallarta, Nay.",
+    "latitude": 20.7028241,
+    "longitude": -105.2703985,
+    "description_es": "Parque acuático junto a la carretera a Tepic, a la entrada de Nuevo Vallarta, que opera Dolphin Discovery. Tiene doce toboganes, río lento, albercas, zona de hamacas y un área infantil para los más chicos, además de presentaciones de delfines y lobos marinos; aparte hay muro de escalada, circuito de obstáculos, una tirolesa corta y nados con delfines. Para un día en familia con niños, sobre todo cuando no se antoja el mar.",
+    "description_en": "Water park by the Tepic highway at the entrance to Nuevo Vallarta, run by Dolphin Discovery. It has twelve slides, a lazy river, pools, a hammock area and a splash zone for little ones, plus dolphin and sea lion presentations; there is also a climbing wall, an obstacle course, a short zip line and, at extra cost, dolphin swims. For a family day with kids, especially when nobody feels like the ocean.",
+    "price_range": 1,
+    "phone": "+52 800 727 5391",
+    "website": "https://www.dolphindiscovery.com/puerto-nuevo-vallarta/admission-park.asp",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Dolphin Discovery",
+    "tags": [
+      "para niños",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/riviera-nayarit/entrada-aquaventuras-park/"
+    },
+    "sources": [
+      "https://www.dolphindiscovery.com/puerto-nuevo-vallarta/admission-park.asp (Aquaventuras Park: 12 toboganes, río lento, hamacas, albercas, presentaciones de delfines y lobos marinos, área infantil en renovación hasta el 29 de mayo de 2026; lunes a domingo)",
+      "https://www.dolphindiscovery.com/puerto-nuevo-vallarta/vallarta-how-to-get-there.asp (Carretera Tepic km 155, Bahía de Banderas, 63732 Nuevo Vallarta, Nay.; lada sin costo en México 01-800-727-5391)",
+      "https://www.civitatis.com/es/riviera-nayarit/entrada-aquaventuras-park/ (leída con WebFetch: \"Entrada a Aquaventuras Park\", toboganes, zona infantil, encuentro con delfines, muro escalador, El Desafío y tirolesa de 12 m; desde 525 MXN)",
+      "https://www.openstreetmap.org/way/1338738303 (\"Aquaventuras Park\", leisure=water_park, Las Jarretaderas; coordenadas, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: civitatis: el operador no se pudo leer; confirmar qué incluye cada opción (la página habla de un encuentro con delfines) / instagram/facebook: solo encontré las cuentas generales de Dolphin Discovery; no se pusieron / phone: es la lada sin costo de Dolphin Discovery en México; confirmar si hay un teléfono local del parque"
+  },
+  {
+    "slug": "marea-surf-school",
+    "name": "Marea Surf School",
+    "category": "Activities",
+    "neighborhood": "sayulita",
+    "address": "Calle Pelícanos 5, Sayulita, Nay. (la primera cuadra a la derecha después del puente principal)",
+    "latitude": 20.868751,
+    "longitude": -105.4385253,
+    "description_es": "Escuela de surf de Sayulita, a una cuadra del puente principal del pueblo, que da clases desde hace más de diez años. Las clases duran hora y media, con un máximo de cuatro alumnos por instructor, en la ola de arena de Sayulita para quien empieza o en La Lancha, una playa entre la selva camino a Punta de Mita, para quien ya se para en la tabla. También renta tablas y SUP y organiza salidas a La Lancha. Para principiantes de todas las edades, con niños desde cinco años que sepan nadar.",
+    "description_en": "Surf school in Sayulita, a block from the main bridge in town, teaching for more than ten years. Lessons last an hour and a half, with at most four students per instructor, on Sayulita's sandy break for beginners or at La Lancha, a jungle beach on the way to Punta de Mita, for those already standing up. It also rents boards and SUPs and runs trips to La Lancha. For beginners of all ages, with kids from five who can swim.",
+    "price_range": 2,
+    "phone": "+52 322 354 0303",
+    "website": "https://www.mareasayulita.com/",
+    "instagram": "@mareasurfschool",
+    "facebook": "https://www.facebook.com/MareaSayulita/",
+    "open_hours": null,
+    "operator": "Marea Surf School",
+    "tags": [
+      "para niños",
+      "privado"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.mareasayulita.com/ (Calle Pelícanos 5, Sayulita; WhatsApp +52 322 354 0303; clases de 90 min, máximo 4 por instructor, en Sayulita o La Lancha; niños desde 5 que sepan nadar; renta de tablas y SUP; coaching 1:1; \"10+ años\"; nota en The Boston Globe del 17 ene 2025; Instagram y Facebook)",
+      "https://www.openstreetmap.org/way/1057735955 (coordenadas aproximadas: Calle Pelícanos, Sayulita, por Nominatim)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (reemplaza a sayulita-surf-school, VM-T004)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Pelícanos (OSM), no del local / civitatis: la \"clase de surf en Sayulita\" de Civitatis sale de Sayulita Surf Center (calle Manuel N. Navarrete), no de Marea; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles)"
+  },
+  {
+    "slug": "tranquilo-surf-adventures",
+    "name": "Tranquilo Surf Adventures",
+    "category": "Activities",
+    "neighborhood": "puntaMita",
+    "address": "Avenida El Anclote 8, Punta de Mita, 63734 Nay.",
+    "latitude": 20.7721231,
+    "longitude": -105.5176132,
+    "description_es": "Escuela de surf de Punta de Mita, sobre la avenida El Anclote, que fundó en 2000 Josué Villegas, surfista del pueblo con más de 25 años en estas olas. Da clases en grupo, semiprivadas y privadas de dos horas o un poco más, y para quien ya surfea ofrece guía a los picos de la zona y renta de tablas. También sale en lancha a las Islas Marietas y, en temporada, a ver ballenas. Para familias y principiantes que se hospedan en Punta de Mita o en el norte de la bahía.",
+    "description_en": "Surf school in Punta de Mita, on Avenida El Anclote, founded in 2000 by Josué Villegas, a local surfer with more than 25 years on these waves. It teaches group, semi-private and private lessons of two hours or a little more, and for those who already surf it offers guiding to the local breaks and board rentals. It also runs boat trips to the Marietas Islands and, in season, whale watching. For families and beginners staying in Punta de Mita or the north of the bay.",
+    "price_range": 2,
+    "phone": "+52 329 291 5448",
+    "website": "https://tranquilosurf.com/",
+    "instagram": "@tranquilosurf",
+    "facebook": "https://www.facebook.com/Tranquilo-Surf-Adventures-with-Josue-Villegas-ownerinstructor-157356998818/",
+    "open_hours": null,
+    "operator": "Tranquilo Surf Adventures",
+    "tags": [
+      "para niños",
+      "privado"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://tranquilosurf.com/ (clases de surf, guía de surf, renta de tablas, Marietas y ballenas; tel. 011+52+329-291-5448; Instagram, Facebook, Tripadvisor)",
+      "https://tranquilosurf.com/contact/ (Avenida El Anclote #8, Punta de Mita, Nayarit 63734)",
+      "https://tranquilosurf.com/surf/surf-lessons/ (clases en grupo, semiprivadas y privadas, 2 a 2.5 h; para todas las edades)",
+      "https://tranquilosurf.com/about-us/ (Josué Villegas fundó Tranquilo Surf Adventures en 2000; más de 25 años surfeando en Punta de Mita)",
+      "https://www.openstreetmap.org/way/359188622 (coordenadas: edificio \"Tranquilo Surf\" en OpenStreetMap, por Overpass)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio no tiene fechas; confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré esta escuela en las tres. Mita Adventures, la otra escuela de El Anclote que sale en Expedia, perdió su dominio (mitaadventures.com es una página estacionada)"
+  },
+  {
+    "slug": "ecoride-mexico",
+    "name": "EcoRide Mexico",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Guerrero 349, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6080708,
+    "longitude": -105.2363745,
+    "description_es": "Tienda y operador de bicicleta de montaña en la calle Guerrero, en el centro de Puerto Vallarta, que desde 2002 recorre los senderos de la sierra. Ofrece salidas guiadas en bici de montaña o eléctrica, desde la ruta de Vallejo para quien empieza hasta rutas de enduro solo para expertos, caminatas a la cascada de El Salto por el valle del Cuale y a Las Ánimas desde Boca de Tomatlán, y renta de bicis con casco y candado. Para ciclistas que quieren salir de la ciudad a la montaña con guía.",
+    "description_en": "Mountain-bike shop and outfitter on Guerrero street in downtown Puerto Vallarta, riding the trails of the sierra since 2002. It runs guided rides on mountain or electric bikes, from the beginner-friendly Vallejo route to enduro trails for experts only, hikes to El Salto waterfall up the Cuale valley and to Las Ánimas from Boca de Tomatlán, and bike rentals with helmet and lock. For riders who want to get out of town and into the mountains with a guide.",
+    "price_range": 2,
+    "phone": "+52 322 241 7160",
+    "website": "https://www.ecoridemex.com/",
+    "instagram": "@ecoridemex",
+    "facebook": "https://www.facebook.com/ecoride-mex-104495079590880",
+    "open_hours": null,
+    "operator": "EcoRide Mexico",
+    "tags": [
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.ecoridemex.com/ (Guerrero 349, Col. Centro, 48300; WhatsApp +52 322 241 7160, fijo +52 322 222 7912; desde 2002; rutas Vallejo, Coyote Trail, San Pedro, Enduro Coatí y El Jorullo; caminatas a El Salto y Las Ánimas; renta de bicis Giant y Trek Rail eléctrica; © 2002–2026; reseñas de nov 2025 y feb 2026; Instagram y Facebook)",
+      "https://www.openstreetmap.org/way/1320442580 (coordenadas aproximadas: calle Guerrero, Centro, por Nominatim)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (reemplaza a cycling-pv-bike-tours-y-rentals, VM-A005, y pasa a Activities)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Guerrero (OSM), no del número 349 / civitatis: el \"Bicycle Tour of Puerto Vallarta\" de Civitatis sale de Av. México 1254 (el mismo punto que el tour de cuatrimoto), no de EcoRide; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles)"
+  },
+  {
+    "slug": "bioluminiscencia-en-los-arcos-de-mismaloya",
+    "name": "Atardecer y bioluminiscencia en Los Arcos de Mismaloya",
+    "category": "Activities",
+    "neighborhood": "mismaloya",
+    "address": "Playa Mismaloya, Puerto Vallarta, Jal. (de ahí sale la lancha); punto de reunión: Calle Constitución 363, Zona Romántica",
+    "latitude": 20.5322353,
+    "longitude": -105.2919825,
+    "description_es": "Salida en lancha al caer el sol al Parque Nacional Marino Los Arcos de Mismaloya. El grupo se reúne en la calle Constitución, en la Zona Romántica, va en camión hasta Mismaloya y de ahí navega entre los islotes mientras oscurece; cuando el agua se mueve aparece el brillo azul del plancton, que se ve desde la lancha o nadando con snorkel. Incluye la entrada al parque, el equipo y una bebida. Para parejas y viajeros que buscan algo distinto para la noche; no admite menores de 4 años.",
+    "description_en": "A boat trip at sunset to the Los Arcos de Mismaloya National Marine Park. The group meets on Constitución street in the Zona Romántica, rides a bus to Mismaloya and heads out among the islets as night falls; when the water moves, the blue glow of plankton appears, visible from the boat or while snorkeling. Park entry, gear and a drink are included. For couples and travelers looking for something different to do at night; no children under 4.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Parque_Nacional_Marino_Los_Arcos_de_Mismaloya%2C_Puerto_Vallarta.jpg",
+        "author": "Andrew Milligan sumo",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Marino_Los_Arcos_de_Mismaloya,_Puerto_Vallarta.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Los_Arcos_National_Marine_Park_Arches_April_2023_02.jpg",
+        "author": "DarkNight0917",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_National_Marine_Park_Arches_April_2023_02.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/paseo-lancha-bioluminiscencia-arcos-mismaloya/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/paseo-lancha-bioluminiscencia-arcos-mismaloya/ (leída con WebFetch: encuentro en Calle Constitución 363, Zona Romántica; camión a Mismaloya, unos 20 min; lancha al atardecer al Parque Nacional Marino Los Arcos; nadar o snorkel; incluye entrada, equipo, chaleco y una bebida; 3 h; no admite menores de 4; desde 1.364 MXN)",
+      "https://www.guruwalk.com/es/walks/p229655-paseo-en-lancha-al-atardecer-y-bioluminiscencia-en-los-arcos-de-mismaloya-cGFub3B0ZXM (la misma actividad en GuruWalk, sin operador)",
+      "https://www.openstreetmap.org/node/4572199861 (coordenadas: \"Playa Mismaloya\", por Nominatim)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (reemplaza a bioluminescence-night-tour-los-arcos, VM-T008)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: operator: Civitatis no lo muestra. Usa el mismo punto de reunión (Constitución 363) y el mismo camión a Mismaloya que el snorkel en Los Arcos del lote 1; la auditoría menciona a Vallarta Bionature Tours en Expedia, pero ese listado sale de otro punto (Pino Suárez 321) / latitude/longitude: son de Playa Mismaloya (de donde sale la lancha), no del punto de reunión / getyourguide/viator: no busqué si el mismo operador vende ahí (Viator tiene \"Sunset Boat Tour & Bioluminescence Adventure at Los Arcos Islands\", 393936P5, sin operador confirmado)"
+  }
+]

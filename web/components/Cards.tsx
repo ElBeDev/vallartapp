@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, Star } from 'lucide-react';
-import { catText, priceLabel, type EventItem, type Place } from '@/lib/data';
+import { catText, placeDescription, priceLabel, type EventItem, type Place } from '@/lib/data';
 import { destinationBySlug, type Destination } from '@/lib/destinations';
 import { href, tr, type Lang } from '@/lib/i18n';
 import { photo, type PhotoKey } from '@/lib/photos';
@@ -63,7 +63,7 @@ export function PlaceCard({ place, lang = 'es' }: { place: Place; lang?: Lang })
       <span className="flex flex-1 flex-col p-4">
         <span className="eyebrow text-mango-2">{catText(place.category, lang).singular}</span>
         <span className="mt-1 font-display text-lg font-bold leading-snug">{place.name}</span>
-        <span className="mt-1 line-clamp-2 text-sm text-tinta">{excerpt(place.description, 110)}</span>
+        <span className="mt-1 line-clamp-2 text-sm text-tinta">{excerpt(placeDescription(place, lang), 110)}</span>
         <span className="mt-auto flex items-center gap-3 pt-3 text-xs text-tinta">
           {dest && (
             <span className="flex items-center gap-1">

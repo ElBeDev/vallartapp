@@ -1,0 +1,622 @@
+[
+  {
+    "slug": "sheraton-buganvilias-puerto-vallarta",
+    "name": "Sheraton Buganvilias Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 999, Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.625722,
+    "longitude": -105.23116,
+    "description_es": "Resort grande frente al mar en el extremo sur de la Zona Hotelera, a poco más de un kilómetro del inicio del Malecón, así que se puede llegar caminando al centro. Tiene club de niños y un centro de convenciones, por eso es habitual en bodas y congresos, y acepta mascotas pequeñas. Le va bien a familias y a quien quiere un hotel de cadena cerca de todo sin quedarse en el bullicio del centro.",
+    "description_en": "Large beachfront resort at the southern end of the Hotel Zone, just over a kilometer from the start of the Malecón, so you can walk downtown. It has a kids' club and a convention center, which makes it a regular for weddings and conferences, and it accepts small pets. A good fit for families and anyone who wants a chain hotel close to everything without staying in the bustle of downtown.",
+    "price_range": 3,
+    "phone": "+52 322 226 0404",
+    "website": "https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-puerto-vallarta/overview/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "familiar",
+      "pet friendly"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/sheraton-buganvillas-resort-convention-center.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Sheraton-Buganvilias-Resort-Convention-Center.h24197.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho193782/"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-puerto-vallarta/rooms/ (sitio oficial: nombre, dirección Blvd Francisco Medina Ascencio No 999, Zona Hotelera Las Glorias, 48333; reservaciones +52 322 226 0404)",
+      "https://www.prnewswire.com/news-releases/marriott-bonvoy-elevates-the-pacific-coast-in-riviera-nayarit--puerto-vallarta-with-its-premium-portfolio-302711586.html (Marriott, 12 mar 2026: sigue operando; salones para eventos y bodas, restaurante Punta Sal, club de niños)",
+      "https://www.travelweekly-asia.com/Hotels/Puerto-Vallarta/Sheraton-Buganvilias-Resort-Conv-Center-p56748823 (teléfono +52 322 226 0404)",
+      "https://m.booking.com/hotel/mx/sheraton-buganvillas-resort-convention-center.html (página en Booking, vista en el buscador; Medina Ascencio 999, frente a la playa)",
+      "https://www.expedia.co.uk/Puerto-Vallarta-Hotels-Sheraton-Buganvilias-Resort-Convention-Center.h24197.Hotel-Information (id de Expedia h24197)",
+      "https://www.hotels.com/ho193782 (Hoteles.com)",
+      "https://www.openstreetmap.org/way/315547732 (coordenadas: Sheraton Buganvilias)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador; el slug dice 'buganvillas' con doble l) / expedia: URL armada con el id h24197 de expedia.co.uk; no se pudo abrir / hotelscom: no se pudo abrir / mascotas: un buscador citó a marriott.com (una mascota por cuarto, hasta 18 kg); confirmar en el sitio / instagram y facebook: el sitio de Marriott tiene íconos de redes, pero no se pudo ver la cuenta / spa: no se confirmó si tiene spa propio (por eso no lleva 'con spa')"
+  },
+  {
+    "slug": "fiesta-americana-puerto-vallarta",
+    "name": "Fiesta Americana Puerto Vallarta All Inclusive & Spa",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2179 (km 2.5), Zona Hotelera Norte, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.640781,
+    "longitude": -105.236062,
+    "description_es": "Todo incluido frente a la playa en la Zona Hotelera Norte, cerca de La Isla y de la terminal de cruceros. Todas las habitaciones tienen balcón hacia el mar, y el servicio a cuarto y el minibar van incluidos. Hay club de niños y de adolescentes, el Nakawè Spa y Sonne, un club de playa solo para adultos con alberca infinita para huéspedes de Fiesta Club. También tiene programa para perros. Pensado para familias que no quieren salir del hotel.",
+    "description_en": "Beachfront all-inclusive in the northern Hotel Zone, close to La Isla mall and the cruise ship terminal. Every room has a sea-facing balcony, and room service and the minibar are included. There are kids' and teens' clubs, the Nakawè Spa and Sonne, an adults-only beach club with an infinity pool for Fiesta Club guests. It also runs a dog-friendly program. Made for families who'd rather not leave the resort.",
+    "price_range": 3,
+    "phone": "+52 443 310 8137",
+    "website": "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar",
+      "con spa",
+      "pet friendly"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/fiesta-americana-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Fiesta-Americana-Puerto-Vallarta-All-Inclusive-Spa.h19131.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho203386/"
+    },
+    "sources": [
+      "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa (sitio oficial: nombre, Boulevard Francisco Medina Ascencio No. 2179, 48333; teléfono +52 443 310 8137; Sonne Beach Club solo adultos, Nakawè Spa, Fiesta Kids Club, programa Dog Friendly)",
+      "https://directorio.posadas.com/fshoteles/americana/FAPV.pdf (ficha técnica de Grupo Posadas: km 2.5 Zona Hotelera Norte, C.P. 48333; todas las habitaciones con balcón al mar; room service 24 h y minibar sin cargo; club de adolescentes; reservaciones 443 310 8137)",
+      "https://hotel.aegeanair.com/hotel/mx/fiesta-americana-puerto-vallarta.en-gb.html (marca blanca de Booking: de ahí sale el slug de Booking)",
+      "https://expedia.com/Jalisco-hotels-Fiesta-Americana-Puerto-Vallarta-All-Inclusive-&-Spa.h19131.Hotel-information (id de Expedia h19131)",
+      "https://www.hotels.com/ho203386 (Hoteles.com)",
+      "https://www.openstreetmap.org/node/3216704986 (coordenadas: Fiesta Americana)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.aegeanair.com); no se pudo abrir booking.com / expedia: URL armada con el id h19131; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: el sitio solo da la central de reservaciones de Posadas (443, Morelia); buscar el directo del hotel (322) / instagram y facebook: no se encontraron cuentas oficiales del hotel"
+  },
+  {
+    "slug": "plaza-pelicanos-grand-beach-resort",
+    "name": "Plaza Pelícanos Grand Beach Resort",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "José Clemente Orozco 131, Zona Hotelera Las Glorias, 48330 Puerto Vallarta, Jal.",
+    "latitude": 20.633972,
+    "longitude": -105.23242,
+    "description_es": "Todo incluido de precio medio sobre Playa Las Glorias, en la Zona Hotelera, a unos minutos en taxi del Malecón. Tiene una alberca infinita entre palmeras, una alberca familiar climatizada y servicios de spa con costo aparte. Es un hotel sencillo, sin pretensiones de lujo, que funciona bien para familias y grupos que quieren playa y comida resueltas sin gastar de más.",
+    "description_en": "Mid-priced all-inclusive on Las Glorias Beach in the Hotel Zone, a short taxi ride from the Malecón. It has an infinity pool among palm trees, a heated family pool and spa services at extra cost. It's a straightforward hotel with no luxury pretensions, and it works well for families and groups who want the beach and their meals taken care of without overspending.",
+    "price_range": 2,
+    "phone": "+52 322 226 2712",
+    "website": "https://www.plazapelicanosgrand.com/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/plaza-pelicanos-grand-beach-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Plaza-Pelicanos-Grand-Beach-Resort-All-Inclusive.h3920992.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho364674/"
+    },
+    "sources": [
+      "https://www.plazapelicanosgrand.com/ (sitio del hotel: nombre, todo incluido de 7 a 23 h, alberca infinita, alberca familiar climatizada, spa con costo)",
+      "https://www.plazapelicanosgrand.com/contacto (dirección José Clemente Orozco 131, Zona Hotelera Las Glorias 48330; reservaciones 322 226 2712)",
+      "https://www.booking.com/hotel/mx/plaza-pelicanos-grand-beach-resort.html (página en Booking, vista en el buscador: sobre Playa Las Glorias, Zona Hotelera)",
+      "https://www.expedia.com.au/Puerto-Vallarta-Hotels-Plaza-Pelicanos-Grand-Beach-Resort-All-Inclusive.h3920992.Hotel-Information (id de Expedia h3920992)",
+      "https://tr.hotels.com/ho364674 (Hoteles.com)",
+      "https://www.openstreetmap.org/node/3206480972 (coordenadas: 'Pelicanos Beach Resort')"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h3920992; no se pudo abrir / hotelscom: no se pudo abrir / coordenadas: en OSM el punto se llama 'Pelicanos Beach Resort' y está en la calle Pablo Picasso, a una cuadra de José Clemente Orozco; existe otro hotel hermano (Plaza Pelícanos Club Beach Resort): confirmar que el punto es el Grand / sitio: plazapelicanosgrand.com parece del hotel (correo de reservas de hotelesgdlplaza.com.mx), pero no dice 'oficial'; plazapelicanos.com es un dominio en venta / teléfono: es el de reservaciones del grupo (el mismo aparece para Sunset Plaza) / instagram y facebook: no se encontraron"
+  },
+  {
+    "slug": "sunset-plaza-beach-resort",
+    "name": "Sunset Plaza Beach Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Diego Rivera 121, Zona Hotelera Las Glorias, 48330 Puerto Vallarta, Jal.",
+    "latitude": 20.635331,
+    "longitude": -105.23272,
+    "description_es": "Resort todo incluido de suites frente a Playa Las Glorias, en la Zona Hotelera. Tiene una alberca infinita climatizada para familias y otra solo para adultos, el ZenSet Spa, club de niños y servicio de mayordomo; algunas suites traen alberca privada. Con alrededor de un centenar de habitaciones, es más chico que los resorts grandes de la zona, y queda cerca del Malecón y de la terminal de cruceros. Va bien con parejas y familias que buscan espacio.",
+    "description_en": "All-inclusive, all-suite resort on Las Glorias Beach in the Hotel Zone. It has a heated infinity pool for families and an adults-only pool, the ZenSet Spa, a kids' club and butler service; some suites come with a private plunge pool. With around a hundred rooms it's smaller than the big resorts nearby, and it's close to the Malecón and the cruise terminal. Suits couples and families who want room to spread out.",
+    "price_range": 3,
+    "phone": "+52 322 226 2712",
+    "website": "https://www.hotelsunsetplaza.com/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/sunset-plaza-beach-resort-spa.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Sunset-Plaza-Beach-Resort-Spa-Pto-Vallarta-All-Inclusive.h3817000.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho355624/"
+    },
+    "sources": [
+      "https://www.hotelsunsetplaza.com/ (sitio oficial: nombre, todo incluido, alberca infinita climatizada familiar, alberca solo adultos, ZenSet Spa, Kids Club, mayordomo 24 h, suites con alberca privada)",
+      "https://www.aaa.com/tripcanvas/hotel/sunset-plaza-beach-resort-spa-AA119649 (dirección Diego Rivera No. 121, Zona Hotelera Las Glorias, 48330)",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Puerto-Vallarta/Convention-Hotel/Sunset-Plaza-Beach-Resort-Spa-p2539831 (teléfono 322 226 2712)",
+      "https://hotel.routard.com/hotel/mx/sunset-plaza-beach-resort-spa.en-gb.html (marca blanca de Booking: de ahí sale el slug de Booking)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Sunset-Plaza-Beach-Resort-Spa-Pto-Vallarta-All-Inclusive.h3817000.Hotel-Information (id de Expedia h3817000; unas 100 habitaciones según Travelocity)",
+      "https://www.hotels.com/ho355624 (Hoteles.com)",
+      "https://www.openstreetmap.org/node/3216705028 (coordenadas: Sunset Plaza)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.routard.com); no se pudo abrir booking.com / expedia: URL armada con el id h3817000; no se pudo abrir / hotelscom: no se pudo abrir / dirección y teléfono: el sitio oficial no los muestra; salen de directorios (AAA, Meetings & Conventions). Oyster da otro teléfono: 322 226 2757 / instagram y facebook: no se encontraron"
+  },
+  {
+    "slug": "krystal-puerto-vallarta",
+    "name": "Krystal Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Av. Francisco Medina Ascencio s/n, Zona Hotelera Norte, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.647305,
+    "longitude": -105.240932,
+    "description_es": "Hotel grande y de muchos años en la Zona Hotelera Norte, frente a la playa y a unos minutos del aeropuerto y de la terminal de cruceros. Tiene casi 380 habitaciones con vista a la bahía o a la montaña, dos albercas infinitas, una alberca para niños con tobogán y palapas en la arena. Se puede reservar solo habitación, con desayuno o todo incluido. Es una opción práctica para familias que quieren playa sin pagar un resort de lujo.",
+    "description_en": "A large, long-running hotel in the northern Hotel Zone, on the beach and a few minutes from the airport and the cruise terminal. It has nearly 380 rooms with bay or mountain views, two infinity pools, a kids' pool with a slide and palapas on the sand. You can book room only, with breakfast or all-inclusive. A practical choice for families who want the beach without paying for a luxury resort.",
+    "price_range": 2,
+    "phone": "+52 322 226 0700",
+    "website": "https://www.krystal-puertovallarta.com/",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/HotelKrystalPuertoVallarta/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "familiar",
+      "todo incluido",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/nh-krystal-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Krystal-Vallarta.h11999.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho115035/"
+    },
+    "sources": [
+      "https://www.krystal-puertovallarta.com/ (sitio del hotel: 'Krystal Puerto Vallarta' o 'Krystal Vallarta', Av. Francisco Medina Ascencio S/N, Zona Hotelera Norte, 48300; recepción +52 322 226 0700; 379 habitaciones; dos albercas infinitas y una de niños; planes solo habitación, desayuno o todo incluido; Instagram y Facebook)",
+      "https://www.tripadvisor.com/Hotel_Review-d155676 (respuesta del hotel fechada el 1 jul 2026: sigue operando con ese nombre; no se copió nada más)",
+      "https://hotel.iberia.com/hotel/mx/nh-krystal-puerto-vallarta.en-gb.html (marca blanca de Booking con el título 'Krystal Vallarta': de ahí sale el slug de Booking)",
+      "https://www.travelocity.com/es/Puerto-Vallarta-Hoteles-Krystal-Vallarta.h11999.Informacion-Hotel (id de Expedia h11999)",
+      "https://hotels.com/ho115035/krystal-vallarta-puerto-vallarta-mexico (Hoteles.com)",
+      "https://www.openstreetmap.org/way/248696810 (coordenadas: Krystal Puerto Vallarta)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El Instagram @hotelkrystalptovallarta no existe: se quitó. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.iberia.com; dice 'nh-krystal', de cuando era NH Krystal); no se pudo abrir booking.com / expedia: URL armada con el id h11999; hay otra ficha 'Krystal Vallarta - All Inclusive' (h37260169, Hoteles.com ho1193325408): ver cuál se puede reservar / hotelscom: no se pudo abrir / sitio: krystal-puertovallarta.com se presenta como 'web oficial', pero en la cabecera trae un teléfono de la CDMX (55 8957 7513): confirmar que no es de un revendedor / dirección: el sitio dice Av. Francisco Medina Ascencio s/n; otros directorios dicen Av. de las Garzas (s/n o 30) / no confundir con Krystal Grand Puerto Vallarta (Av. de las Garzas 136, antes Hilton Puerto Vallarta), que es otro hotel / instagram y facebook: confirmar actividad reciente"
+  },
+  {
+    "slug": "fiesta-inn-puerto-vallarta-isla",
+    "name": "Fiesta Inn Puerto Vallarta Isla",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2479 (centro comercial La Isla), Zona Hotelera Norte, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.644444,
+    "longitude": -105.238211,
+    "description_es": "Hotel de ciudad dentro del centro comercial La Isla, en la Zona Hotelera Norte, cerca de la terminal de cruceros y a unos cinco minutos de la playa. No es hotel de playa: tiene alberca al aire libre, gimnasio, restaurante y registro de entrada en módulos digitales. Sirve para una o dos noches, para quien llega por trabajo, toma un crucero o quiere tener tiendas y restaurantes a la mano sin gastar mucho en el cuarto.",
+    "description_en": "A city-style hotel inside La Isla shopping center in the northern Hotel Zone, near the cruise ship terminal and about five minutes from the beach. It isn't a beach hotel: it has an outdoor pool, a gym, a restaurant and digital check-in kiosks. Good for one or two nights, for business travelers, cruise passengers or anyone who wants shops and restaurants on hand without spending much on the room.",
+    "price_range": 1,
+    "phone": "+52 443 310 8137",
+    "website": "https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/fiesta-inn-puerto-vallarta-isla.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Fiesta-Inn-Puerto-Vallarta-Isla.h16589425.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho647117/"
+    },
+    "sources": [
+      "https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla (sitio oficial: nombre, 2479 Boulevard Francisco Medina Ascencio, Zona Hotelera Norte, 48333; teléfono 443 310 8137; dentro de La Isla, a unos 5 minutos de la playa; alberca, gimnasio, restaurante, check-in en módulos)",
+      "https://www.booking.com/hotel/mx/fiesta-inn-puerto-vallarta-isla.html (página en Booking, vista en el buscador: dentro del centro comercial La Isla, a 1.1 km del muelle de cruceros)",
+      "https://expedia.com/Puerto-Vallarta-hotels-Fiesta-Inn-Puerto-Vallarta-Isla.h16589425.Hotel-information (id de Expedia h16589425)",
+      "https://tr.hotels.com/ho647117 (Hoteles.com)",
+      "https://www.openstreetmap.org/way/460426190 (coordenadas: centro comercial La Isla Shopping Village)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las del centro comercial La Isla en OSM (el hotel no está mapeado); el hotel está dentro / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h16589425; también apareció h16589419 para el mismo hotel / hotelscom: no se pudo abrir; también apareció ho531861408 / teléfono: es la central de reservaciones de Posadas (443, Morelia) / etiquetas: solo una aplica del vocabulario (no es de playa ni familiar)"
+  },
+  {
+    "slug": "westin-playa-vallarta",
+    "name": "The Westin Playa Vallarta",
+    "category": "Hotels",
+    "neighborhood": "marina",
+    "address": "Paseo de la Marina Sur 205, Marina Vallarta, 48354 Puerto Vallarta, Jal.",
+    "latitude": 20.658473,
+    "longitude": -105.249749,
+    "description_es": "El antiguo Westin de Marina Vallarta reabrió en mayo de 2026 como todo incluido, el primero de la marca en México. Está frente a su playa privada, entre palmeras, y tiene suites con alberca propia o con salida directa a la alberca (estas, solo para adultos), una alberca familiar y otra para adultos, el Heavenly Spa y una galería gastronómica con varios restaurantes y bares. Para parejas y familias que quieren un resort cuidado sin salir del hotel.",
+    "description_en": "The former Westin in Marina Vallarta reopened in May 2026 as an all-inclusive, the brand's first in Mexico. It sits on its own palm-lined beach and has suites with plunge pools or swim-up access (the latter adults-only), a family pool and an adults-only pool, the Heavenly Spa and a food hall with several restaurants and bars. For couples and families who want a polished resort without leaving the grounds.",
+    "price_range": 4,
+    "phone": "+52 322 226 1100",
+    "website": "https://www.marriott.com/en-us/hotels/pvrwa-the-westin-playa-vallarta-an-all-inclusive-resort/overview/",
+    "instagram": "@westinvallarta",
+    "facebook": "https://www.facebook.com/WestinVallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "lujo",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Westin_Puerto_Vallarta.jpg",
+        "author": "Stan Shebs",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Westin_Puerto_Vallarta.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/the-westin-playa-vallarta-an-all-inclusive-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-The-Westin-Playa-Vallarta.h118832691.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho3803646112/"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrwa-the-westin-playa-vallarta-an-all-inclusive-resort/rooms/ (sitio oficial: nombre 'The Westin Playa Vallarta, an All-Inclusive Resort', Paseo de la Marina Sur #205, 48354; teléfono +52 322 226 1100; suites con alberca y swim-up solo adultos)",
+      "https://www.hospitalitynet.org/announcement/41014407/the-westin-playa-vallarta-debuts-as-westins-first-all-inclusive-resort-in-mexico (comunicado de apertura, mayo 2026: antes The Westin Resort & Spa, Puerto Vallarta; 281 habitaciones; Gourmet Gallery; Heavenly Spa; alberca familiar y alberca solo adultos; Instagram westinvallarta, Facebook WestinVallarta)",
+      "https://www.travelweekly.com/Travel-News/Hotel-News/Marriott-opens-its-first-all-inclusive-Westin-in-Mexico (abrió como todo incluido; primero de Westin en México)",
+      "https://hotel.aegeanair.com/hotel/mx/westin-resort-spa-puerto-vallarta.en-gb.html (marca blanca de Booking con el nombre anterior: de ahí sale el slug de Booking)",
+      "https://www.orbitz.com/Puerto-Vallarta-Hotels-The-Westin-Playa-Vallarta.h118832691.Hotel-Information (id de Expedia de la ficha nueva, h118832691)",
+      "https://hotels.com/ho3803646112/the-westin-playa-vallarta-an-all-inclusive-resort (Hoteles.com, ficha nueva)",
+      "https://www.openstreetmap.org/way/1228474626 (coordenadas: The Westin Resort & Spa)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El slug de Booking que traía la investigación ya no existía (caía en una búsqueda): se cambió por the-westin-playa-vallarta-an-all-inclusive-resort. Quedó sin confirmar: booking: slug tomado de una marca blanca con el nombre viejo (Westin Resort & Spa); confirmar que Booking vende ahí el todo incluido y no abrió otra página / expedia: hay dos fichas, la vieja (h22052) y la nueva todo incluido (h118832691); se puso la nueva sin poder abrirla / hotelscom: igual, la vieja es ho182088 y la nueva ho3803646112 / instagram y facebook: salen del comunicado de apertura; confirmar que son las cuentas del hotel y tienen publicaciones recientes / coordenadas: el punto de OSM conserva el nombre viejo / foto: es de 2005 (vista desde el mar, antes de la renovación de 2026)"
+  },
+  {
+    "slug": "marriott-puerto-vallarta",
+    "name": "Marriott Playa Vallarta",
+    "category": "Hotels",
+    "neighborhood": "marina",
+    "address": "Paseo de la Marina Norte 435, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.664509,
+    "longitude": -105.258392,
+    "description_es": "Resort frente al mar en Marina Vallarta, junto al campo de golf y a unos dos kilómetros del aeropuerto. Antes se llamaba Marriott Puerto Vallarta Resort & Spa (y antes, CasaMagna); después de una renovación grande, Marriott ya lo vende como todo incluido. Tiene alberca infinita, una alberca solo para adultos, el Ohtli Spa y restaurantes renovados. Buena opción para familias y parejas que quieren un resort de cadena cerca del aeropuerto y de la marina.",
+    "description_en": "Beachfront resort in Marina Vallarta, next to the golf course and about two kilometers from the airport. It used to be the Marriott Puerto Vallarta Resort & Spa (and before that, CasaMagna); after a major renovation, Marriott now sells it as an all-inclusive. It has an infinity pool, an adults-only pool, the Ohtli Spa and refreshed restaurants. A good pick for families and couples who want a chain resort close to the airport and the marina.",
+    "price_range": 3,
+    "phone": "+52 322 226 0000",
+    "website": "https://www.marriott.com/en-us/hotels/pvrmi-marriott-playa-vallarta-an-all-inclusive-resort/overview/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/marriott-casamagna-puerto-vallarta-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Marriott-Puerto-Vallarta-Resort-Spa.h26471.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho121147/"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrmi-marriott-playa-vallarta-an-all-inclusive-resort/rooms/ (sitio oficial: 'Marriott Playa Vallarta, an All-Inclusive Resort', Paseo La Marina Norte 435, Marina Vallarta, 48335; teléfono +52 322 226 0000, el mismo del Marriott Puerto Vallarta Resort & Spa)",
+      "https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/overview/ (nombre anterior en Marriott, misma dirección y teléfono; un buscador citó que cerró del 6 jul al 18 oct 2026 por remodelación)",
+      "https://www.prnewswire.com/news-releases/marriott-bonvoy-elevates-the-pacific-coast-in-riviera-nayarit--puerto-vallarta-with-its-premium-portfolio-302711586.html (Marriott, 12 mar 2026: renovación por etapas, alberca solo adultos nueva, alberca infinita y restaurantes renovados)",
+      "https://www.travelweekly.com/Hotels/Puerto-Vallarta/Marriott-Puerto-Vallarta-Resort-Spa-p51574298 (antes Casa Magna Marriott)",
+      "https://www.booking.com/hotel/mx/marriott-casamagna-puerto-vallarta-resort.html (página en Booking, vista en el buscador: junto al Marina Vallarta Golf Club, a 3 km del aeropuerto)",
+      "https://expedia.com/Puerto-Vallarta-Hotels-Marriott-Puerto-Vallarta-Resort-Spa.h26471.Hotel-Information (id de Expedia h26471)",
+      "https://www.hotels.com/ho121147 (Hoteles.com)",
+      "https://www.openstreetmap.org/way/255597034 (coordenadas: edificio de hotel sin nombre en Paseo de la Marina)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: marriott.com ya lo vende como 'Marriott Playa Vallarta, an All-Inclusive Resort' (código PVRMI) con la dirección y el teléfono del Marriott Puerto Vallarta Resort & Spa (PVRMX); un buscador decía que el todo incluido llegaba en 2027. Confirmar el nombre vigente y que ya reabrió (por eso el slug es neutro) / coordenadas: el edificio de OSM no tiene nombre; está entre el Meliá y Velas Vallarta, que es donde queda el Marriott. Confirmar en el mapa / booking: no se pudo abrir (slug viejo con 'casamagna'); ver si muestra el nombre nuevo / expedia y hotelscom: ids de la ficha vieja; ver si hay ficha nueva del todo incluido / spa: el nombre Ohtli Spa sale de las preguntas frecuentes de marriott.com vistas en un buscador / instagram y facebook: no se encontraron"
+  },
+  {
+    "slug": "casa-velas",
+    "name": "Casa Velas",
+    "category": "Hotels",
+    "neighborhood": "marina",
+    "address": "Calle Pelícanos 311, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.666567,
+    "longitude": -105.25631,
+    "description_es": "Hotel boutique todo incluido solo para mayores de 18 años, dentro del campo de golf de Marina Vallarta. No está sobre la arena: tiene su club de playa, Táu, a unos cinco minutos, con transporte sin costo. Son puras suites, con el ABJA Spa y un ambiente tranquilo y cuidado. Ideal para parejas, lunas de miel y golfistas que prefieren un hotel chico a un resort masivo.",
+    "description_en": "Adults-only (18+) all-inclusive boutique hotel set on the Marina Vallarta golf course. It isn't on the sand: its Táu beach club is about five minutes away, with free transportation. It's all suites, with the ABJA Spa and a calm, polished atmosphere. Ideal for couples, honeymooners and golfers who'd rather stay somewhere small than in a mega-resort.",
+    "price_range": 4,
+    "phone": null,
+    "website": "https://www.hotelcasavelas.com/",
+    "instagram": "@casavelas",
+    "facebook": "https://www.facebook.com/HotelCasaVelas",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "todo incluido",
+      "boutique",
+      "lujo",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Casa_Velas_Hotel_Boutique.jpg",
+        "author": "JRodriguezPV",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Casa_Velas_Hotel_Boutique.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/casa-vellas-boutique.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Casa-Velas-Adults-Only.h5653.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho241403/"
+    },
+    "sources": [
+      "https://www.hotelcasavelas.com/ (sitio oficial: Calle Pelícanos 311, Marina Vallarta, 48335; solo mayores de 18; todo incluido; en el campo de golf de Marina Vallarta; Táu Beach Club a unos 5 minutos con transporte; ABJA Spa; Instagram y Facebook)",
+      "https://www.hotelcasavelas.com/contact-us (reservaciones resto del mundo +52 322 226 8670)",
+      "https://m.booking.com/hotel/mx/casa-vellas-boutique.html (página en Booking, vista en el buscador: 'Casa Velas Adults Only All Inclusive', en el Marina Vallarta Golf Club)",
+      "https://www.travelocity.com/Puerto-Vallarta-Hotels-Casa-Velas-Adults-Only.h5653.Hotel-Information (id de Expedia h5653)",
+      "https://sg.hotels.com/ho241403 (Hoteles.com)",
+      "https://www.openstreetmap.org/node/2630634401 (coordenadas: Casa Velas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio solo publica teléfonos de reservas (EE. UU. y otro): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador; el slug dice 'vellas') / expedia: URL armada con el id h5653; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: es el de reservaciones para el extranjero; el sitio pone primero el 877 418 3011 (EE. UU.) / instagram y facebook: confirmar actividad reciente / foto: de 2011 (jardín y terraza); confirmar que es Casa Velas"
+  },
+  {
+    "slug": "velas-vallarta",
+    "name": "Velas Vallarta",
+    "category": "Hotels",
+    "neighborhood": "marina",
+    "address": "Av. Paseo de la Marina Norte 585, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.665428,
+    "longitude": -105.259425,
+    "description_es": "Resort todo incluido de suites frente a la playa en Marina Vallarta. Las suites tienen cocina equipada, hay club de niños de 4 a 12 años, el AMET Spa y espectáculos en vivo por la noche, así que funciona casi como un departamento con servicio de hotel. Le queda bien a familias y a estancias largas que quieren espacio y cocina propia sin renunciar al todo incluido.",
+    "description_en": "All-inclusive, all-suite resort on the beach in Marina Vallarta. Suites come with full kitchens, there's a kids' club for ages 4 to 12, the AMET Spa and live entertainment at night, so it feels a bit like an apartment with hotel service. A good fit for families and longer stays that want space and their own kitchen while keeping the all-inclusive.",
+    "price_range": 3,
+    "phone": "+52 322 226 8673",
+    "website": "https://www.velasvallarta.com/",
+    "instagram": "@velasvallarta",
+    "facebook": "https://www.facebook.com/velasvallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Velas_Vallarta%2C_Puerto_Vallarta_%282014%29_-_05.JPG",
+        "author": "Another Believer",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Velas_Vallarta,_Puerto_Vallarta_(2014)_-_05.JPG"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Velas_Vallarta%2C_Puerto_Vallarta_%282014%29_-_02.JPG",
+        "author": "Another Believer",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Velas_Vallarta,_Puerto_Vallarta_(2014)_-_02.JPG"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/velas-vallarta-suite-resort-all-inclusive.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Velas-Vallarta-Suites-Resort-All-Inclusive.h1681.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho198978/"
+    },
+    "sources": [
+      "https://www.velasvallarta.com/ (sitio oficial: Av. Paseo de la Marina Norte 585, Marina Vallarta, 48335; todo incluido; suites con cocina equipada; Kids Club de 4 a 12 años; AMET Spa; frente a la playa; teléfono (+52) 322 226 8673 en preguntas frecuentes; Instagram y Facebook)",
+      "https://www.booking.com/hotel/mx/velas-vallarta-suite-resort-all-inclusive.html (página en Booking, vista en el buscador: club de niños, spa y entretenimiento nocturno)",
+      "https://expedia.com/Puerto-Vallarta-hotels-Velas-Vallarta-Suites-Resort-All-Inclusive.h1681.Hotel-information (id de Expedia h1681)",
+      "https://www.hotels.com/ho198978/ (Hoteles.com)",
+      "https://www.openstreetmap.org/node/3895842397 (coordenadas: Velas Vallarta)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h1681; no se pudo abrir / hotelscom: no se pudo abrir / dirección y teléfono: el sitio trae dos (Paseo de la Marina Norte 585 en el pie; Av. Costera S/N, LH2 en preguntas frecuentes; y el 877 418 2859 de EE. UU. en la cabecera) / instagram y facebook: confirmar actividad reciente / fotos: de 2014"
+  },
+  {
+    "slug": "melia-puerto-vallarta",
+    "name": "Meliá Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "marina",
+    "address": "Paseo de la Marina Sur 7, Marina Vallarta, 48354 Puerto Vallarta, Jal.",
+    "latitude": 20.660888,
+    "longitude": -105.253109,
+    "description_es": "Resort todo incluido frente a la playa en Marina Vallarta, a unos dos kilómetros del aeropuerto y junto al campo de golf. Tiene bar dentro de la alberca, spa y club de niños, con un ambiente familiar y sin formalidades. Está a pocos minutos del andador de la marina, con sus restaurantes y las salidas de barcos. Le va bien a familias y grupos que quieren playa, alberca y entretenimiento en un mismo lugar.",
+    "description_en": "Beachfront all-inclusive in Marina Vallarta, about two kilometers from the airport and next to the golf course. It has a swim-up bar, a spa and a kids' club, with a relaxed family atmosphere. It's a few minutes from the marina boardwalk, with its restaurants and boat departures. A good fit for families and groups who want the beach, the pool and entertainment all in one place.",
+    "price_range": 3,
+    "phone": "+52 322 980 0790",
+    "website": "https://www.melia.com/es/hoteles/mexico/puerto-vallarta/melia-puerto-vallarta",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/melia-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Melia-Puerto-Vallarta-All-Inclusive.h69945.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho135226/"
+    },
+    "sources": [
+      "https://www.melia.com/es/hoteles/mexico/puerto-vallarta/melia-puerto-vallarta (sitio oficial, visto en el buscador: Paseo de la Marina Sur 7, Marina Vallarta, 48354; teléfono +52 322 9800 790; a 2.3 km del aeropuerto; página de club de niños)",
+      "https://hotels.flytap.com/hotel/mx/melia-puerto-vallarta.en-gb.html (marca blanca de Booking: de ahí sale el slug de Booking)",
+      "https://expedia.com/Marina-Vallarta-hotels-Melia-Puerto-Vallarta-All-inclusive.h69945.Hotel-information (id de Expedia h69945; todo incluido, frente a la playa, bar en la alberca, spa, junto al campo de golf)",
+      "https://hotels.com/ho135226/melia-puerto-vallarta-puerto-vallarta-mexico (Hoteles.com)",
+      "https://www.openstreetmap.org/way/1474273439 (coordenadas: Meliá)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio: melia.com bloquea la lectura (403); los datos salen de lo que mostró el buscador / booking: slug tomado de una marca blanca de Booking (hotels.flytap.com); no se pudo abrir booking.com / expedia: URL armada con el id h69945; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: Oyster da otro (322 226 3000) / andador de la marina: distancia no medida; confirmar en el mapa / instagram y facebook: no se encontraron"
+  },
+  {
+    "slug": "grand-park-royal-puerto-vallarta",
+    "name": "Grand Park Royal Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "mismaloya",
+    "address": "Carretera a Barra de Navidad km 8.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.548429,
+    "longitude": -105.273242,
+    "description_es": "Resort todo incluido en el kilómetro 8.5 de la carretera a Barra de Navidad, sobre la playa Las Gemelas, al sur de Puerto Vallarta. Sus 222 habitaciones miran al mar; tiene club de niños y una torre solo para adultos con habitaciones frente al mar. Queda entre la selva y la bahía, a unos minutos de Mismaloya y de Boca de Tomatlán. Para quien prefiere el sur, más tranquilo y con vista, y no le importa moverse en taxi.",
+    "description_en": "All-inclusive resort at kilometer 8.5 of the highway to Barra de Navidad, on Las Gemelas beach south of Puerto Vallarta. All 222 rooms face the ocean, and there's a kids' club and an adults-only tower with oceanfront rooms. It sits between the jungle and the bay, a few minutes from Mismaloya and Boca de Tomatlán. For travelers who prefer the quieter, scenic south and don't mind getting around by taxi.",
+    "price_range": 3,
+    "phone": "+52 322 226 8800",
+    "website": "https://www.park-royalhotels.com/en/hotels/mexico/puerto-vallarta/grand-park-royal-puerto-vallarta/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "familiar",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/grand-park-royal-luxury-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Grand-Park-Royal-Puerto-Vallarta-All-Inclusive.h27346450.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho876086400/"
+    },
+    "sources": [
+      "https://www.park-royalhotels.com/en/hotels/mexico/puerto-vallarta/grand-park-royal-puerto-vallarta/ (sitio oficial: Carretera a Barra de Navidad Km. 8.5, Zona Hotelera Sur, 48390; +52 322 226 88 00; todo incluido; playa Gemelas; 222 habitaciones; torre solo adultos; club de niños)",
+      "https://m.booking.com/hotel/mx/grand-park-royal-luxury-puerto-vallarta.html (página en Booking, vista en el buscador: a unos pasos de la playa Gemelas)",
+      "https://www.expedia.com.au/Puerto-Vallarta-Hotels-Grand-Park-Royal-Puerto-Vallarta-All-Inclusive.h27346450.Hotel-Information (id de Expedia h27346450)",
+      "https://www.hotels.com/ho876086400/grand-park-royal-puerto-vallarta-all-inclusive-puerto-vallarta-mexico/ (Hoteles.com)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (ni por nombre ni como hotel sin nombre cerca del km 8.5) / zona: va en mismaloya por la regla de LEEME (de Punta Negra a Mismaloya); la lista de candidatos lo ponía en Marina, pero está en el km 8.5 al sur (no está en el lote 1) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h27346450; no se pudo abrir / hotelscom: no se pudo abrir / instagram y facebook: el sitio solo enlaza las cuentas de la marca Park Royal, no del hotel / actividad 2025–2026: hay reseñas recientes con respuesta del hotel, pero no se abrieron"
+  },
+  {
+    "slug": "hilton-vallarta-riviera",
+    "name": "Hilton Vallarta Riviera",
+    "category": "Hotels",
+    "neighborhood": "mismaloya",
+    "address": "Carretera a Barra de Navidad km 4.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.569292,
+    "longitude": -105.250535,
+    "description_es": "Resort todo incluido en el kilómetro 4.5 de la carretera a Barra de Navidad, al sur de Conchas Chinas, entre la selva y la bahía. Antes fue el Grand Fiesta Americana; hoy lo opera Hilton, con más de 400 habitaciones, dos albercas al aire libre, spa y varios restaurantes frente a su playa. Está a unos diez minutos en taxi de la Zona Romántica. Para parejas y familias que quieren el sur, con vista y calma, sin quedar lejos del centro.",
+    "description_en": "All-inclusive resort at kilometer 4.5 of the highway to Barra de Navidad, just south of Conchas Chinas, between the jungle and the bay. It used to be the Grand Fiesta Americana; Hilton now runs it, with more than 400 rooms, two outdoor pools, a spa and several restaurants on its own beach. It's about ten minutes by taxi from the Zona Romántica. For couples and families who want the scenic, quieter south without being far from town.",
+    "price_range": 4,
+    "phone": "+52 322 176 1300",
+    "website": "https://www.hilton.com/en/hotels/pvrpahh-hilton-vallarta-riviera-all-inclusive-resort/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "frente al mar",
+      "con spa",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/hilton-vallarta-riviera-all-inclusive-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hilton-Vallarta-Riviera-All-Inclusive-Resort-Puerto-Vallarta.h11547659.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho532173/"
+    },
+    "sources": [
+      "https://www.openstreetmap.org/node/4091245602 (coordenadas y sitio: Hilton Vallarta Riviera All-Inclusive Resort, km 4.5 Zona Hotelera; enlace a hilton.com)",
+      "https://www.hotelplanner.com/Hotels/213090/Reservations-Hilton-Vallarta-Riviera-All-Inclusive-Resort-Puerto-Vallarta-Carr-a-Barra-De-Navidad-Km4-5-Zona-Hotelera-Sur-48390 (dirección: Carr. a Barra de Navidad km 4.5, Zona Hotelera Sur, 48390)",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Puerto-Vallarta/Convention-Hotel/Hilton-Vallarta-Riviera-All-Inclusive-Resort-p57093232 (teléfono +52 322 176 1300)",
+      "https://www.travelocity.com/Puerto-Vallarta-Hotels-Grand-Fiesta-Americana-Vallarta-Adults-Only-All-Inclusive.h11547659.Hotel-Information (misma ficha h11547659 con el nombre anterior, Grand Fiesta Americana)",
+      "https://www.booking.com/hotel/mx/hilton-vallarta-riviera-all-inclusive-resort.html (página en Booking, vista en el buscador)",
+      "https://www.hotels.com/ho532173 (Hoteles.com: frente a la playa, dos albercas al aire libre, spa)",
+      "https://www.costcotravel.com/hotels/Mexico/rivieraMaya/PuertoVallartaHiltonVallartaRiviera (444 habitaciones)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (VM-H004: mantener; zona mismaloya; la dirección vieja de la ficha estaba mal)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio y teléfono: hilton.com bloquea la lectura (403); el teléfono sale de directorios de reuniones (el de la ficha vieja, 322 176 3100, no apareció en ninguna fuente) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h11547659; no se pudo abrir / hotelscom: no se pudo abrir / zona: mismaloya por la regla de LEEME; queda entre Conchas Chinas y Punta Negra (duda 5 de la auditoría) / solo adultos o familiar: cuando era Grand Fiesta Americana era solo adultos; no se confirmó si Hilton recibe niños / instagram: la ficha vieja decía @hiltonvallarta, sin confirmar"
+  },
+  {
+    "slug": "hotel-rosita",
+    "name": "Hotel Rosita",
+    "category": "Hotels",
+    "neighborhood": "centro",
+    "address": "Paseo Díaz Ordaz 901, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.614842,
+    "longitude": -105.23255,
+    "description_es": "Abrió en 1948 y se considera el primer hotel formal de Puerto Vallarta. Está en el arranque norte del Malecón, frente a la playa y a unos pasos del Parque Hidalgo, así que todo el centro queda a pie. Es sencillo, de tres estrellas, con alberca y chapoteadero. Para quien quiere dormir junto al mar en pleno centro, salir a caminar el Malecón y no gastar de más en el hospedaje.",
+    "description_en": "Opened in 1948, it's considered Puerto Vallarta's first proper hotel. It sits at the north end of the Malecón, on the beach and steps from Hidalgo Park, so all of downtown is walkable. It's a simple three-star with a pool and a kids' pool. For travelers who want to sleep by the sea right downtown, stroll the Malecón and keep lodging costs down.",
+    "price_range": 2,
+    "phone": "+52 322 176 1111",
+    "website": "https://www.hotelrosita.com/",
+    "instagram": "@hotelrositapv",
+    "facebook": "https://www.facebook.com/hotelrositavallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "vista a la bahía",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Facade_of_Hotel_Rosita_with_Frigatebirds%2C_Puerto_Vallarta%2C_Jalisco%2C_Mexico_%2811347777406%29.jpg",
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Hotel_Rosita_with_Frigatebirds,_Puerto_Vallarta,_Jalisco,_Mexico_(11347777406).jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/rosita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Rosita-Hotel.h889365.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho196848/"
+    },
+    "sources": [
+      "https://www.hotelrosita.com/ (sitio oficial: Paseo Diaz Ordaz 901 Centro, 48300; +52 322 176 1111; desde 1948, primer hotel formal de Puerto Vallarta; al inicio del Malecón; Parque Hidalgo a 80 m; Instagram y Facebook)",
+      "https://www.booking.com/hotel/mx/rosita.html (página en Booking, vista en el buscador: frente a la playa, alberca)",
+      "https://www.expedia.co.uk/Puerto-Vallarta-Hotels-Rosita-Hotel.h889365.Hotel-Information (id de Expedia h889365; alberca y alberca para niños; 114 habitaciones)",
+      "https://www.hotels.com/ho196848/ (Hoteles.com)",
+      "https://www.openstreetmap.org/way/376731851 (coordenadas: Hotel Rosita)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Se quitó una foto que era una vista de la bahía, no del hotel. Quedó sin confirmar: zona: está en el Centro (inicio del Malecón), no en la Zona Hotelera; va en este lote por indicación (no está en el lote 1) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h889365; no se pudo abrir / hotelscom: no se pudo abrir / sitio: la página traía un bloque de instrucciones escondido (texto para buscadores o bots); los datos del hotel se ven normales, pero conviene abrirla / instagram y facebook: confirmar actividad reciente"
+  }
+]

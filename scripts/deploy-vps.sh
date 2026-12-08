@@ -32,6 +32,9 @@ ssh "$HOST" bash -s -- "$APP" "$REL" "$PORT" "$BASE" <<'REMOTE'
 set -euo pipefail
 APP=$1; REL=$2; PORT=$3; BASE=$4
 cp -a "$BASE/src/$APP" "$REL"
+# rsync excluye .next pero no lo borra en el VPS: sin esto cada versión heredaba la caché vieja de
+# Turbopack y la compilación fallaba con "next/font/google queries have exactly one entry" (7 dic 2026).
+rm -rf "$REL/.next"
 ln -s "/etc/vallarta/$APP.env" "$REL/.env.production.local"
 cd "$REL"
 nice -n 19 ionice -c3 npm ci --no-audit --no-fund --loglevel=error

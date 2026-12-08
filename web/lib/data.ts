@@ -6,6 +6,7 @@
 // páginas se arman solo con el contenido editorial (destinos, rutas, guías): el sitio nunca se cae.
 
 import { cache } from 'react';
+import { PLATFORMS, type Platform } from './afiliados';
 import type { Lang } from './i18n';
 import { slugify } from './text';
 
@@ -45,6 +46,8 @@ function categoryFromDb(value: string): Category | undefined {
 // ── Zonas ─────────────────────────────────────────────────────────────────────
 // `neighborhood` llega como el rawValue de Swift ("zonaRomantica") o, en filas viejas cargadas con
 // supabase/seed.sql, como el nombre ("Zona Romántica"). Ambas formas se llevan al slug del destino.
+// Las que van después de mismaloya solo existen en la web (la app todavía no las tiene en su enum
+// y las muestra como Centro): lista completa en data/fichas/LEEME.md.
 
 const NEIGHBORHOOD_TO_DESTINATION: Record<string, string> = {
   centro: 'centro',
@@ -63,6 +66,18 @@ const NEIGHBORHOOD_TO_DESTINATION: Record<string, string> = {
   sanpancho: 'san-pancho',
   yelapa: 'yelapa',
   mismaloya: 'mismaloya',
+  bocadetomatlan: 'boca-de-tomatlan',
+  lasanimas: 'las-animas',
+  quimixto: 'quimixto',
+  majahuitas: 'majahuitas',
+  islasmarietas: 'islas-marietas',
+  lodemarcos: 'lo-de-marcos',
+  guayabitos: 'guayabitos',
+  sansebastian: 'san-sebastian-del-oeste',
+  sansebastiandeloeste: 'san-sebastian-del-oeste',
+  mascota: 'mascota',
+  talpa: 'talpa-de-allende',
+  eltuito: 'el-tuito',
 };
 
 function destinationFromNeighborhood(value: string | null): string | null {
@@ -73,9 +88,13 @@ function destinationFromNeighborhood(value: string | null): string | null {
 
 // ── Tipos ─────────────────────────────────────────────────────────────────────
 
+export type PhotoCredit = { url: string; author: string; license: string; source: string };
+
 export type Place = {
   id: string;
   slug: string;
+  /** Código corto de la ficha ("VM-H001"): va en el sid de cada clic y en el mensaje de WhatsApp. */
+  refCode: string | null;
   name: string;
   category: Category;
   /** Slug del destino (lib/destinations.ts) o null si la zona no se reconoce. */
@@ -83,8 +102,11 @@ export type Place = {
   address: string | null;
   lat: number | null;
   lng: number | null;
+  /** En español (o la descripción vieja si todavía no tiene). Para mostrarla usa placeDescription(). */
   description: string;
+  descriptionEn: string;
   photos: string[];
+  photoCredits: PhotoCredit[];
   rating: number;
   reviewCount: number;
   /** 0 gratis … 4 lujo. */
@@ -97,6 +119,14 @@ export type Place = {
   isFeatured: boolean;
   openHours: string | null;
   isLgbtFriendly: boolean;
+  facebook: string | null;
+  /** Tours y yates: quién lo opera. */
+  operator: string | null;
+  /** Corroborada en el navegador (plan de fichas): solo estas van a Google y a "Recomendados". */
+  verified: boolean;
+  verifiedAt: string | null;
+  /** La página del lugar en cada plataforma de reserva (sin afiliado: lo pone /ir/). */
+  links: Partial<Record<Platform, string>>;
 };
 
 export type EventItem = {
@@ -119,6 +149,8 @@ export type EventItem = {
 
 type ListingRow = {
   id: string;
+  slug?: string | null;
+  ref_code?: string | null;
   name: string;
   category: string;
   neighborhood: string | null;
@@ -139,6 +171,14 @@ type ListingRow = {
   is_open: boolean | null;
   open_hours: string | null;
   is_lgbt_friendly: boolean | null;
+  description_es?: string | null;
+  description_en?: string | null;
+  photo_credits?: PhotoCredit[] | null;
+  content_verified?: boolean | null;
+  verified_at?: string | null;
+  operator?: string | null;
+  facebook?: string | null;
+  listing_links?: { platform: string; url: string }[] | null;
 };
 
 type EventRow = {
@@ -163,7 +203,12 @@ type EventRow = {
 // ── Lectura ───────────────────────────────────────────────────────────────────
 
 async function rest<T>(path: string): Promise<T[]> {
-  if (!SUPABASE_KEY) return [];
+  return (await restOrNull<T>(path)) ?? [];
+}
+
+/** Como rest(), pero null si falla (para poder intentar otra consulta). */
+async function restOrNull<T>(path: string): Promise<T[] | null> {
+  if (!SUPABASE_KEY) return null;
   try {
     const res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
       headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
@@ -172,12 +217,12 @@ async function rest<T>(path: string): Promise<T[]> {
     });
     if (!res.ok) {
       console.warn(`[datos] Supabase respondió ${res.status} en ${path.split('?')[0]}`);
-      return [];
+      return null;
     }
     return (await res.json()) as T[];
   } catch (error) {
     console.warn(`[datos] Supabase no responde (${path.split('?')[0]}):`, (error as Error).message);
-    return [];
+    return null;
   }
 }
 
@@ -187,10 +232,12 @@ function num(value: number | string | null): number | null {
   return Number.isFinite(n) ? n : null;
 }
 
-/** Slugs únicos: si dos lugares se llaman igual, el segundo lleva la zona y, si hace falta, el id. */
-function withSlugs<T extends { id: string }>(rows: T[], base: (row: T) => string, extra: (row: T) => string): (T & { slug: string })[] {
-  const used = new Set<string>();
+/** Slugs únicos: si dos lugares se llaman igual, el segundo lleva la zona y, si hace falta, el id.
+ *  Si la fila ya trae `slug` (lugares: columna de la base desde dic 2026), se respeta. */
+function withSlugs<T extends { id: string; slug?: string | null }>(rows: T[], base: (row: T) => string, extra: (row: T) => string): (T & { slug: string })[] {
+  const used = new Set<string>(rows.flatMap((r) => (r.slug ? [r.slug] : [])));
   return rows.map((row) => {
+    if (row.slug) return { ...row, slug: row.slug };
     let slug = slugify(base(row)) || row.id.slice(0, 8);
     if (used.has(slug)) slug = slugify(`${base(row)} ${extra(row)}`);
     if (used.has(slug)) slug = `${slug}-${row.id.slice(0, 6)}`;
@@ -203,7 +250,9 @@ function withSlugs<T extends { id: string }>(rows: T[], base: (row: T) => string
 export const getPlaces = cache(loadPlaces);
 
 async function loadPlaces(): Promise<Place[]> {
-  const rows = await rest<ListingRow>('listings?select=*&is_open=eq.true&order=is_premium.desc,is_featured.desc,rating.desc&limit=1000');
+  // Con los enlaces de reserva de cada lugar; si la base aún no tiene listing_links, sin ellos.
+  const query = 'is_open=eq.true&order=is_premium.desc,is_featured.desc,rating.desc&limit=1000';
+  const rows = (await restOrNull<ListingRow>(`listings?select=*,listing_links(platform,url)&${query}`)) ?? (await rest<ListingRow>(`listings?select=*&${query}`));
   const sorted = [...rows].sort((a, b) => a.id.localeCompare(b.id)); // slugs estables aunque cambie el orden
   const slugged = withSlugs(sorted, (r) => r.name, (r) => r.neighborhood ?? '');
   const bySlug = new Map(slugged.map((r) => [r.id, r.slug]));
@@ -214,14 +263,17 @@ async function loadPlaces(): Promise<Place[]> {
       {
         id: r.id,
         slug: bySlug.get(r.id)!,
+        refCode: r.ref_code ?? null,
         name: r.name.trim(),
         category,
         destination: destinationFromNeighborhood(r.neighborhood),
         address: r.address,
         lat: num(r.latitude),
         lng: num(r.longitude),
-        description: (r.description ?? '').trim(),
+        description: (r.description_es || r.description || '').trim(),
+        descriptionEn: (r.description_en || r.description || '').trim(),
         photos: (r.photos ?? []).filter((p) => /^https?:\/\//.test(p)),
+        photoCredits: Array.isArray(r.photo_credits) ? r.photo_credits.filter((c) => c && c.url && c.author) : [],
         rating: num(r.rating) ?? 0,
         reviewCount: r.review_count ?? 0,
         priceRange: r.price_range ?? 2,
@@ -233,9 +285,19 @@ async function loadPlaces(): Promise<Place[]> {
         isFeatured: !!r.is_featured,
         openHours: r.open_hours,
         isLgbtFriendly: !!r.is_lgbt_friendly,
+        facebook: r.facebook ?? null,
+        operator: r.operator ?? null,
+        verified: !!r.content_verified,
+        verifiedAt: r.verified_at ?? null,
+        links: Object.fromEntries((r.listing_links ?? []).filter((l) => (PLATFORMS as readonly string[]).includes(l.platform) && /^https:\/\//.test(l.url)).map((l) => [l.platform, l.url])),
       },
     ];
   });
+}
+
+/** La descripción en el idioma de la página. */
+export function placeDescription(place: Place, lang: Lang = 'es'): string {
+  return lang === 'en' ? place.descriptionEn : place.description;
 }
 
 export async function getPlace(slug: string): Promise<Place | undefined> {

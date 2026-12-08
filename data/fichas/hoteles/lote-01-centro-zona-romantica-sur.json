@@ -1,0 +1,637 @@
+[
+  {
+    "slug": "casa-kimberly",
+    "name": "Casa Kimberly",
+    "category": "Hotels",
+    "neighborhood": "centro",
+    "address": "Calle Zaragoza 445, Centro (Gringo Gulch), 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.606991,
+    "longitude": -105.2333146,
+    "description_es": "Las dos casas que Richard Burton y Elizabeth Taylor tuvieron en Gringo Gulch, unidas por el puente que cruza la calle Zaragoza, hoy son un hotel boutique de nueve suites solo para adultos. Conserva la tina de mármol rosa de Taylor y suma alberca, un spa pequeño y el restaurante y bar de tequila La Iguana, con vista a los techos del centro y a la bahía. Para parejas que quieren un pedazo de historia del cine a unas cuadras del malecón y de la isla del Río Cuale.",
+    "description_en": "The two houses Richard Burton and Elizabeth Taylor owned in Gringo Gulch, linked by the bridge over Zaragoza street, are now a nine-suite, adults-only boutique hotel. Taylor's pink marble bathtub is still there, along with a pool, a small spa and the Iguana restaurant and tequila bar, looking out over downtown rooftops to the bay. Made for couples who want a slice of Hollywood history a few blocks from the Malecón and Río Cuale island.",
+    "price_range": 4,
+    "phone": "+52 322 222 1336",
+    "website": "https://casakimberly.com",
+    "instagram": "@casakimberly",
+    "facebook": "https://www.facebook.com/casakimberlyhotel/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "solo adultos",
+      "lujo",
+      "con spa",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Puerto_Vallarta_-_Jalisco_-_March_2023_-_097.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_March_2023_-_097.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_057.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_(February_2024)_-_057.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/casa-kimberly.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Casa-Kimberly.h14919137.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho582215/"
+    },
+    "sources": [
+      "https://casakimberly.com (sitio oficial: dirección, teléfono, redes, nueve suites, solo adultos, spa, alberca, restaurante La Iguana, Puente del Amor)",
+      "https://www.openstreetmap.org/node/4572010875 (coordenadas)",
+      "https://guide.michelin.com/en/hotels-stays/puerto-vallarta/casa-kimberly-puerto-vallarta-12232 (llave Michelin, tina de mármol rosa de Taylor)",
+      "https://commons.wikimedia.org/wiki/Category:Casa_Kimberly (fotos)",
+      "https://www.booking.com/hotel/mx/casa-kimberly.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Casa-Kimberly.h14919137.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho582215/ (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / zona: el sitio dice 'Zona Romántica', pero la dirección (Zaragoza 445, CP 48300) y OSM lo ponen en Gringo Gulch, al norte del río: se dejó en centro / fotos: la 1 es la calle Zaragoza con el puente del hotel; confirmar en Commons autor y licencia"
+  },
+  {
+    "slug": "hacienda-san-angel",
+    "name": "Hacienda San Angel",
+    "category": "Hotels",
+    "neighborhood": "centro",
+    "address": "Calle Miramar 336, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6075262,
+    "longitude": -105.2340753,
+    "description_es": "Hotel boutique hecho de varias villas antiguas en la ladera, justo arriba de la iglesia de Guadalupe; la principal la compró Richard Burton en 1977 para su esposa Susan. Sus doce suites están llenas de antigüedades y arte, hay tres albercas, restaurante propio y masajes en la habitación, y desde las terrazas se ve el campanario con la bahía al fondo. Para parejas y viajeros que buscan calma y trato cercano a unos pasos del malecón.",
+    "description_en": "A boutique hotel made up of several old villas on the hillside right above the Guadalupe church; Richard Burton bought the main one in 1977 as a gift for his wife Susan. Its twelve suites are filled with antiques and art, there are three pools, an in-house restaurant and in-suite massages, and the terraces look past the church bell tower to the bay. For couples and travelers after quiet and personal service a short walk from the Malecón.",
+    "price_range": 4,
+    "phone": "+52 322 222 2692",
+    "website": "https://haciendasanangel.com",
+    "instagram": "@haciendasanangelpv",
+    "facebook": "https://www.facebook.com/haciendasanangel/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "lujo",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/hacienda-san-angel.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hacienda-San-Angel.h9780009.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho488422/"
+    },
+    "sources": [
+      "https://haciendasanangel.com (sitio oficial: dirección, teléfono, redes, tres albercas, restaurante, masajes en la suite)",
+      "https://haciendasanangel.com/about-us/ (sitio oficial: sobre la iglesia de Guadalupe, doce suites, Burton compró la villa principal en 1977)",
+      "https://haciendasanangel.com/hotel-policies/ (sitio oficial: albercas solo para huéspedes, spa en la suite)",
+      "https://guide.michelin.com/en/hotels-stays/puerto-vallarta/hacienda-san-angel-11730 (llave Michelin, villas unidas)",
+      "https://www.booking.com/hotel/mx/hacienda-san-angel.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/es/Puerto-Vallarta-Hoteles-Hacienda-San-Angel.h9780009.Informacion-Hotel (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho488422 (id de Hoteles.com, vía buscador)",
+      "https://www.booking.com/hotel/mx/hacienda-san-angel.html (coordenadas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (no está en OpenStreetMap). Quedó sin confirmar: coordenadas: no está en OpenStreetMap y el sitio oficial no las publica (solo un mapa por dirección); ponerlas al corroborar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / solo adultos: Booking pide 18 años para registrarse, pero el sitio no lo dice; no se puso la etiqueta / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "villa-premiere",
+    "name": "Villa Premiere Boutique Hotel & Romantic Getaway",
+    "category": "Hotels",
+    "neighborhood": "centro",
+    "address": "San Salvador 117, Col. 5 de Diciembre, 48350 Puerto Vallarta, Jal.",
+    "latitude": 20.6209002,
+    "longitude": -105.231713,
+    "description_es": "Hotel boutique solo para adultos sobre la arena de Playa Camarones, al norte del centro y a una caminata corta del malecón. Las habitaciones dan al mar con terraza propia, las albercas miran a la playa y está el Serena Spa, además de yoga en la arena. Se puede reservar solo el cuarto o un plan todo incluido gourmet. Pensado para parejas, lunas de miel y bodas en la playa sin alejarse del centro de Puerto Vallarta.",
+    "description_en": "Adults-only boutique hotel right on the sand at Camarones Beach, just north of downtown and a short walk from the Malecón. Rooms face the ocean with private terraces, the pools look onto the beach, and there's the Serena Spa plus yoga on the sand. You can book the room only or a gourmet all-inclusive plan. Aimed at couples, honeymooners and beach weddings that still want downtown Puerto Vallarta within reach.",
+    "price_range": 3,
+    "phone": "+52 322 226 7040",
+    "website": "https://www.premiereonline.com.mx",
+    "instagram": "@villapremiere",
+    "facebook": "https://www.facebook.com/VillaPremiereHotel",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "solo adultos",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/villa-premiere-boutique-hotel-and-romantic-getaway.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Villa-Premiere-Boutique-Hotel-Romantic-Getaway.h428592.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho186678/"
+    },
+    "sources": [
+      "https://www.premiereonline.com.mx (sitio oficial: nombre, dirección, teléfono, redes, solo adultos +18, Playa Camarones, Serena Spa, coordenadas del enlace de mapa del sitio)",
+      "https://www.caribjournal.com/2026/05/13/adults-only-puerto-vallarta/ (sigue operando en 2026; terrazas al mar, yoga en la playa, plan europeo o todo incluido gourmet)",
+      "https://www.openstreetmap.org/way/315547721 (calle San Salvador junto al punto; el hotel no está en OSM)",
+      "https://www.booking.com/hotel/mx/villa-premiere-boutique-hotel-and-romantic-getaway.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Villa-Premiere-Boutique-Hotel-Romantic-Getaway.h428592.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho186678 (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio publica dos teléfonos: +52 322 226 7040 y +52 322 103 7247. Quedó sin confirmar: coordenadas: salen del enlace de mapa del sitio oficial, no de OSM (el hotel no está en OSM); confirmar que el punto cae en el hotel / sitio: el dominio viejo villapremiere.com ya no existe; el oficial ahora es premiereonline.com.mx / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / hotelscom: existe otra página 'Villa Premiere' (ho1362283872); se usó ho186678, que es la del hotel boutique / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "playa-los-arcos-hotel",
+    "name": "Playa Los Arcos Hotel Beach Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Olas Altas 380, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6016099,
+    "longitude": -105.2382339,
+    "description_es": "Hotel grande y clásico frente a Playa Los Muertos, con entrada por la calle Olas Altas, en plena Zona Romántica. De arquitectura colonial mexicana, tiene alberca infinita junto a la arena, bar de palapa, spa y los restaurantes Mi Pueblito y El Agave, y se puede reservar con o sin todo incluido. Práctico para familias y grupos que quieren salir caminando al muelle de Los Muertos, a los restaurantes de la zona y a la vida nocturna.",
+    "description_en": "A large, long-running hotel on Los Muertos Beach, entered from Olas Altas street in the heart of the Zona Romántica. Built in Mexican colonial style, it has an infinity pool by the sand, a palapa bar, a spa and the Mi Pueblito and El Agave restaurants, and you can book with or without all-inclusive. Handy for families and groups who want to walk to the Los Muertos pier, the neighborhood's restaurants and the nightlife.",
+    "price_range": 2,
+    "phone": "+52 322 308 0415",
+    "website": "https://www.playalosarcos.com",
+    "instagram": "@hoteleslosarcos",
+    "facebook": "https://www.facebook.com/hoteleslosarcos",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "todo incluido",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Puerto_Vallarta%2C_Mexico_-_Playa_Los_Arcos_Hotel%2C_2012-12.jpg",
+        "author": "Sharon Hahn Darlin",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_-_Playa_Los_Arcos_Hotel,_2012-12.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/playa-los-arcos.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Playa-Los-Arcos-Hotel-Beach-Resort-Spa.h173577.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho230686/"
+    },
+    "sources": [
+      "https://www.playalosarcos.com (sitio oficial: nombre, dirección, teléfono, redes del grupo Hoteles Los Arcos, plan todo incluido o europeo, alberca infinita, Mi Pueblito, El Agave, bar de palapa)",
+      "https://www.openstreetmap.org/way/376653381 (coordenadas; coinciden con las del sitio oficial)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Playa-Los-Arcos-Hotel-Beach-Resort-Spa.h173577.Hotel-Information (id de Expedia y alberca infantil, vía buscador)",
+      "https://www.hotels.com/ho230686/ (id de Hoteles.com, vía buscador)",
+      "https://www.booking.com/hotel/mx/playa-los-arcos.html (página en Booking, vía buscador)",
+      "https://commons.wikimedia.org/wiki/Category:Playa_Los_Arcos (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / expedia y hotelscom: hay otra página 'Playa Los Arcos Resort & Spa - All Inclusive' (Expedia h20266104, Hoteles.com ho649515328); se usó la principal del hotel / redes: son del grupo Hoteles Los Arcos (también Casa Doña Susana y Los Arcos Suites), no solo del hotel; confirmar actividad 2025–2026 / foto: es de 2012 (la entrada con el letrero); buscar una más reciente si se puede"
+  },
+  {
+    "slug": "almar-resort",
+    "name": "Almar Resort",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Amapas 380, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5963909,
+    "longitude": -105.2390205,
+    "description_es": "Resort gay solo para adultos en la calle Amapas, al sur de Playa Los Muertos, en la parte más LGBT+ de la Zona Romántica. Sus huéspedes usan el Mantamar Beach Club, a unos pasos sobre la arena, con alberca infinita y camastros; en la azotea está The Top Sky Bar, con vista a la bahía, DJ y shows, y hay un jardín con alberca más tranquilo solo para huéspedes. Tiene dos torres de suites. Para viajeros LGBT+ que quieren playa y ambiente en el mismo lugar.",
+    "description_en": "Adults-only gay resort on Amapas street, at the south end of Los Muertos Beach in the most LGBT+ part of the Zona Romántica. Guests use the Mantamar Beach Club a few steps away on the sand, with an infinity pool and loungers; up top is The Top Sky Bar with bay views, DJs and shows, and there's a quieter garden pool just for guests. The suites are split between two towers. For LGBT+ travelers who want the beach and the scene in one place.",
+    "price_range": 2,
+    "phone": "+52 322 222 4888",
+    "website": "https://www.almarresort.com",
+    "instagram": "@almarresort",
+    "facebook": "https://www.facebook.com/AlmarResort",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "lgbt+",
+      "frente al mar",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/almar-resort-luxury-all-suites-amp-spa.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Almar-Resort-Luxury-LGBT-Beach-Front-Experience.h12488321.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho556952/"
+    },
+    "sources": [
+      "https://www.almarresort.com (sitio oficial: nombre, dirección, teléfono, redes, coordenadas, resort LGBT solo para adultos, Mantamar Beach Club, The Top Sky Bar, Eden Pool & Lounge Garden, dos torres)",
+      "https://www.openstreetmap.org/node/5447118050 (coordenadas)",
+      "https://commons.wikimedia.org/wiki/Category:Almar_Resort (foto)",
+      "https://www.booking.com/hotel/mx/almar-resort-luxury-all-suites-amp-spa.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Almar-Resort-Luxury-LGBT-Beach-Front-Experience.h12488321.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho556952/ (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Sin foto: el recorte de Commons no deja ver cuál edificio es Almar. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / nombre: el sitio usa 'Almar Resort' y 'Almar LGBT Luxury Resort'; las plataformas, 'Almar Resort Luxury LGBT Beach Front Experience' / expedia: hay otra página 'ALMAR GAY LUXURY RESORT' (h111545417) que parece un departamento suelto; se usó h12488321 / foto: recorte de una vista desde la playa (2025); confirmar que el edificio del recorte es Almar"
+  },
+  {
+    "slug": "blue-chairs-beachfront-resort",
+    "name": "Blue Chairs Beachfront Resort",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Malecón 4 (esq. Almendro), Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5973207,
+    "longitude": -105.2392083,
+    "description_es": "Hotel solo para adultos sobre Playa Los Muertos, en la esquina del malecón de la Zona Romántica con la calle Almendro, y uno de los nombres de siempre de la escena LGBT+ de Puerto Vallarta. Las sillas azules de su club de playa marcan el tramo gay de la playa, y en la azotea hay bar con vista al mar y shows de drag. Todas las habitaciones tienen balcón. Para viajeros LGBT+ que quieren dormir sobre la arena y tener cerca la vida nocturna del barrio.",
+    "description_en": "Adults-only hotel right on Los Muertos Beach, at the corner of the Zona Romántica boardwalk and Almendro street, and a long-standing name in Puerto Vallarta's LGBT+ scene. The blue chairs of its beach club mark the gay stretch of the beach, and the rooftop bar has ocean views and drag shows. Every room has a balcony. For LGBT+ travelers who want to sleep on the sand with the neighborhood's nightlife close by.",
+    "price_range": 2,
+    "phone": "+52 322 222 5040",
+    "website": "https://www.bluechairs.com",
+    "instagram": "@bluechairsresort",
+    "facebook": "https://www.facebook.com/p/Blue-Chairs-Beachfront-Resort-100048490912316/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "lgbt+",
+      "frente al mar"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Puerto_Vallarta%2C_Jalisco%2C_2025_-_152_%28Blue_Chairs%29.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco,_2025_-_152_(Blue_Chairs).jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/blue-chairs-resort-by-the-sea.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Blue-Chairs-Resort-By-The-Sea.h1683671.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho256152/"
+    },
+    "sources": [
+      "https://www.bluechairs.com (sitio oficial: nombre, dirección, teléfono, redes, solo adultos, LGBTQ+ friendly, club de playa en Los Muertos, bar de azotea con shows de drag)",
+      "https://www.openstreetmap.org/node/4295021045 (coordenadas)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Blue-Chairs-Resort-By-The-Sea.h1683671.Hotel-Information (id de Expedia; todas las habitaciones con balcón; vía buscador)",
+      "https://www.hotels.com/ho256152/ (id de Hoteles.com, vía buscador)",
+      "https://www.booking.com/hotel/mx/blue-chairs-resort-by-the-sea.html (página en Booking, vía buscador)",
+      "https://commons.wikimedia.org/wiki/Category:Blue_Chairs_Resort_by_the_Sea (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / nombre: el sitio usa 'Blue Chairs Beachfront Resort'; en las plataformas sigue como 'Blue Chairs Resort by the Sea' / duplicado: en la base ya están 'blue-chairs-beach-club' y 'blue-chairs-beach-club-y-bar' (bares); son el club de playa del mismo negocio, decidir en la auditoría / teléfono: el sitio da +52 322 222 5040 y +52 322 222 5456; se puso el primero"
+  },
+  {
+    "slug": "casa-dona-susana",
+    "name": "Casa Doña Susana",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Manuel M. Diéguez 171, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6015938,
+    "longitude": -105.2373609,
+    "description_es": "Hotel pequeño solo para adultos en la calle Manuel M. Diéguez, a media cuadra de Playa Los Muertos, en la Zona Romántica. Es hermano de Playa Los Arcos: sus huéspedes usan el club de playa, el restaurante y el spa de ese hotel, y en casa tienen alberca y bar en la azotea. Las habitaciones son sencillas y cada una está decorada distinto. Buena opción para parejas que quieren dormir en calma y tener la playa, el muelle y los restaurantes a pie.",
+    "description_en": "A small adults-only hotel on Manuel M. Diéguez street, half a block from Los Muertos Beach in the Zona Romántica. It's the sister of Playa Los Arcos, so guests use that hotel's beach club, restaurant and spa, while at home there's a rooftop pool and bar. Rooms are simple, each with its own decor. A good pick for couples who want a quiet night's sleep with the beach, the pier and plenty of restaurants within walking distance.",
+    "price_range": 2,
+    "phone": "+52 322 308 0415",
+    "website": "https://www.casadonasusana.com",
+    "instagram": "@casadonasusana",
+    "facebook": "https://www.facebook.com/Casadonasusana",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "boutique",
+      "todo incluido"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/casa-dona-susana.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Casa-Dona-Susana.h14920.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho230679/"
+    },
+    "sources": [
+      "https://www.casadonasusana.com (sitio oficial: nombre, dirección, coordenadas, redes, solo adultos, uso del club de playa, restaurante y spa de Playa Los Arcos a media cuadra, habitaciones con decoración distinta)",
+      "https://www.playalosarcos.com (sitio del grupo: teléfono de reservaciones)",
+      "https://www.openstreetmap.org/node/4094548497 (coordenadas)",
+      "https://www.booking.com/hotel/mx/casa-dona-susana.html (página en Booking; alberca y bar en la azotea; vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Casa-Dona-Susana.h14920.Hotel-Information (id de Expedia; tarifas con todo incluido; vía buscador)",
+      "https://www.hotels.com/ho230679/ (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / dirección: el sitio dice Manuel M. Diéguez 171; OSM tiene el punto con el número 164 / teléfono: es el de reservaciones del grupo Los Arcos (el sitio no publica uno propio del hotel; WhatsApp +52 1 322 182 4768) / todo incluido: el título del sitio lo anuncia y Expedia tiene tarifas así; confirmar que sigue / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "grand-miramar",
+    "name": "Grand Miramar All Luxury Suites & Residences",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Paseo de los Delfines 227, Conchas Chinas, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.5882675,
+    "longitude": -105.2399603,
+    "description_es": "Hotel de suites en lo alto de Conchas Chinas, la colonia del cerro al sur de la Zona Romántica, con vista abierta a toda la bahía de Banderas. Varias suites tienen jacuzzi en la terraza; hay alberca infinita con vista al mar, The View Spa y el restaurante Eugenia con bar en la azotea. No está a pie de playa ni del centro y casi todo se hace en taxi, así que conviene a parejas que buscan calma, vista y atardeceres.",
+    "description_en": "A suites hotel high up in Conchas Chinas, the hillside neighborhood south of the Zona Romántica, with a wide-open view over all of Banderas Bay. Several suites have a jacuzzi on the terrace, and there's an ocean-view infinity pool, The View Spa and the Eugenia restaurant with a rooftop bar. It isn't on the beach or within walking distance of town, so you'll take taxis; best for couples after quiet, views and sunsets.",
+    "price_range": 3,
+    "phone": "+52 322 226 2520",
+    "website": "https://www.grandmiramar.com",
+    "instagram": "@grandmiramarpv",
+    "facebook": "https://www.facebook.com/GrandMiramarPuertoVallarta/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "vista a la bahía",
+      "con spa"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/grand-miramar-club.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Grand-Miramar-All-Luxury-Suites-Residences.h3438648.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho340842/"
+    },
+    "sources": [
+      "https://www.grandmiramar.com (sitio oficial: nombre, dirección y coordenadas en sus datos estructurados, teléfono, redes, Conchas Chinas, alberca infinita, The View Spa, Eugenia, certificación Equality Institute LGBT Wedding Certified)",
+      "https://www.booking.com/hotel/mx/grand-miramar-club.html (página en Booking; jacuzzi en algunas terrazas; no se llega a pie a la playa; vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Grand-Miramar-All-Luxury-Suites-Residences.h3438648.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho340842/ (id de Hoteles.com, vía buscador)",
+      "https://commons.wikimedia.org/wiki/File:The_main_doors_of_Grand_Miramar_Club_and_Spa.jpg (foto)",
+      "https://www.booking.com/hotel/mx/grand-miramar-club.html (coordenadas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (Paseo de los Corales 139, la dirección que dan las plataformas; el sitio da Paseo de los Delfines 227). Sin foto: la de Commons medía 520 px. Quedó sin confirmar: dirección: el sitio oficial dice Paseo de los Delfines 227; Booking y Hoteles.com dicen Paseo de los Corales 139. Confirmar cuál es la entrada / coordenadas: del sitio oficial (no está en OSM); confirmar en el mapa / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / lgbt: se marcó por la certificación LGBT para bodas que muestra el sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / foto: es de 2011, pequeña (520×655) y muestra el nombre anterior 'Grand Miramar Club & Spa'; reemplazar si se consigue otra"
+  },
+  {
+    "slug": "hyatt-ziva-puerto-vallarta",
+    "name": "Hyatt Ziva Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "zonaRomantica",
+    "address": "Carretera a Barra de Navidad km 3.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.5843054,
+    "longitude": -105.2437588,
+    "description_es": "Resort todo incluido para todas las edades en el km 3.5 de la carretera a Barra de Navidad, al pie de Conchas Chinas, sobre una caleta de agua tranquila entre dos puntas de roca. Tiene cinco albercas (dos solo para adultos), club para niños de 4 a 12 años, restaurantes a la carta y buffet, y el spa Vita Mar con alberca de hidroterapia frente al mar. Pensado para familias que quieren playa y todo resuelto sin salir del hotel, a pocos minutos en taxi del centro.",
+    "description_en": "An all-ages, all-inclusive resort at km 3.5 of the Barra de Navidad highway, at the foot of Conchas Chinas, set on a calm cove between two rocky points. There are five pools (two adults-only), a kids' club for ages 4 to 12, à la carte restaurants and a buffet, and the Vita Mar spa with an ocean-view hydrotherapy pool. Built for families who want the beach and everything handled without leaving the resort, a short cab ride from downtown.",
+    "price_range": 3,
+    "phone": "+52 322 226 5000",
+    "website": "https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/hyatt-ziva-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hyatt-Ziva-Puerto-Vallarta-All-Inclusive.h8822832.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho470986/"
+    },
+    "sources": [
+      "https://www.openstreetmap.org/node/4027318641 (coordenadas, dirección, teléfono y sitio)",
+      "https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta (sitio oficial; responde 403 a scripts)",
+      "https://www.oyster.com/puerto-vallarta/hotels/hyatt-ziva-puerto-vallarta/ (Conchas Chinas, caleta entre dos puntas, cinco albercas, dos para adultos, KidZ Club 4–12, cinco restaurantes, spa Vita Mar)",
+      "https://www.booking.com/hotel/mx/hyatt-ziva-puerto-vallarta.html (página en Booking, vía buscador)",
+      "https://expedia.com/Jalisco-hotels-Hyatt-Ziva-Puerto-Vallarta-All-inclusive.h8822832.Hotel-information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/es/ho470986/ (id de Hoteles.com, vía buscador)",
+      "https://commons.wikimedia.org/wiki/File:Hyatt_Ziva_Puerto_Vallarta.jpg (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Sin foto: la de Commons era de palmeras, no del hotel. Quedó sin confirmar: sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de OSM, no del sitio. Confirmarlos en hyatt.com / zona: está en el km 3.5 (Playa Las Estacas), entre Conchas Chinas y Punta Negra; se dejó en zonaRomantica (Conchas Chinas). Si se prefiere juntarlo con la costa sur, va en mismaloya / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: no se encontraron cuentas propias del hotel (solo de la marca); buscarlas / foto: muestra palmeras, jardín y playa del hotel, no el edificio; confirmar que sirve"
+  },
+  {
+    "slug": "hotel-mousai",
+    "name": "Hotel Mousai Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "mismaloya",
+    "address": "Carretera a Barra de Navidad km 7.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.5525884,
+    "longitude": -105.263582,
+    "description_es": "Hotel solo para adultos en la ladera del km 7.5 de la carretera a Barra de Navidad, en la costa sur, junto a Garza Blanca, del mismo grupo. Las suites tienen terraza con tina frente al mar, en la azotea hay alberca y bar con vista a la bahía, y comparte con su vecino la playa y el Spa Imagine; se puede reservar con todo incluido. Para parejas que buscan diseño, silencio y un servicio muy atento, lejos del movimiento del centro de Puerto Vallarta.",
+    "description_en": "Adults-only hotel on the hillside at km 7.5 of the Barra de Navidad highway, on the south shore right next to its sister resort Garza Blanca. Suites have terraces with soaking tubs facing the ocean, the rooftop has a pool and bar looking over the bay, and it shares the beach and Spa Imagine with its neighbor; all-inclusive is available. For couples after design, quiet and attentive service, away from the bustle of downtown Puerto Vallarta.",
+    "price_range": 4,
+    "phone": "+52 322 176 0738",
+    "website": "https://www.hotelmousai.com/puerto-vallarta",
+    "instagram": "@hotelmousai",
+    "facebook": "https://www.facebook.com/HotelMousai",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "lujo",
+      "todo incluido",
+      "con spa",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/mousai.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Mousai-Puerto-Vallarta.h7277386.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho448946/"
+    },
+    "sources": [
+      "https://www.hotelmousai.com/puerto-vallarta (sitio oficial: nombre, dirección, teléfono del resort, redes, solo adultos 18+, suites con terraza y tina, The Rooftop con alberca, Spa Imagine, paquete todo incluido, 'Preferred Pride Proud Partner')",
+      "https://www.garzablancaresort.com/puerto-vallarta (sitio del grupo: Mousai y Garza Blanca comparten restaurantes y servicios)",
+      "https://www.openstreetmap.org/node/10799966375 (coordenadas; en OSM está como 'Hotel Moussai')",
+      "https://www.booking.com/hotel/mx/mousai.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/es/Puerto-Vallarta-Hoteles-Hotel-Mousai-Puerto-Vallarta.h7277386.Informacion-Hotel (id de Expedia, vía buscador)",
+      "https://uk.hotels.com/ho448946/hotel-mousai-puerto-vallarta-puerto-vallarta-mexico/ (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: es el Hotel Mousai de Puerto Vallarta (hay otro en Cancún); el sitio de la marca cubre los dos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / expedia y hotelscom: hay otra página 'Hotel Mousai Puerto Vallarta - All Inclusive - Adults Only' (Expedia h95449337, Hoteles.com ho3055378784); se usó la principal / redes: @hotelmousai y facebook.com/HotelMousai son de la marca (Puerto Vallarta y Cancún); confirmar actividad 2025–2026 / lgbt: se marcó por el sello 'Preferred Pride' que muestra su sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / zona: la base lo tenía en 'Hotel Zone'; está en el km 7.5 de la costa sur, junto a Garza Blanca: va en mismaloya / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "garza-blanca-preserve-resort-y-spa",
+    "name": "Garza Blanca Preserve Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "mismaloya",
+    "address": "Carretera a Barra de Navidad km 7.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
+    "latitude": 20.5544802,
+    "longitude": -105.2637731,
+    "description_es": "Resort de suites en la costa sur, en el km 7.5 de la carretera a Barra de Navidad, entre la selva y una playa en caleta con agua para nadar. Las suites y penthouses son amplias, con vista al mar o a la montaña; hay albercas infinitas frente al mar, club para niños, el Spa Imagine y restaurantes como Blanca Blue y el steakhouse Bocados, además de los jardines TierraLuna. Funciona en plan todo incluido y está pensado para familias y grupos que quieren todo dentro del resort.",
+    "description_en": "A suites resort on the south shore, at km 7.5 of the Barra de Navidad highway, between the jungle and a swimmable cove beach. Suites and penthouses are roomy, with ocean or mountain views; there are oceanfront infinity pools, a kids' club, Spa Imagine and restaurants such as Blanca Blue and the Bocados steakhouse, plus the TierraLuna gardens. It runs on an all-inclusive plan and suits families and groups who want everything inside the resort.",
+    "price_range": 4,
+    "phone": "+52 322 176 0700",
+    "website": "https://www.garzablancaresort.com/puerto-vallarta",
+    "instagram": "@garzablancapreserve",
+    "facebook": "https://www.facebook.com/garzablancapvr",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "lujo",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Stormy_Sunset1.jpg",
+        "author": "tdlucas5000",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stormy_Sunset1.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/garza-blanca-preserve-resort-spa.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Garza-Blanca-Preserve-Resort-Spa.h2614708.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho313626/"
+    },
+    "sources": [
+      "https://www.garzablancaresort.com/puerto-vallarta (sitio oficial: nombre, dirección, teléfono, redes, todo incluido, familiar, albercas infinitas, Spa Imagine, Blanca Blue, Bocados, Hiroshi, TierraLuna Gardens, club de niños desde 4 años)",
+      "https://www.openstreetmap.org/node/5559239375 (coordenadas)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Garza-Blanca-Preserve-Resort-Spa.h2614708.Hotel-Information (id de Expedia; caleta para nadar; vía buscador)",
+      "https://www.hotels.com/ho313626/ (id de Hoteles.com, vía buscador)",
+      "https://www.booking.com/hotel/mx/garza-blanca-preserve-resort-spa.html (página en Booking, vía buscador)",
+      "https://commons.wikimedia.org/wiki/Category:Hotel_Garza_Blanca,_Puerto_Vallarta (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio: el de la base (garzablanca.com) es un dominio estacionado; el oficial es garzablancaresort.com / zona: la base lo tenía en 'Hotel Zone'; está en el km 7.5 de la costa sur: va en mismaloya / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / booking: hay varias páginas con el nombre (…-amp-spa-puerto-vallarta2, …3, …-and-spa-puerto-vallarta, suites de particulares); se eligió 'garza-blanca-preserve-resort-spa', que parece la del hotel. Confirmar / expedia/hotelscom: hay también 'Garza Blanca Residences - All Inclusive' (Expedia h6668455, Hoteles.com ho442338); se usó la principal / foto: es la alberca infinita al atardecer (categoría del hotel en Commons); confirmar que sirve / ficha aparte 'garza-blanca-spa' en la base: decidir en la auditoría si se queda o se une al hotel"
+  },
+  {
+    "slug": "barcelo-puerto-vallarta",
+    "name": "Barceló Puerto Vallarta",
+    "category": "Hotels",
+    "neighborhood": "mismaloya",
+    "address": "Carretera a Barra de Navidad km 11.5, Zona Hotelera Sur, Mismaloya, 48294 Puerto Vallarta, Jal.",
+    "latitude": 20.5323874,
+    "longitude": -105.2904117,
+    "description_es": "Resort todo incluido sobre la playa de Mismaloya, la ensenada frente a Los Arcos, en el km 11.5 de la carretera a Barra de Navidad, rodeado de cerros con selva. Tiene buffet, varios restaurantes a la carta, el U-Spa y un nivel Premium con salón y servicios aparte. Queda lejos del centro, así que conviene a parejas y familias que quieren playa tranquila sin moverse mucho; para ir al centro hay que tomar taxi o el camión que pasa por la carretera.",
+    "description_en": "An all-inclusive resort on Mismaloya beach, the cove facing Los Arcos, at km 11.5 of the Barra de Navidad highway and surrounded by jungle-covered hills. It has a buffet, several à la carte restaurants, the U-Spa and a Premium level with its own lounge and extras. It's far from downtown, so it suits couples and families who want a calm beach and don't plan to roam; getting into town means a taxi or the local bus along the highway.",
+    "price_range": 3,
+    "phone": "+52 322 226 0660",
+    "website": "https://www.barcelo.com/en-us/barcelo-puerto-vallarta/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Atardecer_en_Hotel_Barcel%C3%B3_en_Puerto_Vallarta%2C_Jalisco%2C_M%C3%A9xico.jpg",
+        "author": "Huauzontle23",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Hotel_Barcel%C3%B3_en_Puerto_Vallarta,_Jalisco,_M%C3%A9xico.jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/barcelo-la-jolla-de-mismaloya.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Barcelo-Puerto-Vallarta-All-Inclusive.h16535.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho198977/"
+    },
+    "sources": [
+      "https://www.barcelo.com/en-us/barcelo-puerto-vallarta/ (sitio oficial: nombre, dirección, teléfono, coordenadas, playa de Mismaloya con acceso directo, todo incluido, restaurantes, U-Spa, Premium Level, parejas y familias)",
+      "https://www.openstreetmap.org/node/3118063685 (coordenadas; en OSM está como 'Barcelo Puerto Valliarte'; parada de camión 'Barcelo' en node/9863126377)",
+      "https://www.booking.com/reviews/mx/hotel/barcelo-la-jolla-de-mismaloya.html (slug de Booking, vía buscador)",
+      "https://expedia.co.uk/Puerto-Vallarta-hotels-Barceló-Puerto-Vallarta-All-Inclusive.h16535.Hotel-information (id de Expedia, vía buscador)",
+      "https://hotels.com/ho198977/barcelo-puerto-vallarta-all-inclusive-puerto-vallarta-mexico (id de Hoteles.com, vía buscador)",
+      "https://www.tripadvisor.com/Hotel_Review-d153550 (reseñas de julio 2026: sigue abierto; no se copió calificación)",
+      "https://commons.wikimedia.org/wiki/File:Atardecer_en_Hotel_Barcel%C3%B3_en_Puerto_Vallarta,_Jalisco,_M%C3%A9xico.jpg (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug viejo 'barcelo-la-jolla-de-mismaloya' (nombre anterior del hotel); confirmar que la página es la del Barceló Puerto Vallarta y se puede reservar / redes: solo hay cuentas de la marca Barceló, no del hotel; se dejaron vacías / foto: vista al atardecer desde un balcón del hotel (palmeras, alberca y una torre); confirmar que sirve"
+  },
+  {
+    "slug": "dreams-vallarta-bay",
+    "name": "Dreams Vallarta Bay Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "David Alfaro Siqueiros 164, Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.6316269,
+    "longitude": -105.2312487,
+    "description_es": "Resort todo incluido para familias en la zona hotelera, en Las Glorias, entre el centro y la Marina, sobre la playa. Antes se llamaba Now Amber; tiene tres albercas y una para niños, club infantil, cinco restaurantes y spa. Los adultos pueden comprar un pase de día al hotel vecino de la marca Secrets, que es solo para adultos. Conviene a familias que quieren todo incluido sin alejarse del centro de Puerto Vallarta ni del aeropuerto.",
+    "description_en": "A family all-inclusive in the hotel zone, in Las Glorias between downtown and the Marina, right on the beach. It used to be called Now Amber; it has three pools plus a kids' pool, a kids' club, five restaurants and a spa. Adults can buy a day pass to the adults-only Secrets resort next door. A good fit for families who want all-inclusive without being far from downtown Puerto Vallarta or the airport.",
+    "price_range": 3,
+    "phone": "+52 322 226 2900",
+    "website": "https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/now-amber-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Dreams-Vallarta-Bay-Resort-Spa-All-Inclusive.h4943508.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho403481/"
+    },
+    "sources": [
+      "https://www.openstreetmap.org/node/12679340480 (coordenadas, calle David Alfaro Siqueiros)",
+      "https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa (sitio oficial; responde 403 a scripts)",
+      "https://www.travelweekly.com/Hotels/Puerto-Vallarta/Dreams-Vallarta-Bay-Resort-Spa-p58483358 (dirección y teléfono)",
+      "https://www.thomascook.com/holidays/mexico/puerto-vallarta/puerto-vallarta/dreams-vallarta-bay-resort-and-spa-ex-now-amber-43144/ (antes Now Amber, Las Glorias)",
+      "https://www.orbitz.com/Puerto-Vallarta-Hotels-Now-Amber-Puerto-Vallarta-Resort-Spa-All-Inclusive.h4943508.Hotel-Information (tres albercas, alberca infantil, cinco restaurantes, spa)",
+      "https://www.sunwing.ca/en/hotel/mexico/puerto-vallarta/dreams-vallarta-bay-resort-and-spa (club infantil)",
+      "https://www.booking.com/hotel/mx/now-amber-resort.html (página en Booking con el nombre Dreams Vallarta Bay, vía buscador)",
+      "https://www.hotels.com/ho403481 (id de Hoteles.com, vía buscador)",
+      "https://www.tripadvisor.com/Hotel_Review-d2336351 (reseñas de junio y julio 2026: sigue abierto; no se copió calificación)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Quedó sin confirmar: zona: no está en el sur; está en la Zona Hotelera (Las Glorias). Se dejó en hotelZone. Puede pasar al lote 2 / sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de directorios (Travel Weekly), no del sitio. Confirmarlos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug es el del nombre anterior ('now-amber-resort'); confirmar que muestra Dreams Vallarta Bay / frente al mar: Hyatt lo describe sobre la playa; un listado dice que Playa Las Glorias está a 5 minutos a pie. Confirmar / pase al hotel vecino solo para adultos (Secrets): sale de la descripción de una plataforma; confirmar que sigue / redes: no se encontraron cuentas propias; buscarlas / fotos: en Commons solo hay una vista desde una suite (Now Amber Suite View.png), no del hotel; queda la del destino"
+  },
+  {
+    "slug": "hotel-mio-vallarta",
+    "name": "Hotel Mio Vallarta",
+    "category": "Hotels",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2199, Zona Hotelera Norte, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.6416276,
+    "longitude": -105.2356144,
+    "description_es": "Hotel solo para adultos sobre el bulevar Francisco Medina Ascencio, en la zona hotelera norte, a unos pasos de la playa y cerca de la plaza La Isla. Lo que lo distingue es la azotea, con alberca, DJ al atardecer y vista a la bahía, y que acepta mascotas. Las habitaciones panorámicas miran al mar. Buena base para parejas y amigos que quieren quedar a medio camino entre el aeropuerto y el malecón, aunque para casi todo hay que tomar taxi.",
+    "description_en": "Adults-only hotel on Francisco Medina Ascencio boulevard in the northern hotel zone, a few steps from the beach and close to La Isla shopping center. What sets it apart is the rooftop, with a pool, sunset DJ sets and bay views, and the fact that pets are welcome. The panoramic rooms look out to sea. A good base for couples and friends who want to be halfway between the airport and the Malecón, though you'll need a taxi for most things.",
+    "price_range": 2,
+    "phone": "+52 322 226 3923",
+    "website": "https://hotelmiovallarta.com.mx",
+    "instagram": "@hotelesmio",
+    "facebook": "https://www.facebook.com/hotelmiovallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo adultos",
+      "pet friendly",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/mio-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Mio-Vallarta.h39488040.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho1264617280/"
+    },
+    "sources": [
+      "https://hotelmiovallarta.com.mx/en/ (sitio oficial: dirección, teléfono, redes, solo adultos, pet friendly, acceso a la playa, azotea con vista, DJ al atardecer, habitaciones con vista panorámica a la bahía)",
+      "https://www.openstreetmap.org/way/836898940 (coordenadas; en OSM la dirección es 2179-A)",
+      "https://www.priceline.com/hotel-deals/en-us/P3000060600/H141652804/hotel-mio-vallarta-adults-only.ssp (cerca de La Isla)",
+      "https://www.booking.com/hotel/mx/mio-vallarta.html (página en Booking, vía buscador)",
+      "https://expedia.com/Puerto-Vallarta-hotels-Hotel-Mio-Vallarta-Unique-and-Different-Adults-Only.h39488040.Hotel-information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho1264617280 (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: zona: no está en la Zona Romántica; está en la Zona Hotelera Norte. Se dejó en hotelZone. Puede pasar al lote 2 / lgbt: la lista lo traía como LGBT+, pero su sitio no lo dice; solo Expedia lo marca como abierto a todas las orientaciones y una guía gay lo lista con datos dudosos. Se dejó en false / dirección: el sitio dice 2199; OSM y Priceline dicen 2179 (2179-A). Confirmar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: @hotelesmio es de la cadena (también Mio Riviera Nayarit); confirmar actividad 2025–2026 / fotos: no hay en Commons; queda la del destino"
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "slug": "marietas-islands-snorkeling-y-hidden-beach",
+    "name": "Playa Escondida, Islas Marietas — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Salida en lancha rápida desde la Terminal Marítima de Puerto Vallarta (o desde Nuevo Vallarta) al Parque Nacional Islas Marietas, con snorkel y entrada a la Playa Escondida, también llamada Playa del Amor. Se entra nadando por un túnel de roca con chaleco y casco, y el rato en la arena es corto porque el parque limita las visitas por día. Pide nadar con soltura y tener al menos 10 años; con mar picado el acceso se cancela.",
+    "description_en": "A speedboat trip from Puerto Vallarta's Maritime Terminal (or from Nuevo Vallarta) to the Marietas Islands National Park, with snorkeling and a visit to the Hidden Beach, also called Playa del Amor. You swim in through a rock tunnel wearing a life jacket and helmet, and time on the sand is short because the park caps daily visitors. You need to be a confident swimmer and at least 10, and rough seas can close the entrance.",
+    "price_range": 3,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/playa-escondida-islas-marietas",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Parque_Nacional_Islas_Marietas_%289372075457%29.jpg",
+        "author": "Christian Frausto Bernal",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_(9372075457).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-playa-amor/"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/es/tour/playa-escondida-islas-marietas (nombre, lancha rápida, duración, edad mínima 10, cuota de conservación de 190 MXN)",
+      "https://www.vallarta-adventures.com/en/tour/island-discovery (nado de unos 120 m con chaleco y casco, 15–20 min en la playa por regla federal, acceso sujeto al mar, sin bloqueador)",
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-playa-amor/ (página de reserva: lancha tipo Zodiac, 5 h, punto de encuentro H. Escuela Naval Militar)",
+      "https://www.civitatis.com/es/riviera-nayarit/excursion-islas-marietas-lancha/ (la misma excursión desde Nuevo Vallarta: encuentro en Paseo de las Palmas 39, que es el centro de Vallarta Adventures, y cuota de 190 MXN)",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&q=Heroica%20Escuela%20Naval%20Militar%2C%20Puerto%20Vallarta (la Av. Heroica Escuela Naval Militar sale al Blvd. Francisco Medina Ascencio junto a la Terminal Marítima: el punto de encuentro de Civitatis es la salida de Vallarta Adventures)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: la página de Vallarta Adventures existe; la de Civitatis (excursion-playa-amor) es la misma excursión, pero Civitatis no dice quién la opera. Quedó sin confirmar: operator: Civitatis no dice quién la opera; se deduce Vallarta Adventures por el punto de encuentro (junto a la Terminal Marítima y, en la versión de Riviera Nayarit, Paseo de las Palmas 39), la lancha, la duración y la cuota de 190 MXN. Confirmarlo al reservar en Civitatis / civitatis: hay otra página de la misma excursión saliendo de Nuevo Vallarta (https://www.civitatis.com/es/riviera-nayarit/excursion-islas-marietas-lancha/); se puso la de Puerto Vallarta / viator: no encontré la Playa Escondida de Vallarta Adventures en Viator / latitude/longitude: son de la Terminal Marítima (OSM); confirmar el muelle donde se aborda / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "islas-marietas-y-bbq-en-la-playa-vallarta-adventures",
+    "name": "Islas Marietas y BBQ en la Playa — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Día completo en catamarán: cruza la bahía hasta el Parque Nacional Islas Marietas para hacer snorkel entre arcos de roca y remar en kayak o en tabla, y luego para en Playa Majahuitas, en la costa sur, a comer a la parrilla en la arena. No entra a la Playa Escondida, que es otra excursión. Sale de la Terminal Marítima de Puerto Vallarta o de Nuevo Vallarta y va bien para familias con niños desde 4 años.",
+    "description_en": "A full day on a catamaran: cross the bay to the Marietas Islands National Park to snorkel among rock arches and paddle a kayak or SUP, then stop at Majahuitas beach on the south shore for a barbecue lunch on the sand. It doesn't go into the Hidden Beach, which is a separate tour. It leaves from Puerto Vallarta's Maritime Terminal or from Nuevo Vallarta and works well for families with kids 4 and up.",
+    "price_range": 2,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/islas-marietas",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "día completo",
+      "para niños"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Las_islas_Marietas_desde_un_barco_%2811%29.jpg",
+        "author": "Ferfive",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Las_islas_Marietas_desde_un_barco_(11).jpg"
+      }
+    ],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Marietas-Islands-Cavern-Swim-and-Snorkel-Cruise-from-Puerto-Vallarta/d630-2736SEA_WILD"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/marietas-eco-discovery (catamarán, snorkel, kayak y tabla en las Marietas, BBQ en Majahuitas, 7.5 h, sin Playa Escondida, edad mínima 4, salidas Terminal Marítima y Nuevo Vallarta)",
+      "https://www.vallarta-adventures.com/es/ (nombre en español: 'Islas Marietas y BBQ en la Playa')",
+      "https://www.mylittleadventure.com/best-things/puerto-vallarta/tours/marietas-islands-cavern-swim-and-snorkel-cruise-from-puerto-vallarta-mdk60mo1 (copia del producto de Viator con el mismo título: Marietas más parada en Majahuitas)",
+      "web/lib/enlaces.ts, clave via-marietas-va (URL de Viator comprobada el 6 dic 2026)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: Viator cambió el código de 2736SEA a 2736SEA_WILD; esa página es de Vallarta Adventures (supplier 2736) y dice \"Islas Marietas y BBQ\". Quedó sin confirmar: viator: no se pudo abrir (responde 403 a los scripts). En los espejos del catálogo de Viator el producto aparece como 2736SEA_WILD ('Islas Marietas Eco Discovery'); confirmar que d630-2736SEA abre esta misma excursión / getyourguide/civitatis: no encontré esta excursión de Vallarta Adventures / latitude/longitude: son de la Terminal Marítima (OSM); confirmar el muelle donde se aborda / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "islas-marietas-y-la-nopalera-en-catamaran",
+    "name": "Islas Marietas y playa La Nopalera en catamarán",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Centro comercial Puerto Mágico, junto a la Terminal Marítima, Blvd. Francisco Medina Ascencio, Zona Hotelera Norte, Puerto Vallarta, Jal.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Excursión de día completo en catamarán que sale de Puerto Mágico, junto a la Terminal Marítima de Puerto Vallarta, con desayuno a bordo. En el Parque Nacional Islas Marietas hay tiempo de sobra para snorkel, kayak y tabla de remo, y la comida se sirve navegando frente a La Nopalera, una de las playas de las islas, donde hay rato para nadar. No incluye la entrada a la Playa Escondida. Para un día de mar sin prisas; no admite menores de 4 años.",
+    "description_en": "A full-day catamaran trip from Puerto Mágico, next to Puerto Vallarta's Maritime Terminal, with breakfast on board. At the Marietas Islands National Park there's plenty of time for snorkeling, kayaking and paddleboarding, and lunch is served on board off La Nopalera, one of the islands' beaches, with time for a swim. Hidden Beach entry isn't included. A good pick for an unhurried day at sea; no children under 4.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "día completo",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Las_islas_Marietas_desde_un_barco_%2815%29.jpg",
+        "author": "Ferfive",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Las_islas_Marietas_desde_un_barco_(15).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-islas-marietas-catamaran/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-islas-marietas-catamaran/ (recorrido: Puerto Mágico, desayuno, snorkel, kayak y tabla, comida frente a La Nopalera, sin Playa del Amor, no admite menores de 4)",
+      "https://www.travelocity.com/things-to-do/full-day-tour-to-islas-marietas-nopalera-beach-in-catamaran.a46337412.activity-details (mismo recorrido desde Puerto Mágico con desayuno y La Nopalera, vendido a nombre de Monkey Adventures; visto solo en el buscador)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026: Civitatis no dice quién la opera; \"Monkey Adventures\" era una deducción y se quitó. Quedó sin confirmar: operator: Civitatis no lo dice; Monkey Adventures sale de los listados de Expedia y Travelocity con el mismo recorrido. Confirmarlo al reservar y buscar su sitio o redes / website/phone/instagram/facebook: no encontré sitio propio de Monkey Adventures / getyourguide: la de enlaces.ts (gyg-marietas, t415673) parece otra excursión (lancha rápida de 5 h con biólogo, según su copia en GuruWalk); no se puso / latitude/longitude: son de la Terminal Marítima (OSM); Puerto Mágico no está en OpenStreetMap"
+  },
+  {
+    "slug": "playa-escondida-desde-punta-de-mita-vallarta-adventures",
+    "name": "Playa Escondida desde Punta de Mita — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Punta de Mita, Nayarit (sale del muelle más cercano al hotel o residencia del cliente)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Versión corta y privada de la visita a la Playa Escondida: en vez de cruzar toda la bahía, sale de Punta de Mita, a unos minutos de las Islas Marietas, en una lancha techada solo para tu grupo. Incluye snorkel en los arrecifes y el nado guiado por el túnel hasta la playa, con el tiempo en la arena que fija el parque; si la marea no deja entrar, se recorren las cuevas de fuera. Pensada para quien se hospeda en Punta de Mita y nada bien.",
+    "description_en": "A shorter, private take on the Hidden Beach trip: instead of crossing the whole bay, it leaves from Punta de Mita, a few minutes from the Marietas Islands, on a covered boat just for your group. It includes snorkeling over the reefs and the guided swim through the tunnel to the beach, with time on the sand set by the park; if the tide won't allow it, you explore the outer caves instead. Aimed at people staying in Punta de Mita who swim well.",
+    "price_range": 4,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/en/tour/hidden-beach-punta-mita",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "privado",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Parque_Nacional_Islas_Marietas_%289372081811%29.jpg",
+        "author": "Christian Frausto Bernal",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_(9372081811).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/hidden-beach-punta-mita (sale de Punta Mita, lancha privada techada, nado de unos 75 m, 15–20 min en la playa, plan B en cuevas si sube la marea, máximo 65 años)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: la página de Vallarta Adventures existe. No está en ninguna plataforma; sale del muelle más cercano al hotel (sin coordenadas fijas). Quedó sin confirmar: links: no encontré esta excursión en Civitatis, GetYourGuide ni Viator / latitude/longitude: el operador no da un muelle fijo (sale del más cercano al hotel); faltan coordenadas / edad mínima: la página dice 10 en un lado y 12 en otro, y la duración 3 h o 2 h más traslado / website: solo encontré la página en inglés; buscar la versión /es/ / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "yelapa-cascada-playa-y-bbq-vallarta-adventures",
+    "name": "Yelapa, Cascada, Playa & BBQ — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "yelapa",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Día en barco por la costa sur de la bahía con dos paradas: Yelapa, el pueblo al que se llega por mar, donde se camina por calles empedradas hasta la cascada, y Playa Majahuitas, con snorkel, kayak y tabla, y comida a la parrilla en la arena. La cascada lleva más agua en temporada de lluvias; en secas el paseo es más por el pueblo. Admite niños pequeños, así que funciona para familias.",
+    "description_en": "A boat day along the bay's south shore with two stops: Yelapa, the village you reach by sea, where you walk cobbled lanes up to the waterfall, and Majahuitas beach, for snorkeling, kayaking and paddleboarding plus a barbecue lunch on the sand. The waterfall runs strongest in the rainy season; in the dry months the walk is more about the village. Small children are welcome, so it suits families.",
+    "price_range": 2,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/yelapa-majahuitas",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "día completo",
+      "para niños"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Waterfall_at_Yelapa_%2820294849725%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterfall_at_Yelapa_(20294849725).jpg"
+      }
+    ],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Yelapa-and-Majahuitas-Day-Tour-from-Puerto-Vallarta/d630-2736SEA_YEL"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/yelapa-majahuitas (paseo por Yelapa y su cascada, Majahuitas con snorkel, kayak y tabla, BBQ en la playa, 7.5 h, la cascada en temporada de lluvias, desde 1 año)",
+      "https://www.vallarta-adventures.com/es/ (nombre en español: 'Yelapa, Cascada, Playa & BBQ')",
+      "https://www.aaa.com/tripcanvas/thing-to-do/yelapa-%26-majahuitas-tour-2736SEA_YEL (espejo del catálogo de Viator: el código 2736SEA_YEL existe)",
+      "web/lib/enlaces.ts, clave via-yelapa-va (URL de Viator comprobada el 6 dic 2026)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: Viator 2736SEA_YEL es de Vallarta Adventures y sigue a la venta. Quedó sin confirmar: viator: no se pudo abrir (403 a los scripts); confirmar en el navegador / address/latitude/longitude: la página solo dice que sale 'de la marina'; se puso la Terminal Marítima, que es su salida en Puerto Vallarta / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "majahuitas-y-yelapa-en-catamaran",
+    "name": "Majahuitas y Yelapa en catamarán",
+    "category": "Activities",
+    "neighborhood": "yelapa",
+    "address": "Centro comercial Puerto Mágico, junto a la Terminal Marítima, Blvd. Francisco Medina Ascencio, Zona Hotelera Norte, Puerto Vallarta, Jal.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Excursión de día completo en catamarán desde Puerto Mágico, junto a la Terminal Marítima de Puerto Vallarta, con dos paradas en la costa sur: Playa Majahuitas, para snorkel, kayak y tabla de remo, y Yelapa, donde un sendero entre la selva sube a la cascada y se come al pie de ella. De regreso el barco hace una parada breve frente a Playa Los Muertos. Para conocer la costa sur en grupo y con todo resuelto.",
+    "description_en": "A full-day catamaran trip from Puerto Mágico, next to Puerto Vallarta's Maritime Terminal, with two stops on the south shore: Majahuitas beach for snorkeling, kayaking and paddleboarding, and Yelapa, where a jungle trail climbs to the waterfall and lunch is eaten at its foot. On the way back the boat makes a short stop off Los Muertos beach. A hassle-free way to see the south coast with a group.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "día completo",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Yelapa_Beach.JPG",
+        "author": "RichardMills65",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yelapa_Beach.JPG"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-majahuitas-yelapa/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-majahuitas-yelapa/ (recorrido: Puerto Mágico, catamarán, Majahuitas con snorkel, kayak y tabla, sendero a la cascada de Yelapa con comida, parada en Los Muertos, 8 h 30 min)",
+      "https://www.expedia.com/things-to-do/full-day-tour-in-yelapa-and-majahuitas-in-catamaran-with-snorkel.a46336455.activity-details (catamarán con snorkel desde Puerto Mágico vendido a nombre de Monkey Adventures; visto solo en el buscador)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026: Civitatis no dice quién la opera; \"Monkey Adventures\" era una deducción y se quitó. Quedó sin confirmar: operator: Civitatis no lo dice; Monkey Adventures sale de Expedia con un recorrido parecido desde Puerto Mágico. Confirmarlo al reservar / website/phone/instagram/facebook: no encontré sitio propio de Monkey Adventures / getyourguide: la de enlaces.ts (gyg-yelapa, t687986) dura 7 h y da la comida a bordo (según su copia en GuruWalk): parece otra excursión; no se puso / latitude/longitude: son de la Terminal Marítima (OSM); Puerto Mágico no está en OpenStreetMap"
+  },
+  {
+    "slug": "playa-las-caletas-vallarta-adventures",
+    "name": "Playa Las Caletas & Adventure Park — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Las Caletas es una caleta de la costa sur de la bahía, entre Quimixto y Yelapa, que fue casa de descanso del director John Huston y hoy solo recibe a los barcos de su operadora. El día incluye el cruce en barco, comida y barra libre, snorkel, kayak, tabla, caminata guiada por la selva, hamacas sobre el agua y un parque con tirolesas para niños y adolescentes. Buena opción para familias que quieren todo en un solo lugar.",
+    "description_en": "Las Caletas is a cove on the bay's south shore, between Quimixto and Yelapa, that was once director John Huston's hideaway and now only takes its operator's boats. The day covers the boat ride, lunch and open bar, snorkeling, kayaking, paddleboarding, a guided jungle walk, hammocks over the water and an adventure park with ziplines for kids and teens. A good pick for families who want everything in one place.",
+    "price_range": 3,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/crucero-a-las-caletas",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "para niños",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Las_Caletas_Lunch_Spot_%2819618937464%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Las_Caletas_Lunch_Spot_(19618937464).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/On_the_way_to_Las_Caletas_%2820053537650%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:On_the_way_to_Las_Caletas_(20053537650).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-caletas/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Las-Caletas-Day-Tour-from-Puerto-Vallarta/d630-2736SEA_LAS"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/las-caletas-beach-hideaway (solo llegan sus barcos, 7 h, snorkel, kayak, tabla, hamacas, caminata por la selva, parques para niños y adolescentes)",
+      "https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night (Las Caletas está entre Yelapa y Quimixto y fue el refugio de John Huston)",
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-caletas/ (encuentro en 'Centro Vallarta Adventures, Terminal Marítima', catamarán, comida con barra libre)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/las-caletas-beach-%26-adventure-park-with-buffet-lunch-and-open-bar-2736SEA_LAS (espejo del catálogo de Viator: el código 2736SEA_LAS existe)",
+      "web/lib/enlaces.ts, claves civ-caletas y via-caletas-va (comprobadas el 6 dic 2026)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: Civitatis y Viator 2736SEA_LAS (Vallarta Adventures) a la venta. Quedó sin confirmar: viator: no se pudo abrir (403 a los scripts); confirmar en el navegador / getyourguide: no encontré Las Caletas en GetYourGuide / neighborhood: Las Caletas no está en la lista de zonas; se puso la de la salida (Terminal Marítima → marina) / civitatis: también existe la salida desde Nuevo Vallarta (https://www.civitatis.com/es/riviera-nayarit/excursion-caletas/) / photos: son de 2014–2015; el lugar pudo cambiar / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "alma-ritmos-de-la-noche-vallarta-adventures",
+    "name": "ALMA, Ritmos de la Noche — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Cena-espectáculo en Las Caletas, en la costa sur: se sale de Puerto Vallarta en catamarán al atardecer, se llega a la caleta alumbrada con velas, se cena frente al mar y luego se camina por senderos de la selva hasta un anfiteatro al aire libre para ver ALMA, un montaje de acróbatas, música y danza sobre rituales antiguos y una pirámide escondida. Plan de noche para parejas y grupos; la edad mínima es de 6 años.",
+    "description_en": "A dinner show at Las Caletas on the south shore: you leave Puerto Vallarta by catamaran at sunset, arrive at the candlelit cove, have dinner by the water and then walk jungle paths to an open-air amphitheater for ALMA, a show of acrobats, music and dance built around ancient rituals and a hidden pyramid. A night out for couples and groups; minimum age is 6.",
+    "price_range": 3,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/ritmos-de-la-noche",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "cultura",
+      "comida"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Las_Caletas_Lunch_Spot_%2819618937464%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Las_Caletas_Lunch_Spot_(19618937464).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/crucero-cena-espectaculo/",
+      "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/ritmos-de-la-noche-cena-espectaculo-en-puerto-vallarta-t43635/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Puerto-Vallarta-Sunset-Cruise-and-Candlelight-Dinner-Show/d630-2736SEA_RHY"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/rhythms-of-the-night (nombre ALMA, catamarán al atardecer, cena, senderos con velas, anfiteatro, historia del espectáculo, unas 5 h, edad mínima 6)",
+      "https://www.vallarta-adventures.com/es/ (nombre en español: 'ALMA, Ritmos de la Noche')",
+      "https://www.civitatis.com/es/puerto-vallarta/crucero-cena-espectaculo/ ('Crucero nocturno con cena y espectáculo', encuentro en H. Escuela Naval Militar, catamarán a Las Caletas, espectáculo Ritmos de la Noche)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/puerto-vallarta-rhythms-of-the-night-gourmet-dinner-and-alma-show-2736SEA_RHY (espejo del catálogo de Viator: el código 2736SEA_RHY existe)",
+      "web/lib/enlaces.ts, claves gyg-ritmos y via-ritmos-va (comprobadas el 6 dic 2026)",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&q=Heroica%20Escuela%20Naval%20Militar%2C%20Puerto%20Vallarta (la Av. Heroica Escuela Naval Militar sale al Blvd. Francisco Medina Ascencio junto a la Terminal Marítima: el punto de encuentro de Civitatis es la salida de Vallarta Adventures)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: Viator 2736SEA_RHY es de Vallarta Adventures; en GetYourGuide (t43635) el mismo espectáculo lo revende Gray Line Vallarta; Civitatis crucero-cena-espectaculo existe. Quedó sin confirmar: getyourguide y viator: no se pudieron abrir (403 a los scripts); confirmar en el navegador / civitatis: la página no nombra al operador, pero el espectáculo solo se da en Las Caletas (Vallarta Adventures); también hay salida desde Nuevo Vallarta (https://www.civitatis.com/es/riviera-nayarit/crucero-cena-espectaculo/) / photos: la foto es de Las Caletas de día (no hay del espectáculo en Commons) / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "las-caletas-y-curso-de-buceo-vallarta-adventures",
+    "name": "Las Caletas & Curso de Buceo — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima de Puerto Vallarta (oficina de Vallarta Adventures en Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1, Zona Hotelera Norte, 48333); también sale de Av. Las Palmas 39-A, Nuevo Vallarta, Nay.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Bautismo de buceo para quien nunca ha buceado, dentro del día en Las Caletas, la caleta privada de la costa sur. Después de una explicación del equipo y las señas, se hace una inmersión con tanque a poca profundidad junto a un instructor PADI, en grupos de muy pocas personas y sin necesidad de certificación. El resto del día es de playa, con comida incluida. Edad mínima de 10 años; quien no bucea puede ir en el mismo barco con el tour normal.",
+    "description_en": "A try-dive for people who have never dived, folded into a day at Las Caletas, the private cove on the south shore. After a briefing on the gear and hand signals, you make one shallow tank dive with a PADI instructor in a very small group, no certification needed. The rest of the day is beach time with lunch included. Minimum age is 10, and non-divers can ride the same boat on the regular Las Caletas tour.",
+    "price_range": 3,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/caletas-clase-buceo",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "buceo",
+      "en barco",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/On_the_way_to_Las_Caletas_%2820053537650%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:On_the_way_to_Las_Caletas_(20053537650).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/bautismo-buceo-caletas/"
+    },
+    "sources": [
+      "https://www.vallarta-adventures.com/en/tour/caletas-scuba-diving-lesson (PADI Discover Scuba, una inmersión de 15 a 40 pies, máximo 4 buzos por instructor, sin certificación, 7 h, edad mínima 10, acompañantes en el tour normal)",
+      "https://www.vallarta-adventures.com/es/ (nombre en español: 'Las Caletas & Curso de Buceo')",
+      "https://www.civitatis.com/es/puerto-vallarta/bautismo-buceo-caletas/ (bautismo en Las Caletas, una inmersión de 30–45 min, edad mínima 10, encuentro en H. Escuela Naval Militar)",
+      "https://www.civitatis.com/es/riviera-nayarit/bautismo-buceo-caletas/ (la misma actividad desde Nuevo Vallarta: encuentro en Paseo de las Palmas 39, el centro de Vallarta Adventures)",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&q=Heroica%20Escuela%20Naval%20Militar%2C%20Puerto%20Vallarta (la Av. Heroica Escuela Naval Militar sale al Blvd. Francisco Medina Ascencio junto a la Terminal Marítima: el punto de encuentro de Civitatis es la salida de Vallarta Adventures)",
+      "https://vallarta-adventures.com/en/contact-us (teléfono +52 322 226 8413 y oficinas: Puerto Mágico, Blvd. Francisco Medina Ascencio 30-G1; Av. Las Palmas 39-A, Nuevo Vallarta; no enlaza Instagram ni Facebook)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: la página de Vallarta Adventures existe (Las Caletas & Curso de Buceo). Civitatis no nombra al operador y su itinerario dice \"en minibús\" (a Las Caletas solo se llega por mar). Quedó sin confirmar: operator: Civitatis no lo dice; se deduce Vallarta Adventures por los puntos de encuentro, el lugar (Las Caletas solo lo usa esa operadora) y la edad mínima / civitatis: su itinerario dice que se llega 'en minibús a la playa de Las Caletas', lo que no cuadra (solo se llega por mar); revisar al reservar / viator/getyourguide: no encontré el bautismo de Vallarta Adventures como producto aparte / photos: es la costa camino a Las Caletas, no el sitio de buceo / instagram/facebook: el sitio de Vallarta Adventures no los enlaza; buscar las cuentas oficiales en el navegador"
+  },
+  {
+    "slug": "snorkel-en-los-arcos-de-mismaloya",
+    "name": "Snorkel en Los Arcos de Mismaloya",
+    "category": "Activities",
+    "neighborhood": "mismaloya",
+    "address": "Playa Mismaloya, Puerto Vallarta, Jal. (de ahí sale la lancha); punto de reunión: Calle Constitución 363, Puerto Vallarta",
+    "latitude": 20.532235,
+    "longitude": -105.291983,
+    "description_es": "Salida corta al Parque Nacional Marino Los Arcos de Mismaloya: el grupo se reúne en la calle Constitución de Puerto Vallarta, va en camión urbano hasta Mismaloya y ahí sube a una lancha que recorre los islotes, sus cuevas y las aves que anidan en ellos, con parada para snorkel en una zona protegida y tranquila. Buena para ver peces sin dedicar el día entero al mar; no admite menores de 6 años.",
+    "description_en": "A short outing to the Los Arcos de Mismaloya National Marine Park: the group meets on Constitución street in Puerto Vallarta, rides the local bus to Mismaloya and boards a small boat there to circle the islets, their sea caves and the seabirds nesting on them, with a snorkel stop in a calm, sheltered spot. Good for seeing fish without giving the whole day to the sea; no children under 6.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "medio día",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Los_Arcos_de_Mismaloya.jpg",
+        "author": "The Cosmonaut",
+        "license": "CC BY-SA 2.5 ca",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_de_Mismaloya.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Los_Arcos_National_Marine_Park_Arches_April_2023_01.jpg",
+        "author": "DarkNight0917",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_National_Marine_Park_Arches_April_2023_01.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/snorkel-arcos-mismaloya/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/snorkel-arcos-mismaloya/ (encuentro en Calle Constitución 363, camión a Mismaloya, lancha a Los Arcos, cuevas y aves, snorkel, 3 h 30 min, no admite menores de 6)",
+      "https://www.travelocity.com/es/things-to-do/null.a48579575.detalles-actividades (Los Arcos en lancha con encuentro en el centro y camión a Mismaloya, vendido a nombre de VallartaNatureTrips; visto solo en el buscador)",
+      "https://www.openstreetmap.org/node/4572199861 (coordenadas: nodo 'Playa Mismaloya' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026: Civitatis no dice quién la opera; \"VallartaNatureTrips\" era una deducción y se quitó. Quedó sin confirmar: operator: Civitatis no lo dice; VallartaNatureTrips sale de Travelocity con el mismo punto de encuentro y el mismo camión a Mismaloya. Confirmarlo al reservar y buscar su sitio o redes / address: Civitatis llama 'centro histórico' a Calle Constitución 363; confirmar la colonia / latitude/longitude: son de Playa Mismaloya (de donde sale la lancha), no del punto de reunión / getyourguide/viator: no busqué a fondo si el mismo operador vende ahí"
+  },
+  {
+    "slug": "paddle-surf-y-snorkel-en-los-arcos-de-mismaloya",
+    "name": "Paddle surf y snorkel en Los Arcos de Mismaloya",
+    "category": "Activities",
+    "neighborhood": "mismaloya",
+    "address": "Playa Mismaloya, Puerto Vallarta, Jal.",
+    "latitude": 20.532235,
+    "longitude": -105.291983,
+    "description_es": "Tour en tabla de remo de pie que empieza en la playa de Mismaloya: tras una clase corta en la arena, se rema por la costa hasta los islotes de Los Arcos, se hace snorkel en el parque marino y se vuelve remando al punto de salida. No pide experiencia en tabla pero sí algo de condición, y la edad mínima es de 15 años. El guía habla español, inglés y francés. Para quien prefiere llegar a Los Arcos con su propio esfuerzo y sin motor.",
+    "description_en": "A stand-up paddleboard tour that starts on Mismaloya beach: after a short lesson on the sand, you paddle along the shore to the Los Arcos islets, snorkel in the marine park and paddle back to the start. No board experience is needed, but you should be reasonably fit, and the minimum age is 15. The guide speaks Spanish, English and French. For people who'd rather reach Los Arcos under their own power, with no engine.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "snorkel",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Parque_Nacional_Marino_Los_Arcos_de_Mismaloya%2C_Puerto_Vallarta.jpg",
+        "author": "Andrew Milligan sumo",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Marino_Los_Arcos_de_Mismaloya,_Puerto_Vallarta.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/paddle-surf-snorkel-arcos-mismaloya/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/paddle-surf-snorkel-arcos-mismaloya/ (encuentro en Playa de Mismaloya, clase, remada hasta Los Arcos, snorkel, 3 h, guía en español, inglés y francés, edad mínima 15)",
+      "https://www.openstreetmap.org/node/4572199861 (coordenadas: nodo 'Playa Mismaloya' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026: Civitatis no dice quién la opera. Quedó sin confirmar: operator: Civitatis no lo dice. Candidato por el buscador: 'Vallarta SUP Adventure' (Expedia, 'Paddleboard adventure to the arches of Mismaloya', salida de Playa Mismaloya); no se pudo abrir para confirmarlo / getyourguide/viator: no encontré la misma actividad / latitude/longitude: son de Playa Mismaloya (OSM); confirmar el punto exacto de reunión en la playa"
+  },
+  {
+    "slug": "avistamiento-de-ballenas-desde-puerto-magico",
+    "name": "Avistamiento de ballenas en Puerto Vallarta",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Puerto Mágico, junto a la Terminal Marítima, Blvd. Francisco Medina Ascencio, Zona Hotelera Norte, Puerto Vallarta, Jal.",
+    "latitude": 20.654186,
+    "longitude": -105.240749,
+    "description_es": "Salida en barco de pocas horas desde Puerto Mágico, junto a la Terminal Marítima de Puerto Vallarta, para buscar ballenas jorobadas en la Bahía de Banderas en la temporada de invierno, de diciembre a marzo, cuando llegan a aparearse y a tener a sus crías. Lleva desayuno ligero y bebidas a bordo, y el guía explica lo que se va viendo; también es común ver delfines, tortugas y aves marinas. Una opción de medio día que deja libre el resto de la jornada.",
+    "description_en": "A boat trip of a few hours from Puerto Mágico, next to Puerto Vallarta's Maritime Terminal, to look for humpback whales in Banderas Bay during the winter season, December to March, when they come to mate and calve. A light breakfast and drinks are served on board and the guide explains what you're seeing; dolphins, sea turtles and seabirds often show up too. A half-day option that leaves the rest of your day free.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "ballenas",
+      "en barco",
+      "medio día",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/On_the_brink_of_breaching_%2819620372323%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:On_the_brink_of_breaching_(19620372323).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Humpback_display_%2819619292834%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Humpback_display_(19619292834).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/avistamiento-ballenas-puerto-vallarta/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/avistamiento-ballenas-puerto-vallarta/ (encuentro en Puerto Mágico, 3 h, desayuno y barra libre a bordo, guía en español e inglés, delfines, tortugas y aves)",
+      "https://wildlifeconnection.com/puerto-vallarta-whale-watching/ (temporada de ballenas en la bahía: 8 de diciembre a 23 de marzo)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: nodo 'Terminal marítima' de OpenStreetMap, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026: Civitatis no dice quién la opera. Quedó sin confirmar: operator: Civitatis no dice quién la opera y no lo pude deducir; confirmarlo al reservar / getyourguide: la de enlaces.ts (gyg-ballenas, t335466) no se pudo abrir (403) ni saber quién la opera; no se puso / latitude/longitude: son de la Terminal Marítima (OSM); Puerto Mágico no está en OpenStreetMap / la base ya tiene 'whale-watching-pv' (genérica): decidir si esta ficha la reemplaza"
+  },
+  {
+    "slug": "whale-watching-wildlife-connection",
+    "name": "Ballenas y delfines con biólogos — Wildlife Connection",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Club de yates Opequimar, frente al hotel Westin, Marina Vallarta, Puerto Vallarta, Jal. (oficina: Paseo de la Marina Sur 214, 48300)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Wildlife Connection es una empresa de biólogos marinos que estudia ballenas y delfines en la Bahía de Banderas desde 1998, y sus salidas apoyan esa investigación. En temporada, de diciembre a marzo, salen de Marina Vallarta en lanchas rápidas con toldo y grupos chicos, llevan hidrófono para oír el canto de las ballenas y explican cómo se reconoce a cada una por su cola. Para quien quiere entender lo que ve; no tiene límite de edad.",
+    "description_en": "Wildlife Connection is a team of marine biologists who have studied whales and dolphins in Banderas Bay since 1998, and their trips help fund that research. In season, December to March, they leave from Marina Vallarta on shaded fast boats with small groups, carry a hydrophone so you can hear the whales sing, and explain how each whale is identified by its tail. For people who want to understand what they're seeing; no age limit.",
+    "price_range": 2,
+    "phone": "+52 322 225 3621",
+    "website": "https://wildlifeconnection.com/puerto-vallarta-whale-watching/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Wildlife Connection",
+    "tags": [
+      "ballenas",
+      "en barco",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_marine_biologists_on_the_tour_identify_the_whales_by_their_tail_markings._%2820055331669%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_marine_biologists_on_the_tour_identify_the_whales_by_their_tail_markings._(20055331669).jpg"
+      }
+    ],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Whale-and-Dolphin-Watching-with-a-Biologist-in-Puerto-Vallarta/d630-161887P4"
+    },
+    "sources": [
+      "https://wildlifeconnection.com/puerto-vallarta-whale-watching/ (salida en Opequimar frente al Westin, temporada 8 dic–23 mar, 4 h y media, lanchas de 27 y 33 pies con toldo, grupos de 12 a 20, hidrófono, guías biólogos, sin límite de edad)",
+      "https://wildlifeconnection.com/about-us/ (fundada en 1998 por la bióloga María Eugenia Rodríguez y el fotógrafo Eduardo Lugo; investigación con ballenas y delfines en la bahía)",
+      "https://wildlifeconnection.com (teléfono +52 322 225 3621, oficina en Paseo de la Marina Sur 214; publicación de julio de 2025; no enlaza Instagram ni Facebook)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/whale-and-dolphin-watching-with-a-biologist-in-puerto-vallarta-161887P4 (espejo del catálogo de Viator: producto 161887P4, 'Whale and Dolphin Watching with a Biologist in Puerto Vallarta'; los revendedores lo atribuyen a Wildlife Connection)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "7 dic 2026, navegador: Viator 161887P4 es de Wildlife Connection (supplier) y sigue a la venta; su sitio funciona y el teléfono coincide. Sale de Opequimar (no está en OpenStreetMap: sin coordenadas). Quedó sin confirmar: viator: la URL se armó con el código 161887P4 visto en espejos; no se pudo abrir (403). Confirmar en el navegador que existe y que es de Wildlife Connection / latitude/longitude: Opequimar no está en OpenStreetMap; faltan coordenadas / instagram/facebook: el sitio no los enlaza (la ficha vieja decía @wildlifeconnectionpv, sin fuente); buscar las oficiales y que tengan actividad 2025–2026 / sigue operando: el sitio tiene una publicación de julio de 2025 y la temporada sin año; confirmar fechas de la temporada 2026–2027"
+  }
+]

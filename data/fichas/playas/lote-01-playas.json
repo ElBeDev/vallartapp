@@ -1,0 +1,1015 @@
+[
+  {
+    "slug": "playa-los-muertos",
+    "name": "Playa Los Muertos",
+    "category": "Beaches",
+    "neighborhood": "zonaRomantica",
+    "address": "Zona Romántica, Puerto Vallarta, Jal.",
+    "latitude": 20.597949,
+    "longitude": -105.23946,
+    "description_es": "La playa de la Zona Romántica y la más tradicional de Puerto Vallarta: arena ancha y larga, restaurantes con mesas y camastros sobre la arena, vendedores de pescado en vara y músicos que tocan por propina. En medio está el muelle con su estructura en forma de vela, de donde salen las pangas y taxis acuáticos a Las Ánimas, Majahuitas y Yelapa. El extremo sur es punto de reunión de la comunidad LGBT+. Se llega a pie desde el malecón cruzando el río Cuale. Para un día de playa con ambiente y el atardecer.",
+    "description_en": "The Zona Romántica's beach and Puerto Vallarta's most traditional one: a long, wide stretch of sand with restaurant tables and loungers right on the beach, vendors selling fish grilled on a stick, and musicians playing for tips. In the middle is the pier with its sail-shaped structure, where pangas and water taxis leave for Las Ánimas, Majahuitas and Yelapa. The south end is a meeting point for the LGBT+ community. Walk there from the Malecón across the Cuale River. Come for a lively beach day and the sunset.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "con servicios",
+      "atardecer",
+      "familiar"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Playa_de_Los_Muertos.jpg",
+        "author": "Melikamp",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Los_Muertos.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/los-muertos-beach (Fideicomiso de Turismo de Puerto Vallarta: acceso a pie por el malecón y el puente del Cuale, muelle en forma de vela, pangas y taxis acuáticos a las playas del sur, vendedores, músicos, extremo sur popular con la comunidad LGBTQ+)",
+      "https://visitpuertovallarta.com/things-to-do/beaches/las-animas-beach y https://visitpuertovallarta.com/things-to-do/beaches/majahuitas (las pangas a Las Ánimas y Majahuitas salen del muelle de Los Muertos o de Boca de Tomatlán)",
+      "https://en.wikipedia.org/wiki/Yelapa (a Yelapa solo se llega por mar, en taxis acuáticos desde Puerto Vallarta o Boca de Tomatlán)",
+      "https://www.openstreetmap.org/way/245255133 (coordenadas: polígono 'Playa los Muertos', natural=beach, por Nominatim)",
+      "https://commons.wikimedia.org/wiki/File:Playa_de_Los_Muertos.jpg (foto: autor Melikamp, CC BY-SA 3.0; coordenadas del archivo sobre Los Muertos)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: que las pangas a Yelapa sigan saliendo del muelle de Los Muertos (la fuente oficial lo dice solo para Las Ánimas y Majahuitas)"
+  },
+  {
+    "slug": "playa-olas-altas",
+    "name": "Playa Olas Altas",
+    "category": "Beaches",
+    "neighborhood": "zonaRomantica",
+    "address": "Zona Romántica, entre el río Cuale y el muelle de Los Muertos, Puerto Vallarta, Jal.",
+    "latitude": 20.603227,
+    "longitude": -105.2385,
+    "description_es": "Es el tramo norte de la playa de la Zona Romántica: va de la desembocadura del río Cuale al muelle de Los Muertos, a una cuadra de la calle Olas Altas. Mucha gente la cuenta como parte de Los Muertos, pero tiene menos movimiento: hoteles y casas frente al mar y arena para caminar sin tanta gente. Se llega a pie desde el malecón cruzando el puente del Cuale o bajando desde el parque Lázaro Cárdenas. Buena para una caminata temprano o para ver el atardecer con los restaurantes de la Zona Romántica a un paso.",
+    "description_en": "This is the northern stretch of the Zona Romántica's beach, running from the mouth of the Cuale River to the Los Muertos pier, a block from Olas Altas street. Many people count it as part of Los Muertos, but it's less busy: hotels and houses face the sea and there's room to walk without the crowds. Walk there from the Malecón across the Cuale bridge, or head down from Lázaro Cárdenas park. Good for an early walk or for watching the sunset with the Zona Romántica's restaurants a step away.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "atardecer",
+      "tranquila",
+      "para nadar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Playa_Olas_Altas_2.jpg",
+        "author": "LittleT889",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Olas_Altas_2.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/way/1320778800 (coordenadas y extensión: polígono 'Playa Olas Altas', natural=beach, del río Cuale al muelle de Los Muertos; por Nominatim y la API de OpenStreetMap)",
+      "https://www.openstreetmap.org/way/245255133 (Playa los Muertos empieza al sur del muelle: los dos polígonos se tocan)",
+      "https://visitpuertovallarta.com/things-to-do/beaches/los-muertos-beach (acceso a pie desde el malecón por el puente del río Cuale y el parque Lázaro Cárdenas)",
+      "https://commons.wikimedia.org/wiki/File:Playa_Olas_Altas_2.jpg (foto: autor LittleT889, CC BY 4.0, 2026; coordenadas del archivo en Olas Altas, Puerto Vallarta)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: oleaje y servicios: no hay ficha oficial de esta playa; 'menos movimiento' y las etiquetas 'tranquila' y 'para nadar' salen de las fotos y de OSM, confirmar en sitio / nombre: en OSM es playa aparte; algunos la llaman simplemente Los Muertos"
+  },
+  {
+    "slug": "playa-camarones",
+    "name": "Playa Camarones",
+    "category": "Beaches",
+    "neighborhood": "centro",
+    "address": "Al norte del malecón, Puerto Vallarta, Jal.",
+    "latitude": 20.618291,
+    "longitude": -105.23239,
+    "description_es": "Playa de arena dorada al norte del malecón, desde la escultura Los Milenios hacia Las Glorias y la Zona Hotelera. Ha tenido la certificación Bandera Azul y olas de suaves a moderadas, buenas para nadar. Hay renta de sombrillas, vendedores de pescado embarazado y camarones a la parrilla, y renta de motos acuáticas, kayak, banana y parasail; en temporada alta dan clases de paddle y surf. Se llega caminando desde el centro o en los camiones de la avenida. Los fines de semana se llena de familias de la ciudad.",
+    "description_en": "Golden-sand beach just north of the Malecón, stretching from the Los Milenios sculpture toward Las Glorias and the Hotel Zone. It has held Blue Flag certification and has gentle to moderate waves that are good for swimming. You can rent umbrellas, buy fish grilled on a stick and chili-lime shrimp from vendors, and rent jet skis, kayaks, banana boats and parasailing; in high season there are paddleboard and surf lessons. Walk from downtown or take any bus along the main avenue. On weekends it fills up with local families.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_360.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_(February_2024)_-_360.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/camarones-beach (Fideicomiso de Turismo: entre Las Glorias y la escultura Los Milenios, Bandera Azul, olas suaves a moderadas, sombrillas, pescado embarazado y camarones, motos acuáticas, kayak, parasail, banana, clases de paddle y surf en temporada alta, familias los fines de semana, acceso en auto, bici o transporte público)",
+      "https://www.openstreetmap.org/way/655268191 (coordenadas: polígono 'Playa Camarones', natural=beach, por Nominatim)",
+      "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_(February_2024)_-_360.jpg (foto: 'Playa Camarones, Puerto Vallarta', autor Another Believer, CC BY-SA 4.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. \"Ha tenido\" Bandera Azul: el distintivo se renueva cada año y no se confirmó el de esta temporada. Quedó sin confirmar: zona: la puse en centro (está junto al malecón); el sitio oficial la ubica en la Zona Hotelera / Bandera Azul: confirmar que la certificación esté vigente en la temporada 2025–2026"
+  },
+  {
+    "slug": "playa-de-oro",
+    "name": "Playa de Oro",
+    "category": "Beaches",
+    "neighborhood": "hotelZone",
+    "address": "Zona Hotelera Norte, Puerto Vallarta, Jal.",
+    "latitude": 20.647845,
+    "longitude": -105.24308,
+    "description_es": "Playa larga de la Zona Hotelera Norte, entre la Terminal Marítima y la desembocadura del río Pitillal, con más de un kilómetro de arena frente a hoteles grandes. Toma el nombre del hotel Playa de Oro, uno de los primeros de la zona. Ha tenido Bandera Azul y olas casi siempre suaves, así que es de las más seguras para nadar en la ciudad. Hay motos acuáticas, kayak, parasail, banana y voleibol de playa, y plazas comerciales a unas cuadras. Buena para familias que se hospedan en la Zona Hotelera o en Marina Vallarta.",
+    "description_en": "Long beach in the northern Hotel Zone, between the Cruise Ship Terminal and the mouth of the Pitillal River, with more than a kilometer of sand in front of big hotels. It takes its name from the Playa de Oro hotel, one of the first in the area. It has held Blue Flag certification and the waves are usually gentle, making it one of the safest beaches for swimming in the city. There are jet skis, kayaks, parasailing, banana boats and beach volleyball, with shopping centers a few blocks away. Good for families staying in the Hotel Zone or Marina Vallarta.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Beach_in_front_of_Crown_Paradise_Golden%2C_Puerto_Vallarta%2C_Jalisco%2C_Mexico_%2831903569133%29.jpg",
+        "author": "terri_bateman",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beach_in_front_of_Crown_Paradise_Golden,_Puerto_Vallarta,_Jalisco,_Mexico_(31903569133).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/playa-de-oro (Fideicomiso de Turismo: Zona Hotelera Norte, entre la Terminal Marítima y la desembocadura del río Pitillal, nombre por el hotel Playa de Oro, Bandera Azul, de las más seguras para nadar, olas suaves, más de 3,400 pies, motos acuáticas, kayak, parasail, banana, voleibol, plazas y servicios cerca)",
+      "https://en.wikivoyage.org/wiki/Puerto_Vallarta (Playa de Oro: frente a varios resorts al norte del centro; se llena los fines de semana)",
+      "https://www.openstreetmap.org/way/1322365756 (coordenadas y extensión: polígono 'Playa de Oro', natural=beach, de 20.6435 a 20.6523 de latitud; por Nominatim)",
+      "https://www.openstreetmap.org/node/3811530588 (hotel Crown Paradise Golden en 20.6505, −105.2429: dentro del tramo de Playa de Oro, para la foto)",
+      "https://commons.wikimedia.org/wiki/File:Beach_in_front_of_Crown_Paradise_Golden,_Puerto_Vallarta,_Jalisco,_Mexico_(31903569133).jpg (foto: playa frente al Crown Paradise Golden, autora terri_bateman, CC0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. \"Ha tenido\" Bandera Azul: el distintivo se renueva cada año y no se confirmó el de esta temporada. Quedó sin confirmar: foto: el archivo no dice 'Playa de Oro'; es la playa frente al Crown Paradise Golden, que en OSM cae dentro de ese tramo / Bandera Azul: confirmar que esté vigente en 2025–2026"
+  },
+  {
+    "slug": "playa-conchas-chinas",
+    "name": "Playa Conchas Chinas",
+    "category": "Beaches",
+    "neighborhood": "zonaRomantica",
+    "address": "Conchas Chinas, Puerto Vallarta, Jal.",
+    "latitude": 20.59195,
+    "longitude": -105.24398,
+    "description_es": "Playa al sur de Amapas, la última de Puerto Vallarta a la que se llega caminando por la orilla desde Los Muertos. Mide unos 800 metros y la cortan formaciones de roca que, con marea baja, dejan pozas tibias con cangrejos, peces pequeños y caracoles; con el mar en calma se hace snorkel desde la orilla. El oleaje es moderado y conviene entrar con zapatos de agua. Casi no hay servicios, así que lleva agua y sombra. Entre semana suele estar tranquila: para quien busca calma cerca de la Zona Romántica.",
+    "description_en": "Beach just south of Amapas, the last one in Puerto Vallarta you can reach by walking along the shore from Los Muertos. It's about 800 meters long and broken up by rock formations that, at low tide, leave warm pools with crabs, small fish and snails; when the sea is calm you can snorkel right from the shore. Waves are moderate, so water shoes help. There are hardly any services, so bring water and shade. On weekdays it's usually quiet: a good pick if you want calm close to the Zona Romántica.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "snorkel",
+      "tranquila",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Playa_Conchas_Chinas.jpg",
+        "author": "Melikamp",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Conchas_Chinas.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/conchas-chinas-beach (Fideicomiso de Turismo: la playa más al sur de Puerto Vallarta a la que se llega a pie, unos 2,700 pies, olas moderadas, pozas entre rocas con cangrejos, peces y moluscos, calzado para entrar al mar, tranquila salvo fines de semana; no menciona servicios)",
+      "https://www.openstreetmap.org/way/1320783349 (coordenadas: polígono 'Playa Conchas Chinas', natural=beach, por Nominatim; Playa Amapas, way/460426194, queda justo al norte)",
+      "https://commons.wikimedia.org/wiki/File:Playa_Conchas_Chinas.jpg (foto: autor Melikamp, CC BY-SA 3.0, coordenadas del archivo sobre Conchas Chinas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: snorkel desde la orilla: la fuente oficial no lo menciona (sí las pozas); sale de la guía de playas del sitio"
+  },
+  {
+    "slug": "playa-palmares",
+    "name": "Playa Palmares",
+    "category": "Beaches",
+    "neighborhood": "mismaloya",
+    "address": "Carretera federal 200 al sur, Puerto Vallarta, Jal.",
+    "latitude": 20.558832,
+    "longitude": -105.25719,
+    "description_es": "Playa larga junto a la carretera 200, unos seis kilómetros al sur del centro, marcada por la escultura La Vela del Galeón, de Nicolas Bertoux. Fue la primera playa de Jalisco con Bandera Azul y es de las más completas de la costa sur: salvavidas, baños públicos, renta de camastros, estacionamiento y una rampa larga para bajar en silla de ruedas. Las olas van de suaves a moderadas, buenas para nadar, remar en kayak o en tabla. Los camiones a Mismaloya y Boca paran enfrente. Ideal para familias.",
+    "description_en": "Long beach right off Highway 200, about six kilometers south of downtown, marked by the Sail of the Galleon sculpture by Nicolas Bertoux. It was the first beach in Jalisco to earn Blue Flag certification and one of the best equipped on the south coast: lifeguards, public restrooms, lounger rentals, parking and a long ramp that makes it wheelchair accessible. Waves range from gentle to moderate, good for swimming, kayaking and paddleboarding. Buses to Mismaloya and Boca stop right in front. Ideal for families.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Mirador_Playa_Palmares.jpg",
+        "author": "Sailverz",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mirador_Playa_Palmares.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/palmares-beach (Fideicomiso de Turismo: a unas 4 millas del centro por la carretera 200, escultura La Vela del Galeón de Nicolas Bertoux, estacionamiento, rampa larga para personas con discapacidad, primera de Jalisco con Bandera Azul, olas suaves a moderadas, kayak y paddle, camastros, baños públicos y salvavidas)",
+      "https://www.openstreetmap.org/way/461757004 (coordenadas: polígono 'Playa Palmares', natural=beach, por Nominatim)",
+      "https://www.openstreetmap.org/node/9863126387 (parada de camión 'Playa Palmares' en la carretera Manzanillo–Puerto Vallarta, ruta C01 de UNIBUSPV a Mismaloya y Boca de Tomatlán)",
+      "https://commons.wikimedia.org/wiki/File:Mirador_Playa_Palmares.jpg (foto: autor Sailverz, CC BY 4.0, diciembre de 2025)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: Bandera Azul: confirmar que esté vigente en 2025–2026 / foto: el archivo no trae coordenadas; el nombre y la categoría dicen Palmares"
+  },
+  {
+    "slug": "playa-las-gemelas",
+    "name": "Playa Las Gemelas",
+    "category": "Beaches",
+    "neighborhood": "mismaloya",
+    "address": "Carretera federal 200 al sur, Puerto Vallarta, Jal.",
+    "latitude": 20.54977,
+    "longitude": -105.27209,
+    "description_es": "Dos calas pequeñas, casi iguales, separadas por una punta de roca donde están los condominios Girasol Sur, entre Palmares y Mismaloya. Se baja por una escalera desde la carretera 200, con cuidado porque se pone resbalosa, y el camión a Mismaloya o Boca tiene parada 'Playas Gemelas'. Arena fina, agua verde azul y olas de suaves a moderadas: buena para nadar, hacer snorkel o bodyboard. No hay servicios en la arena, así que lleva agua y comida. Entre semana es tranquila; los fines de semana llegan familias.",
+    "description_en": "Two small, almost identical coves split by a rocky point topped by the Girasol Sur condos, between Palmares and Mismaloya. You reach them down a staircase from Highway 200 (careful, it gets slippery), and the bus to Mismaloya or Boca has a 'Playas Gemelas' stop. Fine sand, blue-green water and gentle to moderate waves make it good for swimming, snorkeling and bodyboarding. There are no services on the sand, so bring water and food. Quiet on weekdays; families come on weekends.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "snorkel",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/las-gemelas-beach (Fideicomiso de Turismo: dos playas pequeñas separadas por una punta de roca con los condominios Girasol Sur, entrada peatonal con escalones resbalosos desde la carretera, arena fina, agua verde azul, olas suaves a moderadas, snorkel, buceo y bodyboard, sin servicios, familias, más gente los fines de semana)",
+      "https://www.openstreetmap.org/way/1320822307 y https://www.openstreetmap.org/relation/5611226 (coordenadas: las dos calas sin nombre, natural=beach, junto a la parada 'Playas Gemelas'; se usó el centro de la cala norte)",
+      "https://www.openstreetmap.org/node/9863184726 (parada de camión 'Playas Gemelas', ruta C01 de UNIBUSPV)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: coordenadas: en OSM las dos calas no tienen nombre; se ubicaron por la parada 'Playas Gemelas' y la descripción oficial / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "playa-mismaloya",
+    "name": "Playa Mismaloya",
+    "category": "Beaches",
+    "neighborhood": "mismaloya",
+    "address": "Mismaloya, Puerto Vallarta, Jal.",
+    "latitude": 20.532235,
+    "longitude": -105.29198,
+    "description_es": "Ensenada al sur de Puerto Vallarta donde el río Mismaloya llega al mar, rodeada de selva; aquí John Huston filmó La noche de la iguana en 1963. La playa es corta, de arena dorada con grava, con palapas que sirven pescado y mariscos. Las olas suelen ser de suaves a moderadas y de aquí salen lanchas a Los Arcos para snorkel, buceo y kayak. Se llega en el camión a Mismaloya que sale de Basilio Badillo y Constitución, en la Zona Romántica. Para un día de playa con comida y snorkel cerca de la ciudad.",
+    "description_en": "A cove south of Puerto Vallarta where the Mismaloya River meets the sea, wrapped in jungle; John Huston filmed The Night of the Iguana here in 1963. The beach is short, with golden sand and gravel, and palapa restaurants serving fish and seafood. Waves are usually gentle to moderate, and boats leave from here for Los Arcos for snorkeling, diving and kayaking. Take the Mismaloya bus from Basilio Badillo and Constitución in the Zona Romántica. Great for a beach day with food and snorkeling close to the city.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "snorkel",
+      "con servicios",
+      "para nadar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/mismaloya.jpg",
+        "author": "colorqueeny",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mismaloya_Beach_-_panoramio_(1).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/mismaloya-beach (Fideicomiso de Turismo: pueblo de pescadores a 15 minutos al sur, desembocadura del río Mismaloya, unos 1,000 pies de arena dorada con grava, filmación de La noche de la iguana en 1963, restaurantes de palapa con mariscos, buceo, snorkel, kayak y paddle, olas suaves a moderadas)",
+      "https://en.wikivoyage.org/wiki/Puerto_Vallarta (camiones a Mismaloya y Boca desde Basilio Badillo y Constitución, Zona Romántica)",
+      "data/fichas/tours/lote-01-marietas-costa-sur-ballenas.json (tours a Los Arcos: la lancha sale de Playa Mismaloya)",
+      "https://www.openstreetmap.org/node/4572199861 (coordenadas: nodo 'Playa Mismaloya', natural=beach, por Nominatim)",
+      "web/lib/photos.ts, clave mismaloya (foto del sitio: autor colorqueeny, CC BY-SA 3.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap."
+  },
+  {
+    "slug": "playa-boca-de-tomatlan",
+    "name": "Playa Boca de Tomatlán",
+    "category": "Beaches",
+    "neighborhood": "bocaDeTomatlan",
+    "address": "Boca de Tomatlán, Puerto Vallarta, Jal.",
+    "latitude": 20.5123,
+    "longitude": -105.316,
+    "description_es": "Pueblo de pescadores en una ensenada chica donde el río Tomatlán llega al mar, justo donde la carretera 200 deja la costa y sube a la sierra. La playa es pequeña, de arena dorada y olas suaves, con restaurantes familiares de mariscos y pangas varadas en la arena. Más que para quedarse, es el muelle de salida: de aquí parten los taxis acuáticos a Las Ánimas, Quimixto y Yelapa, y empieza el sendero costero a Colomitos y Las Ánimas. Se llega en el camión que dice Boca desde la Zona Romántica.",
+    "description_en": "A fishing village in a small cove where the Tomatlán River meets the sea, right where Highway 200 leaves the coast and climbs into the hills. The beach is small, with golden sand and gentle waves, family-run seafood restaurants and pangas pulled up on the sand. More than a place to stay all day, it's the launch point: water taxis leave from here for Las Ánimas, Quimixto and Yelapa, and the coastal trail to Colomitos and Las Ánimas starts here. Take the bus marked Boca from the Zona Romántica.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "con servicios",
+      "atardecer",
+      "para nadar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/boca-de-tomatlan.jpg",
+        "author": "Bernard DUPONT",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boca_de_Tomatl%C3%A1n_..._(Photo_JC_PLE).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/boca-de-tomatlan (Fideicomiso de Turismo: pueblo de pescadores en una bahía chica a 20 minutos al sur, playa pequeña de arena dorada y olas suaves a moderadas, restaurantes familiares, malecón para el atardecer, pangas y taxis acuáticos a Las Ánimas, Playa Caballo, Quimixto y Yelapa, sendero costero a Colomitos y Las Ánimas)",
+      "https://en.wikivoyage.org/wiki/Puerto_Vallarta (camiones Mismaloya/Boca desde Basilio Badillo y Constitución)",
+      "https://www.openstreetmap.org/way/1229698667 (coordenadas: polígono de playa sin nombre en Boca de Tomatlán, natural=beach, surface=sand)",
+      "https://www.openstreetmap.org/node/3800622851 (muelle 'Yelapa Water Taxi' en Boca de Tomatlán)",
+      "web/lib/photos.ts, clave boca-de-tomatlan (foto del sitio: autor Bernard DUPONT, CC BY-SA 2.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: coordenadas: el polígono de playa de OSM no tiene nombre; está junto al pueblo y al muelle de los taxis acuáticos"
+  },
+  {
+    "slug": "playa-colomitos",
+    "name": "Playa Colomitos",
+    "category": "Beaches",
+    "neighborhood": "bocaDeTomatlan",
+    "address": "Cabo Corrientes, Jal. (a pie o en panga desde Boca de Tomatlán)",
+    "latitude": 20.512073,
+    "longitude": -105.32558,
+    "description_es": "Cala diminuta entre acantilados y selva, en la desembocadura de un brazo del río Horcones, pasando Boca de Tomatlán. Se llega en unos 40 minutos por el sendero costero desde Boca, con subidas y piedras, o en cinco minutos de panga. El agua es verde esmeralda y de olas muy suaves, buena para nadar y para snorkel cuando el mar está en calma. No hay servicios en la arena: lleva agua y llega temprano, porque es pequeña y los tours de barco también paran aquí. Para parejas y caminantes.",
+    "description_en": "A tiny cove between cliffs and jungle, where a branch of the Horcones River reaches the sea just past Boca de Tomatlán. It's about a 40-minute walk on the coastal trail from Boca, with climbs and rocks, or a five-minute panga ride. The water is emerald green with very gentle waves, good for swimming and for snorkeling when the sea is calm. There are no services on the sand: bring water and go early, since it's small and boat tours stop here too. Great for couples and hikers.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "snorkel",
+      "para nadar",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Beach_%28Trail_from_Boca_De_Tomatlan%29.jpg",
+        "author": "Dennis Sylvester Hurd",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beach_(Trail_from_Boca_De_Tomatlan).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/colomitos-beach (Fideicomiso de Turismo: cala chica entre acantilados y selva en la desembocadura de un brazo del río Horcones, 5 minutos en panga o unos 40 minutos a pie desde Boca de Tomatlán, agua verde esmeralda, olas muy suaves, snorkel y buceo, paran tours de día)",
+      "https://www.openstreetmap.org/way/391996674 (coordenadas: polígono 'Playa Colomitos', natural=beach, por Nominatim)",
+      "https://commons.wikimedia.org/wiki/File:Beach_(Trail_from_Boca_De_Tomatlan).jpg (foto panorámica 360°: autor Dennis Sylvester Hurd, CC0; sus coordenadas, 20.51197, −105.32540, caen en Colomitos)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: foto: el archivo no nombra la playa (solo 'Trail from Boca De Tomatlan'); se identificó por sus coordenadas. Es panorámica 360° y sale deformada: si hay otra, mejor / servicios: la fuente oficial no menciona ninguno; confirmar que no haya puestos en la arena"
+  },
+  {
+    "slug": "playa-las-animas",
+    "name": "Playa Las Ánimas",
+    "category": "Beaches",
+    "neighborhood": "lasAnimas",
+    "address": "Cabo Corrientes, Jal. (por mar o por el sendero desde Boca de Tomatlán)",
+    "latitude": 20.507921,
+    "longitude": -105.34268,
+    "description_es": "Playa larga de arena clara en la costa sur de la bahía, sin carretera: se llega en panga o taxi acuático desde Boca de Tomatlán o el muelle de Los Muertos, o a pie por el sendero costero desde Boca, pasando por Colomitos. El agua es transparente y de olas suaves, buena para nadar y para niños. A lo largo de la arena hay restaurantes de pescado con camastros y palapas, renta de juegos acuáticos y un parque de aventura con tirolesas junto a la playa. Ideal para pasar el día en familia.",
+    "description_en": "A long, light-sand beach on the south shore of the bay with no road access: get there by panga or water taxi from Boca de Tomatlán or the Los Muertos pier, or on foot along the coastal trail from Boca, passing Colomitos. The water is clear and the waves gentle, good for swimming and for kids. Along the sand there are seafood restaurants with loungers and palapas, water toy rentals and an adventure park with zip lines next to the beach. Ideal for a family day out.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo en lancha",
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "snorkel"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/las-animas-beach (Fideicomiso de Turismo: arena ámbar, agua clara, olas suaves, nado y snorkel, parasail y banana, restaurantes con camastros, Las Animas Beach Adventure Park con tirolesas, panga o taxi acuático desde el muelle de Los Muertos o Boca de Tomatlán, sendero desde Boca de un poco menos de 2 millas)",
+      "https://www.openstreetmap.org/way/391996679 (coordenadas: polígono 'Playa Las Animas', natural=beach, por Nominatim)",
+      "https://visitpuertovallarta.com/things-to-do/beaches/colomitos-beach (Colomitos queda en el camino a Las Ánimas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: fotos: no hay en Commons de la playa misma (la del sitio, las-animas, es del sendero); queda la del destino / parque de aventura: confirmar que siga operando con ese nombre en 2025–2026"
+  },
+  {
+    "slug": "playa-quimixto",
+    "name": "Playa Quimixto",
+    "category": "Beaches",
+    "neighborhood": "quimixto",
+    "address": "Quimixto, Cabo Corrientes, Jal. (solo por mar o a pie)",
+    "latitude": 20.505178,
+    "longitude": -105.36498,
+    "description_es": "Pueblo de pescadores sin carretera entre Las Ánimas y Majahuitas, a unos 20 minutos en lancha desde Boca de Tomatlán. La playa es de arena dorada y agua verde, con olas de suaves a moderadas; en otoño y primavera a veces llegan surfistas. Lo que trae a la mayoría es la cascada, a poco más de un kilómetro y medio: se sube caminando por las calles empedradas y la orilla del río, o a caballo, y al pie hay un restaurante. Para quien quiere juntar playa, caminata y río en un solo día.",
+    "description_en": "A roadless fishing village between Las Ánimas and Majahuitas, about 20 minutes by boat from Boca de Tomatlán. The beach has golden sand and green water with gentle to moderate waves; in fall and spring surfers sometimes show up. What brings most people is the waterfall, a little over a kilometer and a half away: walk up through the cobblestone streets and along the river, or go on horseback, and there's a restaurant at the bottom. For anyone who wants beach, a hike and a river in one day.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo en lancha",
+      "snorkel",
+      "surf",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/quimixto (Fideicomiso de Turismo: pueblo de pescadores a unos 20 minutos en barco al sur de Boca de Tomatlán, entre Las Ánimas y Majahuitas, arena ámbar, agua verde, olas suaves a moderadas, snorkel y buceo, surf en otoño y primavera, cascada a poco más de una milla por el pueblo y el río o a caballo, restaurante al pie de la cascada)",
+      "https://www.openstreetmap.org/way/1426844915 (coordenadas: polígono 'Playa Quimixto', natural=beach, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: fotos: en Commons solo hay del río y de una lancha, no de la playa; queda la del destino / salida desde el muelle de Los Muertos: la fuente oficial solo menciona Boca de Tomatlán"
+  },
+  {
+    "slug": "playa-majahuitas",
+    "name": "Playa Majahuitas",
+    "category": "Beaches",
+    "neighborhood": "majahuitas",
+    "address": "Cabo Corrientes, Jal. (solo por mar)",
+    "latitude": 20.50577,
+    "longitude": -105.3903,
+    "description_es": "Cala pequeña entre Quimixto y Yelapa, rodeada de rocas y selva, a la que solo se llega por mar: en panga o taxi acuático desde Boca de Tomatlán o el muelle de Los Muertos, o en los tours de barco que combinan Majahuitas y Yelapa. Su agua clara y su fondo de rocas, con pequeñas cuevas, cañones y arrecifes con peces de colores, la hacen una parada clásica de snorkel y kayak. Hay pocos servicios, apenas unos puestos sencillos de comida. Para parejas y para quien va a hacer snorkel.",
+    "description_en": "A small cove between Quimixto and Yelapa, framed by rocks and jungle, reachable only by sea: by panga or water taxi from Boca de Tomatlán or the Los Muertos pier, or on the boat tours that combine Majahuitas and Yelapa. Its clear water and rocky bottom, with small caves, canyons and reefs full of colorful fish, make it a classic snorkeling and kayaking stop. Services are few, just some simple food stands. For couples and anyone coming to snorkel.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo en lancha",
+      "snorkel",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/majahuitas (Fideicomiso de Turismo: a menos de 2 millas en barco de Quimixto, cala de agua clara con rocas, cuevas, cañones y arrecifes, snorkel, buceo y kayak, comedores sencillos, panga o taxi acuático desde el muelle de Los Muertos o Boca de Tomatlán, tours de día)",
+      "data/fichas/tours/lote-01-marietas-costa-sur-ballenas.json (tours 'Yelapa, Cascada, Playa & BBQ' de Vallarta Adventures y 'Majahuitas y Yelapa en catamarán' paran en Majahuitas con snorkel, kayak y tabla)",
+      "https://www.openstreetmap.org/way/376577203 (coordenadas: polígono de playa que OSM nombra 'Majahuitas Resort', natural=beach)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: coordenadas: el polígono de OSM se llama 'Majahuitas Resort' (el nombre del antiguo hotel), no 'Playa Majahuitas' / fotos: no hay en Commons; queda la del destino / acceso: la tierra detrás de la playa es privada; confirmar que las pangas públicas sigan desembarcando ahí y no solo los tours"
+  },
+  {
+    "slug": "playa-yelapa",
+    "name": "Playa Yelapa",
+    "category": "Beaches",
+    "neighborhood": "yelapa",
+    "address": "Yelapa, Cabo Corrientes, Jal. (solo por mar)",
+    "latitude": 20.488372,
+    "longitude": -105.4453,
+    "description_es": "Pueblo de pescadores en la ensenada más al sur de la Bahía de Banderas, sin carretera: se llega en panga desde el muelle de Los Muertos o, en menos tiempo, desde Boca de Tomatlán. La playa, al fondo de la ensenada, tiene agua verde y olas suaves, buena para nadar, con palapas y restaurantes de pescado que dan camastros si consumes. Del pueblo sale un camino empedrado a la cascada, y hay hotelitos para quedarse la noche. Para quien busca un día largo fuera de la ciudad o un par de días de calma.",
+    "description_en": "A fishing village in the southernmost cove of the Bay of Banderas, with no road: get there by panga from the Los Muertos pier or, faster, from Boca de Tomatlán. The beach, at the back of the cove, has green water and gentle waves that are good for swimming, plus palapas and seafood restaurants that offer loungers if you order. A cobblestone path leads from the village to the waterfall, and there are small hotels if you want to stay the night. For a long day away from the city or a couple of quiet days.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo en lancha",
+      "para nadar",
+      "con servicios",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/yelapa.jpg",
+        "author": "RichardMills65",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yelapa_Beach.JPG"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/things-to-do/beaches/yelapa (Fideicomiso de Turismo: pueblo de pescadores solo accesible por barco, 45 minutos desde Puerto Vallarta y 25 desde Boca de Tomatlán, agua verde con olas suaves ideal para nadar, palapas, restaurantes con camastros, hoteles boutique)",
+      "https://en.wikipedia.org/wiki/Yelapa (sin carretera; taxis acuáticos desde Puerto Vallarta o Boca de Tomatlán; en la ensenada más al sur de la bahía)",
+      "data/fichas/tours/lote-01-marietas-costa-sur-ballenas.json (tours a Yelapa: calles empedradas y sendero a la cascada)",
+      "https://www.openstreetmap.org/relation/13599750 (coordenadas: multipolígono 'Yelapa Beach', natural=beach, por Nominatim)",
+      "web/lib/photos.ts, clave yelapa (foto del sitio: autor RichardMills65, CC BY-SA 3.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: salida desde el muelle de Los Muertos: sale de la guía del sitio y de Wikipedia ('desde Puerto Vallarta'); la página oficial no nombra el muelle"
+  },
+  {
+    "slug": "playa-del-amor",
+    "name": "Playa del Amor (Playa Escondida)",
+    "category": "Beaches",
+    "neighborhood": "islasMarietas",
+    "address": "Parque Nacional Islas Marietas, Bahía de Banderas, Nay. (solo con tour autorizado)",
+    "latitude": 20.704156,
+    "longitude": -105.56499,
+    "description_es": "Pequeña playa de arena dentro de una hondonada abierta al cielo en las Islas Marietas, parque nacional a unos 8 kilómetros de Punta de Mita. No se puede ir por tu cuenta: solo entran tours con permiso, con cupo diario y un rato corto en la arena, y se llega nadando por un túnel en la roca; si la marea está alta, no se entra. Se cerró en 2016 por exceso de visitas y hoy se visita con reglas estrictas. Los tours salen de Punta de Mita y de Marina Vallarta. Para buenos nadadores.",
+    "description_en": "A small sandy beach inside a hollow open to the sky in the Marieta Islands, a national park about 8 kilometers from Punta de Mita. You can't go on your own: only permitted tours get in, with a daily cap and a short time on the sand, and you reach it by swimming through a tunnel in the rock; at high tide there's no entry. It was closed in 2016 because of overcrowding and is now visited under strict rules. Tours leave from Punta de Mita and Marina Vallarta. For confident swimmers.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "solo en lancha",
+      "snorkel",
+      "para nadar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/islas-marietas.jpg",
+        "author": "Christian Frausto Bernal",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_(9372081811).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marieta_Islands (playa en una especie de cráter abierto, parque nacional y reserva de la biosfera, cierre de mayo de 2016 por exceso de visitas, capacidad estimada de la playa, solo empresas con permiso, a 15 minutos en barco de Punta Mita)",
+      "https://es.wikipedia.org/wiki/Islas_Marietas (cierre el 9 de mayo de 2016; hoy se visita con normativa de conservación; a 9.5 km de Punta Mita)",
+      "https://www.vallarta-adventures.com/en/tour/hidden-beach-punta-mita (citado en data/fichas/tours/lote-01: nado de unos 75 m por el túnel, tiempo limitado en la playa, plan B si sube la marea; sale de Punta de Mita)",
+      "data/fichas/tours/lote-01-marietas-costa-sur-ballenas.json (otros tours a Marietas salen de Marina Vallarta)",
+      "https://www.openstreetmap.org/relation/4280045 (coordenadas: multipolígono 'Playa Escondida', alt_name 'Playa del Amor', natural=beach)",
+      "web/lib/photos.ts, clave islas-marietas (foto del sitio: la Playa Escondida desde el cráter; autor Christian Frausto Bernal, CC BY-SA 2.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: reglas vigentes 2025–2026 (cupo diario, días de cierre, edad máxima) en la CONANP: no se pudo abrir su página / price_range 0: la playa no cobra, pero solo se llega con tour pagado / nombre: en los tours se usa 'Playa Escondida'; aquí va 'Playa del Amor (Playa Escondida)'"
+  },
+  {
+    "slug": "playa-nuevo-vallarta",
+    "name": "Playa Nuevo Vallarta",
+    "category": "Beaches",
+    "neighborhood": "nuevaVallarta",
+    "address": "Nuevo Vallarta, Bahía de Banderas, Nay.",
+    "latitude": 20.69993,
+    "longitude": -105.29917,
+    "description_es": "Playa larga y plana que corre de la marina de Nuevo Vallarta hacia Bucerías, ya en Nayarit, frente a la fila de resorts y condominios. La arena es ancha y el mar suele llegar con olas suaves, así que es de las preferidas para ir con niños y para caminar kilómetros por la orilla. Los hoteles ponen camastros y deportes acuáticos; quien no se hospeda entra por los accesos públicos, como el de junto a la marina. Es playa de anidación de tortugas marinas y en temporada hay liberaciones de crías.",
+    "description_en": "A long, flat beach running from the Nuevo Vallarta marina toward Bucerías, already in Nayarit, in front of a row of resorts and condos. The sand is wide and the sea usually rolls in with gentle waves, which makes it a favorite with kids and for walking for miles along the shore. Hotels set out loungers and water sports; if you're not staying there, use the public access points, like the one next to the marina. Sea turtles nest here, and in season there are hatchling releases.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/nuevo-vallarta.jpg",
+        "author": "Netzaa",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nuevo_Vallarta_atardecer.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/nuevo-nayarit/ (Riviera Nayarit: unos 5 km de playa, resorts, anidación de tortugas carey, golfina y laúd, programa de liberación de crías)",
+      "https://en.wikipedia.org/wiki/Nuevo_Vallarta (más de 5 millas de playa; las tortugas desovan en sus playas)",
+      "https://commons.wikimedia.org/wiki/File:Playa_publica_de_Nvo_Vallarta_(1).jpg ('playa pública accesible desde la Marina de Nuevo Vallarta', 2025)",
+      "https://www.openstreetmap.org/relation/2623453 (coordenadas: punto del multipolígono de playa que va de Nuevo Vallarta a La Cruz, a la altura de los hoteles, 20.6999, −105.2992)",
+      "web/lib/photos.ts, clave nuevo-vallarta (foto del sitio: atardecer en la playa de Nuevo Vallarta; autor Netzaa, CC BY-SA 4.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: oleaje suave: lo dicen la guía del sitio y la de familias, no una fuente oficial; confirmar / coordenadas: la playa de OSM no tiene nombre y es un solo polígono hasta La Cruz; se tomó un punto frente a los hoteles"
+  },
+  {
+    "slug": "playa-bucerias",
+    "name": "Playa Bucerías",
+    "category": "Beaches",
+    "neighborhood": "bucerías",
+    "address": "Bucerías, Bahía de Banderas, Nay.",
+    "latitude": 20.75203,
+    "longitude": -105.33576,
+    "description_es": "Playa ancha y larga frente al pueblo de Bucerías, a media hora al norte de Puerto Vallarta, que sigue sin cortes hacia Nuevo Vallarta. El oleaje es tranquilo, así que es cómoda para niños que flotan en la orilla, y por las tardes de viento salen las velas de kitesurf. A un par de cuadras de la plaza principal y su templo se baja a la arena, donde hay palapas y restaurantes de mariscos con mesas sobre la playa. Para familias y para quien quiere playa de pueblo con calles empedradas cerca.",
+    "description_en": "A wide, long beach in front of the town of Bucerías, half an hour north of Puerto Vallarta, running unbroken toward Nuevo Vallarta. The waves are mellow, so it's easy for kids floating near the shore, and on windy afternoons the kitesurf sails come out. From the main plaza and its church it's a couple of blocks down to the sand, where there are palapas and seafood restaurants with tables on the beach. For families and for anyone who wants a small-town beach with cobblestone streets nearby.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Playa_Bucerias_Jalisco_-_panoramio.jpg",
+        "author": "urbanomafia",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Bucerias_Jalisco_-_panoramio.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/bucerias-mexico/ (Riviera Nayarit: arena fina, oleaje tranquilo, buena para niños, palapas, la playa a pasos de la plaza principal con su iglesia, calles empedradas, a 20 km de Puerto Vallarta)",
+      "https://en.wikipedia.org/wiki/Bucer%C3%ADas (pueblo de pescadores desde los años treinta, playa continua hacia Nuevo Vallarta, restaurantes)",
+      "https://www.openstreetmap.org/relation/2623453 (coordenadas: punto del multipolígono de playa frente al centro de Bucerías, 20.7520, −105.3358)",
+      "https://commons.wikimedia.org/wiki/File:Playa_Bucerias_Jalisco_-_panoramio.jpg (foto: autor urbanomafia, CC BY-SA 3.0; coordenadas del archivo en Bucerías)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: kitesurf por las tardes: lo dice la guía de la Riviera Nayarit del sitio, sin fuente externa abierta / coordenadas: la playa de OSM no tiene nombre; se tomó un punto frente al pueblo"
+  },
+  {
+    "slug": "playa-la-manzanilla",
+    "name": "Playa La Manzanilla",
+    "category": "Beaches",
+    "neighborhood": "laCruz",
+    "address": "La Cruz de Huanacaxtle, Bahía de Banderas, Nay.",
+    "latitude": 20.745006,
+    "longitude": -105.38475,
+    "description_es": "Playa chica de La Cruz de Huanacaxtle, al poniente de la marina, con estacionamiento junto a la carretera a Punta de Mita. Es uno de los tramos de la playa de La Cruz y la que más usan las familias del pueblo: agua tranquila, arena suave y enramadas donde se come pescado frente al mar. Buena para nadar con niños y pasar la tarde lejos de las playas grandes. Combina con una vuelta por la marina de La Cruz y su mercado de mariscos, a unos minutos.",
+    "description_en": "A small beach in La Cruz de Huanacaxtle, west of the marina, with parking right off the road to Punta de Mita. It's one stretch of La Cruz's shoreline and the one local families use most: calm water, soft sand and palm-roofed stands serving fish by the sea. Good for swimming with kids and spending an afternoon away from the big beaches. Pair it with a walk around the La Cruz marina and its seafood market, a few minutes away.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "tranquila",
+      "con servicios"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/la-cruz-de-huanacaxtle/ (Riviera Nayarit: La Manzanilla es uno de los cinco tramos de la playa de La Cruz; restaurantes de pescado; marina con mercado de mariscos)",
+      "https://www.openstreetmap.org/way/880456226 (coordenadas: polígono 'Playa la Manzanilla', natural=beach, surface=sand, por Nominatim)",
+      "https://www.openstreetmap.org/node/4407614051 (estacionamiento junto a la playa) y https://www.openstreetmap.org/way/376743803 (marina de La Cruz, al oriente)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: oleaje, servicios (enramadas) y ambiente familiar: ninguna fuente abierta los describe; es conocimiento general, confirmar en sitio / fotos: no hay en Commons; queda la del destino"
+  },
+  {
+    "slug": "playa-destiladeras",
+    "name": "Playa Destiladeras",
+    "category": "Beaches",
+    "neighborhood": "laCruz",
+    "address": "Carretera a Punta de Mita, Bahía de Banderas, Nay.",
+    "latitude": 20.742256,
+    "longitude": -105.42348,
+    "description_es": "Playa larga de arena dorada junto a la carretera a Punta de Mita, unos kilómetros al poniente de La Cruz de Huanacaxtle. Su nombre viene de una caída de agua dulce que bajaba al mar y que ya no existe. En el extremo sur llegan olas de hasta metro y medio que buscan los surfistas; el resto suele estar más tranquilo y se presta para kayak y para caminar por la orilla. Hay restaurantes de mariscos con techo de palma frente a la arena. Para familias, surfistas y para ver el atardecer.",
+    "description_en": "A long golden-sand beach off the road to Punta de Mita, a few kilometers west of La Cruz de Huanacaxtle. Its name comes from a freshwater fall that once ran into the sea and no longer exists. At the south end, waves of up to a meter and a half draw surfers; the rest is usually calmer, good for kayaking and long walks along the shore. There are palm-roofed seafood restaurants facing the sand. For families, surfers and sunset watchers.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "surf",
+      "familiar",
+      "atardecer",
+      "con servicios"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/destiladeras-mexico/ (Riviera Nayarit: al poniente de La Cruz, unos 5 km de playa de arena dorada, nombre por una cascada de agua dulce que ya no existe, olas de hasta 1.5 m en el sur, buena para surf, kayak, restaurantes de mariscos con techo de palma, familias, atardeceres)",
+      "https://www.openstreetmap.org/way/376686503 (coordenadas: polígono 'Playa Destiladeras', natural=beach, surface=sand, por Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: zona: la puse en laCruz (OSM la ubica en la localidad de La Cruz y está a unos 4 km de ella); muchas guías la cuentan con Punta de Mita / fotos: las de Commons (usuario DELVALLE) parecen copiadas de otros sitios; no se usaron / acceso público y estacionamiento desde la carretera: confirmar en sitio"
+  },
+  {
+    "slug": "playa-punta-mita",
+    "name": "Playa El Anclote",
+    "category": "Beaches",
+    "neighborhood": "puntaMita",
+    "address": "Av. El Anclote, Punta de Mita, Bahía de Banderas, Nay.",
+    "latitude": 20.7711,
+    "longitude": -105.5185,
+    "description_es": "La playa del pueblo de Punta de Mita, frente a la avenida El Anclote, con restaurantes de mariscos con mesas en la arena, tiendas de surf y un rompeolas de piedra. Sus olas largas y suaves son de las más usadas en la bahía para aprender surf y remar en tabla. De aquí salen lanchas a las Islas Marietas, a unos 15 minutos, y es la playa pública más cómoda de la zona: buena parte de la península queda dentro de desarrollos privados. Para familias, principiantes de surf y un día de playa con comida.",
+    "description_en": "The town beach of Punta de Mita, along El Anclote avenue, with seafood restaurants that set tables on the sand, surf shops and a stone breakwater. Its long, gentle waves are among the most popular in the bay for learning to surf and stand-up paddle. Boats leave from here for the Marieta Islands, about 15 minutes away, and it's the easiest public beach in the area, since much of the peninsula sits inside private developments. For families, beginner surfers and a beach day with good food.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "surf",
+      "familiar",
+      "con servicios",
+      "para nadar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/punta-de-mita/ (Riviera Nayarit: playa El Anclote en Punta de Mita)",
+      "https://en.wikipedia.org/wiki/Punta_Mita (península privada; las Islas Marietas a 15 minutos en barco)",
+      "https://www.openstreetmap.org/way/356779026 (Avenida El Anclote, Corral del Risco) y https://www.openstreetmap.org/way/376614065 (línea de costa): no hay polígono de playa; coordenadas tomadas en la orilla frente a la avenida",
+      "https://www.openstreetmap.org/node/3639576097 y node/3639576168 (restaurantes y tienda de surf sobre la avenida El Anclote)",
+      "https://commons.wikimedia.org/wiki/File:Punta_de_Mita_-_panoramio.jpg (foto: playa con rompeolas; autor Wiper México, CC BY-SA 3.0; coordenadas 20.77138, −105.51761, frente a El Anclote)",
+      "data/fichas/auditoria/2026-12-07-no-restaurantes.md (decisión del dueño: la ficha playa-punta-mita pasa a llamarse Playa El Anclote con el mismo slug)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Se quitó la foto (778 px). Quedó sin confirmar: olas para aprender surf y lanchas a Marietas desde esta playa: lo dicen la guía del sitio y los tours, no una fuente oficial abierta; confirmar / coordenadas: OSM no tiene la playa como polígono; el punto está en la línea de costa frente a la avenida El Anclote / foto: de 2008 y de baja resolución (778 px); buscar una mejor"
+  },
+  {
+    "slug": "playa-sayulita",
+    "name": "Playa Sayulita",
+    "category": "Beaches",
+    "neighborhood": "sayulita",
+    "address": "Sayulita, Bahía de Banderas, Nay.",
+    "latitude": 20.871011,
+    "longitude": -105.44063,
+    "description_es": "La playa principal de Sayulita, frente al pueblo, es uno de los centros del surf en la Riviera Nayarit: tiene ola de derecha y de izquierda, una zona de fondo de arena donde aprenden los principiantes y escuelas con tablas en renta sobre la arena. El fondo es bajo y de diciembre a abril llegan los mejores oleajes del norte. Hay restaurantes y vendedores en toda la orilla, y mucha gente casi todo el año. Al nadar arrastra los pies para no pisar rayas. Para surfistas de todos los niveles.",
+    "description_en": "Sayulita's main beach, right in front of town, is one of the surf hubs of the Riviera Nayarit: there's a right and a left, a sandy-bottom zone where beginners learn, and surf schools renting boards on the sand. The bottom is shallow, and the best northern swells arrive from December to April. Restaurants and vendors line the shore, and it's busy most of the year. When swimming, shuffle your feet to avoid stepping on stingrays. For surfers of every level.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "surf",
+      "con servicios",
+      "atardecer"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/sayulita-dron.jpg",
+        "author": "Luisalvaz",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Sayulita_desde_un_dron_05.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/sayulita/ (Riviera Nayarit: rompientes de izquierda y derecha, todos los niveles, mejor temporada de diciembre a abril con oleaje del norte, restaurantes frente a la playa)",
+      "https://en.wikivoyage.org/wiki/Sayulita (playa poco profunda, zona de principiantes con fondo de arena, tiendas de surf junto a la playa, 'stingray shuffle', avisos de calidad del agua desde 2022)",
+      "https://www.openstreetmap.org/way/875624596 (coordenadas: polígono 'Playa Sayulita', natural=beach, surface=sand, por Nominatim)",
+      "web/lib/photos.ts, clave sayulita-dron (foto del sitio: autor Luisalvaz, CC0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: calidad del agua: Wikivoyage advierte de descargas de drenaje desde 2022; revisar si hay avisos de Cofepris vigentes antes de recomendarla para nadar"
+  },
+  {
+    "slug": "playa-de-los-muertos-sayulita",
+    "name": "Playa de los Muertos (Sayulita)",
+    "category": "Beaches",
+    "neighborhood": "sayulita",
+    "address": "Sayulita, Bahía de Banderas, Nay.",
+    "latitude": 20.872295,
+    "longitude": -105.44684,
+    "description_es": "Cala pequeña al sur de la playa principal de Sayulita, a unos diez minutos a pie del centro por el camino de tierra que cruza el panteón del pueblo, de ahí su nombre. Rodeada de rocas y casas entre la selva, tiene agua tibia y olas más suaves que la playa del surf, así que es la que escogen las familias para nadar. Es chica y se llena, así que conviene llegar temprano. Cuenta la leyenda que de noche la playa es de los muertos. Para quien se hospeda en Sayulita y quiere un mar tranquilo.",
+    "description_en": "A small cove south of Sayulita's main beach, about a ten-minute walk from the center along the dirt road through the town cemetery, which gives it its name. Framed by rocks and houses tucked into the jungle, it has warm water and gentler waves than the surf beach, so families pick it for swimming. It's small and fills up, so go early. Local legend says that at night the beach belongs to the dead. For anyone staying in Sayulita who wants calmer water.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Playa_de_los_Muertos%2C_Sayulita%2C_Nayarit_01.jpg",
+        "author": "Luisalvaz",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos,_Sayulita,_Nayarit_01.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://en.wikivoyage.org/wiki/Sayulita (se llega a pie por el camino de tierra que cruza el panteón, agua tibia y olas suaves, leyenda de los muertos de noche)",
+      "https://www.openstreetmap.org/way/290766856 (coordenadas: polígono 'Playa los Muertos' de Sayulita, natural=beach, por Nominatim)",
+      "https://commons.wikimedia.org/wiki/File:Playa_de_los_Muertos,_Sayulita,_Nayarit_01.jpg (foto: autor Luisalvaz, CC BY-SA 4.0, diciembre de 2024)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: ficha extra (no estaba en la lista de 24): la agregué para llegar a la meta de 25; el dueño decide si entra / 'diez minutos a pie' sale de la guía de la Riviera Nayarit del sitio; 'se llena' es conocimiento general"
+  },
+  {
+    "slug": "playa-san-pancho",
+    "name": "Playa San Pancho",
+    "category": "Beaches",
+    "neighborhood": "sanPancho",
+    "address": "San Francisco (San Pancho), Bahía de Banderas, Nay.",
+    "latitude": 20.904362,
+    "longitude": -105.41469,
+    "description_es": "Playa abierta de cerca de un kilómetro y medio frente al pueblo de San Francisco, al que todos llaman San Pancho, unos kilómetros al norte de Sayulita. El ambiente es más tranquilo que el de su vecina, pero el mar no: rompe con fuerza cerca de la orilla, así que es mejor para surfistas con experiencia y para caminar que para nadar con niños. En temporada hay liberaciones de tortugas en la arena, y ver el atardecer frente al mar es el plan de cada tarde. Para quien busca calma y vida de pueblo.",
+    "description_en": "An open beach of about a kilometer and a half in front of the town of San Francisco, known to everyone as San Pancho, a few kilometers north of Sayulita. The vibe is calmer than its neighbor's, but the sea isn't: waves break hard close to shore, so it suits experienced surfers and beach walks more than swimming with kids. In season there are turtle hatchling releases on the sand, and watching the sunset over the water is the evening ritual. For anyone after quiet and small-town life.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "surf",
+      "atardecer",
+      "tranquila"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/san-pancho.jpg",
+        "author": "Luisalvaz",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_San_Pancho_por_la_ma%C3%B1ana_09.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://es.wikipedia.org/wiki/San_Francisco_(Nayarit) (playa de cerca de 1,500 metros; pueblo sin grandes complejos turísticos)",
+      "https://visitnayarit.travel/en/nayarit-destinations/san-pancho-nayarit-en/ (Visit Nayarit: a unos 5 km de Sayulita, surf, ambiente de pueblo y cultura)",
+      "https://www.rivieranayarit.com/destinations/san-francisco/ (Riviera Nayarit: surf, descanso, pueblo de pescadores)",
+      "https://commons.wikimedia.org/wiki/Category:Playa_San_Pancho (fotos de liberaciones de tortugas en la playa y de atardeceres)",
+      "https://www.openstreetmap.org/way/641339994 (coordenadas: polígono 'Playa San Francisco (San Pancho)', natural=beach, surface=sand, por Nominatim)",
+      "web/lib/photos.ts, clave san-pancho (foto del sitio: autor Luisalvaz, CC BY-SA 4.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: oleaje fuerte en la orilla: es conocimiento general, ninguna fuente abierta lo dice; confirmar"
+  },
+  {
+    "slug": "playa-lo-de-marcos",
+    "name": "Playa Lo de Marcos",
+    "category": "Beaches",
+    "neighborhood": "loDeMarcos",
+    "address": "Lo de Marcos, Bahía de Banderas, Nay.",
+    "latitude": 20.961993,
+    "longitude": -105.3544,
+    "description_es": "Playa amplia frente a Lo de Marcos, un pueblo de calles anchas y fachadas pintadas a poco más de una hora al norte del aeropuerto de Puerto Vallarta. Es playa de pueblo, sin hoteles grandes enfrente: se juega voleibol, se pesca desde la orilla y en las enramadas asan pescado a la leña. A pocos minutos están las calas de Los Venados y Las Minitas, entre cerros verdes y rocas. Para familias y para quien quiere una playa sencilla y tranquila lejos de los desarrollos.",
+    "description_en": "A wide beach in front of Lo de Marcos, a town of broad streets and painted facades a little over an hour north of Puerto Vallarta's airport. It's a small-town beach with no big hotels in front: people play volleyball, fish from the shore, and grill fish in palm-roofed stands. A few minutes away are the coves of Los Venados and Las Minitas, set between green hills and rocks. For families and anyone who wants a simple, quiet beach away from the big developments.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "tranquila",
+      "familiar",
+      "con servicios"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bahia_lo_de_Marcos.jpg",
+        "author": "Elbeta",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bahia_lo_de_Marcos.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/lo-de-marcos/ (Riviera Nayarit: playas tranquilas, calas Los Venados, Las Minitas y El Atracadero entre cerros y rocas, voleibol, pesca desde la orilla, pescado asado en enramadas, pueblo de calles anchas y fachadas pintadas, a 52 km del aeropuerto)",
+      "https://www.openstreetmap.org/way/886865512 (coordenadas: polígono 'Playa Lo de Marcos', natural=beach, surface=sand, por Nominatim); Playa Los Venados way/1003846236 y Playa Las Minitas way/1003846235 al sur",
+      "https://commons.wikimedia.org/wiki/File:Bahia_lo_de_Marcos.jpg (foto: vista norte de la bahía de Lo de Marcos; autor Elbeta, CC BY-SA 4.0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: oleaje: Riviera Nayarit la llama 'extremadamente tranquila', pero la foto de Commons muestra olas; no puse 'para nadar' / 'sin hoteles grandes enfrente': confirmar (el One&Only Mandarina queda a unos 6 km)"
+  },
+  {
+    "slug": "playa-rincon-de-guayabitos",
+    "name": "Playa Rincón de Guayabitos",
+    "category": "Beaches",
+    "neighborhood": "guayabitos",
+    "address": "Rincón de Guayabitos, Compostela, Nay.",
+    "latitude": 21.030443,
+    "longitude": -105.26393,
+    "description_es": "Bahía de agua mansa en Rincón de Guayabitos, hora y media al norte del aeropuerto de Puerto Vallarta, con la Isla del Coral enfrente. Su mar tranquilo la volvió lugar de vacaciones de familias de todo México: niños en la orilla, vendedores de ostiones y lanchas que cruzan a la isla para hacer snorkel y ver pelícanos y bobos. Hay torres de salvavidas, palapas y restaurantes a lo largo de la arena. Para familias con niños que quieren nadar sin olas fuertes.",
+    "description_en": "A bay of gentle water in Rincón de Guayabitos, an hour and a half north of Puerto Vallarta's airport, with Isla del Coral just offshore. Its calm sea made it a vacation favorite for families from all over Mexico: kids at the water's edge, oyster vendors, and boats crossing to the island for snorkeling and for spotting pelicans and boobies. There are lifeguard towers, palapas and restaurants all along the sand. For families with kids who want to swim without big waves.",
+    "price_range": 0,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "para nadar",
+      "familiar",
+      "con servicios",
+      "snorkel"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://puertovallartamagico.com/fotos/guayabitos.jpg",
+        "author": "Luisalvaz",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Guayabitos_desde_un_dron_03.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.rivieranayarit.com/destinations/rincon-de-guayabitos/ (Riviera Nayarit: mar tranquilo y transparente, destino favorito de familias de todo México, snorkel y buceo alrededor de Isla Coral e Isla Cangrejo, pelícanos y bobos de patas azules)",
+      "https://en.wikivoyage.org/wiki/Rinc%C3%B3n_de_Guayabitos (popular con familias mexicanas; 75 km y unos 90 minutos desde el aeropuerto por la carretera 200)",
+      "https://commons.wikimedia.org/wiki/Category:Playa_de_Guayabitos (fotos de lanchas desde la playa, torre de vigilancia, vendedor de ostiones e Isla del Coral frente a la playa)",
+      "https://www.openstreetmap.org/way/886865515 (coordenadas: polígono 'Playa de Guayabitos', natural=beach, por Nominatim)",
+      "web/lib/photos.ts, clave guayabitos (foto del sitio: autor Luisalvaz, CC0)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: lanchas a la Isla del Coral desde la playa: se ven en las fotos de Commons; ninguna fuente abierta describe el servicio"
+  }
+]

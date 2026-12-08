@@ -122,3 +122,7 @@ Regresar a la versión anterior: `ssh vps 'ln -sfn /var/www/vallarta/releases/<a
 - **No mandar `X-Forwarded-Proto` al sitio.** Con ese encabezado, el rewrite interno de `proxy.ts` (`/` → `/es`) Next lo trata como externo, intenta `https://localhost:3010` y la página da 500. Sin él funciona. Las canónicas no cambian, porque salen de `NEXT_PUBLIC_SITE_URL`.
 - **certbot junta nombres en un bloque** y puede dejar un dominio con el certificado de otro (`www.puertovallartamagico.com` quedó con el del `.tech` y no conectaba). El archivo de nginx se reescribió a mano con un bloque por certificado. Copia en el repo: `scripts/vps/nginx-vallarta.conf`.
 - **SSH se corta a veces en comandos largos.** Para tareas largas en el servidor, usar `systemd-run` o `nohup` y leer el log después.
+
+### Caché de compilación (7 dic 2026)
+
+`rsync --exclude .next` no borra la `.next` que ya estaba en `/var/www/vallarta/src/<app>/`, y `deploy-vps.sh` la copiaba a cada versión nueva. Con esa caché vieja de Turbopack la compilación de la web falló con "next/font/google queries have exactly one entry" (en local compilaba bien). El script ahora borra `$REL/.next` antes de compilar.

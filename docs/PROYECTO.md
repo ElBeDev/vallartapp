@@ -40,14 +40,15 @@ VallartApp/
 │   └── scripts/            # Seeds y utilidades de datos (.mjs, usan el node_modules del panel)
 ├── web/                    # Sitio público Next.js 16.3 (ver sección 4)
 ├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (nginx y PM2 del VPS)
-├── supabase/               # schema/vps-schema.sql (esquema completo, el que se usa), migrations/ y seed.sql (historia), functions/ (la original de push)
+├── supabase/               # schema/vps-schema.sql (esquema completo, el que se usa) y sus migraciones sueltas (2026-12-07-fichas.sql); migrations/ y seed.sql (historia), functions/ (la original de push)
+├── data/fichas/            # Lugares de la carga inicial, por categoría y lote (JSON): la base se llena desde aquí (LEEME.md)
 └── docs/
     ├── PROYECTO.md         # ← este archivo
     ├── lanzamiento.md      # Checklist de lanzamiento de la app 1.0
     ├── app-ios/            # roadmap.md y workflow.md de la app
     ├── datos/plan-de-fichas.md  # Cómo llenar la base: campos, fotos, enlaces de afiliado, lotes
     ├── infra/              # vps.md (sitio y panel en el VPS) y backend-vps.md (base, login, fotos)
-    └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, cambio-de-dominio.md, afiliados-urls-2026-12-06.md
+    └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, booking-inventario.md (hoteles ligados a Booking), cambio-de-dominio.md, afiliados-urls-2026-12-06.md
 ```
 
 Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode también. Se movieron con `git mv` (el historial se conserva) y se subió todo en el commit `641fda6` del 6 dic 2026.
@@ -264,6 +265,8 @@ Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 | 7 dic 2026 | **Sitio y panel al VPS de Hostinger** (el de Suki), fuera de Vercel | Más control y un solo servidor para varias webs. nginx + PM2 + certbot, compilando con prioridad baja para no afectar a Suki. Ver `infra/vps.md` |
 | 7 dic 2026 | La marca sigue siendo **Vallarta Mágico** (no "Puerto Vallarta Mágico") | Así le dicen en México y los extranjeros, y el nombre completo es muy largo para la marca. La ciudad va completa en el dominio y en los textos |
 | 7 dic 2026 | **Dominio definitivo: puertovallartamagico.com** (Hostinger); `vallartamagico.tech` redirige ahí | `.com`, con el nombre completo de la ciudad, como `tequismagico.com`, y sin chocar con `vallartamagico.com` (de la operadora). Comparación de opciones y plan en `web/cambio-de-dominio.md` |
+| 7 dic 2026 | **Las fichas viven en el repo** (`data/fichas/`) y se cargan con `cargar_fichas.mjs`; cada una se **corrobora en el navegador** (sitio, redes, páginas de reserva, fotos) antes de marcarla verificada, y solo las verificadas van a Google y a "Recomendados" | Lo capturado directo en Supabase se perdió sin copia. Booking, Expedia y Viator bloquean a los scripts, así que la comprobación que cuenta es la del navegador. Plan: `datos/plan-de-fichas.md` |
+| 7 dic 2026 | Cada ficha tiene `slug` y `ref_code` (`VM-H001`) en la base, y sus páginas en las plataformas en `listing_links` | La URL ya no depende del nombre; el `ref_code` va en el sid de cada clic y en el WhatsApp para saber qué ficha vendió. Igual que Tequis |
 | 6 dic 2026 | Modelo de caché clásico (`revalidate = 300`), sin Cache Components | Igual que Tequis; `revalidate` tiene que ser un número literal |
 | 6 dic 2026 | En los textos la ciudad se llama siempre **Puerto Vallarta**, nunca "Vallarta" a secas (la palabra gigante del pie también) | Es su nombre oficial: fundada en 1851 como Las Peñas de Santa María de Guadalupe, municipio y nombre actual desde 1918 en honor a Ignacio L. Vallarta. La ruta pasó a `/rutas/puerto-vallarta-en-3-dias` |
 
@@ -282,12 +285,12 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 - [ ] **SMTP para GoTrue** (enlace mágico, código y recuperar contraseña). Mientras tanto las cuentas con correo y contraseña se confirman solas.
 - [ ] **Llave `.p8` de APNs** para los avisos push (`/etc/vallarta/push.env`). Sin ella los avisos solo se guardan en la bandeja de la app.
 - [ ] **Revocar el token personal de Supabase** (`sbp_33ff…`) que estuvo escrito en `web-admin/scripts/seed_*.mjs` y sigue en el historial de git. Después se puede borrar el proyecto o la cuenta de Supabase.
-- [ ] Llenar la base con fichas reales y sus enlaces de afiliado: plan en [`datos/plan-de-fichas.md`](datos/plan-de-fichas.md) (meta ~255 fichas; hoteles y tours primero).
+- [ ] Llenar la base con fichas reales y sus enlaces de afiliado: plan en [`datos/plan-de-fichas.md`](datos/plan-de-fichas.md) (meta ~255 fichas; hoteles y tours primero). **7 dic 2026:** base migrada (slug, `ref_code`, `listing_links`, descripciones ES/EN, créditos, verificación), zonas unificadas y calificaciones copiadas en 0; scripts `revisar_fichas.mjs` y `cargar_fichas.mjs` listos; **Cargadas el mismo día 142 fichas verificadas en el navegador** (58 hoteles, 54 de ellos con Booking; 31 tours; 25 playas; 10 yates; 8 de compras; 7 de autos; 3 spas) y publicados la web y el panel. Faltan restaurantes y bares (paso 10 del plan) y los pendientes de la sección 12.
 
 ### Sitio público
 
 - [x] El sitio ya sale con datos reales de la API del VPS (fichas, categorías, mapa con 114 lugares con coordenadas).
-- [ ] Revisar si las descripciones de la base están en español o en inglés: la web las muestra tal cual **en las dos versiones** (no se traducen). Si conviene, agregar descripciones en inglés a la base o un archivo de traducciones por id, como `lib/i18n/data-en.ts` de Tequis.
+- [x] Descripciones por idioma: `description_es` y `description_en` en la base (7 dic 2026); la web muestra la del idioma de la página y, si falta, la vieja `description`. Las fichas nuevas traen las dos.
 - [x] Nombre: **Vallarta Mágico** (6 dic 2026).
 - [x] Dominio provisional: **vallartamagico.tech** (Hostinger, comprado el 6 dic 2026, vence el 7 dic 2027).
 - [x] Publicado en Vercel (`vallarta-web`) el 6 dic 2026.

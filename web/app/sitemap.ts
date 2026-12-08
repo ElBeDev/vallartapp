@@ -25,7 +25,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...DESTINATIONS.map((d) => `/destinos/${d.slug}`),
     ...CATEGORIES.map((c) => `/que-hacer/${c.key}`),
     ...ARTICLES.map((a) => `/${a.section}/${a.slug}`),
-    ...places.map((p) => `/lugar/${p.slug}`),
+    // Solo fichas corroboradas: las demás llevan noindex (plan de fichas).
+    ...places.filter((p) => p.verified).map((p) => `/lugar/${p.slug}`),
     ...events.map((e) => `/eventos/${e.slug}`),
   ];
   const url = (p: string) => `${SITE_URL}${p === '/' ? '' : p}`;

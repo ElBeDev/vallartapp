@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "la-isla-puerto-vallarta",
+    "name": "La Isla Puerto Vallarta",
+    "category": "Shopping",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2479, Zona Hotelera, Puerto Vallarta, Jal.",
+    "latitude": 20.6444445,
+    "longitude": -105.2382111,
+    "description_es": "Centro comercial al aire libre sobre el bulevar Francisco Medina Ascencio, en la Zona Hotelera, con los locales repartidos alrededor de una isla y canales de agua, de donde sale el nombre. Tiene tiendas de ropa de cadenas nacionales e internacionales, restaurantes y un cine con salas VIP. Queda a mano para los hoteles de la Zona Hotelera y es buen refugio para una tarde de lluvia; en los meses de calor conviene ir al caer el sol, porque se camina al aire libre.",
+    "description_en": "Open-air shopping center on Francisco Medina Ascencio boulevard in the Hotel Zone, with shops laid out around a small island and water channels, which is where the name comes from. It has clothing stores from Mexican and international chains, restaurants and a movie theater with VIP screens. It's handy for the Hotel Zone hotels and a good plan for a rainy afternoon; in the hot months go around sunset, since you walk outdoors.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/way/460426190 (coordenadas: La Isla Shopping Village, shop=mall, editado en nov 2025)",
+      "https://www.hoteles.com/go/mexico/best-shopping-malls-puerto-vallarta (no se pudo abrir, 429; del extracto del buscador: dirección Blvd. Francisco Medina Ascencio 2479, centro comercial al aire libre, tiendas alrededor de una pequeña isla, cine con sala VIP, marcas de ropa)",
+      "https://www.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/things-to-do/shopping/reviews/la-isla-shopping-village-s843451 (reseña de Fodor's; no se pudo abrir, 403)",
+      "https://laislapuertovallarta.mx (el dominio que era del centro comercial hoy redirige a un directorio de terceros, mrplayas.com)"
+    ],
+    "por_comprobar": [
+      "que siga operando y con qué tiendas: no se halló fuente oficial de 2025-2026 (su dominio laislapuertovallarta.mx redirige a un directorio)",
+      "sitio, teléfono y redes oficiales",
+      "nombre: en OSM y guías sale como 'La Isla Shopping Village'",
+      "dirección (número 2479) y descripción: de guías de Hoteles.com y Airbnb vistas solo en el buscador"
+    ],
+    "verified_at": null,
+    "notes": "7 dic 2026, fuera de la carga: Su dominio redirige a un directorio; no hay fuente oficial 2025–2026."
+  },
+  {
+    "slug": "art-and-market-marina-vallarta",
+    "name": "Art & Market Marina Vallarta",
+    "category": "Shopping",
+    "neighborhood": "marina",
+    "address": "Malecón de Marina Vallarta (calle Popa s/n), Marina Vallarta, Puerto Vallarta, Jal.",
+    "latitude": 20.6673832,
+    "longitude": -105.2492504,
+    "description_es": "Mercado nocturno de los jueves a lo largo del malecón de Marina Vallarta, entre los yates y los restaurantes de la marina. Reúne más de 200 puestos de productos locales: artesanía, decoración, textiles y ropa de playa, vinos, tequila y raicilla, productos orgánicos y comida, con música en vivo. Nació en 2012 y es de temporada: va de finales de octubre a mayo. Buen plan para una noche de jueves si te hospedas en la Marina o en la Zona Hotelera.",
+    "description_en": "Thursday night market along the Marina Vallarta boardwalk, between the yachts and the marina's restaurants. It brings together more than 200 stalls of local products: crafts, home décor, textiles and beachwear, wine, tequila and raicilla, organic goods and food, with live music. It started in 2012 and is seasonal, running from late October to May. A good Thursday night plan if you're staying in the Marina or the Hotel Zone.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Artandmarketpv/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/events/art-market-marina-vallarta-2025-2026 (jueves de 18:00 a 22:00, del 30 oct 2025 al 14 may 2026, más de 200 expositores, qué se vende; Facebook 'Art & Market Marina Vallarta')",
+      "https://mexiconewsdaily.com/lifestyle/puerto-vallarta-dia-de-muertos-pga-tour-heat-awards/ (28 oct 2026: la temporada 2026-2027 abre el jueves 29 de octubre)",
+      "https://visitpuertovallarta.com/blog/a-quick-guide-to-buying-local-in-puerto-vallarta-olas-altas-marina-street-markets (2022: fundado en 2012 por Nelly Wulff; Facebook https://www.facebook.com/Artandmarketpv/)",
+      "https://www.openstreetmap.org/way/25306135 (coordenadas: calle Popa, Marina Vallarta; el mercado ocupa el malecón)"
+    ],
+    "por_comprobar": [
+      "coordenadas: son las de la calle Popa en OSM; el mercado se extiende por el malecón",
+      "página de Facebook: sale en un artículo de 2022, falta abrirla y ver actividad reciente",
+      "una guía de abril de 2026 (Vallarta Adventures) dice viernes de 10:00 a 14:00; Visit Puerto Vallarta y Mexico News Daily dicen jueves por la noche"
+    ],
+    "verified_at": null,
+    "notes": "7 dic 2026, fuera de la carga: Sin sitio ni redes; el día cambia según la fuente."
+  }
+]

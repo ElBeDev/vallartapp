@@ -1,8 +1,12 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { PageHero } from '@/components/PageHero';
-import { alternates, langOf, tr } from '@/lib/i18n';
+import Link from 'next/link';
+import { PageHero, SectionTitle } from '@/components/PageHero';
+import { getPlaces } from '@/lib/data';
+import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { photo, PHOTOS, type PhotoKey } from '@/lib/photos';
+
+export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/creditos'>): Promise<Metadata> {
   const lang = langOf(await params);
@@ -18,6 +22,8 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/creditos'>
 export default async function CreditsPage({ params }: PageProps<'/[lang]/creditos'>) {
   const lang = langOf(await params);
   const t = tr(lang);
+  // Fotos de las fichas (columna photo_credits): cada una con su autor y licencia.
+  const placeCredits = (await getPlaces()).flatMap((p) => p.photoCredits.filter((c) => p.photos.includes(c.url)).map((c) => ({ ...c, place: p })));
   return (
     <>
       <PageHero
@@ -46,6 +52,32 @@ export default async function CreditsPage({ params }: PageProps<'/[lang]/credito
           </li>
         ))}
       </ul>
+      {placeCredits.length > 0 && (
+        <section className="wrap pb-16">
+          <SectionTitle title={t('Fotos de los lugares', 'Photos of the places')} />
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {placeCredits.map((c) => (
+              <li key={c.url} className="flex gap-4 rounded-2xl bg-white p-3 ring-1 ring-linea">
+                <span className="relative h-20 w-28 shrink-0 overflow-hidden rounded-xl">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={c.url} alt="" loading="lazy" className="h-full w-full object-cover" />
+                </span>
+                <span className="min-w-0 text-sm">
+                  <Link href={href(lang, `/lugar/${c.place.slug}`)} className="block font-semibold">
+                    {c.place.name}
+                  </Link>
+                  <span className="block text-tinta">
+                    {c.author} · {c.license}
+                  </span>
+                  <a href={c.source} target="_blank" rel="noopener" className="text-mango-2 underline">
+                    {t('Ver la fuente', 'View source')}
+                  </a>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

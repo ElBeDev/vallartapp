@@ -34,8 +34,10 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const t = tr(lang);
   const h = (p: string) => href(lang, p);
   const [places, events] = await Promise.all([getPlaces(), getEvents(4)]);
-  const featured = places.filter((p) => p.isPremium || p.isFeatured).slice(0, 8);
-  const picks = (featured.length >= 4 ? featured : places).slice(0, 8);
+  // "Recomendados": solo fichas corroboradas (plan de fichas); si no hay, el bloque no sale.
+  const verified = places.filter((p) => p.verified);
+  const featured = verified.filter((p) => p.isPremium || p.isFeatured).slice(0, 8);
+  const picks = (featured.length >= 4 ? featured : verified).slice(0, 8);
   const banner = photo('arcos-malecon', lang);
 
   return (

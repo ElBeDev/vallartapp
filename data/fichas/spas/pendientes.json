@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "temazcal-sagrado-de-amor",
+    "name": "Temazcal Sagrado de Amor (Casa de Sanación Balam)",
+    "category": "Spas & Wellness",
+    "neighborhood": "centro",
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Ceremonia de temazcal en la Casa de Sanación Balam, en Puerto Vallarta, que guían Gaby y José, una pareja de danzantes del sol que lleva más de quince años conduciendo temazcales. Dura unas dos horas: plática de introducción, limpia energética, ritual de permiso, entrada al baño de vapor y cierre con una intención con tabaco. Se hace en español e inglés y se reserva por Airbnb Experiencias, que da el punto de encuentro. Para quien quiere vivir un temazcal tradicional y no la versión de spa.",
+    "description_en": "Temazcal ceremony at Casa de Sanación Balam in Puerto Vallarta, led by Gaby and José, a couple of sun dancers who have been running temazcales for more than fifteen years. It lasts about two hours: an introductory talk, an energy cleansing, a permission ritual, time in the sweat lodge and a closing intention ritual with tobacco. It's held in Spanish and English and booked through Airbnb Experiences, which shares the meeting point. For anyone who wants a traditional temazcal rather than the spa version.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "notes": "7 dic 2026, fuera de la carga: Solo se vende en Airbnb (sin afiliado): falta la decisión del dueño sobre fichas solo de Airbnb.",
+    "sources": [
+      "https://www.airbnb.com/experiences/356566 (anuncio: 'Spiritual rebirth in a temazcal'; lugar 'Temazcal sagrado de Amor, casa de sanación Balam, 48304, Puerto Vallarta'; guías Gaby y José, más de 15 años; unas 2 horas; español e inglés; fechas a la venta en diciembre de 2026 y reseñas recientes)",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&q=48304,+Puerto+Vallarta (el código postal 48304 cae en la loma al oriente del Centro: zona provisional 'centro')",
+      "https://www.tripadvisor.com/Attraction_Review-g150793-d16745699-Reviews-Temazcal_Puerto_Vallarta-Puerto_Vallarta.html (la alternativa con afiliado: descartada por pocas reseñas y una queja)",
+      "https://www.puertovallartatours.net/mayahuel-temazcal-spa.htm (Mayahuel Temazcal: 'the spa is no longer operating')"
+    ],
+    "por_comprobar": [
+      "dirección y coordenadas: Airbnb solo da el código postal 48304; el punto exacto se da al reservar",
+      "zona: 'centro' es provisional, por el código postal 48304",
+      "sin sitio, teléfono ni redes propias: buscar si la Casa de Sanación Balam tiene Instagram o WhatsApp",
+      "sin enlace de afiliado: solo está en Airbnb"
+    ],
+    "verified_at": null
+  },
+  {
+    "slug": "sayulita-yoga-center",
+    "name": "Sayulita Yoga Center",
+    "category": "Spas & Wellness",
+    "neighborhood": "sayulita",
+    "address": "Carretera a Punta de Mita 15L (arriba de la calle Libertad), 63734 Sayulita, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Estudio de yoga con aire acondicionado en la parte alta de la calle Libertad, sobre la carretera a Punta de Mita, a unos ocho minutos a pie de la playa y la plaza de Sayulita. Abrió en 2017 y tiene una oferta amplia: Iyengar, Jivamukti, vinyasa, hatha, yin, qigong y pilates, además de clases de baile y ceremonias de luna. Enseña en inglés, español y francés, y tiene estacionamiento. Para quien prefiere practicar a cubierto, lejos del calor del mediodía.",
+    "description_en": "Air-conditioned yoga studio at the top of Calle Libertad, on the Punta de Mita highway, about an eight-minute walk from Sayulita's beach and plaza. Open since 2017, it has a broad schedule: Iyengar, Jivamukti, vinyasa, hatha, yin, qigong and Pilates, plus dance classes and moon ceremonies. Classes are taught in English, Spanish and French, and there's off-street parking. For those who'd rather practice indoors, out of the midday heat.",
+    "price_range": 1,
+    "phone": "+52 322 198 5481",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.sayulitalife.com/sayulitayogacenter (ficha del negocio en SayulitaLife: '15L, Punta de Mita Highway', arriba de la calle Libertad, a 8 minutos de la playa; tel. y WhatsApp +52 322 198 5481; abrió en 2017; estilos y clases en inglés, español y francés; horario actualizado en dic 2025 y reseñas de julio a octubre de 2025)",
+      "https://www.openstreetmap.org/way/132599323 (calle Libertad en Sayulita)"
+    ],
+    "por_comprobar": [
+      "sin sitio propio: sayulitayogacenter.com da error de dominio (Wix); buscar su Instagram o Facebook",
+      "actividad 2026: lo más reciente es el horario de diciembre de 2025 y reseñas de octubre de 2025",
+      "coordenadas: no está en OpenStreetMap; ubicar dónde la calle Libertad sale a la carretera"
+    ],
+    "verified_at": null,
+    "notes": "7 dic 2026, fuera de la carga: Sin sitio (el dominio da error) ni redes: no se pudo confirmar que opere."
+  },
+  {
+    "slug": "santuario-yelapa-holistic-center",
+    "name": "Santuario Yelapa Holistic Center",
+    "category": "Spas & Wellness",
+    "neighborhood": "yelapa",
+    "address": "Yelapa, Cabo Corrientes, Jal. (solo en lancha)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Spa de inspiración prehispánica en la selva de Yelapa, el pueblo de la costa sur al que solo se llega por mar. La salida es en lancha desde Puerto Vallarta o Boca de Tomatlán, se cruza el pueblo en cuatrimoto y en el santuario se combina introducción al cacao, ceremonia de temazcal con copal y cantos, exfoliación con barro volcánico y jacuzzi. Ocupa casi todo el día, es en español e inglés y se reserva por Airbnb Experiencias. Para quien quiere juntar el paseo a Yelapa con un ritual de bienestar.",
+    "description_en": "Pre-Hispanic-style spa in the jungle of Yelapa, the south-shore village you can only reach by sea. The outing leaves by boat from Puerto Vallarta or Boca de Tomatlán, crosses the village by ATV, and at the sanctuary combines a cacao introduction, a temazcal ceremony with copal and chanting, a volcanic clay scrub and a jacuzzi. It takes most of the day, runs in Spanish and English and is booked through Airbnb Experiences. For anyone who wants to pair a trip to Yelapa with a wellness ritual.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "notes": "7 dic 2026, fuera de la carga: Solo en Airbnb, con nombre dudoso y sin contacto ni coordenadas.",
+    "sources": [
+      "https://www.airbnb.com/experiences/5980136 (anuncio 'Pre-Hispanic Spa in Yelapa: Jungle, Beach, Spa' del 'Santuario Spa Holistic Center' / 'Santuario Yelapa Holistic Center': lancha desde el muelle o Boca de Tomatlán, cuatrimoto por el pueblo, temazcal con copal, cacao, jacuzzi y exfoliación con barro volcánico; unas 6.5 horas; español e inglés; reseñas de mayo a octubre de 2026 y fechas a la venta en diciembre)"
+    ],
+    "por_comprobar": [
+      "nombre: Airbnb usa 'Santuario Spa Holistic Center' y 'Santuario Yelapa Holistic Center'; confirmar cómo se llama el lugar",
+      "dirección y coordenadas en Yelapa: Airbnb no las da",
+      "sin sitio, teléfono ni redes propias; sin enlace de afiliado (solo Airbnb)",
+      "price_range 3 estimado (día completo con lancha y cuatrimoto); Airbnb no mostró el precio al consultarlo"
+    ],
+    "verified_at": null
+  }
+]

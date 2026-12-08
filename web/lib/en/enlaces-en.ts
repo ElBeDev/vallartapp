@@ -44,7 +44,7 @@ export const LINKS_EN: Record<string, OutLinkEn> = {
   'gyg-ritmos': { label: 'Rhythms of the Night', note: 'Dinner and show at Las Caletas.' },
   // ── Viator ──
   'via-pv': { label: 'Tours in Puerto Vallarta', note: 'Including Vallarta Adventures.', cta: 'See on Viator' },
-  'via-marietas-va': { label: 'Marieta Islands with Vallarta Adventures', note: 'Cavern swim and snorkeling.' },
+  'via-marietas-va': { label: 'Marieta Islands with Vallarta Adventures', note: 'Cruise with kayaking and snorkeling at the islands.' },
   'via-yelapa-va': { label: 'Yelapa and Majahuitas with Vallarta Adventures' },
   'via-caletas-va': { label: 'Las Caletas with Vallarta Adventures' },
   'via-ritmos-va': { label: 'Sunset cruise and dinner show', note: 'Rhythms of the Night, by Vallarta Adventures.' },

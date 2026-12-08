@@ -4,6 +4,8 @@ Fecha: 7 de diciembre de 2026. Cómo llenar la base con hoteles, tours, restaura
 
 **Se actualiza** cada vez que se carga un lote (tabla de avance, sección 11) o se decide algo.
 
+**Todo se corrobora en el navegador** (Chrome, con Claude in Chrome): el sitio web, las redes, la página en cada plataforma de reserva y la fuente de cada foto se abren y se miran antes de dar una ficha por buena. Lo que dice un buscador o un script no basta. Detalle en la sección 8, paso 2.
+
 Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas y plantillas), [`../infra/backend-vps.md`](../infra/backend-vps.md) (la base), [`../PROYECTO.md`](../PROYECTO.md).
 
 ---
@@ -37,53 +39,63 @@ Los 122 de hoy salen de los scripts del repo (ver `../infra/backend-vps.md`). **
 | --- | --- | --- |
 | Nombre | Sí | El nombre real, como lo usa el negocio (su sitio o su letrero). Sin "PV" inventado |
 | Categoría | Sí | Una de las 9 de arriba (el rawValue del enum de Swift) |
-| Zona (`neighborhood`) | Sí | La del destino al que pertenece (`centro`, `zonaRomantica`, `hotelZone`, `marina`, `nuevaVallarta`, `bucerias`, `lacruz`, `puntaMita`, `sayulita`, `sanPancho`, `yelapa`, `mismaloya`…). `web/lib/data.ts` lo lleva al destino |
+| Zona (`neighborhood`) | Sí | El rawValue de la app: `centro`, `zonaRomantica`, `marina`, `hotelZone`, `nuevaVallarta`, `bucerías`, `laCruz`, `puntaMita`, `sayulita`, `sanPancho`, `yelapa`, `mismaloya`. Para los destinos que la app aún no tiene (`bocaDeTomatlan`, `islasMarietas`, `sanSebastian`…; lista en [`data/fichas/LEEME.md`](../../data/fichas/LEEME.md)) la web ya los entiende y la app los muestra como Centro hasta su próxima versión. `web/lib/data.ts` lo lleva al destino |
 | Dirección | Sí (salvo playas y tours sin local) | La del sitio oficial o su perfil oficial |
-| Coordenadas | Sí | De **OpenStreetMap** o del sitio oficial. **Nunca copiadas de Google Maps** (sus términos lo prohíben). Deben caer dentro de la bahía (lat 20.2–21.1, lng −105.6 a −104.8) |
+| Coordenadas | Sí (en tours sin muelle fijo, no) | De **OpenStreetMap** o del sitio oficial; si no están ahí, las de la página del hotel en **Booking** o Expedia (como en Tequis), comprobadas en el navegador. **Nunca copiadas de Google Maps** (sus términos lo prohíben). Deben caer dentro de la región (lat 20.2–21.1, lng −105.7 a −104.7: de Guayabitos a Talpa y de Cabo Corrientes a Mascota) |
 | Descripción ES | Sí | **Escrita por nosotros**, 2–4 frases (300–600 caracteres): qué es, qué lo hace especial, para quién. Sin copiar del negocio ni de las plataformas. Sin precios ni horarios exactos |
 | Descripción EN | Sí | La misma, en inglés natural (no traducción palabra por palabra) |
 | Fotos | Sí, mínimo 1 | Ver sección 5. Cada foto con su crédito y licencia |
 | Precio (`price_range`) | Sí | 0 gratis … 4 lujo. Por lo que cuesta de verdad, no por la fama |
 | Teléfono / WhatsApp | Si lo publica el negocio | Formato `+52 322 …` |
-| Sitio web, Instagram | Si existen | Los oficiales |
+| Sitio web, Instagram, Facebook | Si existen | Los oficiales, **abiertos en el navegador**: que sean del lugar (mismo nombre, dirección o teléfono) y que tengan actividad reciente (2025–2026). Una red sin publicaciones en un año no se pone |
 | Horario | Opcional | Solo si está publicado y reciente. Si no, vacío (mejor que equivocado) |
 | Etiquetas | 3–6 | En español, minúsculas, del vocabulario de la sección 7 |
 | LGBT+ friendly | Sí/No | Solo si el lugar lo dice o es conocido como tal (Zona Romántica) |
 | **Enlaces de reserva** | En hoteles y tours, sí | La página exacta del lugar en cada plataforma (sección 4) |
-| Fuente y fecha de revisión | Sí | De dónde salió cada dato y cuándo se revisó |
+| Fuente y fecha de revisión | Sí | De dónde salió cada dato (`sources`) y el día en que se corroboró en el navegador (`verified_at`) |
 | Calificación | **No se copia** | `rating` y `review_count` salen de **nuestras** reseñas (`recalculate_rating`). Copiar las de Google o TripAdvisor viola sus términos. Las de los 122 actuales se ponen en 0 en la auditoría |
 
 ---
 
 ## 3. Cambios a la base antes de cargar
 
-Copian lo que ya funciona en Tequis (`place_booking_links`, `ref_code`, `content_verified`). Van como una migración nueva en `supabase/schema/` y al final de `vps-schema.sql`.
+✅ **Aplicados el 7 dic 2026** en el VPS: [`supabase/schema/2026-12-07-fichas.sql`](../../supabase/schema/2026-12-07-fichas.sql), y lo mismo como sección 7 de `vps-schema.sql`. Copian lo que ya funciona en Tequis (`place_booking_links`, `ref_code`, `content_verified`).
 
 | Cambio | Para qué |
 | --- | --- |
 | Tabla **`listing_links`** (`listing_id`, `platform`, `url`, `checked_at`, `notes`; PK `listing_id + platform`) | La página del lugar en cada plataforma, **sin parámetros de afiliado**: el servidor pone la plantilla al redirigir. Plataformas: `booking`, `expedia`, `hotelscom`, `vrbo`, `civitatis`, `getyourguide`, `viator`, `discovercars` |
-| `listings.ref_code` (único, automático) | Código corto por ficha: `VM-H001` hoteles, `VM-T001` tours, `VM-R001` restaurantes… Va en el `sid` de cada clic (`VM-H001_ficha_es`), así los reportes de CJ, Civitatis o Viator dicen **qué ficha vendió**. También va en el mensaje de WhatsApp |
-| `listings.slug` (único) | La URL deja de depender del nombre: si un hotel cambia de nombre, su página no se rompe |
+| `listings.ref_code` (único, automático) | Código corto por ficha: `VM-` + letra + número. H hoteles, T tours, Y yates, P playas, R restaurantes, B bares, S spas, C compras, A autos. Lo pone la base al crear la ficha (trigger `listings_fill_codes`) y no cambia. Va en el `sid` de cada clic (`vm-h001_ficha-es`: ficha, página e idioma), así los reportes de CJ, Civitatis o Viator dicen **qué ficha vendió**. También va en el mensaje de WhatsApp ("…en Vallarta Mágico (VM-R012)…") |
+| `listings.slug` (único) | La URL deja de depender del nombre: si un hotel cambia de nombre, su página no se rompe. Los 122 de antes recibieron el mismo slug que ya calculaba la web (se comprobó contra el sitemap: ninguna URL cambió). Las altas nuevas lo reciben solo |
 | `listings.description_es`, `listings.description_en` | La web muestra la del idioma de la página. `description` se queda como respaldo para la app actual |
 | `listings.photo_credits` (`jsonb`: `[{url, author, license, source}]`) | Crédito de cada foto; sale en la ficha y en `/creditos` |
 | `listings.content_verified` (bool) y `listings.verified_at` (fecha) | Solo las fichas comprobadas salen en Google y en los bloques "Recomendados". Las demás llevan un aviso |
 | `listings.operator` (texto, opcional) | En tours y yates: quién lo opera (por ejemplo "Vallarta Adventures") |
+| `listings.facebook` (texto, opcional) | La página oficial de Facebook (muchos restaurantes solo tienen esa). Sale como botón en la ficha |
+| Reglas en la base | Booking solo en hoteles (un trigger rechaza el enlace en otra categoría). Los dueños de negocio no pueden cambiar `slug`, `ref_code` ni la verificación |
 
-**En el código** (se hace junto con la migración):
-- `web/lib/cta.ts`: si la ficha tiene la página en una plataforma, el botón va **directo** a esa página. Si no, se queda la búsqueda de hoy. Orden de botones: hoteles Booking → Expedia → Hoteles.com; tours Civitatis → GetYourGuide → Viator. La regla de Booking no cambia: solo hoteles.
-- `/ir/[lugar]/[canal]`: acepta `civitatis`, `getyourguide`, `viator` y `discovercars`, y pone el `ref_code` en el `sid`.
-- Panel (`web-admin`): una sección "Enlaces de reserva" en el formulario de la ficha, con un botón "Probar" por enlace.
-- App iOS (versión siguiente): los mismos botones, por `https://puertovallartamagico.com/ir/<slug>/<plataforma>?src=app`.
+**En el código** (hecho el 7 dic 2026; falta publicarlo con `scripts/deploy-vps.sh web` y `panel`):
+- `web/lib/cta.ts`: si la ficha tiene la página en una plataforma, el botón va **directo** a esa página. Si no, se queda la búsqueda de hoy (solo Booking y Expedia en hoteles). Orden de botones: hoteles Booking → Expedia → Hoteles.com → Vrbo; tours, yates y spas Civitatis → GetYourGuide → Viator; autos Discover Cars → Expedia. La regla de Booking no cambia: solo hoteles.
+- `/ir/[lugar]/[canal]`: acepta todas esas plataformas y pone el `ref_code` en el `sid`.
+- `web/lib/data.ts` lee `slug` de la base (con el cálculo viejo de respaldo) y los enlaces en la misma consulta (`listings?select=*,listing_links(platform,url)`).
+- La ficha muestra la descripción del idioma, el operador, el botón de Facebook y el crédito de cada foto (también en `/creditos`). Las no verificadas llevan un aviso y `noindex`, y no salen en el sitemap ni en "Recomendados" de la portada.
+- Panel (`web-admin`): sección **"Booking links"** en el formulario de la ficha (`ListingLinksEditor.tsx`), con "Open" y "Test" por enlace (Test pasa por `/ir/` con nuestro afiliado). El formulario ahora guarda la categoría y la zona como rawValue (antes guardaba `restaurants`, que ni la app ni la web reconocían), tiene descripciones ES/EN, operador, Facebook y "Verified in the browser", y ya no deja escribir la calificación a mano.
+- **Como en Tequis** (7 dic 2026, a pedido del dueño):
+  - **Fechas del viaje** en la ficha de hotel: bloque "Reserva tu estancia" con llegada, salida y personas (`web/components/StayDates.tsx`, se recuerdan en el navegador). `/ir/` las recibe (`?ci=&co=&ad=`) y las pasa a la página del hotel en Booking, Expedia, Hoteles.com y Vrbo (`withStay` en `web/lib/afiliados.ts`) y al mensaje de WhatsApp. Booking solo paga si reservan en la misma sesión: con fechas se cae directo en la disponibilidad.
+  - **"Dónde dormir cerca"** (`web/components/StayNearby.tsx`) en las fichas de tours, yates, playas, spas y compras: hasta 4 hoteles verificados con plataforma, a menos de 25 km, del más cercano al más lejano. Nunca en bares ni restaurantes (regla de Booking).
+  - **Inventario de Booking** (`docs/web/booking-inventario.md`): qué hotel está ligado a qué página de Booking, comprobado en el navegador con los datos estructurados de la página (nombre, dirección y coordenadas). Es la fuente de verdad de Booking, como en Tequis.
+- App iOS (versión siguiente): los mismos botones, por `https://puertovallartamagico.com/ir/<slug>/<plataforma>?src=app`, y los destinos nuevos del enum `Neighborhood` (incluida `sierra`).
 
 ---
 
 ## 4. Enlaces de afiliado por categoría
 
-**Regla general:** se guarda la URL limpia de la página del lugar, sin `aid`, `pid`, `partner_id` ni nada de afiliado. Antes de guardarla se comprueba que:
+**Regla general:** se guarda la URL limpia de la página del lugar, sin `aid`, `pid`, `partner_id` ni nada de afiliado. Antes de guardarla se **abre en el navegador** y se comprueba que:
 
 1. **Existe**: responde 200, sin redirigir a una búsqueda ni a la portada.
 2. **Es el mismo lugar**: el nombre, la zona o la dirección coinciden.
 3. **Se puede reservar**: no dice "no disponible" ni "ya no se ofrece".
+
+Booking, Expedia y Viator bloquean a los scripts (responden 403, 429 o una página de "¿eres un robot?"), así que `revisar_fichas.mjs` solo atrapa lo obvio (404, redirección a una búsqueda o a la portada). **La comprobación que cuenta es la del navegador.**
 
 | Categoría | Plataformas (en orden) | Cómo encontrar la página | Notas |
 | --- | --- | --- | --- |
@@ -99,7 +111,7 @@ Copian lo que ya funciona en Tequis (`place_booking_links`, `ref_code`, `content
 
 ## 5. Fotos
 
-**Orden de preferencia** (se usa la primera que se pueda):
+**Orden de preferencia** (se usa la primera que se pueda). Cada foto se corrobora en el navegador: que sea **del lugar** (no de otro hotel ni de otra playa) y, en Commons, que la página del archivo diga el autor y la licencia que anotamos.
 
 1. **Del propio negocio, con permiso**: kit de prensa, o se las pedimos por correo o WhatsApp a cambio de aparecer. Se guarda el permiso (correo o captura) en la carpeta del lote.
 2. **De la plataforma de afiliado cuando sus términos lo permiten**: el contenido de la **API de socios de Viator** (fotos y descripción del producto) se puede mostrar a afiliados. **Confirmar en sus términos antes de usarlo.** GetYourGuide y Civitatis: solo con sus widgets o su API, nunca descargando de la página.
@@ -153,39 +165,25 @@ Para que los filtros funcionen, solo estas (se pueden sumar aquí primero):
 
 **Lección del 7 dic 2026:** casi todo lo que se capturó directo en Supabase se perdió porque no había copia. Desde ahora **los datos de la carga inicial viven en el repo** y la base se llena desde ahí. Además hay respaldo diario en el VPS.
 
-1. **Investigar** un lote (10–15 fichas de una categoría y zona). Cada dato con su fuente.
-2. **Escribir** el lote en `data/fichas/<categoria>/<lote>.json`, con este formato:
+1. **Investigar** un lote (10–15 fichas de una categoría y zona), con buscador y lectura de páginas (se puede repartir entre agentes), y **escribirlo** en `data/fichas/<categoria>/<lote>.json`: un arreglo de fichas con el formato de [`data/fichas/LEEME.md`](../../data/fichas/LEEME.md). Cada dato con su fuente en `sources`; lo que no se pudo confirmar va en `por_comprobar` y `verified_at` se queda en `null`.
+2. **Corroborar en el navegador**, ficha por ficha:
+   - el sitio oficial: que abre, que es el lugar, dirección y teléfono;
+   - Instagram y Facebook: que son del lugar y tienen publicaciones recientes;
+   - cada página de plataforma (Booking, Expedia, Civitatis, GetYourGuide, Viator…): que es el mismo lugar y se puede reservar;
+   - cada foto: que es del lugar y su licencia y autor en Commons;
+   - las coordenadas en OpenStreetMap: que el punto cae en el lugar.
 
-```json
-{
-  "slug": "hotel-mousai-puerto-vallarta",
-  "name": "Hotel Mousai Puerto Vallarta",
-  "category": "Hotels",
-  "neighborhood": "zonaRomantica",
-  "address": "…",
-  "latitude": 20.0, "longitude": -105.0,
-  "description_es": "…", "description_en": "…",
-  "price_range": 4,
-  "phone": "+52 322 …", "website": "https://…", "instagram": "@…",
-  "tags": ["solo adultos", "lujo", "vista a la bahía"],
-  "is_lgbt_friendly": false,
-  "photos": [{ "file": "mousai-1.jpg", "author": "…", "license": "…", "source": "https://…" }],
-  "links": { "booking": "https://www.booking.com/hotel/mx/….html", "expedia": "https://www.expedia.mx/….h123.Hotel-Information" },
-  "sources": ["https://… (sitio oficial)", "https://www.openstreetmap.org/…"],
-  "verified_at": "2026-12-08"
-}
-```
-
-3. **Revisar con un script** (`web-admin/scripts/revisar_fichas.mjs`, por hacer) antes de cargar:
-   - campos obligatorios llenos;
-   - coordenadas dentro de la bahía;
-   - fotos que existen y traen crédito;
-   - cada enlace de plataforma responde 200 y no redirige a una búsqueda;
-   - sin "Vallarta" a secas en las descripciones;
-   - sin Booking fuera de hoteles;
-   - sin duplicados por nombre ni por slug.
-4. **Cargar** con `web-admin/scripts/cargar_fichas.mjs` (por hacer). Hace un *upsert* por `slug`: si la ficha ya existe, la actualiza. Sube las fotos al Storage y llena `listing_links`.
-5. **Comprobar en línea:**
+   Lo que no pasa se corrige o se quita. Cuando todo pasa se pone `verified_at` con la fecha y se vacía `por_comprobar`. **Sin `verified_at` la ficha se carga como no verificada**: no sale en Google ni en "Recomendados" y lleva un aviso.
+3. **Revisar con el script**, desde `web-admin/`: `node scripts/revisar_fichas.mjs ../data/fichas/<categoria>/<lote>.json`. Con `SUPABASE_URL` y `SUPABASE_ANON_KEY` también compara con la base. Revisa:
+   - campos obligatorios llenos (en una ficha sin `verified_at` lo que falta es aviso; en una verificada, error);
+   - coordenadas dentro de la región;
+   - fotos solo de Commons o del sitio, con autor, licencia y fuente;
+   - enlaces: plataforma permitida para la categoría (Booking solo en hoteles), dominio correcto y sin parámetros; abre cada uno y marca error si da 404 o redirige a una búsqueda o a la portada. Si la plataforma bloquea al script (Booking, Expedia, Civitatis y Viator suelen responder 403, 406 o 429), sale como aviso: para eso está el paso 2;
+   - etiquetas del vocabulario (sección 7);
+   - sin "Vallarta" a secas ni precios en las descripciones;
+   - sin duplicados por slug ni por nombre, ni contra la base: si el lugar ya existe con otro slug, hay que usar ese.
+4. **Cargar** con `node scripts/cargar_fichas.mjs <lote>.json` (muestra lo que haría) y después con `--aplicar`. Usa la llave `service_role`, que se lee del VPS sin mostrarla (ver el encabezado del script). Hace un *upsert* por `slug`: si la ficha ya existe, la actualiza sin tocar su `ref_code`, su calificación ni `is_open`/`is_featured`/`is_premium`. Baja las fotos de Commons (miniatura de su API), las deja en JPG de 1600 px como máximo, las sube al bucket `listings` (`fichas/<ref_code>/`) y llena `photo_credits`. Agrega o actualiza `listing_links` sin borrar los que se pusieron en el panel. Si alguna ficha tiene errores, no carga nada.
+5. **Comprobar en línea** (la web tarda hasta 5 minutos en verlo):
    - la ficha en `/lugar/<slug>` y `/en/place/<slug>`;
    - cada botón `/ir/<slug>/<plataforma>`, que sale con nuestro afiliado y el `ref_code`.
 6. **Anotar** el lote en la tabla de avance (sección 11).
@@ -201,11 +199,11 @@ Después de la carga inicial, las altas y los cambios del día a día se hacen e
    - "Marietas Islands Snorkel & Hidden Beach" y "Marietas Islands Snorkeling & Hidden Beach";
    - "Whale Watching PV" y "Whale Watching — Wildlife Connection";
    - "Garza Blanca Spa" contra "Garza Blanca Preserve Resort & Spa": ¿ficha aparte o parte del hotel?
-3. **Calificaciones** copiadas → 0. **Fotos de Unsplash** → reemplazar (sección 5).
+3. ✅ **Calificaciones** copiadas → 0 (7 dic 2026: las 122). **Fotos de Unsplash** (68) → reemplazar (sección 5).
 4. **Descripciones:**
    - pasar a `description_es` / `description_en`, reescritas con la sección 6;
    - categorías mal puestas (por ejemplo, bicicletas y carritos de golf en `Car & Moto Rental`).
-5. **Zonas:** unificar a rawValue (hoy hay "Centro" y "centro", "Marina" y "marina", "Hotel Zone" y "hotelZone").
+5. ✅ **Zonas** unificadas a rawValue (7 dic 2026: 54 fichas; "Centro" → `centro`, "Hotel Zone" → `hotelZone`…). Respaldo de la tabla de antes: `/var/backups/vallarta/listings-antes-fichas-20261207.sql` en el VPS.
 
 ---
 
@@ -289,32 +287,49 @@ Las arrendadoras del aeropuerto (con el enlace de Discover Cars a PVR cuando se 
 
 | # | Paso | Estado |
 | --- | --- | --- |
-| 0 | Cambios a la base y al código (sección 3) | ⬜ |
-| 1 | Scripts `revisar_fichas.mjs` y `cargar_fichas.mjs` | ⬜ |
-| 2 | Auditoría de los 122 (sección 9) | ⬜ |
-| 3 | Hoteles, lote 1: Zona Romántica, Centro y Sur (~15) | ⬜ |
-| 4 | Tours, lote 1: Marietas, costa sur, ballenas (~15) | ⬜ |
-| 5 | Hoteles, lote 2: Marina, Zona Hotelera, Nuevo Vallarta (~15) | ⬜ |
-| 6 | Tours, lote 2: aventura, comida, cultura (~15) | ⬜ |
-| 7 | Playas (25) | ⬜ |
-| 8 | Hoteles, lote 3: Punta de Mita, Sayulita, solo en lancha, sierra (~10) | ⬜ |
-| 9 | Yates, spas, compras, autos | ⬜ |
+| 0 | Cambios a la base y al código (sección 3) | ✅ base (7 dic) · código listo, falta publicar web y panel |
+| 1 | Scripts `revisar_fichas.mjs` y `cargar_fichas.mjs` | ✅ 7 dic (reglas compartidas en `fichas-lib.mjs`) |
+| 2 | Auditoría de los 122 (sección 9) | 🔄 zonas y calificaciones hechas; las 43 que no son restaurantes ni bares, auditadas (`data/fichas/auditoria/2026-12-07-no-restaurantes.md`): 21 se quedan, 5 se borran, 15 se reemplazan, 1 se fusiona y 1 cambia de categoría |
+| 3 | Hoteles, lote 1: Zona Romántica, Centro y Sur (~15) | ✅ 7 dic: 14 cargados y verificados (Booking, Expedia y Hoteles.com en los 14) |
+| 4 | Tours, lote 1: Marietas, costa sur, ballenas (~15) | ✅ 7 dic: 13 cargados y verificados |
+| 5 | Hoteles, lote 2: Marina, Zona Hotelera, Nuevo Vallarta (~15) | ✅ 7 dic: 27 cargados y verificados (2a: 14; 2b: 13) |
+| 6 | Tours, lote 2: aventura, comida, cultura (~15) | ✅ 7 dic: 19 cargados (18 verificados; el zoológico sin verificar) |
+| 7 | Playas (25) | ✅ 7 dic: 25 cargadas y verificadas |
+| 8 | Hoteles, lote 3: Punta de Mita, Sayulita, solo en lancha, sierra (~10) | ✅ 7 dic: 17 cargados y verificados |
+| 9 | Yates, spas, compras, autos | ✅ 7 dic: 34 cargados (28 verificados, 6 sin verificar); 5 en `pendientes.json` |
 | 10 | Restaurantes: auditoría + 17 nuevos | ⬜ |
 | 11 | Pedir fotos a los negocios (plantilla de correo o WhatsApp) para reemplazar los respaldos | ⬜ |
 
-Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría). Su resultado es el JSON del paso 2 de la sección 8, con fuentes, y se revisa antes de cargar.
+Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría). Su resultado es el JSON del paso 1 de la sección 8, con fuentes y `verified_at: null`; después se corrobora en el navegador (paso 2) y se revisa con el script antes de cargar.
 
 ### Registro de lotes
 
 | Fecha | Lote | Fichas | Con enlace de afiliado | Notas |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 7 dic 2026 | Tours lote 1 (`tours/lote-01-marietas-costa-sur-ballenas.json`) | 13 (2 actualizadas, 11 nuevas: VM-T011 a T021) | 12 (Civitatis 9, Viator 5, GetYourGuide 1) | Viator le cambió el código al tour de Marietas de Vallarta Adventures (`2736SEA` → `2736SEA_WILD`). Operadores que solo eran deducciones, quitados. Cerradas (`is_open = false`) las genéricas que reemplazan: T003, T010, Y005 |
+| 7 dic 2026 | Hoteles lote 1 (`hoteles/lote-01-centro-zona-romantica-sur.json`) | 14 (4 actualizadas, 10 nuevas: VM-H008 a H017) | 14 con Booking, Expedia y Hoteles.com | Inventario en `../web/booking-inventario.md`. Fuera: Hotel Encanto (no existe; H005 cerrada), Posada Río Cuale (demolido), Catedral Vallarta (sin confirmar). Garza Blanca Spa (S001) cerrada: va dentro del hotel. 3 fotos quitadas por no mostrar el hotel |
+| 7 dic 2026 | Hoteles lotes 2a, 2b y 3 | 44 (41 nuevas: VM-H018 a H058; actualizadas Hilton H004, W H001 y Xinalani S002, que pasa a hoteles) | 40 con Booking, 30 con Expedia, 27 con Hoteles.com | Booking corroborado en el navegador (datos estructurados) para los 40. Corregidos: el slug de Booking del Westin; Delta sin Booking (apareció en el navegador). Imanta no está en Booking. Coordenadas de Booking o Expedia donde OSM no las tenía. Teléfonos que el sitio no publica, quitados |
+| 7 dic 2026 | Tours lote 2 (`tours/lote-02-aventura-comida-cultura.json`) | 19 (actualizadas T002 River Park y T006 mariposario; nuevas T022 a T038) | 13 Civitatis, 4 Viator | Suppliers de Viator: Vallarta Adventures, Vallarta Food Tours, Mariposario Jardín Mágico. GetYourGuide de tacos quitado (otro operador). Zoológico sin verificar (su sitio no carga). Cerradas T004, T007, T008 y A005 |
+| 7 dic 2026 | Playas (`playas/lote-01-playas.json`) | 25 (6 actualizadas, 19 nuevas: VM-P007 a P025) | — | Fotos revisadas a ojo en el navegador. "Tiene Bandera Azul" pasó a "ha tenido" (no se confirmó la de esta temporada). `playa-punta-mita` ahora es Playa El Anclote |
+| 7 dic 2026 | Yates, spas, compras y autos (`*/lote-01.json`) | 34 (28 verificadas) | 3 Civitatis | Marigalante confirmado: se hundió el 10 oct 2025 y opera el Marigalante II. Sin verificar: Terra Noble, spa del Sheraton, Yoga Vallarta, Olas Altas Farmers' Market, Colectika y Gecko. Fuera (`pendientes.json`): dos de solo Airbnb, Sayulita Yoga Center, La Isla y Art & Market. Cerradas 10 genéricas (Y001, Y002, Y004, S003–S005, A001, A002, A004, C003) |
 
 ---
 
 ## 12. Decisiones del dueño
 
+**7 dic 2026** (sobre la auditoría):
+- [x] Las fichas genéricas se **reemplazan** por un negocio real del mismo tipo cuando lo hay (la genérica se borra al cargar la real).
+- [x] Los spas de hotel van **dentro de la ficha del hotel** (etiqueta `con spa`), salvo los que reciben a gente que no se hospeda ahí.
+- [x] Zona nueva **`sierra`** para lo que está tierra adentro sin pueblo propio (Canopy River, ranchos, el mariposario).
+- [x] Vallarta Adventures por Viator está bien.
+- [x] Supermercados y farmacias no van como ficha: van en una guía de "Planea".
+- [x] "Playa Punta Mita" se renombra a "Playa El Anclote" con el mismo slug; Xinalani pasa a hoteles (zona `quimixto`) con su mismo slug.
+
+Pendientes:
+
+- [ ] **Fichas que solo se venden en Airbnb** (temazcal, centro holístico de Yelapa): ¿se publican sin afiliado? Están en `spas/pendientes.json`.
+- [ ] **Tours compartidos que hoy están en `Yacht Rentals`** (Marigalante, Diana Boat Tours, velero y catamarán de Civitatis): ¿pasan a `Activities`?
+
 - [ ] **¿Se usan las fotos de la API de Viator** en las fichas de tours? Hay que leer sus términos de socio antes; GetYourGuide y Civitatis piden su propia API o widget.
 - [ ] **¿Se pide permiso de fotos a los hoteles y restaurantes** desde ya? Conviene un correo `@puertovallartamagico.com` (ver SMTP en `../infra/backend-vps.md`).
 - [ ] **Restaurantes y bares:** ¿se cargan ya con WhatsApp y `ref_code`, para venderles la ficha destacada después, o se espera a tener tráfico?
-- [ ] **¿Se borran las fichas genéricas** de la auditoría o se reemplazan por una real del mismo tipo?

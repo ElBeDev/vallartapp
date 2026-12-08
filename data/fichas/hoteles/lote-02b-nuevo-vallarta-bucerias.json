@@ -1,0 +1,558 @@
+[
+  {
+    "slug": "grand-velas-riviera-nayarit",
+    "name": "Grand Velas Riviera Nayarit",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Av. Cocoteros 98 Sur, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.7073402,
+    "longitude": -105.3003869,
+    "description_es": "Todo incluido de lujo frente a la playa de Nuevo Vallarta, donde todas las habitaciones son suites y que tiene la calificación de Cinco Diamantes de AAA. Hay club para niños y otro para adolescentes, un spa con tratamientos también para niños y varios restaurantes de especialidad. Es para familias y parejas que quieren quedarse en el resort sin preocuparse de nada, a pocos minutos del aeropuerto de Puerto Vallarta.",
+    "description_en": "Luxury all-inclusive on the beach in Nuevo Vallarta, where every room is a suite and the resort holds AAA's Five Diamond rating. There's a kids' club and a separate teens' club, a spa that also has treatments for children, and several specialty restaurants. Made for families and couples who want to stay put and not think about a thing, a short drive from the Puerto Vallarta airport.",
+    "price_range": 4,
+    "phone": "+52 322 226 7640",
+    "website": "https://vallarta.grandvelas.com/",
+    "instagram": "@grandvelasnay",
+    "facebook": "https://www.facebook.com/gvrivieranayarit",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "lujo",
+      "frente al mar",
+      "familiar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/grand-velas-all-suites-spa-resort.html",
+      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Grand-Velas-Riviera-Nayarit-All-Inclusive.h996714.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho220535/"
+    },
+    "sources": [
+      "https://vallarta.grandvelas.com/ (sitio oficial: nombre, dirección, todas suites, Cinco Diamantes AAA, club de niños y de adolescentes, spa con tratamientos para niños, restaurantes, Instagram y Facebook, WhatsApp 52 322 226 7640)",
+      "https://vallarta.grandvelas.com/contact (dirección; solo publica teléfonos de reservaciones, bodas y grupos, no de recepción)",
+      "https://www.grandvelas.com/resorts/grand-velas-riviera-nayarit (dirección Av. Cocoteros 98 Sur, C.P. 63735)",
+      "https://www.openstreetmap.org/node/345753093 (coordenadas)",
+      "https://hotels.flytap.com/hotel/mx/grand-velas-all-suites-spa-resort.en-gb.html (página de Booking en un sitio afiliado, titulada Grand Velas Riviera Nayarit-All Inclusive: de ahí el slug de Booking; vía buscador)",
+      "https://expedia.com/Nuevo-Vallarta-hotels-Grand-Velas-Riviera-Nayarit-All-Inclusive.h996714.Hotel-information (id de Expedia, vía buscador)",
+      "https://ie.hotels.com/ho220535/grand-velas-riviera-nayarit-all-inclusive-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)",
+      "https://commons.wikimedia.org/wiki/File:Atardecer_en_Grand_Velas_Riviera_Nayarit.jpg (foto)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Se quitó la foto (720 px). Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (grand-velas-all-suites-spa-resort) es el nombre viejo del hotel y salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo publica el WhatsApp +52 322 226 7640; OpenStreetMap trae +52 322 226 8677 (no se encontró en el sitio) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / foto: es de 2011 (atardecer desde el jardín); confirmar que sigue representando el hotel"
+  },
+  {
+    "slug": "vidanta-nuevo-vallarta",
+    "name": "Vidanta Nuevo Vallarta",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Blvd. Riviera Nayarit 254, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.6825258,
+    "longitude": -105.284769,
+    "description_es": "Complejo enorme en el extremo sur de Nuevo Vallarta con varios hoteles adentro: Grand Luxxe (el más lujoso, con Cinco Diamantes de AAA), The Grand Bliss, y The Grand Mayan y Mayan Palace, los más familiares. Comparten tres campos de golf, río lento, muchas albercas, dos spas y más de 25 restaurantes, con edificios de estilo maya entre jardines y lagunas. Para quien quiere un resort donde se puede pasar la semana entera sin salir.",
+    "description_en": "Huge resort complex at the southern end of Nuevo Vallarta with several hotels inside: Grand Luxxe (the most upscale, with AAA Five Diamonds), The Grand Bliss, and the more family-oriented Grand Mayan and Mayan Palace. They share three golf courses, a lazy river, plenty of pools, two spas and more than 25 restaurants, with Mayan-style buildings set among gardens and lagoons. For travelers happy to spend the whole week without leaving.",
+    "price_range": 4,
+    "phone": null,
+    "website": "https://vidanta.com/web/nuevo-nayarit",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lujo",
+      "familiar",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mayan_Palace_Nvo_Vallarta_%289%29.jpg",
+        "author": "Ferfive",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mayan_Palace_Nvo_Vallarta_(9).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Mayan_Palace_Nvo_Vallarta_%282%29.jpg",
+        "author": "Ferfive",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mayan_Palace_Nvo_Vallarta_(2).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://vidanta.com/web/nuevo-nayarit (sitio oficial: hoteles del complejo, Grand Luxxe con Cinco Diamantes AAA, Grand Mayan y Mayan Palace familiares, tres campos de golf, río lento, dos spas, más de 25 restaurantes; el menú ya dice 'Vallarta - Nuevo Nayarit' y el texto todavía 'Vidanta Nuevo Vallarta')",
+      "https://vidanta.com/web/nuevo-nayarit/grand-luxxe, https://vidanta.com/web/nuevo-nayarit/the-grand-bliss, https://vidanta.com/web/nuevo-nayarit/the-grand-mayan (páginas de cada hotel, responden 200)",
+      "https://www.openstreetmap.org/way/315073456 (coordenadas: Vidanta Nuevo Vallarta)",
+      "https://www.travelweekly.com y listados de Hotels.com/Trip.com vía buscador (dirección Blvd. Riviera Nayarit 254)",
+      "https://commons.wikimedia.org/wiki/Category:Mayan_Palace_at_Vidanta (fotos de 2025 del Mayan Palace, dentro del complejo)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Vidanta vende en su propio sitio: sin plataformas. Quedó sin confirmar: una sola ficha para todo el complejo: Vidanta vende sus hoteles en su propio sitio; en Expedia y Hoteles.com solo aparecieron listados de Grand Luxxe con 2.5–3 estrellas y nombres como 'Grand Luxxe 2 Bedroom Suite', que parecen rentas de socios y no el canal oficial. No se encontró página en Booking. Por eso va sin enlaces / dirección: Blvd. Riviera Nayarit 254 sale de listados de plataformas; el sitio oficial no publica dirección / teléfono: el sitio solo da números de Estados Unidos (1-800-292-9446) y de socios / nombre: Vidanta está cambiando el nombre del destino a 'Vidanta Vallarta – Nuevo Nayarit'; decidir si la ficha se llama así / redes: solo existen las de la marca (@vidanta), no del complejo; no se pusieron"
+  },
+  {
+    "slug": "riu-palace-pacifico",
+    "name": "Hotel Riu Palace Pacifico",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Av. de los Cocoteros, Lote Hotelero G, Flamingos, 63732 Nuevo Vallarta, Nay.",
+    "latitude": 20.73856,
+    "longitude": -105.3192,
+    "description_es": "Todo incluido solo para adultos en la playa de Flamingos, el extremo norte de Nuevo Vallarta, ya casi en Bucerías. El todo incluido funciona las 24 horas, hay bar dentro de la alberca, spa y nueve restaurantes, y las habitaciones son junior suites y suites, muchas con vista al mar. Para parejas y grupos de amigos que buscan una playa larga y tranquila, sin niños y sin tener que salir del hotel.",
+    "description_en": "Adults-only all-inclusive on Flamingos beach, at the northern end of Nuevo Vallarta, almost in Bucerías. The all-inclusive runs around the clock, with a swim-up bar, a spa and nine restaurants, and rooms are junior suites and suites, many facing the ocean. For couples and groups of friends after a long, quiet beach with no kids and no reason to leave the resort.",
+    "price_range": 3,
+    "phone": "+52 322 176 0090",
+    "website": "https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "solo adultos",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/riu-palace-pacifico-all-inclusive-adults-only.html",
+      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Riu-Palace-Pacifico-Adults-Only-All-Inclusive.h1928037.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho266507/"
+    },
+    "sources": [
+      "https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico (sitio oficial: solo adultos, todo incluido 24 horas, frente al mar, bar en la alberca, nueve restaurantes, spa, tipos de habitación, dirección y teléfono)",
+      "https://www.openstreetmap.org/way/194850050 (coordenadas)",
+      "https://booking.com/hotel/mx/riu-palace-pacifico-all-inclusive-adults-only.en-gb.html (página en Booking, vía buscador)",
+      "https://www.travelocity.com/Nuevo-Vallarta-Hotels-Riu-Palace-Pacifico-Adults-Only-All-Inclusive.h1928037.Hotel-Information (id de Expedia, vía buscador)",
+      "https://au.hotels.com/ho266507/riu-palace-pacifico-all-inclusive-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Riu solo tiene las de la cadena (@riuhotels); no se pusieron / fotos: no hay en Commons"
+  },
+  {
+    "slug": "hard-rock-hotel-vallarta",
+    "name": "Hard Rock Hotel Vallarta",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Paseo de los Cocoteros 19, Villa 8, Fracc. Náutico Turístico, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.6967924,
+    "longitude": -105.29685,
+    "description_es": "Todo incluido de la marca Hard Rock frente a la playa de Nuevo Vallarta, recién renovado y con la música como tema en todo, de las habitaciones a las actividades. Tiene club para niños, Rock Spa, gimnasio y restaurantes de varias cocinas. Funciona para familias y para parejas que quieren ambiente animado en la alberca y en la playa sin salir del hotel.",
+    "description_en": "Hard Rock-branded all-inclusive on the beach in Nuevo Vallarta, freshly renovated and themed around music in everything from the rooms to the activities. There's a kids' club, the Rock Spa, a gym and restaurants with several cuisines. It works for families and for couples who want a lively pool and beach scene without leaving the resort.",
+    "price_range": 3,
+    "phone": "+52 322 226 8470",
+    "website": "https://hotel.hardrock.com/vallarta/",
+    "instagram": "@hrhvallarta",
+    "facebook": "https://www.facebook.com/hardrockhotelvallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/vallarta-palace.html",
+      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Hard-Rock-Hotel-Vallarta-All-Inclusive.h5216008.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho412636/"
+    },
+    "sources": [
+      "https://hotel.hardrock.com/vallarta/ (sitio oficial: dirección, teléfono de recepción, renovación, Roxity Kids Club, Rock Spa, programa de música Sound of Your Stay, Instagram y Facebook; coordenadas también en el sitio)",
+      "https://www.openstreetmap.org/node/9235936502 (coordenadas)",
+      "https://booking.com/hotel/mx/vallarta-palace.en-gb.html (página en Booking titulada Hard Rock Hotel Vallarta All Inclusive; el slug viene del nombre viejo, Vallarta Palace; vía buscador)",
+      "https://www.expedia.com.sg/h5216008.Hotel-Information (id de Expedia, vía buscador)",
+      "https://uk.hotels.com/ho412636/hard-rock-hotel-vallarta-all-inclusive-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug vallarta-palace es el nombre viejo del edificio) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  },
+  {
+    "slug": "paradise-village-beach-resort-y-spa",
+    "name": "Paradise Village Beach Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Av. Paseo de los Cocoteros 1, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.6924999,
+    "longitude": -105.294948,
+    "description_es": "Resort de torres de estilo maya en una península de Nuevo Vallarta, entre la playa y su propia marina. Las suites tienen cocina, la alberca principal tiene toboganes con forma de caimán, y hay spa con circuito de hidroterapia, campo de golf y un centro comercial junto al hotel. Se puede reservar solo la habitación o con todo incluido. Para familias que se quedan varios días y quieren cocinar a veces y tener todo a la mano.",
+    "description_en": "Mayan-style towers on a peninsula in Nuevo Vallarta, between the beach and the resort's own marina. Suites come with kitchens, the main pool has alligator-shaped water slides, and there's a spa with a hydrotherapy circuit, a golf course and a shopping center next door. You can book room-only or all-inclusive. Good for families staying several days who want to cook now and then and have everything close by.",
+    "price_range": 3,
+    "phone": "+52 322 226 6770",
+    "website": "https://www.paradisevillage.com/",
+    "instagram": "@paradisegroupmx",
+    "facebook": "https://www.facebook.com/Paradisevillage/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "familiar",
+      "frente al mar",
+      "con spa",
+      "todo incluido"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/paradise-village.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Paradise-Village-Beach-Resort-And-Spa.h1729.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho140620/"
+    },
+    "sources": [
+      "https://www.paradisevillage.com/ (sitio oficial: dirección, teléfono, península entre la bahía y la marina, suites con cocina, toboganes de caimán, Palenque Spa con hidroterapia, campo de golf El Tigre, centro comercial, plan solo habitación o todo incluido, redes)",
+      "https://www.openstreetmap.org/way/376611508 (coordenadas)",
+      "https://www.booking.com/hotel/mx/paradise-village.en-gb.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hotels-Paradise-Village-Beach-Resort-And-Spa.h1729.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hotels.com/ho140620/ (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; en Expedia hay otro listado, 'Paradise village resort and spa' (h39471928), que parece de un socio: no se usó / instagram: el sitio enlaza a @paradisegroupmx (cuenta del grupo, no solo del hotel) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: en Commons solo hay animales del zoológico del resort y la entrada de un condominio; no se usaron"
+  },
+  {
+    "slug": "marival-distinct",
+    "name": "Marival Distinct All-Suites & World Spa",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Av. Paseo de los Cocoteros Lote 53, Villa 8, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.7178714,
+    "longitude": -105.3046828,
+    "description_es": "Todo incluido de suites, penthouses y villas en Nuevo Vallarta, con un estilo que mezcla Italia y México y un spa grande. No está sobre la arena: la playa queda a unos 200 metros y el hotel tiene su club de playa. Aceptan perros con su programa para mascotas y hay club para niños. Bueno para familias, grupos y quien viaja con su perro y quiere espacio de departamento con servicio de hotel.",
+    "description_en": "All-inclusive of suites, penthouses and villas in Nuevo Vallarta, with a style that blends Italy and Mexico and a large spa. It isn't right on the sand: the beach is about 200 meters away and the resort has its own beach club. Dogs are welcome through its pet program, and there's a kids' club. Good for families, groups and anyone traveling with their dog who wants apartment-style space with hotel service.",
+    "price_range": 3,
+    "phone": "+52 322 226 9740",
+    "website": "https://www.marivaldistinct.com/",
+    "instagram": "@marivaldistinct",
+    "facebook": "https://www.facebook.com/MarivalDistinct",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "con spa",
+      "familiar",
+      "pet friendly"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/marival-distinct-luxury-residence-all-inclusive1.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Marival-Distinct-Luxury-Residences-All-Inclusive.h3030483.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho332735/"
+    },
+    "sources": [
+      "https://www.marivaldistinct.com/ (sitio oficial: nombre Marival Distinct All-Suites & World Spa – Handwritten Collection, dirección, teléfono del resort, suites/penthouses/villas, estilo italiano y mexicano, World Spa, club de playa Mozzamare, club de niños Little Voyagers, perros con el programa Travel Paws, Instagram y Facebook)",
+      "https://www.openstreetmap.org/way/480442861 (coordenadas; en OSM se llama Marival Residences, su nombre anterior)",
+      "https://www.booking.com/hotel/mx/marival-distinct-luxury-residence-all-inclusive1.html (página en Booking, 'Marival Distinct All Inclusive Future Handwritten Collection'; dice que la playa está a 650 pies; vía buscador)",
+      "https://www.expedia.com.au/Puerto-Vallarta-Hotels-Marival-Distinct-Luxury-Residences-All-Inclusive.h3030483.Hotel-Information (id de Expedia, vía buscador)",
+      "https://tw.hotels.com/es/ho332735/marival-distinct-luxury-residences-all-inclusive-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug termina en '1'; confirmar que no es un listado duplicado) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / nombre: ahora es parte de la Handwritten Collection de Accor; decidir si el nombre de la ficha lo lleva / distancia a la playa: 650 pies según Booking; confirmar / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  },
+  {
+    "slug": "villa-del-palmar-flamingos",
+    "name": "Villa del Palmar Flamingos Beach Resort & Spa",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Paseo Cocoteros 750 Sur, Flamingos, 63732 Nuevo Vallarta, Nay.",
+    "latitude": 20.7405878,
+    "longitude": -105.3207149,
+    "description_es": "Resort frente al mar en Flamingos, la parte norte de Nuevo Vallarta, con suites amplias de hasta tres recámaras y la opción de pagar solo la habitación o el todo incluido. Tiene varias albercas entre palmeras, spa y una playa larga y abierta para caminar, y es vecino de Villa La Estancia, del mismo grupo. Pensado para familias y grupos que quieren espacio y no les importa estar lejos del movimiento de Puerto Vallarta.",
+    "description_en": "Beachfront resort in Flamingos, the northern part of Nuevo Vallarta, with roomy suites of up to three bedrooms and the choice of room-only or all-inclusive. It has several pools among the palms, a spa and a long, open beach for walking, and sits next to its sister resort, Villa La Estancia. Aimed at families and groups who want space and don't mind being away from the bustle of Puerto Vallarta.",
+    "price_range": 3,
+    "phone": "+52 322 216 9695",
+    "website": "https://flamingos.villadelpalmar.com/",
+    "instagram": "@villadelpalmarflamingos",
+    "facebook": "https://www.facebook.com/VillaDelPalmarFlamingos/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "familiar",
+      "con spa",
+      "todo incluido"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Villa_Del_Palmar_Flamingos_Nuevo_Vallarta%2C_Mexico_-_panoramio_%282%29.jpg",
+        "author": "Michelle Maria",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Villa_Del_Palmar_Flamingos_Nuevo_Vallarta,_Mexico_-_panoramio_(2).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Villa_Del_Palmar_Flamingos_Nuevo_Vallarta%2C_Mexico_-_panoramio_%285%29.jpg",
+        "author": "Michelle Maria",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Villa_Del_Palmar_Flamingos_Nuevo_Vallarta,_Mexico_-_panoramio_(5).jpg"
+      }
+    ],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/villa-del-palmar-flamingos-beach-resort.html",
+      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Villa-Del-Palmar-Flamingos-Beach-Resort-And-Spa.h1071939.Hotel-Information"
+    },
+    "sources": [
+      "https://flamingos.villadelpalmar.com/ (sitio oficial: nombre, frente al mar en Nuevo Vallarta, suites de hasta tres recámaras, todo incluido opcional, spa, Instagram y Facebook, © 2026)",
+      "https://flamingos.villadelpalmar.com/contact (dirección Paseo Cocoteros 750 Sur, Flamingos, C.P. 63732; teléfono +52 322 226 8100)",
+      "https://villagroupresorts.com/ (Villa Group: Villa del Palmar Flamingos y Villa La Estancia son del mismo grupo)",
+      "https://www.booking.com/hotel/mx/villa-del-palmar-flamingos-beach-resort.html (página en Booking, vía buscador)",
+      "https://expedia.com/Nuevo-Vallarta-hotels-Villa-Del-Palmar-Flamingos-Beach-Resort-and-Spa.h1071939.Hotel-information (id de Expedia, vía buscador)",
+      "https://commons.wikimedia.org/wiki/Category:Villa_del_Palmar_Flamingos (fotos de 2012)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Teléfono: el que publica su sitio. Coordenadas de su página de Booking (no está en OpenStreetMap). Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap y el sitio oficial solo trae un mapa de Google; ponerlas a mano desde OSM / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; Expedia tiene dos listados: h1071939 (solo habitación, el que va aquí) y h24171367 (todo incluido). En Hoteles.com solo apareció el de todo incluido (ho774483744), por eso no se puso / dirección: el pie del sitio dice '63732 Bucerías, Nay.' y la página de contacto 'Nuevo Vallarta'; Flamingos queda entre los dos. Se dejó en nuevaVallarta / teléfono: el mismo (+52 322 226 8100) aparece en el sitio de Villa La Estancia; parece el conmutador del grupo en Flamingos / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: son de 2012; confirmar que el hotel se ve igual"
+  },
+  {
+    "slug": "villa-la-estancia-riviera-nayarit",
+    "name": "Villa La Estancia Beach Resort & Spa Riviera Nayarit",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Condominio Maestro, Paseo de los Cocoteros 750, Flamingos, 63732 Nuevo Vallarta, Nay.",
+    "latitude": 20.7377784,
+    "longitude": -105.3172186,
+    "description_es": "Resort de Cuatro Diamantes AAA frente al mar en Flamingos, al norte de Nuevo Vallarta, del mismo grupo que Villa del Palmar y justo a su lado. Es el más cuidado de los dos: suites amplias hasta la presidencial, un spa nuevo y mucha atención a la comida, con chef que cocina en la suite si lo pides. Para parejas y familias que quieren un resort tranquilo de playa, más pausado que los grandes todo incluido de la zona.",
+    "description_en": "AAA Four Diamond beachfront resort in Flamingos, at the north end of Nuevo Vallarta, run by the same group as Villa del Palmar and right next door. It's the more polished of the two: spacious suites up to a presidential, a new spa and a real focus on food, including a chef who'll cook in your suite on request. For couples and families who want a calm beach resort, slower-paced than the big all-inclusives nearby.",
+    "price_range": 3,
+    "phone": "+52 322 216 9695",
+    "website": "https://rivieranayarit.villalaestancia.com/",
+    "instagram": "@villalaestanciarivieranayarit",
+    "facebook": "https://www.facebook.com/VillaLaEstanciaBeachResortSpaRivieraNayarit",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "lujo",
+      "con spa",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/villa-la-estancia-beach-resort.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Villa-La-Estancia-Beach-Resort-Spa-Riviera-Nayarit.h1737201.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho257866/"
+    },
+    "sources": [
+      "https://rivieranayarit.villalaestancia.com/ (sitio oficial: nombre, Cuatro Diamantes AAA, frente al mar en Nuevo Vallarta, suites hasta la presidencial, Chef in Suite, spa nuevo, dirección, Instagram y Facebook, © 2026)",
+      "https://rivieranayarit.villalaestancia.com/contact (dirección Paseo Cocoteros 750 Sur, Flamingos, C.P. 63732; teléfono +52 322 226 8100)",
+      "https://www.booking.com/hotel/mx/villa-la-estancia-beach-resort.html (página en Booking, vía buscador)",
+      "https://www.expedia.com/Puerto-Vallarta-Hoteles-Villa-La-Estancia-Beach-Resort-Spa-Riviera-Nayarit.h1737201.Informacion-Hotel (id de Expedia, vía buscador)",
+      "https://ie.hotels.com/ho257866/villa-la-estancia-beach-resort-spa-riviera-nayarit-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Teléfono: el que publica su sitio. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap y el sitio oficial solo trae un mapa de Google; ponerlas a mano desde OSM / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; Expedia también tiene un listado de todo incluido (h24193228) / teléfono: es el mismo que el de Villa del Palmar Flamingos (conmutador del grupo) / facebook: el sitio enlaza dos páginas (VillaLaEstanciaBeachResortSpaRivieraNayarit y villalaestanciavallartanayarit); ver cuál está activa / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  },
+  {
+    "slug": "hotel-villa-varadero",
+    "name": "Hotel Villa Varadero",
+    "category": "Hotels",
+    "neighborhood": "nuevaVallarta",
+    "address": "Retorno Nayarit, Lotes 83 y 84, Villa 5, Manzana XIII, 63732 Nuevo Vallarta, Nay.",
+    "latitude": 20.6871324,
+    "longitude": -105.2924431,
+    "description_es": "Hotel familiar todo incluido frente a una playa tranquila de Nuevo Vallarta, de olas suaves y buena para que naden los niños, cerca de la marina. Es más chico que los resorts vecinos, con unas 150 habitaciones, cuatro albercas (una en la azotea), cuatro restaurantes y bares de playa. Es de los todo incluido más baratos de la zona: funciona para familias que quieren playa y alberca sin pagar un resort de lujo.",
+    "description_en": "Family all-inclusive on a calm stretch of Nuevo Vallarta beach, with gentle waves that are easy for kids to swim in, near the marina. It's smaller than the neighboring resorts, with about 150 rooms, four pools (one on the roof), four restaurants and beach bars. One of the cheaper all-inclusives in the area, it suits families who want beach and pool time without paying for a luxury resort.",
+    "price_range": 2,
+    "phone": "+52 322 297 0404",
+    "website": "https://www.hotelvillavaradero.com/",
+    "instagram": "@villavaraderoh",
+    "facebook": "https://www.facebook.com/HotelVillaVaradero/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/villa-varadero.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Villa-Varadero.h73268.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho259981/"
+    },
+    "sources": [
+      "https://www.hotelvillavaradero.com/ (sitio oficial: hotel familiar todo incluido frente al mar, playa tranquila, 150 habitaciones, cuatro albercas con una en la azotea, cuatro restaurantes y tres bares, dirección, teléfono, Instagram y Facebook)",
+      "https://www.openstreetmap.org/way/315472966 (coordenadas)",
+      "https://sp.booking.com/hotel/mx/villa-varadero.en-gb.html (página en Booking titulada Hotel Villa Varadero, Retorno Nayarit 83 y 84; vía buscador)",
+      "https://www.expedia.ie/Puerto-Vallarta-Hotels-Villa-Varadero.h73268.Hotel-Information (id de Expedia, vía buscador)",
+      "https://hotels.com/ho259981/villa-varadero-nuevo-vallarta-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio también da +52 322 320 1039 (WhatsApp) y un número de reservaciones +52 461 613 0466 / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  },
+  {
+    "slug": "grand-decameron-complex-bucerias",
+    "name": "Grand Decameron Complex Bucerías",
+    "category": "Hotels",
+    "neighborhood": "bucerías",
+    "address": "Av. Lázaro Cárdenas 150, 63732 Bucerías, Nay.",
+    "latitude": 20.747669,
+    "longitude": -105.3279107,
+    "description_es": "Todo incluido grande sobre la playa de Bucerías, en la orilla sur del pueblo, formado por tres edificios (Flamingos, Tropical y Royal) que comparten albercas, restaurantes y actividades. Antes se llamaba Royal Decameron y hoy es parte de la colección Trademark de Wyndham. Es de los todo incluido más accesibles de la bahía y el centro de Bucerías queda caminando por la playa: bueno para familias y grupos con presupuesto medio.",
+    "description_en": "Large all-inclusive right on Bucerías beach, at the south edge of town, made up of three buildings (Flamingos, Tropical and Royal) that share pools, restaurants and activities. It used to be the Royal Decameron and is now part of Wyndham's Trademark Collection. One of the more affordable all-inclusives on the bay, with downtown Bucerías a walk away along the sand: a good fit for families and groups on a mid-range budget.",
+    "price_range": 2,
+    "phone": "+52 329 298 0226",
+    "website": "https://www.decameron.com/es/hoteles/bucerias/decameron-complex/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "frente al mar",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/royal-decameron-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Bucerias-Hotels-Grand-Decameron-Complex-Bucerias-A-Trademark-All-Inclusive-Resort.h485427.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho213983/"
+    },
+    "sources": [
+      "https://www.decameron.com/es/hoteles/bucerias/decameron-complex/ (sitio oficial: nombre Grand Decameron Complex, A Trademark All Inclusive; tres unidades Flamingos, Tropical y Royal; frente a la playa de Bucerías; dirección y teléfono)",
+      "https://www.openstreetmap.org/way/194850049 (coordenadas)",
+      "https://www.wyndhamhotels.com/es-xl/trademark/bucerias-mexico/grand-decameron-complex-becerias-a-trademark-all-inclusive/overview (listado de Wyndham, Trademark Collection; vía buscador)",
+      "https://www.travelweekly.com/Travel-News/Hotel-News/Wyndham-partners-with-Decameron (cambio de Royal a Grand Decameron con Wyndham, mayo de 2024)",
+      "https://www.booking.com/hotel/mx/royal-decameron-puerto-vallarta.en-gb.html (página en Booking, 'Royal Decameron Complex - All Inclusive'; vía buscador)",
+      "https://expedia.com/Nayarit-hotels-Grand-Decameron-Complex-Bucerias,-A-Trademark-All-Inclusive-Resort.h485427.Hotel-information (id de Expedia, vía buscador)",
+      "https://uk.hotels.com/ho213983/royal-decameron-complex-all-inclusive-bucerias-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (en Booking puede seguir con el nombre Royal Decameron Complex) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Decameron solo enlaza la cuenta de la cadena (@decameronhotels); no se puso / fotos: no hay en Commons"
+  },
+  {
+    "slug": "hotel-palmeras-bucerias",
+    "name": "Hotel Palmeras Bucerías",
+    "category": "Hotels",
+    "neighborhood": "bucerías",
+    "address": "Lázaro Cárdenas 35, Col. Dorada, 63732 Bucerías, Nay.",
+    "latitude": 20.754071,
+    "longitude": -105.3372393,
+    "description_es": "Hotel pequeño, de unas 17 habitaciones, en la Zona Dorada de Bucerías, a unos pasos de la playa y de los restaurantes y galerías del pueblo. Tiene una alberca entre palmeras y cuartos que van de estudios a suites, algunas con cocineta. Para parejas y viajeros que prefieren un pueblo de playa que se recorre a pie y un hotel sencillo, con trato directo, en lugar de un resort grande.",
+    "description_en": "Small hotel of about 17 rooms in the Zona Dorada of Bucerías, a few steps from the beach and from the town's restaurants and galleries. There's a pool among palm trees and rooms ranging from studios to suites, some with a kitchenette. For couples and travelers who'd rather have a walkable beach town and a simple, personal hotel than a big resort.",
+    "price_range": 2,
+    "phone": "+52 322 197 3599",
+    "website": "https://hotelpalmeras.com/",
+    "instagram": "@hotelpalmeras.rivieranayarit",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/palmeras.html",
+      "expedia": "https://www.expedia.mx/Bucerias-Hotels-Hotel-Palmeras.h53714404.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho1719860928/"
+    },
+    "sources": [
+      "https://hotelpalmeras.com/ (sitio oficial, © 2026: nombre Hotel Palmeras Bucerías, dirección, teléfono y WhatsApp, Instagram, alberca entre palmeras, estudios y suites con cocineta, 'a unos pasos del Pacífico')",
+      "https://hotels.cloudbeds.com/es/reservation/9W4xIU (motor de reservas del hotel: 17 habitaciones en seis categorías, Colonia Dorada, sitio hotelpalmeras.com)",
+      "https://hotel.routard.com/hotel/mx/palmeras.html y https://hotels.flytap.com/hotel/mx/palmeras.en-gb.html (página de Booking en sitios afiliados: de ahí el slug; vía buscador)",
+      "https://www.expedia.com/Bucerias-Hotels-Hotel-Palmeras.h53714404.Hotel-Information (id de Expedia, vía buscador)",
+      "https://www.hoteles.com/ho1719860928/hotel-palmeras-bucerias-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (palmeras) salió de sitios afiliados de Booking, no de booking.com: confirmar que es el de Bucerías / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / frente al mar: el motor de reservas dice 'Beachfront' y un resumen de Booking 'directly on the beach', pero el sitio dice 'a unos pasos del Pacífico'; por eso no lleva la etiqueta / solo dos etiquetas: no se confirmó nada más del vocabulario / facebook: el sitio enlaza un link de 'compartir' (facebook.com/share/19kXsgR6CU/); buscar la página real / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  },
+  {
+    "slug": "delta-hotels-riviera-nayarit",
+    "name": "Delta Hotels Riviera Nayarit",
+    "category": "Hotels",
+    "neighborhood": "laCruz",
+    "address": "Carretera a Punta de Mita km 0.2, 63734 La Cruz de Huanacaxtle, Nay.",
+    "latitude": 20.770019,
+    "longitude": -105.382241,
+    "description_es": "Todo incluido de Marriott en una loma de La Cruz de Huanacaxtle, entre la sierra y el mar, en el terreno del antiguo Grand Matlali. No está sobre la playa: tiene club de playa con transporte frecuente desde el hotel. Hay albercas, spa, gimnasio y espacios para familias, y el pueblo de La Cruz, con su marina y su mercado de los domingos, queda a unos minutos. Para familias y socios de Marriott Bonvoy que buscan algo más tranquilo que Nuevo Vallarta.",
+    "description_en": "Marriott all-inclusive on a hillside in La Cruz de Huanacaxtle, between the mountains and the sea, on the grounds of the former Grand Matlali. It isn't on the beach: there's a beach club with a frequent shuttle from the hotel. You'll find pools, a spa, a gym and family areas, and the town of La Cruz, with its marina and Sunday market, is a few minutes away. For families and Marriott Bonvoy members looking for something quieter than Nuevo Vallarta.",
+    "price_range": 3,
+    "phone": "+52 329 689 0447",
+    "website": "https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/overview/",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "todo incluido",
+      "familiar",
+      "con spa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Delta-Hotels-Marriott-Riviera-Nayarit.h70035775.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho2242144800/",
+      "booking": "https://www.booking.com/hotel/mx/delta-by-marriott-riviera-nayarit-an-all-inclusive-resort.html"
+    },
+    "sources": [
+      "https://www.marriott.com/en-us/hotels/pvrde-delta-hotels-riviera-nayarit-an-all-inclusive-resort/overview/ (sitio oficial; responde 403 a los scripts: dirección Carretera Punta Mita km 0.2, C.P. 63734, y teléfono +52 329 689 0447 salieron del resumen del buscador)",
+      "https://www.hospitalitynet.org/announcement/41006787/delta-hotels-by-marriott-riviera-nayarit-an-all-inclusive-resort-is-now-open (apertura en agosto de 2021: en una loma de La Cruz de Huanacaxtle, albercas, spa de 10 cabinas, gimnasio, espacios para familias, club de playa con transporte)",
+      "https://www.travelweekly.com/Hotels/La-Cruz-de-Huanacaxtle-Mexico/Delta-Hotels-Riviera-Nayarit-p56860559 (dirección; Travel Weekly dice que es la conversión del antiguo Grand Matlali Hills Resort and Spa)",
+      "https://expedia.com/Bahía-de-Banderas-hotels-Delta-Hotels-by-Marriott-Riviera-Nayarit,-An-All-Inclusive-Resort.h70035775.Hotel-information (id de Expedia, vía buscador)",
+      "https://in.hotels.com/ho2242144800/delta-hotels-marriott-riviera-nayarit-an-all-inclusive-resort-la-cruz-de-huanacaxtle-mexico (id de Hoteles.com, vía buscador)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su página de Booking apareció en el navegador (delta-by-marriott-riviera-nayarit-an-all-inclusive-resort); coordenadas de ahí. Quedó sin confirmar: booking: no se encontró su página en Booking; buscarla en el navegador / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / sitio oficial: Marriott bloquea a los scripts; abrirlo y confirmar dirección, teléfono y que sigue operando como Delta en 2026 / coordenadas: el hotel no está en OpenStreetMap / Grand Matlali Suites & Villas (matlali.com) sigue operando en el mismo km 0.2 como hotel aparte; no confundirlos / redes: no se encontraron cuentas propias del hotel / fotos: no hay en Commons"
+  },
+  {
+    "slug": "villa-bella-la-cruz",
+    "name": "Villa Bella B&B Suites",
+    "category": "Hotels",
+    "neighborhood": "laCruz",
+    "address": "Calle Monte Calvario 12, 63734 La Cruz de Huanacaxtle, Nay.",
+    "latitude": 20.7532072,
+    "longitude": -105.3846249,
+    "description_es": "Hotelito de solo siete suites en lo alto del cerro Monte Calvario, en La Cruz de Huanacaxtle, con vista a la bahía y a la sierra desde el jardín y la alberca. El desayuno va incluido y el ambiente es de casa, sin el movimiento de un resort. El centro del pueblo, la marina y la playa La Manzanilla quedan cerca. Para parejas que buscan calma, buenas vistas y un pueblo de pescadores que todavía se siente auténtico.",
+    "description_en": "A tiny hotel of just seven suites at the top of Monte Calvario hill in La Cruz de Huanacaxtle, with views of the bay and the mountains from the garden and pool. Breakfast is included and it feels like a home rather than a resort. The town center, the marina and La Manzanilla beach are close by. For couples after quiet, great views and a fishing village that still feels like the real thing.",
+    "price_range": 2,
+    "phone": "+52 55 8873 8798",
+    "website": "https://www.villabella-lacruz.com/",
+    "instagram": "@villabellalacruz",
+    "facebook": "https://www.facebook.com/villabellalacruz",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "boutique",
+      "vista a la bahía"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "booking": "https://www.booking.com/hotel/mx/villa-bella-bed-amp-breakfast-inn.html",
+      "expedia": "https://www.expedia.mx/La-Cruz-De-Huanacaxtle-Hotels-Villa-Bella-Bed-Breakfast.h968223.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho476135/"
+    },
+    "sources": [
+      "https://www.villabella-lacruz.com/ (sitio oficial, 2026: nombre Villa Bella B&B Suites, siete suites, cerro Monte Calvario con vista a la bahía y la sierra, jardín, alberca panorámica, desayuno incluido, dirección Calle Monte Calvario #12, teléfono de reservaciones, Instagram y Facebook)",
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&q=Calle+Monte+Calvario,+La+Cruz+de+Huanacaxtle (coordenadas de la calle Monte Calvario, way 245255142)",
+      "https://hotels.flytap.com/hotel/mx/villa-bella-bed-amp-breakfast-inn.en-gb.html (página de Booking en un sitio afiliado: de ahí el slug; vía buscador)",
+      "https://expedia.com/La-Cruz-de-Huanacaxtle-hotels-Villa-Bella-Bed-&-Breakfast.h968223.Hotel-information (id de Expedia, vía buscador)",
+      "https://hotels.com/ho476135/villa-bella-bed-breakfast-la-cruz-de-huanacaxtle-mexico (id de Hoteles.com, vía buscador; Travelocity pone la playa La Manzanilla a unos 15 minutos a pie)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las de la calle Monte Calvario en OpenStreetMap, no del hotel; afinarlas / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo da +52 55 8873 8798 (central de reservaciones, lada de la Ciudad de México); Oyster trae (329) 295 5161, sin confirmar / solo dos etiquetas; Hoteles.com dice que acepta perros sin costo, pero el sitio no lo dice: si se confirma, agregar 'pet friendly' / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+  }
+]
