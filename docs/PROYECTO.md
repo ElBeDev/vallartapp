@@ -297,7 +297,7 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 - [x] Dominio definitivo: **puertovallartamagico.com** (7 dic 2026).
 - [x] La marca se queda como **Vallarta Mágico** aunque el dominio sea `puertovallartamagico.com` (7 dic 2026).
 - [ ] Revisar la marca "Vallarta Mágico" en el IMPI (la operadora de `vallartamagico.com` ya usa el nombre).
-- [ ] Google Search Console: propiedad de dominio `puertovallartamagico.com` (registro TXT en Hostinger) y sitemap.
+- [ ] Google Search Console: propiedad de dominio `puertovallartamagico.com`. **7 dic 2026:** registro TXT `google-site-verification=…` agregado en Hostinger (junto al SPF, sin sobrescribirlo) y ya visible en 8.8.8.8. Falta pulsar "Verificar" en Search Console y enviar el sitemap (`https://puertovallartamagico.com/sitemap.xml`, solo con fichas verificadas).
 - [x] Sitio y panel en el VPS (7 dic 2026); Vercel desconectado de GitHub.
 - [ ] Quitar `puertovallartamagico.com` y `vallartamagico.tech` de la cuenta de Vercel (Vercel → Domains). El CLI pide que lo apruebe una persona. No afecta el tráfico: el DNS ya apunta al VPS.
 - [x] `AppConfig.webBaseURL` → `https://panel.puertovallartamagico.com` en el código (falta la versión nueva y la URL de privacidad y soporte en App Store Connect).
