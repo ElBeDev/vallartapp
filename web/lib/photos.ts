@@ -2,6 +2,9 @@
 // public/fotos/ a 1600 px. Cada una lleva autor y licencia; la página /creditos las lista todas.
 // Para agregar una: bájala de Commons, ponla en public/fotos/<clave>.jpg y súmala aquí con su crédito.
 
+import type { Lang } from './i18n';
+import { PHOTO_ALT_EN } from './en/photos-en';
+
 export type Photo = {
   src: string;
   alt: string;
@@ -54,6 +57,7 @@ export const PHOTOS = {
 
 export type PhotoKey = keyof typeof PHOTOS;
 
-export function photo(key: PhotoKey): Photo {
-  return PHOTOS[key];
+export function photo(key: PhotoKey, lang: Lang = 'es'): Photo {
+  const p = PHOTOS[key];
+  return lang === 'en' ? { ...p, alt: PHOTO_ALT_EN[key] ?? p.alt, author: p.author.replace('Autor sin nombre en Wikimedia Commons', 'Unnamed author on Wikimedia Commons') } : p;
 }

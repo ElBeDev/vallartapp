@@ -23,7 +23,7 @@
 | **Suntransfers** (por CJ) | 4 % por viaje cumplido, cookie de 30 días | ✅ La de Tequis (aprobada el 1 dic) | Mismo PID nuevo de CJ. Plantilla con el AID 17183471 | `AFFILIATE_SUNTRANSFERS` |
 | **Discover Cars** (por CJ) | 54 % de lo que gana DiscoverCars, cookie de 120 días | ⏳ Solicitud de Tequis pendiente | Esperar la aprobación y usar el PID nuevo. Si tarda, hay alta directa: https://www.discovercars.com/es/affiliate | `AFFILIATE_DISCOVERCARS` |
 | **Expedia Group** (Travel Creator: Expedia, Hoteles.com, Vrbo) | 4 % hoteles, ~1.5 % autos; cuenta cualquier reserva de la marca hasta 7 días | ✅ La de Tequis | Agregar el sitio al perfil. Copiar `camref`/`creativeref` del Link builder (con "Shorten links" apagado), igual que en Tequis | `AFFILIATE_EXPEDIA`, `AFFILIATE_HOTELSCOM` |
-| **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | Agregar el sitio en el panel de Civitatis Pro. La plantilla es la misma; `cmp` ya distingue qué página dejó la venta | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
+| **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | ✅ **Hecho el 7 dic 2026:** `https://puertovallartamagico.com` agregado como "Web 2" en Civitatis Pro → Mi cuenta → Mis datos, y plantilla puesta en Vercel (Production y Preview). Comprobado: los botones salen con `aid=117003&cmp=<clave>_<página>`. Opcional: marcar "Inglés" en "Idioma servicios", ahora que el sitio tiene versión en inglés | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
 | **GetYourGuide** | 8 % | ✅ La de Tequis (partner MWFKQ4L) | Agregar el sitio en el panel de socios (y, si lo pide, crear una campaña "vallarta") | `AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"` |
 | **Viator** | 8 %, cookie de 30 días | ⬜ **Darse de alta** | Es donde vende **Vallarta Adventures** (Las Caletas, Marietas, Yelapa, San Sebastián, Ritmos de la Noche). Paga por banco desde 50 USD | `AFFILIATE_VIATOR` (formato a confirmar al aprobarse) |
 | Vallarta Adventures directo (por Impact) | No es pública | ⬜ Opcional | Darse de alta en Impact y buscar "Adventures Vallarta (GLOBAL)" en su marketplace. Su programa de Awin se dio de baja en enero de 2026 | — |
@@ -48,7 +48,10 @@
 | 8 | Suntransfers directo (no hace falta: ya está por CJ) | https://www.suntransfers.com/affiliate-program | — |
 | 9 | FareHarbor (después) | https://fareharbor.com/become-an-affiliate/signup/ | Operadoras chicas que lo usen |
 
-**Para los formularios:** usa **https://vallartamagico.tech** como URL del sitio (ya publicado, con el aviso de privacidad en `/privacidad`). Si después cambia el dominio, se actualiza en cada panel. Casi todas las plataformas revisan que el sitio exista y tenga contenido propio.
+**Para los formularios:** usa **https://puertovallartamagico.com** como URL del sitio (dominio definitivo desde el 7 dic 2026, con el aviso de privacidad en `/privacidad` y la versión en inglés en `/en`). Casi todas las plataformas revisan que el sitio exista y tenga contenido propio.
+
+
+**Versión en inglés del sitio (6 dic 2026):** los mismos botones salen en `/en` con `&lang=en`, y el servidor manda a la página en inglés de cada plataforma (Booking en inglés y dólares, expedia.com, Civitatis `/en/` con sus slugs en inglés, Suntransfers, GetYourGuide y Viator sin el prefijo de idioma). Las comisiones y las plantillas son las mismas; la etiqueta `sid` es la misma, así que los reportes no separan idioma todavía. Las URLs de Civitatis en inglés están en `web/lib/en/enlaces-en.ts`; GetYourGuide y Viator no se pudieron abrir desde el servidor (bloquean visitas automáticas), así que conviene probarlas en el navegador una vez.
 
 ---
 
@@ -94,7 +97,7 @@ Todos los enlaces de tours, traslados y autos viven en un solo archivo: **`web/l
 
 **Lo que sigue, en orden:**
 1. **Restaurar Supabase** (ver `docs/PROYECTO.md`). Sin base, las fichas no salen y las plataformas verían un sitio a medias.
-2. ~~Decidir el dominio y publicar el sitio~~ **Hecho el 6 dic 2026:** https://vallartamagico.tech (provisional; si cambia, actualizar la URL en cada programa).
+2. ~~Decidir el dominio y publicar el sitio~~ **Hecho:** publicado el 6 dic 2026 y, desde el 7 dic 2026, en el dominio definitivo https://puertovallartamagico.com (el `.tech` redirige ahí).
 3. **Civitatis y GetYourGuide:** agregar el sitio en sus paneles y poner las dos plantillas. Es lo más rápido (las cuentas ya existen) y lo que más paga en Vallarta, sobre todo los traslados al 12 % antes del 31 de enero.
 4. **CJ:** crear la propiedad "Vallarta Mágico" y sacar el PID. Plantillas de Booking y Suntransfers.
 5. **Expedia:** plantillas de Expedia y Hoteles.com.

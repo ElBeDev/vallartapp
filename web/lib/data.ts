@@ -6,6 +6,7 @@
 // páginas se arman solo con el contenido editorial (destinos, rutas, guías): el sitio nunca se cae.
 
 import { cache } from 'react';
+import type { Lang } from './i18n';
 import { slugify } from './text';
 
 const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.NEXT_PUBLIC_SUPABASE_URL ?? 'https://nvubaobivraevlnlpsjr.supabase.co';
@@ -19,18 +20,18 @@ export const REVALIDATE_SECONDS = 300;
 
 export type CategoryKey = 'hoteles' | 'restaurantes' | 'bares' | 'tours' | 'yates' | 'playas' | 'spas' | 'compras' | 'renta-de-autos';
 
-export type Category = { key: CategoryKey; db: string; name: string; singular: string; blurb: string };
+export type Category = { key: CategoryKey; db: string; name: string; singular: string; blurb: string; en: { name: string; singular: string; blurb: string } };
 
 export const CATEGORIES: Category[] = [
-  { key: 'hoteles', db: 'Hotels', name: 'Hoteles', singular: 'Hotel', blurb: 'Boutique, todo incluido y frente al mar, de Mismaloya a Punta de Mita.' },
-  { key: 'restaurantes', db: 'Restaurants', name: 'Restaurantes', singular: 'Restaurante', blurb: 'Mariscos, tacos, cocina de autor y mesas con los pies en la arena.' },
-  { key: 'tours', db: 'Activities', name: 'Tours y actividades', singular: 'Tour', blurb: 'Islas Marietas, ballenas, canopy, snorkel, surf y caminatas.' },
-  { key: 'yates', db: 'Yacht Rentals', name: 'Yates y lanchas', singular: 'Yate', blurb: 'Renta privada para recorrer la bahía, pescar o ver el atardecer.' },
-  { key: 'playas', db: 'Beaches', name: 'Playas', singular: 'Playa', blurb: 'Urbanas, escondidas, de surf y solo en lancha.' },
-  { key: 'bares', db: 'Bars & Nightlife', name: 'Bares y vida nocturna', singular: 'Bar', blurb: 'Rooftops, mezcalerías, antros del malecón y la Zona Romántica.' },
-  { key: 'spas', db: 'Spas & Wellness', name: 'Spas y bienestar', singular: 'Spa', blurb: 'Masajes, temazcal, yoga y retiros frente al mar.' },
-  { key: 'compras', db: 'Shopping', name: 'Compras', singular: 'Tienda', blurb: 'Arte huichol, mercados, galerías y diseño local.' },
-  { key: 'renta-de-autos', db: 'Car & Moto Rental', name: 'Renta de autos y motos', singular: 'Renta', blurb: 'Para llegar a la sierra y a la Riviera Nayarit a tu ritmo.' },
+  { key: 'hoteles', db: 'Hotels', name: 'Hoteles', singular: 'Hotel', blurb: 'Boutique, todo incluido y frente al mar, de Mismaloya a Punta de Mita.', en: { name: 'Hotels', singular: 'Hotel', blurb: 'Boutique, all-inclusive and beachfront, from Mismaloya to Punta de Mita.' } },
+  { key: 'restaurantes', db: 'Restaurants', name: 'Restaurantes', singular: 'Restaurante', blurb: 'Mariscos, tacos, cocina de autor y mesas con los pies en la arena.', en: { name: 'Restaurants', singular: 'Restaurant', blurb: 'Seafood, tacos, chef-driven kitchens and tables with your feet in the sand.' } },
+  { key: 'tours', db: 'Activities', name: 'Tours y actividades', singular: 'Tour', blurb: 'Islas Marietas, ballenas, canopy, snorkel, surf y caminatas.', en: { name: 'Tours & activities', singular: 'Tour', blurb: 'Marieta Islands, whales, ziplines, snorkeling, surfing and hikes.' } },
+  { key: 'yates', db: 'Yacht Rentals', name: 'Yates y lanchas', singular: 'Yate', blurb: 'Renta privada para recorrer la bahía, pescar o ver el atardecer.', en: { name: 'Yachts & boats', singular: 'Yacht', blurb: 'Private charters to explore the bay, go fishing or watch the sunset.' } },
+  { key: 'playas', db: 'Beaches', name: 'Playas', singular: 'Playa', blurb: 'Urbanas, escondidas, de surf y solo en lancha.', en: { name: 'Beaches', singular: 'Beach', blurb: 'Town beaches, hidden coves, surf breaks and boat-access only.' } },
+  { key: 'bares', db: 'Bars & Nightlife', name: 'Bares y vida nocturna', singular: 'Bar', blurb: 'Rooftops, mezcalerías, antros del malecón y la Zona Romántica.', en: { name: 'Bars & nightlife', singular: 'Bar', blurb: 'Rooftops, mezcal bars, Malecón clubs and the Zona Romántica.' } },
+  { key: 'spas', db: 'Spas & Wellness', name: 'Spas y bienestar', singular: 'Spa', blurb: 'Masajes, temazcal, yoga y retiros frente al mar.', en: { name: 'Spas & wellness', singular: 'Spa', blurb: 'Massages, temazcal, yoga and beachfront retreats.' } },
+  { key: 'compras', db: 'Shopping', name: 'Compras', singular: 'Tienda', blurb: 'Arte huichol, mercados, galerías y diseño local.', en: { name: 'Shopping', singular: 'Shop', blurb: 'Huichol art, markets, galleries and local design.' } },
+  { key: 'renta-de-autos', db: 'Car & Moto Rental', name: 'Renta de autos y motos', singular: 'Renta', blurb: 'Para llegar a la sierra y a la Riviera Nayarit a tu ritmo.', en: { name: 'Car & scooter rentals', singular: 'Rental', blurb: 'To reach the Sierra and the Riviera Nayarit at your own pace.' } },
 ];
 
 export function categoryByKey(key: string): Category | undefined {
@@ -284,6 +285,11 @@ export async function getEvents(limit?: number): Promise<EventItem[]> {
   );
 }
 
-export function priceLabel(range: number): string {
-  return range <= 0 ? 'Gratis' : '$'.repeat(Math.min(range, 4));
+export function priceLabel(range: number, lang: Lang = 'es'): string {
+  return range <= 0 ? (lang === 'en' ? 'Free' : 'Gratis') : '$'.repeat(Math.min(range, 4));
+}
+
+/** Nombre, singular y descripción de la categoría en el idioma pedido. */
+export function catText(c: Category, lang: Lang = 'es'): { name: string; singular: string; blurb: string } {
+  return lang === 'en' ? c.en : c;
 }

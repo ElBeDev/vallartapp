@@ -2,10 +2,11 @@
 
 import { useMemo, useState } from 'react';
 import type { Place } from '@/lib/data';
+import type { Lang } from '@/lib/i18n';
 import { PlaceGrid } from './Cards';
 
 /** Lista de lugares con chips para filtrar por destino (sin recargar la página). */
-export function FilteredPlaces({ places, destinations, empty }: { places: Place[]; destinations: { slug: string; name: string }[]; empty: string }) {
+export function FilteredPlaces({ places, destinations, empty, lang }: { places: Place[]; destinations: { slug: string; name: string }[]; empty: string; lang: Lang }) {
   const [dest, setDest] = useState<string | null>(null);
   const available = useMemo(() => destinations.filter((d) => places.some((p) => p.destination === d.slug)), [destinations, places]);
   const shown = dest ? places.filter((p) => p.destination === dest) : places;
@@ -13,9 +14,9 @@ export function FilteredPlaces({ places, destinations, empty }: { places: Place[
   return (
     <>
       {available.length > 1 && (
-        <div className="no-scrollbar -mx-5 mb-8 flex gap-2 overflow-x-auto px-5" role="group" aria-label="Filtrar por destino">
+        <div className="no-scrollbar -mx-5 mb-8 flex gap-2 overflow-x-auto px-5" role="group" aria-label={lang === 'en' ? 'Filter by destination' : 'Filtrar por destino'}>
           <Chip active={!dest} onClick={() => setDest(null)}>
-            Toda la bahía ({places.length})
+            {lang === 'en' ? 'All of the bay' : 'Toda la bahía'} ({places.length})
           </Chip>
           {available.map((d) => (
             <Chip key={d.slug} active={dest === d.slug} onClick={() => setDest(d.slug)}>
@@ -24,7 +25,7 @@ export function FilteredPlaces({ places, destinations, empty }: { places: Place[
           ))}
         </div>
       )}
-      <PlaceGrid places={shown} empty={empty} />
+      <PlaceGrid places={shown} empty={empty} lang={lang} />
     </>
   );
 }

@@ -67,6 +67,8 @@ export type HotelSearch = {
   adults?: number;
   children?: number;
   rooms?: number;
+  /** 'en' manda a la versión en inglés (Booking en inglés con dólares, expedia.com). */
+  lang?: 'es' | 'en';
 };
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -78,21 +80,22 @@ function clamp(n: number, min: number, max: number) {
 /** Búsqueda en Booking. Booking (por CJ) solo paga si reservan en la misma sesión: con fechas, la persona
  *  cae directo en precios y disponibilidad. */
 export function bookingSearchUrl(q: HotelSearch): string {
-  const url = new URL('https://www.booking.com/searchresults.es.html');
+  const en = q.lang === 'en';
+  const url = new URL(en ? 'https://www.booking.com/searchresults.html' : 'https://www.booking.com/searchresults.es.html');
   url.searchParams.set('ss', q.ss);
   if (q.checkin && DATE.test(q.checkin)) url.searchParams.set('checkin', q.checkin);
   if (q.checkout && DATE.test(q.checkout)) url.searchParams.set('checkout', q.checkout);
   url.searchParams.set('group_adults', String(clamp(q.adults ?? 2, 1, 30)));
   url.searchParams.set('group_children', String(clamp(q.children ?? 0, 0, 10)));
   url.searchParams.set('no_rooms', String(clamp(q.rooms ?? 1, 1, 30)));
-  url.searchParams.set('lang', 'es');
-  url.searchParams.set('selected_currency', 'MXN');
+  url.searchParams.set('lang', en ? 'en-us' : 'es');
+  url.searchParams.set('selected_currency', en ? 'USD' : 'MXN');
   return url.toString();
 }
 
-/** Búsqueda de hoteles en Expedia México (paga reservas de la misma marca hasta 7 días después). */
+/** Búsqueda de hoteles en Expedia México, o expedia.com en inglés (paga reservas de la misma marca hasta 7 días después). */
 export function expediaSearchUrl(q: HotelSearch): string {
-  const url = new URL('https://www.expedia.mx/Hotel-Search');
+  const url = new URL(q.lang === 'en' ? 'https://www.expedia.com/Hotel-Search' : 'https://www.expedia.mx/Hotel-Search');
   url.searchParams.set('destination', q.ss);
   if (q.checkin && DATE.test(q.checkin)) url.searchParams.set('startDate', q.checkin);
   if (q.checkout && DATE.test(q.checkout)) url.searchParams.set('endDate', q.checkout);

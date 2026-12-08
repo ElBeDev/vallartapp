@@ -3,6 +3,8 @@
 // (`neighborhood`) que se mapea en lib/data.ts. Los tiempos de traslado son aproximados y se cuentan
 // desde el centro de Puerto Vallarta.
 
+import type { Lang } from './i18n';
+import { DESTINATIONS_EN, REGIONS_EN } from './en/destinations-en';
 import type { PhotoKey } from './photos';
 
 export type RegionKey = 'puerto-vallarta' | 'nayarit-sur' | 'nayarit-norte' | 'lancha' | 'marietas' | 'sierra';
@@ -440,12 +442,23 @@ export const DESTINATIONS: Destination[] = [
   },
 ];
 
-export function destinationBySlug(slug: string): Destination | undefined {
-  return DESTINATIONS.find((d) => d.slug === slug);
+/** Los destinos en el idioma pedido (el inglés sale de lib/en/destinations-en.ts; lo que falte queda en español). */
+export function destinationsFor(lang: Lang = 'es'): Destination[] {
+  if (lang === 'es') return DESTINATIONS;
+  return DESTINATIONS.map((d) => ({ ...d, ...DESTINATIONS_EN[d.slug] }));
 }
 
-export function destinationsIn(region: RegionKey): Destination[] {
-  return DESTINATIONS.filter((d) => d.region === region);
+export function regionsFor(lang: Lang = 'es'): typeof REGIONS {
+  if (lang === 'es') return REGIONS;
+  return REGIONS.map((r) => ({ ...r, ...REGIONS_EN[r.key] }));
+}
+
+export function destinationBySlug(slug: string, lang: Lang = 'es'): Destination | undefined {
+  return destinationsFor(lang).find((d) => d.slug === slug);
+}
+
+export function destinationsIn(region: RegionKey, lang: Lang = 'es'): Destination[] {
+  return destinationsFor(lang).filter((d) => d.region === region);
 }
 
 /** Los que van en el carrusel "Imperdibles" de la portada. */

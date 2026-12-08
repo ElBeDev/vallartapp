@@ -10,7 +10,7 @@ const LEFT: PhotoKey[] = ['ballena-jorobada', 'tacos', 'yelapa', 'rio-mascota'];
 const RIGHT: PhotoKey[] = ['sayulita-pueblo', 'islas-marietas', 'san-sebastian-del-oeste', 'malecon-palmeras'];
 const CENTER: PhotoKey = 'templo-de-guadalupe';
 
-export function CollageReveal() {
+export function CollageReveal({ lang }: { lang: 'es' | 'en' }) {
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -47,7 +47,7 @@ export function CollageReveal() {
       style={{ transform: `translateX(calc(${dir} * var(--p) * 60vw))`, opacity: 'calc(1 - var(--p) * 1.4)' }}
     >
       {keys.map((k, i) => {
-        const p = photo(k);
+        const p = photo(k, lang);
         return (
           <div key={k} className={`relative overflow-hidden rounded-2xl ${i % 2 ? 'aspect-[4/3]' : 'aspect-[4/5]'} ${i > 1 ? 'hidden md:block' : ''}`}>
             <Image src={p.src} alt={p.alt} fill sizes="25vw" className="object-cover" />
@@ -57,7 +57,7 @@ export function CollageReveal() {
     </div>
   );
 
-  const center = photo(CENTER);
+  const center = photo(CENTER, lang);
 
   return (
     <div ref={ref} className="relative h-[260vh] bg-noche" style={{ '--p': 0 } as React.CSSProperties}>
@@ -77,7 +77,7 @@ export function CollageReveal() {
             className="absolute inset-x-0 bottom-[12%] px-6 text-center font-display text-[clamp(2rem,6vw,5rem)] font-extrabold leading-none text-white"
             style={{ opacity: 'calc((var(--p) - 0.55) * 3)' }}
           >
-            Esto es Puerto Vallarta.
+            {lang === 'en' ? 'This is Puerto Vallarta.' : 'Esto es Puerto Vallarta.'}
           </p>
         </div>
         {side(RIGHT, 1)}

@@ -1,13 +1,25 @@
 // Marca y URLs del sitio público. La marca es "Vallarta Mágico" (como Tequis Mágico) y el lugar es
 // "Puerto Vallarta": en los textos la ciudad nunca va como "Vallarta" a secas. Ojo: una operadora de
 // tours ya usa ese nombre y vallartamagico.com (docs/web/plan-de-la-web.md). El dominio final va en
-// NEXT_PUBLIC_SITE_URL (hoy vallartamagico.tech, provisional hasta tener el nombre definitivo).
+// NEXT_PUBLIC_SITE_URL: puertovallartamagico.com desde el 7 dic 2026 (docs/web/cambio-de-dominio.md).
+
+import type { Lang } from './i18n';
 
 export const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME ?? 'Vallarta Mágico';
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://vallartamagico.tech').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://puertovallartamagico.com').replace(/\/$/, '');
 export const SITE_TAGLINE = 'La Bahía de Banderas como la vive un local';
 export const SITE_DESCRIPTION =
   'Guía en español de Puerto Vallarta y la Riviera Nayarit: playas, pueblos, tours, hoteles, dónde comer y qué hacer en toda la Bahía de Banderas.';
+
+export function siteTagline(lang: Lang): string {
+  return lang === 'en' ? 'Banderas Bay the way locals live it' : SITE_TAGLINE;
+}
+
+export function siteDescription(lang: Lang): string {
+  return lang === 'en'
+    ? 'A local’s guide to Puerto Vallarta and the Riviera Nayarit: beaches, towns, tours, hotels, where to eat and what to do all around Banderas Bay.'
+    : SITE_DESCRIPTION;
+}
 
 /** La palabra gigante del pie de página. */
 export const FOOTER_WORD = 'Puerto Vallarta';

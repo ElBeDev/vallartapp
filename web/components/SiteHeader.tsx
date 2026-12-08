@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { ChevronDown, Map, Menu, Smartphone, X } from 'lucide-react';
+import { href, otherLangPath, tr, type Lang } from '@/lib/i18n';
 import type { NavItem } from '@/lib/nav';
 import { Logo } from './Logo';
 
@@ -12,7 +13,8 @@ import { Logo } from './Logo';
  * bajar se vuelve sólido. Los menús se abren con hover o con foco (teclado) sin JS; en celular hay
  * un panel de pantalla completa.
  */
-export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?: boolean }) {
+export function SiteHeader({ nav, lang, overlay = false }: { nav: NavItem[]; lang: Lang; overlay?: boolean }) {
+  const t = tr(lang);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
@@ -36,17 +38,20 @@ export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?:
   }, [open]);
 
   const light = overlay && !scrolled && !open;
+  const other = otherLangPath(pathname);
+  const mapHref = href(lang, '/mapa');
+  const destinosHref = href(lang, '/destinos');
 
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${light ? 'text-white' : 'bg-arena/95 text-noche shadow-[0_1px_0_var(--color-linea)] backdrop-blur'}`}
     >
       <div className="wrap flex h-[72px] items-center justify-between gap-6">
-        <Link href="/" aria-label="Inicio" className="shrink-0">
+        <Link href={href(lang, '/')} aria-label={t('Inicio', 'Home')} className="shrink-0">
           <Logo light={light} />
         </Link>
 
-        <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label={t('Principal', 'Main')} className="hidden items-center gap-1 lg:flex">
           {nav.map((item) =>
             item.groups ? (
               <div key={item.href} className="group relative">
@@ -75,23 +80,31 @@ export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?:
               </div>
             ) : (
               <Link key={item.href} href={item.href} className="flex items-center gap-1.5 rounded-lg px-3 py-2 text-[0.9rem] font-semibold">
-                {item.href === '/mapa' && <Map aria-hidden className="h-4 w-4" />}
+                {item.href === mapHref && <Map aria-hidden className="h-4 w-4" />}
                 {item.label}
               </Link>
             ),
           )}
-          <Link href="/eventos" className="ml-2 rounded-full border border-current px-4 py-1.5 text-[0.85rem] font-semibold">
-            Eventos
+          <Link href={href(lang, '/eventos')} className="ml-2 rounded-full border border-current px-4 py-1.5 text-[0.85rem] font-semibold">
+            {t('Eventos', 'Events')}
           </Link>
-          <Link href="/app" aria-label="Descarga la app" className="ml-1 rounded-lg p-2">
+          <Link href={href(lang, '/app')} aria-label={t('Descarga la app', 'Get the app')} className="ml-1 rounded-lg p-2">
             <Smartphone aria-hidden className="h-5 w-5" />
+          </Link>
+          <Link href={other.path} hrefLang={other.lang} lang={other.lang} aria-label={t('Read this page in English', 'Ver esta página en español')} className="ml-1 rounded-lg px-2 py-2 text-[0.85rem] font-bold">
+            {other.lang.toUpperCase()}
           </Link>
         </nav>
 
-        <button type="button" className="rounded-lg p-2 lg:hidden" aria-expanded={open} aria-controls="menu-movil" onClick={() => setOpen((v) => !v)}>
-          <span className="sr-only">{open ? 'Cerrar menú' : 'Abrir menú'}</span>
+        <div className="flex items-center gap-1 lg:hidden">
+        <Link href={other.path} hrefLang={other.lang} lang={other.lang} aria-label={t('Read this page in English', 'Ver esta página en español')} className="rounded-lg px-2 py-2 text-sm font-bold">
+          {other.lang.toUpperCase()}
+        </Link>
+        <button type="button" className="rounded-lg p-2" aria-expanded={open} aria-controls="menu-movil" onClick={() => setOpen((v) => !v)}>
+          <span className="sr-only">{open ? t('Cerrar menú', 'Close menu') : t('Abrir menú', 'Open menu')}</span>
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
+        </div>
       </div>
 
       {open && (
@@ -102,7 +115,7 @@ export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?:
                 {item.label}
               </Link>
             ) : (
-            <details key={item.href} className="border-b border-linea py-3" open={item.href === '/destinos'}>
+            <details key={item.href} className="border-b border-linea py-3" open={item.href === destinosHref}>
               <summary className="flex cursor-pointer list-none items-center justify-between font-display text-xl font-bold">
                 {item.label}
                 <ChevronDown aria-hidden className="h-5 w-5" />
@@ -110,7 +123,7 @@ export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?:
               {(
                 <div className="mt-3 space-y-4">
                   <Link href={item.href} className="text-sm font-bold text-mango-2">
-                    Ver todo
+                    {t('Ver todo', 'See all')}
                   </Link>
                   {item.groups.map((g, i) => (
                     <div key={g.title ?? i}>
@@ -130,11 +143,11 @@ export function SiteHeader({ nav, overlay = false }: { nav: NavItem[]; overlay?:
             ),
           )}
           <div className="mt-6 flex gap-3">
-            <Link href="/eventos" className="btn">
-              Eventos
+            <Link href={href(lang, '/eventos')} className="btn">
+              {t('Eventos', 'Events')}
             </Link>
-            <Link href="/app" className="btn-ghost">
-              Descarga la app
+            <Link href={href(lang, '/app')} className="btn-ghost">
+              {t('Descarga la app', 'Get the app')}
             </Link>
           </div>
         </div>

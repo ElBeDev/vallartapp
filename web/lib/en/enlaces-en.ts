@@ -1,0 +1,54 @@
+// Versión en inglés de lib/enlaces.ts. `url` solo cuando la página en inglés no sale de quitar el
+// idioma a la URL en español (Civitatis usa otros slugs en inglés; se sacaron del hreflang de cada
+// página y del catálogo de /en/puerto-vallarta/ el 6 dic 2026). Si Civitatis no tiene la actividad en
+// inglés, se manda a la categoría más cercana.
+
+export type OutLinkEn = { label: string; note?: string; kicker?: string; cta?: string; url?: string };
+
+const CIV = 'https://www.civitatis.com/en';
+
+export const LINKS_EN: Record<string, OutLinkEn> = {
+  // ── Civitatis ──
+  'civ-pv': { url: `${CIV}/puerto-vallarta/`, label: 'All tours in Puerto Vallarta', note: 'More than 50 activities, easy to book.', cta: 'See tours on Civitatis' },
+  'civ-riviera-nayarit': { url: `${CIV}/riviera-nayarit/`, label: 'Tours from the Riviera Nayarit', note: 'Departures from Nuevo Vallarta, Bucerías and Punta de Mita.', cta: 'See tours on Civitatis' },
+  'civ-traslados': { url: `${CIV}/puerto-vallarta/transfers/`, label: 'Private airport transfer', note: 'From the airport straight to your hotel.', cta: 'Book a transfer' },
+  'civ-marietas-catamaran': { url: `${CIV}/puerto-vallarta/marietas-catamaran-tour/`, label: 'Marieta Islands by catamaran', note: 'From Puerto Vallarta, with snorkeling.' },
+  'civ-playa-amor': { url: `${CIV}/puerto-vallarta/day-trips/`, label: 'More day trips by boat', note: 'Marietas, beaches and coves you can only reach by sea.' },
+  'civ-marietas-lancha': { url: `${CIV}/riviera-nayarit/marietas-islands-speedboat-tour/`, label: 'Marieta Islands by boat', note: 'From the Riviera Nayarit: the shortest crossing.' },
+  'civ-yelapa-majahuitas': { url: `${CIV}/puerto-vallarta/yelapa-majahuitas-tour/`, label: 'Yelapa and Majahuitas', note: 'A day by boat along the south coast.' },
+  'civ-ballenas': { url: `${CIV}/puerto-vallarta/whale-watching/`, label: 'Whale watching', note: 'Season runs from December to March.' },
+  'civ-san-sebastian': { url: `${CIV}/riviera-nayarit/san-sebastian-del-oeste-tour/`, label: 'San Sebastián del Oeste day trip', note: 'A Pueblo Mágico in the mountains, full day.' },
+  'civ-sayulita': { url: `${CIV}/puerto-vallarta/sayulita-san-pancho-day-trip/`, label: 'Sayulita and San Pancho', note: 'A day trip up the Riviera Nayarit.' },
+  'civ-canopy-veranos': { url: `${CIV}/puerto-vallarta/ziplining/`, label: 'Jungle ziplines', note: 'Zipline parks in the mountains south of town.' },
+  'civ-canopy-river': { url: `${CIV}/puerto-vallarta/canopy-river-adventure-tour/`, label: 'Canopy River', note: 'Ziplines and adventure on the river.' },
+  'civ-tacos': { url: `${CIV}/puerto-vallarta/food-wine-experiences/`, label: 'Taco and food tours', note: 'Neighborhood taquerías with a local guide.' },
+  'civ-gastronomico': { url: `${CIV}/puerto-vallarta/food-wine-experiences/`, label: 'Food tours', note: 'Puerto Vallarta’s cooking, on foot.' },
+  'civ-visita-guiada': { url: `${CIV}/puerto-vallarta/guided-tours/`, label: 'Guided tours of downtown', note: 'The historic center and the Malecón with a guide.' },
+  'civ-caletas': { url: `${CIV}/puerto-vallarta/caletas-trip/`, label: 'Las Caletas day trip', note: 'A private beach on the south coast, full day.' },
+  // ── GetYourGuide ──
+  'gyg-pv': { label: 'Tours in Puerto Vallarta', note: 'Full catalog with free cancellation on most tours.', cta: 'See on GetYourGuide' },
+  'gyg-marietas': { label: 'Snorkeling at the Marieta Islands', note: 'From Puerto Vallarta.' },
+  'gyg-yelapa': { label: 'Yelapa and Majahuitas tour' },
+  'gyg-ballenas': { label: 'Whale-watching cruise' },
+  'gyg-san-sebastian': { label: 'San Sebastián del Oeste with lunch' },
+  'gyg-sayulita': { label: 'San Pancho and Sayulita' },
+  'gyg-canopy': { label: 'Ziplining in Puerto Vallarta' },
+  'gyg-tacos': { label: 'Tacos after dark' },
+  'gyg-ritmos': { label: 'Rhythms of the Night', note: 'Dinner and show at Las Caletas.' },
+  // ── Viator ──
+  'via-pv': { label: 'Tours in Puerto Vallarta', note: 'Including Vallarta Adventures.', cta: 'See on Viator' },
+  'via-marietas-va': { label: 'Marieta Islands with Vallarta Adventures', note: 'Cavern swim and snorkeling.' },
+  'via-yelapa-va': { label: 'Yelapa and Majahuitas with Vallarta Adventures' },
+  'via-caletas-va': { label: 'Las Caletas with Vallarta Adventures' },
+  'via-ritmos-va': { label: 'Sunset cruise and dinner show', note: 'Rhythms of the Night, by Vallarta Adventures.' },
+  'via-san-sebastian-va': { label: 'San Sebastián with Vallarta Adventures' },
+  // ── Traslados y autos ──
+  'sun-pvr': { url: 'https://www.suntransfers.com/puerto-vallarta-airport', label: 'Airport transfer', note: 'Private or shared, fixed price.', cta: 'Get a quote' },
+  'booking-traslados': { label: 'Airport–hotel transfers', note: 'Handy if you booked your hotel on Booking.', cta: 'See transfers' },
+  'dc-pvr': { label: 'Car rental at the airport', note: 'Compare every rental company at the airport.', cta: 'Compare cars' },
+  'expedia-autos-pvr': { label: 'Cars at the airport', note: 'Another way to compare prices.', cta: 'See cars' },
+  // ── Hoteles en Expedia ──
+  'expedia-pv': { label: 'Hotels in Puerto Vallarta', cta: 'Compare on Expedia' },
+  'expedia-nuevo-vallarta': { label: 'Hotels in Nuevo Vallarta', cta: 'Compare on Expedia' },
+  'expedia-sayulita': { label: 'Hotels in Sayulita', cta: 'Compare on Expedia' },
+};

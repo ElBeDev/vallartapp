@@ -1,49 +1,64 @@
 import { articlesIn } from './articles';
-import { CATEGORIES } from './data';
-import { DESTINATIONS, REGIONS } from './destinations';
+import { CATEGORIES, catText } from './data';
+import { destinationsFor, regionsFor } from './destinations';
+import { href, tr, type Lang } from './i18n';
 
 export type NavLink = { label: string; href: string };
 export type NavGroup = { title?: string; links: NavLink[] };
 export type NavItem = { label: string; href: string; groups?: NavGroup[] };
 
-export const NAV: NavItem[] = [
-  {
-    label: 'Destinos',
-    href: '/destinos',
-    groups: REGIONS.map((r) => ({
-      title: r.name,
-      links: DESTINATIONS.filter((d) => d.region === r.key).map((d) => ({ label: d.name, href: `/destinos/${d.slug}` })),
-    })),
-  },
-  {
-    label: 'Qué hacer',
-    href: '/que-hacer',
-    groups: [{ links: CATEGORIES.map((c) => ({ label: c.name, href: `/que-hacer/${c.key}` })) }],
-  },
-  {
-    label: 'Rutas y guías',
-    href: '/guias',
-    groups: [
-      { title: 'Rutas', links: articlesIn('rutas').map((a) => ({ label: a.title.replace(/^Qué hacer en Puerto Vallarta en /, 'Puerto Vallarta en '), href: `/rutas/${a.slug}` })) },
-      { title: 'Guías por perfil', links: articlesIn('guias').filter((a) => a.kind === 'perfil').map((a) => ({ label: a.kicker, href: `/guias/${a.slug}` })) },
-    ],
-  },
-  {
-    label: 'Planea tu viaje',
-    href: '/planea',
-    groups: [
-      {
-        links: [
-          { label: 'Cómo llegar', href: '/planea/como-llegar' },
-          { label: 'Del aeropuerto al hotel', href: '/planea/traslados' },
-          { label: 'Cuándo ir y clima', href: '/planea/cuando-ir' },
-          { label: 'Cómo moverse', href: '/planea/moverse' },
-          { label: 'Consejos', href: '/planea/consejos' },
-          { label: 'Dónde hospedarse', href: '/guias/donde-hospedarse-en-puerto-vallarta' },
-          { label: 'Temporada de ballenas', href: '/guias/temporada-de-ballenas' },
-        ],
-      },
-    ],
-  },
-  { label: 'Mapa', href: '/mapa' },
-];
+/** Menú principal con los links ya en el idioma de la página. */
+export function buildNav(lang: Lang): NavItem[] {
+  const t = tr(lang);
+  const h = (p: string) => href(lang, p);
+  const destinations = destinationsFor(lang);
+  return [
+    {
+      label: t('Destinos', 'Destinations'),
+      href: h('/destinos'),
+      groups: regionsFor(lang).map((r) => ({
+        title: r.name,
+        links: destinations.filter((d) => d.region === r.key).map((d) => ({ label: d.name, href: h(`/destinos/${d.slug}`) })),
+      })),
+    },
+    {
+      label: t('Qué hacer', 'Things to do'),
+      href: h('/que-hacer'),
+      groups: [{ links: CATEGORIES.map((c) => ({ label: catText(c, lang).name, href: h(`/que-hacer/${c.key}`) })) }],
+    },
+    {
+      label: t('Rutas y guías', 'Routes & guides'),
+      href: h('/guias'),
+      groups: [
+        {
+          title: t('Rutas', 'Routes'),
+          links: articlesIn('rutas', lang).map((a) => ({ label: a.title.replace(/^Qué hacer en Puerto Vallarta en /, 'Puerto Vallarta en '), href: h(`/rutas/${a.slug}`) })),
+        },
+        {
+          title: t('Guías por perfil', 'Guides by traveler'),
+          links: articlesIn('guias', lang)
+            .filter((a) => a.kind === 'perfil')
+            .map((a) => ({ label: a.kicker, href: h(`/guias/${a.slug}`) })),
+        },
+      ],
+    },
+    {
+      label: t('Planea tu viaje', 'Plan your trip'),
+      href: h('/planea'),
+      groups: [
+        {
+          links: [
+            { label: t('Cómo llegar', 'Getting there'), href: h('/planea/como-llegar') },
+            { label: t('Del aeropuerto al hotel', 'Airport to hotel'), href: h('/planea/traslados') },
+            { label: t('Cuándo ir y clima', 'When to go & weather'), href: h('/planea/cuando-ir') },
+            { label: t('Cómo moverse', 'Getting around'), href: h('/planea/moverse') },
+            { label: t('Consejos', 'Travel tips'), href: h('/planea/consejos') },
+            { label: t('Dónde hospedarse', 'Where to stay'), href: h('/guias/donde-hospedarse-en-puerto-vallarta') },
+            { label: t('Temporada de ballenas', 'Whale season'), href: h('/guias/temporada-de-ballenas') },
+          ],
+        },
+      ],
+    },
+    { label: t('Mapa', 'Map'), href: h('/mapa') },
+  ];
+}

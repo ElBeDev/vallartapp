@@ -14,6 +14,7 @@ export function GET(request: NextRequest) {
     adults: Number(q.get('adultos') ?? 2),
     children: Number(q.get('ninos') ?? 0),
     rooms: Number(q.get('cuartos') ?? 1),
+    lang: q.get('lang') === 'en' ? 'en' : 'es',
   });
   const sid = clickSid(`buscador-${destino}`, cleanSrc(q.get('src')));
   return NextResponse.redirect(affiliateUrl('booking', url, sid), { status: 302, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });

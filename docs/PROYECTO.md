@@ -8,13 +8,13 @@ Este archivo es el registro de todo lo que hay en el proyecto: qué piezas lo fo
 
 ## 1. Qué es
 
-Una guía en español de toda la Bahía de Banderas (Puerto Vallarta y la Riviera Nayarit) con dos caras que comparten la misma base de datos:
+Una guía en español (y en inglés en la web) de toda la Bahía de Banderas (Puerto Vallarta y la Riviera Nayarit) con dos caras que comparten la misma base de datos:
 
 | Pieza | Qué es | Dónde vive | Estado |
 | --- | --- | --- | --- |
 | **App iOS** | VallartApp, SwiftUI + Supabase | `ios/` | En App Store ([enlace](https://apps.apple.com/mx/app/vallartapp/id6825114276)) |
 | **Panel** | Administración de lugares, eventos, negocios y avisos; también sirve privacidad, términos y soporte de la app | `web-admin/` | En Vercel: https://vallartapp.vercel.app |
-| **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://vallartamagico.tech** (dominio provisional, desde el 6 dic 2026) |
+| **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://puertovallartamagico.com** (desde el 7 dic 2026; antes en `vallartamagico.tech`) |
 | **Base de datos** | Supabase (Postgres + Auth + Storage) | `supabase/` (migraciones y seed) | ⚠️ Ver sección 8 |
 
 El modelo copia a Tequis Mágico (`/Volumes/work/tequisMagico`): app + panel + sitio público en un solo repo, y el sitio lee los mismos datos que la app para no capturar nada dos veces.
@@ -32,7 +32,7 @@ VallartApp/
 │   ├── VallartApp/         # Código Swift, Assets, Info.plist, localizaciones
 │   ├── scripts/            # ios_upload.sh, screenshots.sh, app_store.py (App Store Connect)
 │   ├── build/              # Salida de los scripts (ignorado por git)
-│   └── add_files.rb, generate_pbxproj.py   # Utilidades viejas del .pbxproj
+│   └── add_files.rb        # Utilidad vieja del .pbxproj (generate_pbxproj.py está suelto, sin commit)
 ├── web-admin/              # Panel Next.js 16.1 (Vercel)
 │   ├── src/app/(admin)/    # dashboard, listings, events, notifications, business-owners
 │   ├── src/app/business/   # Portal de negocios (login, mi ficha, fotos, reseñas, analítica)
@@ -44,10 +44,10 @@ VallartApp/
     ├── PROYECTO.md         # ← este archivo
     ├── lanzamiento.md      # Checklist de lanzamiento de la app 1.0
     ├── app-ios/            # roadmap.md y workflow.md de la app
-    └── web/plan-de-la-web.md
+    └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, afiliados-urls-2026-12-06.md
 ```
 
-Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode también. Se movieron con `git mv` (el historial se conserva).
+Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode también. Se movieron con `git mv` (el historial se conserva) y se subió todo en el commit `641fda6` del 6 dic 2026.
 
 ---
 
@@ -87,11 +87,11 @@ Inspirado en la estructura de [armenia.travel](https://armenia.travel/) (no en s
 - **Tarjetas giradas** "Lo que pocos saben" que caen en su lugar al bajar.
 - Guías destacadas en filas alternadas, recomendados de la base, eventos de la semana.
 - Bloque verde del **mapa interactivo**, accesos de "Planea tu viaje", invitación a la app.
-- Pie con esquinas redondeadas y la palabra **"Vallarta" gigante** en mango.
+- Pie con esquinas redondeadas y las palabras **"Puerto Vallarta" gigantes** en mango (`FOOTER_WORD` en `lib/site.ts`).
 
 Paleta (`web/app/globals.css`): arena `#f6f4ef` (fondo), noche `#0e1a2b` (texto/secciones oscuras), mango `#f2941a` (botones), selva `#1d5945`, bugambilia `#a3245e`, mar `#0b5c84`. Tipografías: Bricolage Grotesque (títulos) y Figtree (texto), de Google Fonts vía `next/font`.
 
-### Páginas (69 generadas en el build)
+### Páginas (136 generadas en el build: cada una en español y en inglés)
 
 | Ruta | Qué es | Datos |
 | --- | --- | --- |
@@ -114,7 +114,24 @@ Paleta (`web/app/globals.css`): arena `#f6f4ef` (fondo), noche `#0e1a2b` (texto/
 | `/ir/[lugar]/[canal]` | Redirige cada botón de una ficha (booking, whatsapp, web, instagram, mapa) | — |
 | `/sitemap.xml`, `/robots.txt` | SEO | — |
 
-Las 12 páginas para Google del plan están cubiertas: tour a Islas Marietas, dónde hospedarse, todo incluido, Sayulita (destino), cómo llegar a Yelapa, ballenas, con niños, en pareja, pet friendly, Vallarta en 3 días (ruta), San Sebastián del Oeste (destino) y playas de la Riviera Nayarit. Además: LGBT+, presupuesto bajo y luna de miel.
+Las 12 páginas para Google del plan están cubiertas: tour a Islas Marietas, dónde hospedarse, todo incluido, Sayulita (destino), cómo llegar a Yelapa, ballenas, con niños, en pareja, pet friendly, Puerto Vallarta en 3 días (ruta), San Sebastián del Oeste (destino) y playas de la Riviera Nayarit. Además: LGBT+, presupuesto bajo y luna de miel.
+
+### Español e inglés
+
+Mismo esquema que Tequis Mágico. Desde el 6 dic 2026 todo el sitio está en los dos idiomas:
+
+- **Español sin prefijo** (las URLs de siempre: `/destinos/sayulita`) e **inglés en `/en` con rutas en inglés** (`/en/destinations/sayulita`, `/en/things-to-do/hotels`, `/en/guides/marieta-islands-tour`).
+- Las páginas viven en `app/[lang]/` con carpetas en español. `proxy.ts` reescribe la URL visible a la interna (`/destinos` → `/es/destinos`, `/en/guides/marieta-islands-tour` → `/en/guias/tour-islas-marietas`); la persona no ve el cambio.
+- **Todos los links internos pasan por `href(lang, '/ruta-en-español')`** (`lib/i18n.ts`). Si escribes un link a mano sin `href()`, en la versión en inglés manda a la página en español.
+- El botón **EN / ES** del encabezado lleva a la misma página en el otro idioma. Cada página declara su canónica y las dos versiones (`hreflang`), y el sitemap lista las dos.
+- **Traducciones** en `lib/en/`: `destinations-en.ts` (23 destinos y 6 regiones), `articles-en.ts` (21 guías, rutas y páginas de "Planea", con el clima), `enlaces-en.ts` (los textos de los 38 enlaces de afiliado), `photos-en.ts` (texto alternativo de las fotos) y `slugs.ts` (las URLs en inglés de guías, rutas, "Planea" y categorías). Lo corto de la interfaz va junto a su componente con `tr(lang)('español', 'English')`.
+- **Afiliados en inglés:** los botones llevan `&lang=en` y `/ir/x`, `/ir/[lugar]/[canal]` y `/reservar` mandan a la versión en inglés de cada plataforma: Booking en inglés con dólares, expedia.com, GetYourGuide y Viator sin el prefijo de idioma, y Civitatis y Suntransfers con su propia URL en inglés (Civitatis usa otros slugs; las actividades que no tiene en inglés van a la categoría más cercana). El WhatsApp a los negocios sale en inglés.
+- **Lo que viene de la base no se traduce:** nombre, descripción, etiquetas y horario de cada lugar y evento salen como estén capturados en el panel. Mismo criterio que Tequis: si un lugar no tiene versión en inglés, se muestra la que hay.
+- El clima de `/en/plan-your-trip/best-time-to-visit-puerto-vallarta` muestra °C y °F.
+- El aviso de privacidad en inglés dice que, si hay diferencia, vale el texto en español.
+- La 404 de URLs que no existen es `app/global-not-found.tsx` (en los dos idiomas), porque el layout raíz es `app/[lang]/layout.tsx`.
+
+**Para agregar una guía o un destino:** escríbelo en español (`lib/articles.ts` o `lib/destinations.ts`), agrega su traducción en `lib/en/` y, si es guía, ruta o "Planea", su slug en inglés en `lib/en/slugs.ts`. Sin traducción la página en inglés sale con el texto en español.
 
 ### Archivos clave
 
@@ -128,7 +145,10 @@ Las 12 páginas para Google del plan están cubiertas: tour a Islas Marietas, d�
 | `lib/afiliados.ts` | Plantillas de afiliado `AFFILIATE_<PLATAFORMA>` (mismo sistema que Tequis) y búsquedas de Booking/Expedia |
 | `lib/enlaces.ts` | Los 38 enlaces de tours, traslados y autos, y en qué destino, guía o ruta va cada uno |
 | `lib/cta.ts` | Qué botones lleva cada ficha y a dónde mandan |
-| `lib/nav.ts` | Menú principal |
+| `lib/nav.ts` | Menú principal (`buildNav(lang)`) |
+| `lib/i18n.ts` | Idiomas: `href()`, `alternates()`, `tr()`, URL en el otro idioma |
+| `lib/en/` | Traducciones al inglés (destinos, artículos, enlaces, fotos, slugs) |
+| `proxy.ts` | Reescribe las URLs (español sin prefijo, inglés con rutas en inglés) |
 
 ### Monetización ya conectada
 
@@ -152,7 +172,7 @@ Sin plantilla los enlaces funcionan pero no pagan comisión.
 | Variable | Para qué |
 | --- | --- |
 | `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Leer la base (la misma llave pública de la app) |
-| `NEXT_PUBLIC_SITE_URL` | Dominio del sitio (canónicas, sitemap, robots). Hoy `https://vallartamagico.tech` |
+| `NEXT_PUBLIC_SITE_URL` | Dominio del sitio (canónicas, sitemap, robots). Hoy `https://puertovallartamagico.com` |
 | `NEXT_PUBLIC_SITE_NAME` | Nombre del sitio; cambia logo, títulos y textos de golpe |
 | `NEXT_PUBLIC_PANEL_URL` | Dónde está el panel (aviso de privacidad, portal de negocios) |
 | `AFFILIATE_BOOKING`, `AFFILIATE_EXPEDIA`, `AFFILIATE_CIVITATIS`, `AFFILIATE_GETYOURGUIDE`… | Plantillas de afiliado (formato en `web/plan-afiliados.md`) |
@@ -191,24 +211,27 @@ Verificado el 6 dic 2026 después de reorganizar: `web-admin` compila (`next bui
 | Pieza | Dónde | Cómo |
 | --- | --- | --- |
 | Panel | Vercel, proyecto `vallartapp` | Automático con cada push a `main` (*Root Directory = `web-admin`*, puesto el 6 dic 2026). Si un build falla, la versión publicada anterior sigue en línea. |
-| Sitio público | Vercel, proyecto **`vallarta-web`** (cuenta de elbedev, aparte del panel). Dominio `vallartamagico.tech` (+ `www` que redirige con 308) | Automático con cada push a `main` (*Root Directory = `web`*). Las variables de la sección 4 ya están en Vercel (Production, Preview y Development). Si cambias una variable, hay que volver a publicar (Redeploy en Vercel o un push) |
+| Sitio público | Vercel, proyecto **`vallarta-web`** (cuenta de elbedev, aparte del panel). Dominio `puertovallartamagico.com` (+ `www` y `vallartamagico.tech`, que redirigen con 308) | Automático con cada push a `main` (*Root Directory = `web`*). Las variables de la sección 4 ya están en Vercel (Production, Preview y Development). Si cambias una variable, hay que volver a publicar (Redeploy en Vercel o un push) |
 | App | App Store Connect | Scripts de `ios/scripts/` |
 
 Los dos proyectos de Vercel tienen *Ignored Build Step* = `git diff --quiet HEAD^ HEAD -- .`: un push que no toca `web/` no reconstruye el sitio, y uno que no toca `web-admin/` no reconstruye el panel.
 
 ### Sitio público: dominio y DNS
 
-- **Dominio:** `vallartamagico.tech`, registrado en Hostinger. Los DNS se quedan en Hostinger (nameservers `dns-parking.com`), no en Vercel.
-- **Registros en Hostinger:** `A @ → 216.198.79.1` y `64.29.17.1`, `CNAME www → cef4b845409bc7cf.vercel-dns-017.com.` (los que recomienda Vercel para este proyecto). Se dejaron los de correo que puso Hostinger (`MX 0 .`, SPF `-all`, DMARC `reject`): el dominio **no manda ni recibe correo**. Si algún día se quiere correo `@vallartamagico.tech`, hay que cambiar esos tres.
-- **www:** en Vercel, `www.vallartamagico.tech` redirige con 308 a `vallartamagico.tech`.
+Detalle y registro del cambio: [`web/cambio-de-dominio.md`](web/cambio-de-dominio.md).
+
+- **Dominio:** `puertovallartamagico.com`, registrado en Hostinger el 8 dic 2026 (UTC), vence el 8 dic 2027. Los DNS se quedan en Hostinger (nameservers `dns-parking.com`), no en Vercel.
+- **Registros en Hostinger:** `A @ → 216.198.79.1` y `64.29.17.1`, `CNAME www → cef4b845409bc7cf.vercel-dns-017.com.` (los que recomienda Vercel para este proyecto). Se dejaron los de correo que pone Hostinger (`MX 0 .`, SPF `-all`, DMARC `reject`): el dominio **no manda ni recibe correo**. Para tener correo `@puertovallartamagico.com` hay que cambiar esos tres.
+- **www:** en Vercel, `www.puertovallartamagico.com` redirige con 308 a `puertovallartamagico.com`.
+- **Dominio anterior:** `vallartamagico.tech` (y su `www`) sigue en el proyecto y redirige con 308 a `puertovallartamagico.com` conservando la ruta. Tiene los mismos registros DNS en Hostinger. Mantenerlo hasta que venza (7 dic 2027).
 - **HTTPS:** el certificado lo emite Vercel solo.
 
-**Para cambiar al dominio definitivo:**
-1. Comprarlo y, en Vercel → `vallarta-web` → Domains, agregarlo (y su `www`) con los registros que pida.
-2. Cambiar `NEXT_PUBLIC_SITE_URL` en Vercel (y `NEXT_PUBLIC_SITE_NAME` si cambia la marca) y volver a publicar (Redeploy en Vercel). El valor por defecto está en `web/lib/site.ts`.
-3. Dejar `vallartamagico.tech` en el proyecto con redirección 301/308 al nuevo, para no perder Google ni enlaces.
-4. Actualizar la URL del sitio en cada programa de afiliados (CJ, Civitatis, GetYourGuide, Expedia, Viator). Los enlaces siguen pagando: el id va en el enlace, no en el dominio.
-5. Search Console: agregar el dominio nuevo y usar *Cambio de dirección*.
+**Si algún día cambia otra vez el dominio:**
+1. En Vercel → `vallarta-web` → Domains, agregar el nuevo (y su `www`) y poner en el DNS los registros que pida.
+2. Cambiar `NEXT_PUBLIC_SITE_URL` en Vercel (y `NEXT_PUBLIC_SITE_NAME` si cambia la marca) y volver a publicar. El valor por defecto está en `web/lib/site.ts`.
+3. Dejar el dominio anterior en el proyecto con redirección 308 al nuevo.
+4. Actualizar la URL del sitio en cada programa de afiliados. Los enlaces siguen pagando: el id va en el enlace, no en el dominio.
+5. Search Console: agregar el dominio nuevo y usar *Cambio de dirección* desde el anterior.
 
 ---
 
@@ -219,12 +242,15 @@ Los dos proyectos de Vercel tienen *Ignored Build Step* = `git diff --quiet HEAD
 | 6 dic 2026 | Monorepo `ios/` + `web-admin/` + `web/` + `supabase/` + `docs/` | Igual que Tequis Mágico; cada pieza con su propio `package.json` |
 | 6 dic 2026 | La web lee directo de Supabase con la llave pública | Es la misma base de la app; no hace falta un API intermedio como en Tequis (allá la base está en un VPS sin API pública) |
 | 6 dic 2026 | **La marca es Vallarta Mágico; el lugar es Puerto Vallarta** (igual que Tequis Mágico / Tequisquiapan). El nombre va en una sola variable (`NEXT_PUBLIC_SITE_NAME`) | Decisión del dueño. Sigue el riesgo de la operadora de tours que ya usa "Vallarta Mágico" y su dominio (ver plan): revisar el IMPI antes del logo final |
-| 6 dic 2026 | Español primero, sin prefijo de idioma | El público principal es el turista mexicano; el inglés de las 5 páginas top va en la fase 3 |
+| 6 dic 2026 | Español primero, sin prefijo de idioma | El público principal es el turista mexicano |
+| 6 dic 2026 | **Todo el sitio también en inglés**, en `/en` con URLs en inglés (como Tequis) | Puerto Vallarta recibe muchísimo turismo de Estados Unidos y Canadá. Se adelantó la fase 3 del plan y se tradujo todo, no solo 5 páginas |
 | 6 dic 2026 | Fotos editoriales solo de Wikimedia Commons con crédito | Misma regla de licencias que Tequis |
 | 6 dic 2026 | Salidas de las fichas por `/ir/` y del buscador por `/reservar` | El id de afiliado vive en el servidor y cada clic se podrá contar en un solo lugar |
 | 6 dic 2026 | Afiliados con el mismo sistema de plantillas que Tequis y las mismas cuentas | Una sola contabilidad; solo hay que registrar el sitio en cada programa. Los tours van con Civitatis primero (cuenta activa, en español), luego GetYourGuide y Viator (Vallarta Adventures) |
 | 6 dic 2026 | Booking solo en hoteles; la guía LGBT+ va sin buscador de hoteles | Booking prohíbe aparecer junto a contenido de alcohol (misma regla que Tequis) |
 | 6 dic 2026 | Dominio provisional **vallartamagico.tech** en Vercel (proyecto `vallarta-web`), DNS en Hostinger | Para publicar y registrar los afiliados ya, mientras se define el nombre. Cambiarlo es una variable y una redirección (sección 6) |
+| 7 dic 2026 | La marca sigue siendo **Vallarta Mágico** (no "Puerto Vallarta Mágico") | Así le dicen en México y los extranjeros, y el nombre completo es muy largo para la marca. La ciudad va completa en el dominio y en los textos |
+| 7 dic 2026 | **Dominio definitivo: puertovallartamagico.com** (Hostinger); `vallartamagico.tech` redirige ahí | `.com`, con el nombre completo de la ciudad, como `tequismagico.com`, y sin chocar con `vallartamagico.com` (de la operadora). Comparación de opciones y plan en `web/cambio-de-dominio.md` |
 | 6 dic 2026 | Modelo de caché clásico (`revalidate = 300`), sin Cache Components | Igual que Tequis; `revalidate` tiene que ser un número literal |
 | 6 dic 2026 | En los textos la ciudad se llama siempre **Puerto Vallarta**, nunca "Vallarta" a secas (la palabra gigante del pie también) | Es su nombre oficial: fundada en 1851 como Las Peñas de Santa María de Guadalupe, municipio y nombre actual desde 1918 en honor a Ignacio L. Vallarta. La ruta pasó a `/rutas/puerto-vallarta-en-3-dias` |
 
@@ -241,16 +267,20 @@ Qué hacer: entrar a supabase.com → el proyecto → *Restore/Resume*. Los proy
 ### Sitio público
 
 - [ ] Restaurar Supabase y revisar el sitio con datos reales (fichas, categorías, mapa con todos los lugares).
-- [ ] Revisar si las descripciones de la base están en español o en inglés (la web las muestra tal cual).
+- [ ] Revisar si las descripciones de la base están en español o en inglés: la web las muestra tal cual **en las dos versiones** (no se traducen). Si conviene, agregar descripciones en inglés a la base o un archivo de traducciones por id, como `lib/i18n/data-en.ts` de Tequis.
 - [x] Nombre: **Vallarta Mágico** (6 dic 2026).
 - [x] Dominio provisional: **vallartamagico.tech** (Hostinger, comprado el 6 dic 2026, vence el 7 dic 2027).
 - [x] Publicado en Vercel (`vallarta-web`) el 6 dic 2026.
-- [ ] Dominio definitivo (vallartamagico.com está ocupado por la operadora; ver plan) y revisar la marca en el IMPI. Pasos para cambiarlo en la sección 6.
+- [x] Dominio definitivo: **puertovallartamagico.com** (7 dic 2026).
+- [x] La marca se queda como **Vallarta Mágico** aunque el dominio sea `puertovallartamagico.com` (7 dic 2026).
+- [ ] Revisar la marca "Vallarta Mágico" en el IMPI (la operadora de `vallartamagico.com` ya usa el nombre).
+- [ ] Google Search Console: propiedad de dominio `puertovallartamagico.com` (registro TXT en Hostinger) y sitemap.
 - [x] `vallarta-web` conectado a GitHub (`ElBeDev/vallartapp`, rama `main`).
-- [ ] Afiliados: registrar el sitio en Civitatis, GetYourGuide, CJ y Expedia (cuentas de Tequis), darse de alta en Viator y poner las plantillas. Orden y enlaces en [`web/plan-afiliados.md`](web/plan-afiliados.md).
+- [ ] Afiliados: registrar `https://puertovallartamagico.com` en Civitatis, GetYourGuide, CJ y Expedia (cuentas de Tequis), darse de alta en Viator y poner las plantillas. Orden y enlaces en [`web/plan-afiliados.md`](web/plan-afiliados.md).
 - [ ] Analítica (Umami como en Tequis) y conteo de clics en `/ir/` y `/reservar`.
-- [ ] Google Search Console y Bing Webmaster con el sitemap.
-- [ ] Versión en inglés de las 5 páginas top.
+- [ ] Google Search Console y Bing Webmaster con el sitemap (trae las dos versiones).
+- [x] Versión en inglés de todo el sitio (6 dic 2026).
+- [ ] Revisar las traducciones con alguien nativo, sobre todo las guías que más visitas reciban.
 - [ ] Logo definitivo (el actual es provisional: sol poniéndose en el mar).
 
 ### Panel

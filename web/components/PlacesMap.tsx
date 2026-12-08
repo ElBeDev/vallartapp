@@ -44,7 +44,9 @@ export function PlacesMap({
   wheelZoom = false,
   fit = true,
   className = 'h-[520px]',
+  label = 'Mapa',
 }: {
+  label?: string;
   points: MapPoint[];
   center?: [number, number];
   zoom?: number;
@@ -114,5 +116,5 @@ export function PlacesMap({
     };
   }, [points, fit]);
 
-  return <div ref={box} className={`w-full overflow-hidden rounded-[var(--radius-xl2)] bg-arena-2 ring-1 ring-linea ${className}`} role="region" aria-label="Mapa" />;
+  return <div ref={box} className={`w-full overflow-hidden rounded-[var(--radius-xl2)] bg-arena-2 ring-1 ring-linea ${className}`} role="region" aria-label={label} />;
 }

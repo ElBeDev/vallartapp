@@ -10,6 +10,8 @@
 // hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (falta darse de alta; es donde vende
 // Vallarta Adventures). Nunca Booking junto a contenido de bares o alcohol (regla de Booking).
 import type { Platform } from './afiliados';
+import { LINKS_EN } from './en/enlaces-en';
+import type { Lang } from './i18n';
 
 export type OutLink = {
   platform: Platform;
@@ -125,3 +127,31 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
 
 /** Para la categoría "Tours y actividades": los catálogos completos. */
 export const TOUR_CATALOGS = ['civ-pv', 'civ-riviera-nayarit', 'gyg-pv', 'via-pv'];
+
+/** La misma página de la plataforma en inglés: Civitatis y Suntransfers con su URL propia, las demás quitando el idioma. */
+function englishUrl(key: string, link: OutLink): string {
+  const own = LINKS_EN[key]?.url;
+  if (own) return own;
+  switch (link.platform) {
+    case 'getyourguide':
+      return link.url.replace('getyourguide.com/es-mx/', 'getyourguide.com/');
+    case 'viator':
+      return link.url.replace('viator.com/es-MX/', 'viator.com/');
+    case 'discovercars':
+      return link.url.replace('discovercars.com/es/', 'discovercars.com/');
+    case 'booking':
+      return link.url.replace(/\.es\.html/, '.html');
+    case 'expedia':
+      return link.url.replace('www.expedia.mx', 'www.expedia.com');
+    default:
+      return link.url;
+  }
+}
+
+/** El enlace en el idioma pedido (texto y URL de destino). */
+export function outLink(key: string, lang: Lang = 'es'): OutLink | undefined {
+  const link = LINKS[key];
+  if (!link || lang === 'es') return link;
+  const en = LINKS_EN[key];
+  return { ...link, ...(en ?? {}), kicker: en?.kicker ?? link.kicker, url: englishUrl(key, link) };
+}

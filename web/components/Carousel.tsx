@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 /** Fila horizontal con flechas (y deslizamiento normal en celular). */
-export function Carousel({ title, lead, children }: { title: string; lead?: string; children: ReactNode }) {
+export function Carousel({ title, lead, children, labels = ['Anteriores', 'Siguientes'] }: { title: string; lead?: string; children: ReactNode; labels?: [string, string] }) {
   const track = useRef<HTMLDivElement>(null);
   const [edge, setEdge] = useState({ start: true, end: false });
 
@@ -34,10 +34,10 @@ export function Carousel({ title, lead, children }: { title: string; lead?: stri
           {lead && <p className="mt-3 text-[1.05rem] text-tinta">{lead}</p>}
         </div>
         <div className="hidden gap-2 sm:flex">
-          <button type="button" aria-label="Anteriores" disabled={edge.start} onClick={() => move(-1)} className="rounded-full p-2 transition-opacity disabled:opacity-25">
+          <button type="button" aria-label={labels[0]} disabled={edge.start} onClick={() => move(-1)} className="rounded-full p-2 transition-opacity disabled:opacity-25">
             <ArrowLeft className="h-7 w-7" />
           </button>
-          <button type="button" aria-label="Siguientes" disabled={edge.end} onClick={() => move(1)} className="rounded-full p-2 transition-opacity disabled:opacity-25">
+          <button type="button" aria-label={labels[1]} disabled={edge.end} onClick={() => move(1)} className="rounded-full p-2 transition-opacity disabled:opacity-25">
             <ArrowRight className="h-7 w-7" />
           </button>
         </div>

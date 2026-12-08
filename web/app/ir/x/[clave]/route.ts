@@ -1,8 +1,8 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { affiliateUrl, clickSid, cleanSrc } from '@/lib/afiliados';
-import { LINKS } from '@/lib/enlaces';
+import { outLink } from '@/lib/enlaces';
 
-// GET /ir/x/<clave>?src=<página>
+// GET /ir/x/<clave>?src=<página>&lang=en
 // Enlaces de afiliado que no son de un lugar de la base: tours, traslados, renta de autos (lib/enlaces.ts).
 // Igual que /go/x/ de Tequis: redirige con 302 y la plantilla AFFILIATE_<PLATAFORMA> si existe. Es más
 // específica que /ir/[slug]/[canal], así que Next la resuelve primero.
@@ -10,7 +10,8 @@ const HEADERS = { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollo
 
 export async function GET(request: NextRequest, ctx: RouteContext<'/ir/x/[clave]'>) {
   const { clave } = await ctx.params;
-  const link = LINKS[clave];
+  const lang = request.nextUrl.searchParams.get('lang') === 'en' ? 'en' : 'es';
+  const link = outLink(clave, lang);
   if (!link) return NextResponse.redirect(new URL('/', request.url), { status: 302, headers: HEADERS });
   const sid = clickSid(clave, cleanSrc(request.nextUrl.searchParams.get('src')));
   return NextResponse.redirect(affiliateUrl(link.platform, link.url, sid), { status: 302, headers: HEADERS });

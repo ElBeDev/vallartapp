@@ -5,7 +5,7 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 ## Convenciones
 - Cada app tiene su propio `package.json` y `node_modules`: corre los comandos dentro de `web/` o `web-admin/`, nunca en la raíz.
 - La documentación va en `docs/`, en español.
-- Un push a `main` publica en Vercel el panel (proyecto `vallartapp`, Root Directory `web-admin`) y el sitio (proyecto `vallarta-web`, Root Directory `web`, dominio provisional `vallartamagico.tech` con DNS en Hostinger). Cada proyecto se salta el build si su carpeta no cambió.
+- Un push a `main` publica en Vercel el panel (proyecto `vallartapp`, Root Directory `web-admin`) y el sitio (proyecto `vallarta-web`, Root Directory `web`, dominio `puertovallartamagico.com` con DNS en Hostinger; `vallartamagico.tech` redirige ahí). Cada proyecto se salta el build si su carpeta no cambió.
 
 ## Puntos no obvios
 - `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí: Apple revisa esas URLs, no se mueven.
@@ -17,3 +17,4 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 - La marca es "Vallarta Mágico" (como Tequis Mágico) y el lugar es "Puerto Vallarta". La marca va en `NEXT_PUBLIC_SITE_NAME` / `web/lib/site.ts`: no la escribas a mano en páginas.
 - `ios/scripts/*.sh` y `app_store.py` hacen `cd` a `ios/` (su carpeta padre): ahí están el `.xcodeproj` y `build/`.
 - En los textos la ciudad es siempre "Puerto Vallarta", no "Vallarta" a secas. Nuevo Vallarta y Marina Vallarta son otros lugares.
+- La web está en español (sin prefijo) y en inglés (`/en`, con rutas en inglés). Las páginas viven en `web/app/[lang]/` con carpetas en español y `web/proxy.ts` traduce la URL. Todo link interno va con `href(lang, '/ruta-en-español')` de `web/lib/i18n.ts`; el texto en inglés de destinos, guías y enlaces está en `web/lib/en/`. Si agregas una guía, ruta o "Planea", pon su slug en inglés en `web/lib/en/slugs.ts`.

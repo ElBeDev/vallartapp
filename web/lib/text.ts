@@ -1,3 +1,5 @@
+import type { Lang } from './i18n';
+
 /** "Zona Romántica" → "zona-romantica". */
 export function slugify(text: string): string {
   return text
@@ -17,13 +19,14 @@ export function excerpt(text: string, max = 150): string {
 }
 
 const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const MONTHS_EN = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 /** Fechas en la hora de Puerto Vallarta (America/Mexico_City para el lado de Jalisco). */
-export function formatDate(iso: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long' }): string {
-  return new Intl.DateTimeFormat('es-MX', { timeZone: 'America/Mexico_City', ...opts }).format(new Date(iso));
+export function formatDate(iso: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long' }, lang: Lang = 'es'): string {
+  return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'es-MX', { timeZone: 'America/Mexico_City', ...opts }).format(new Date(iso));
 }
 
-export function dayBadge(iso: string): { day: string; month: string } {
+export function dayBadge(iso: string, lang: Lang = 'es'): { day: string; month: string } {
   const d = new Date(new Date(iso).toLocaleString('en-US', { timeZone: 'America/Mexico_City' }));
-  return { day: String(d.getDate()), month: MONTHS[d.getMonth()] };
+  return { day: String(d.getDate()), month: (lang === 'en' ? MONTHS_EN : MONTHS)[d.getMonth()] };
 }

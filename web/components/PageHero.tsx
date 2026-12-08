@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { href, tr, type Lang } from '@/lib/i18n';
 import { photo, type PhotoKey } from '@/lib/photos';
 
 /** Encabezado de páginas internas: foto con esquinas redondeadas abajo, migas y título. */
@@ -10,7 +11,9 @@ export function PageHero({
   lead,
   crumbs = [],
   children,
+  lang,
 }: {
+  lang: Lang;
   photoKey: PhotoKey;
   title: string;
   kicker?: string;
@@ -18,21 +21,22 @@ export function PageHero({
   crumbs?: { label: string; href: string }[];
   children?: React.ReactNode;
 }) {
-  const p = photo(photoKey);
+  const t = tr(lang);
+  const p = photo(photoKey, lang);
   return (
     <section className="relative isolate flex min-h-[62vh] items-end overflow-hidden rounded-b-[var(--radius-hero)] bg-noche pb-12 pt-32 text-white">
       <Image src={p.src} alt={p.alt} fill priority sizes="100vw" className="hero-zoom -z-10 object-cover" />
       <span className="absolute inset-0 -z-10 bg-gradient-to-t from-noche/90 via-noche/35 to-noche/20" />
       <div className="wrap">
         {crumbs.length > 0 && (
-          <nav aria-label="Migas" className="mb-4 flex flex-wrap gap-2 text-sm text-white/80">
-            <Link href="/" className="hover:text-white">
-              Inicio
+          <nav aria-label={t('Migas', 'Breadcrumb')} className="mb-4 flex flex-wrap gap-2 text-sm text-white/80">
+            <Link href={href(lang, '/')} className="hover:text-white">
+              {t('Inicio', 'Home')}
             </Link>
             {crumbs.map((c) => (
               <span key={c.href} className="flex gap-2">
                 <span aria-hidden>/</span>
-                <Link href={c.href} className="hover:text-white">
+                <Link href={href(lang, c.href)} className="hover:text-white">
                   {c.label}
                 </Link>
               </span>
@@ -45,7 +49,7 @@ export function PageHero({
         {children}
       </div>
       <p className="absolute bottom-3 right-6 text-[0.65rem] text-white/60">
-        Foto: {p.author} · {p.license}
+        {t('Foto', 'Photo')}: {p.author} · {p.license}
       </p>
     </section>
   );

@@ -6,6 +6,8 @@
 // están las fichas y los botones a la plataforma. Los tiempos y temporadas son aproximados y lo dicen.
 
 import type { CategoryKey } from './data';
+import { ARTICLES_EN, CLIMATE_EN } from './en/articles-en';
+import type { Lang } from './i18n';
 import type { PhotoKey } from './photos';
 
 export type Block = {
@@ -601,12 +603,29 @@ export const ARTICLES: Article[] = [
   },
 ];
 
-export function articlesIn(section: Article['section']): Article[] {
-  return ARTICLES.filter((a) => a.section === section);
+/** El artículo en el idioma pedido. El slug sigue siendo el español (la URL en inglés la arma lib/i18n.ts). */
+function localize(a: Article, lang: Lang): Article {
+  const en = lang === 'en' ? ARTICLES_EN[a.slug] : undefined;
+  if (!en) return a;
+  return {
+    ...a,
+    kicker: en.kicker,
+    title: en.title,
+    description: en.description,
+    blocks: en.blocks,
+    stops: a.stops?.map((s, i) => ({ ...s, ...en.stops?.[i], destination: s.destination })),
+    related: a.related && { ...a.related, title: en.relatedTitle ?? a.related.title },
+    links: a.links?.map((l, i) => ({ ...l, label: en.links?.[i] ?? l.label })),
+  };
 }
 
-export function articleBy(section: Article['section'], slug: string): Article | undefined {
-  return ARTICLES.find((a) => a.section === section && a.slug === slug);
+export function articlesIn(section: Article['section'], lang: Lang = 'es'): Article[] {
+  return ARTICLES.filter((a) => a.section === section).map((a) => localize(a, lang));
+}
+
+export function articleBy(section: Article['section'], slug: string, lang: Lang = 'es'): Article | undefined {
+  const a = ARTICLES.find((x) => x.section === section && x.slug === slug);
+  return a && localize(a, lang);
 }
 
 /** Clima aproximado (promedios redondeados) para /planea/cuando-ir. */
@@ -624,3 +643,8 @@ export const CLIMATE: { month: string; max: number; min: number; rain: 'nada' | 
   { month: 'Noviembre', max: 31, min: 20, rain: 'poca' },
   { month: 'Diciembre', max: 29, min: 18, rain: 'nada', note: 'Guadalupe y ballenas' },
 ];
+
+export function climateFor(lang: Lang = 'es'): typeof CLIMATE {
+  if (lang === 'es') return CLIMATE;
+  return CLIMATE.map((m, i) => ({ ...m, month: CLIMATE_EN[i]?.month ?? m.month, note: m.note && (CLIMATE_EN[i]?.note ?? m.note) }));
+}
