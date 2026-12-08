@@ -262,6 +262,637 @@ export const ARTICLES: Article[] = [
       { label: 'Guayabitos', href: '/destinos/guayabitos' },
     ],
   },
+  {
+    "slug": "mejores-playas-de-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Del malecón a la costa sur",
+    "title": "Las mejores playas de Puerto Vallarta y cuál escoger",
+    "description": "Las playas de Puerto Vallarta, de Los Muertos a Colomitos y Las Ánimas: cuál es para niños, nadar, snorkel o atardecer, y cómo llegar.",
+    "photo": "boca-de-tomatlan",
+    "blocks": [
+      {
+        "p": [
+          "Puerto Vallarta no tiene una sola playa: tiene una costa entera. En el Centro y la Zona Romántica hay arena con restaurantes, camastros y ambiente; hacia el sur, la carretera 200 va pegada al mar y aparecen calas entre rocas y selva; y donde se acaba el camino, en Boca de Tomatlán, empiezan las playas a las que solo se llega caminando o en panga.",
+          "Aquí van las que más valen la pena, de norte a sur, y para qué sirve cada una. Las de la Riviera Nayarit, como Nuevo Vallarta o Sayulita, tienen su propia guía."
+        ]
+      },
+      {
+        "h": "Las playas de la ciudad",
+        "list": [
+          "Playa Los Muertos (Zona Romántica): la más famosa y la más animada. Arena amplia, restaurantes con mesas en la playa, vendedores y el muelle con su estructura en forma de vela, de donde salen las pangas a la costa sur. Para pasar el día, caminar y ver el atardecer.",
+          "Playa Camarones: al norte del malecón, entre el Centro y la Zona Hotelera. Más relajada que Los Muertos y con oleaje casi siempre suave, buena para familias que se hospedan en el Centro. Ojo: en algunas partes se hace hondo de golpe.",
+          "Zona Hotelera: una franja larga de arena frente a los hoteles, buena para caminar temprano. Todas las playas en México son públicas, aunque a veces el acceso sea por un callejón entre edificios."
+        ]
+      },
+      {
+        "h": "Hacia el sur por la carretera",
+        "list": [
+          "Conchas Chinas: justo al sur de Los Muertos. Rocas, pozas y agua clara; con marea baja es de las mejores para hacer snorkel desde la orilla y para buscar peces y cangrejos en las pozas. Con marea alta queda poca arena.",
+          "Palmares y Las Gemelas: calas pequeñas junto a la carretera, con escaleras públicas para bajar (algunas empinadas). En días buenos el agua es turquesa y tranquila; los fines de semana se llenan. En Las Gemelas no hay servicios, así que lleva agua y lo que vayas a necesitar.",
+          "Mismaloya: la ensenada donde John Huston filmó La noche de la iguana en 1963. Tiene restaurantes de playa y es el punto más cercano para tomar una lancha a Los Arcos, el parque marino donde se hace snorkel."
+        ]
+      },
+      {
+        "h": "Donde se acaba la carretera: Boca, Colomitos y Las Ánimas",
+        "p": [
+          "Boca de Tomatlán es un pueblo de pescadores donde el río llega al mar. Más que playa para tender la toalla, es el muelle de salida: de aquí parten las pangas a Las Ánimas, Quimixto, Majahuitas y Yelapa, y aquí empieza el sendero de la costa.",
+          "Por el sendero llegas en aprox. 30–40 minutos a Playa Colomitos, una cala diminuta de agua verde entre rocas y selva, buena para nadar tranquilo y hacer snorkel cuando el mar está en calma. Si sigues caminando pasas por otras calas, como Playa Madagascar y La Troza, hasta Las Ánimas: en total son aprox. 1 h 30 a 2 horas, según tu paso y las paradas.",
+          "Las Ánimas es una playa larga de arena clara con palapas para comer, a la que solo se llega por mar o a pie. Es ideal para familias: llegas en panga, comes pescado frente al mar y regresas por la tarde. Mucha gente camina de ida y vuelve en panga."
+        ]
+      },
+      {
+        "h": "Cuál escoger según tu plan",
+        "list": [
+          "Con niños: Camarones si te quedas en la ciudad; Las Ánimas para un día de paseo en panga.",
+          "Para nadar: Palmares, Las Gemelas y Colomitos, en días de mar calmado.",
+          "Para el atardecer: Los Muertos, o cualquier punto del malecón y la Zona Romántica.",
+          "Para snorkel desde la orilla: Conchas Chinas con marea baja y Colomitos. Para ver más vida, toma la lancha a Los Arcos desde Mismaloya.",
+          "Para estar tranquilo: Colomitos temprano y entre semana, o Las Gemelas fuera del fin de semana.",
+          "Para ambiente, comida y gente: Los Muertos."
+        ]
+      },
+      {
+        "h": "Cómo llegar",
+        "p": [
+          "Los camiones al sur salen de la Zona Romántica, en la esquina de Basilio Badillo y Constitución; busca los que dicen Mismaloya o Boca. Pídele al chofer que te baje en la playa que buscas. A Mismaloya son aprox. 20–30 minutos y a Boca de Tomatlán un poco más, según el tráfico.",
+          "En coche o taxi es sencillo porque todo está sobre la carretera 200, pero junto a las calas hay poco estacionamiento: llega temprano. A Las Ánimas, Quimixto y Yelapa se va en panga desde el muelle de Los Muertos o, con trayectos más cortos y frecuentes, desde Boca de Tomatlán."
+        ],
+        "tip": "Para ver varias playas en un día: camión a Boca de Tomatlán, sendero a Colomitos y Las Ánimas, comida en la playa y panga de regreso a Boca. Pregunta a qué hora sale la última panga antes de acomodarte en la hamaca."
+      },
+      {
+        "h": "Antes de ir",
+        "list": [
+          "Revisa la marea si vas a Conchas Chinas o a las calas: con marea alta hay poca arena y las rocas se ponen resbalosas.",
+          "Respeta las banderas y a los salvavidas donde los haya. Que el agua se vea quieta no quiere decir que no haya corriente.",
+          "Lleva zapatos de agua para las rocas, bloqueador biodegradable, agua y efectivo: en las playas pequeñas y en las pangas no siempre aceptan tarjeta.",
+          "En temporada de lluvias (aprox. de junio a octubre) el agua se enturbia cerca de los ríos y por la tarde suele haber tormenta: ve temprano."
+        ]
+      }
+    ],
+    "related": {
+      "title": "Playas, tours y dónde quedarte",
+      "categories": [
+        "playas",
+        "tours",
+        "hoteles"
+      ],
+      "destinations": [
+        "zona-romantica",
+        "mismaloya",
+        "boca-de-tomatlan",
+        "las-animas"
+      ]
+    },
+    "links": [
+      {
+        "label": "Zona Romántica",
+        "href": "/destinos/zona-romantica"
+      },
+      {
+        "label": "Mismaloya",
+        "href": "/destinos/mismaloya"
+      },
+      {
+        "label": "Boca de Tomatlán",
+        "href": "/destinos/boca-de-tomatlan"
+      },
+      {
+        "label": "Las Ánimas",
+        "href": "/destinos/las-animas"
+      },
+      {
+        "label": "Snorkel y buceo en Puerto Vallarta",
+        "href": "/guias/snorkel-y-buceo-en-puerto-vallarta"
+      },
+      {
+        "label": "Las mejores playas de la Riviera Nayarit",
+        "href": "/guias/mejores-playas-riviera-nayarit"
+      }
+    ],
+    "booking": true
+  },
+  {
+    "slug": "snorkel-y-buceo-en-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Bajo el agua en la bahía",
+    "title": "Snorkel y buceo en Puerto Vallarta: Los Arcos, Marietas y más",
+    "description": "Dónde hacer snorkel y bucear en la Bahía de Banderas: Los Arcos, Islas Marietas, Majahuitas y El Morro. Temporadas, reglas y cómo escoger operador.",
+    "photo": "islas-marietas",
+    "blocks": [
+      {
+        "p": [
+          "La Bahía de Banderas tiene mucho que ver bajo el agua: paredes de roca, arrecifes de coral, rayas, tortugas y, en invierno, el canto de las ballenas jorobadas. Para hacer snorkel no necesitas experiencia; para bucear hay desde bautismos en aguas tranquilas hasta inmersiones profundas para buzos avanzados.",
+          "Los dos lugares estrella son áreas naturales protegidas: Los Arcos de Mismaloya, al sur de la ciudad, y las Islas Marietas, frente a Punta de Mita. Aquí te contamos qué esperar en cada uno, cuándo ir y qué reglas hay."
+        ]
+      },
+      {
+        "h": "Los Arcos de Mismaloya",
+        "p": [
+          "Son cinco islotes de granito frente a Mismaloya, a unos 12 km al sur de la ciudad. Están protegidos desde 1975 y desde 1984 son parque marino nacional, hoy a cargo de la CONANP. Junto a ellos está una de las zonas más profundas de toda la bahía.",
+          "Es el snorkel más fácil de Puerto Vallarta: queda a pocos minutos en lancha desde la playa de Mismaloya, y también llegan tours desde el muelle de Los Muertos y paseos en paddle board. Se ven peces loro, peces ángel, ídolos moros, morenas, pulpos y, con suerte, rayas y tortugas; arriba, pelícanos, bobos y cormoranes.",
+          "Para buzos hay sitios de varios niveles, desde inmersiones poco profundas hasta la pared del lado oeste, que es solo para buzos con experiencia."
+        ]
+      },
+      {
+        "h": "Islas Marietas",
+        "p": [
+          "Las Islas Marietas son parque nacional desde 2005 y reserva de la biosfera. Están a unos 6 km de Punta de Mita: desde ahí se llega en aprox. 15–20 minutos, y desde Marina Vallarta en aprox. una hora. Tienen arrecifes de coral, mucha vida marina y una enorme colonia de aves; ahí anida la colonia más grande del mundo de bobo café, y también se ve el bobo de patas azules.",
+          "Hay dos tipos de visita: snorkel alrededor de las islas, sin bajar a tierra, o entrada a la Playa del Amor (la Playa Escondida), a la que se llega nadando por un túnel. La playa tiene cupo diario y solo entran operadores con permiso, así que confirma que tu tour la incluye. Para bucear se necesita certificación vigente e ir con instructor certificado."
+        ]
+      },
+      {
+        "h": "Majahuitas, Las Caletas y snorkel desde la orilla",
+        "p": [
+          "Majahuitas es una cala pequeña entre Quimixto y Yelapa, de agua clara y casi siempre tranquila. Solo se llega en barco y muchos tours de la costa sur paran aquí a hacer snorkel. Es muy buena para principiantes y para niños que ya saben nadar.",
+          "Las Caletas, también en la costa sur, es donde se hacen muchos bautismos de buceo: aguas protegidas y poco profundas, buenas para una primera inmersión con instructor.",
+          "Si prefieres no subirte a un barco, puedes hacer snorkel desde la orilla en Conchas Chinas con marea baja y en Playa Colomitos cuando el mar está en calma. En la guía de playas te contamos cómo llegar."
+        ]
+      },
+      {
+        "h": "Para buzos con experiencia: El Morro y mar abierto",
+        "p": [
+          "El Morro es una formación de roca en mar abierto, cerca de las Islas Marietas, con cuevas, túneles y paredes que bajan a unos 40 metros. Es para buzos con certificación avanzada: suele haber corriente y es de los mejores lugares de la bahía para ver mantarrayas gigantes, peces grandes y cardúmenes.",
+          "Los operadores ofrecen otros sitios de mar abierto, como Los Anegados, con requisitos parecidos. Desde Punta de Mita o La Cruz de Huanacaxtle quedan más cerca que desde Puerto Vallarta."
+        ]
+      },
+      {
+        "h": "Cuándo ir: temporadas y visibilidad",
+        "list": [
+          "Se hace snorkel y se bucea todo el año.",
+          "Agua más cálida: aprox. de julio a octubre, cerca de 28–30 °C. En invierno y primavera baja a unos 22–24 °C, y a veces menos; un traje corto de neopreno se agradece.",
+          "Mar más calmado: aprox. de noviembre a mayo, la temporada favorita de muchos operadores para las Marietas.",
+          "Visibilidad: cambia de una semana a otra por las corrientes, el plancton y las lluvias. En temporada de lluvias (aprox. de junio a octubre) los ríos enturbian la orilla, aunque mar adentro puede estar muy claro. En Los Arcos lo normal son aprox. 6 a 15 metros.",
+          "De junio a noviembre es temporada de huracanes: si la Capitanía de Puerto cierra el puerto por mal tiempo, no sale ninguna embarcación."
+        ],
+        "tip": "De diciembre a marzo, bajo el agua a veces se escucha el canto de las ballenas jorobadas. Mete la cabeza, quédate quieto y escucha."
+      },
+      {
+        "h": "Reglas en las áreas protegidas",
+        "list": [
+          "En las Islas Marietas toda actividad turística necesita permiso de la CONANP: ve siempre con un operador autorizado.",
+          "Pregunta si el tour incluye la cuota de conservación del parque (en las áreas protegidas suele pagarse con un brazalete de la CONANP) o si se paga aparte.",
+          "No toques ni pises el coral, no alimentes a los peces y no te lleves nada: ni conchas, ni piedras, ni animales.",
+          "Usa bloqueador biodegradable o, mejor, una playera de licra; algunos operadores piden no usar lociones ni aerosoles.",
+          "En las Marietas solo se desembarca en playas autorizadas, no se permite el alcohol dentro del parque y el chaleco salvavidas se usa cuando lo pide el guía.",
+          "Para buceo autónomo: certificación vigente y siempre con instructor o guía certificado."
+        ]
+      },
+      {
+        "h": "Con operador o por tu cuenta",
+        "p": [
+          "A Los Arcos puedes ir casi por tu cuenta: tomas el camión a Mismaloya y contratas una lancha en la playa. Pregunta si incluye equipo y chaleco, o lleva tu propio visor. También hay tours de snorkel y de paddle board que salen de la ciudad con todo incluido.",
+          "A las Marietas no se puede ir por tu cuenta: siempre es con operador autorizado. Compara de dónde sale, cuánta gente lleva el barco y si incluye la Playa del Amor.",
+          "Para bucear, escoge un centro de buceo con instructores certificados, revisa el equipo y di la verdad sobre tu experiencia: los sitios profundos se asignan según tu certificación."
+        ],
+        "tip": "Después de bucear, espera aprox. 12 a 18 horas antes de volar o de subir a la sierra (San Sebastián del Oeste o Mascota): la altura también cuenta."
+      }
+    ],
+    "related": {
+      "title": "Tours de snorkel, buceo y lanchas",
+      "categories": [
+        "tours",
+        "yates"
+      ],
+      "destinations": [
+        "mismaloya",
+        "islas-marietas",
+        "majahuitas",
+        "punta-de-mita"
+      ]
+    },
+    "links": [
+      {
+        "label": "Islas Marietas",
+        "href": "/destinos/islas-marietas"
+      },
+      {
+        "label": "Mismaloya",
+        "href": "/destinos/mismaloya"
+      },
+      {
+        "label": "Majahuitas",
+        "href": "/destinos/majahuitas"
+      },
+      {
+        "label": "Tour a las Islas Marietas",
+        "href": "/guias/tour-islas-marietas"
+      },
+      {
+        "label": "Las mejores playas de Puerto Vallarta",
+        "href": "/guias/mejores-playas-de-puerto-vallarta"
+      },
+      {
+        "label": "Temporada de ballenas",
+        "href": "/guias/temporada-de-ballenas"
+      }
+    ],
+    "booking": false
+  },
+  {
+    "slug": "jardin-botanico-de-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Orquídeas, selva y río al sur de la bahía",
+    "title": "Jardín Botánico de Vallarta: qué ver y cómo llegar",
+    "description": "Orquídeas, senderos en la selva y un río para nadar a menos de una hora de Puerto Vallarta. Cómo llegar en camión, taxi o tour y cuánto tiempo darle.",
+    "photo": "el-tuito",
+    "blocks": [
+      {
+        "p": [
+          "Pasando Mismaloya y Boca de Tomatlán, la carretera 200 deja el mar y empieza a subir a la sierra rumbo a El Tuito. En el kilómetro 24, entre encinos y selva, está el Jardín Botánico de Vallarta, uno de los paseos más tranquilos y bonitos que puedes hacer desde Puerto Vallarta.",
+          "Abrió en 2005, ya en el municipio de Cabo Corrientes, a unos 400 metros sobre el nivel del mar. Se sostiene con las entradas, las membresías y los donativos de sus visitantes, no con dinero de gobierno, y se ha ganado su fama: en 2022 la American Public Garden Association le dio su premio Garden of Excellence, el primero para un jardín fuera de Estados Unidos.",
+          "No esperes un parque de ciudad con pasto cortado. Es un jardín metido en la selva seca del Pacífico, con invernaderos, senderos de tierra y un río de agua clara al fondo."
+        ]
+      },
+      {
+        "h": "Qué vas a ver",
+        "list": [
+          "Orquídeas: son la estrella. En el conservatorio de orquídeas y plantas nativas hay cientos de especies, muchas mexicanas, y varias se reproducen en el laboratorio del propio jardín. Casi en cualquier época hay alguna en flor.",
+          "Invernaderos temáticos: cactáceas, begonias, rododendros tropicales y plantas de la selva, cada uno con su colección.",
+          "Árboles nativos: colecciones de encinos y magnolias, dos grupos de los que México tiene muchísimas especies.",
+          "Aves y mariposas: en el jardín se han registrado más de 230 especies de aves, así que vale la pena llevar binoculares o caminar con calma.",
+          "La terraza del restaurante Hacienda de Oro, con vista al valle y a la sierra, buena para comer o tomar un café a media visita."
+        ]
+      },
+      {
+        "h": "Senderos y el río",
+        "p": [
+          "Además de los jardines cuidados, hay senderos que se meten en la selva y bajan al río Los Horcones. Algunos son cortos y planos; otros tienen subidas, piedras y raíces, así que conviene ir con zapato cerrado.",
+          "Abajo, el río forma pozas donde la gente se mete a nadar buena parte del año, bajo su propio riesgo. En temporada de lluvias trae más agua y corriente: si se ve crecido, mejor solo mojarte los pies.",
+          "A veces cierran algún sendero por lluvias o mantenimiento. Pregunta en la entrada cuáles están abiertos antes de empezar a caminar."
+        ]
+      },
+      {
+        "h": "Cómo llegar",
+        "list": [
+          "En camión: los camiones que van a El Tuito salen de la Zona Romántica, en la esquina de Carranza y Aguacate, aprox. cada media hora. El viaje dura unos 45 minutos; dile al chofer que te bajas en el Jardín Botánico y te deja en la entrada. Lleva efectivo y, de preferencia, cambio exacto.",
+          "De regreso: el camión a Puerto Vallarta se toma del otro lado de la carretera, unos metros cuesta arriba de la entrada. Pasa con la misma frecuencia, pero puede venir lleno.",
+          "En taxi o app: puedes llegar en taxi o pedir un auto por app, aunque para volver es difícil conseguir uno por app. En el jardín te pueden ayudar a llamar un taxi; acuerda la tarifa antes de subirte.",
+          "En auto: son unos 35 minutos desde el centro por una carretera de curvas. El jardín tiene estacionamiento.",
+          "En tour: hay tours con transporte desde tu hotel y la entrada incluida; algunos lo combinan con El Tuito. Es la opción más cómoda si no quieres pensar en camiones."
+        ]
+      },
+      {
+        "h": "Cuánto tiempo y cuándo ir",
+        "p": [
+          "Dale medio día. En unas 3 o 4 horas, aprox., alcanzas a ver el conservatorio y los invernaderos, bajar al río, darte un chapuzón y comer sin prisas. Si te gustan las plantas o las aves, se te puede ir el día completo.",
+          "Llega temprano: hace menos calor y hay más pájaros activos. De diciembre a abril, aprox., es temporada seca, el clima está más fresco y hay más visitantes. De julio a octubre, aprox., todo está verde, el río va lleno y en la tarde suele llover.",
+          "Fuera de la temporada alta suele cerrar un día a la semana, así que revisa su sitio oficial antes de ir."
+        ],
+        "tip": "Lleva traje de baño, una toalla chica, repelente, bloqueador, agua y zapatos que se puedan enlodar. En la sierra los moscos no perdonan, sobre todo en temporada de lluvias."
+      },
+      {
+        "h": "Combínalo con la costa sur",
+        "list": [
+          "Boca de Tomatlán: el pueblito donde el río llega al mar, de camino de regreso. Buen lugar para comer mariscos o, si vas temprano, tomar una panga a Las Ánimas o Yelapa y dejar el jardín para otro día.",
+          "Mismaloya: playa con vista a Los Arcos, a unos minutos de Boca, para cerrar la tarde con los pies en el agua.",
+          "Tirolesas en la sierra: los parques de canopy de la zona, como Los Veranos, están en la misma sierra del sur y se pueden juntar con el jardín en un día de aventura.",
+          "El Tuito: siguiendo la carretera hacia el sur llegas a este pueblo de casas rojas y blancas, famoso por su raicilla, sus quesos y su panela."
+        ]
+      }
+    ],
+    "related": {
+      "title": "Planes en la costa sur",
+      "categories": [
+        "tours",
+        "restaurantes"
+      ],
+      "destinations": [
+        "boca-de-tomatlan",
+        "mismaloya",
+        "el-tuito"
+      ]
+    },
+    "links": [
+      {
+        "label": "Boca de Tomatlán",
+        "href": "/destinos/boca-de-tomatlan"
+      },
+      {
+        "label": "Mismaloya",
+        "href": "/destinos/mismaloya"
+      },
+      {
+        "label": "El Tuito",
+        "href": "/destinos/el-tuito"
+      },
+      {
+        "label": "Cómo llegar a Yelapa",
+        "href": "/guias/como-llegar-a-yelapa"
+      }
+    ],
+    "booking": false
+  },
+  {
+    "slug": "tortugas-marinas-en-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "De julio a diciembre, aprox.",
+    "title": "Tortugas marinas en Puerto Vallarta: temporada y liberaciones",
+    "description": "Qué tortugas anidan en la Bahía de Banderas, cuándo es la temporada, dónde ver una liberación de crías y cómo portarte bien en la playa.",
+    "photo": "nuevo-vallarta",
+    "blocks": [
+      {
+        "p": [
+          "Cada verano, de noche, las hembras de tortuga marina salen del mar a poner sus huevos en las playas de la Bahía de Banderas. Unos 45 días después, aprox., nacen las crías y corren hacia el agua. Ver a decenas de tortuguitas cruzar la arena al atardecer es de esas cosas que no se olvidan.",
+          "También es un momento delicado. Las luces, los perros, la gente y el saqueo de nidos ponen en riesgo a las crías, por eso casi todos los huevos se cuidan en campamentos tortugueros. En México todas las tortugas marinas están protegidas: desde 1990 está prohibido capturarlas o tomar sus huevos, y hacerlo es un delito federal."
+        ]
+      },
+      {
+        "h": "Qué tortugas llegan a la bahía",
+        "list": [
+          "Golfina: es, por mucho, la que más anida en Puerto Vallarta y la Riviera Nayarit. Es pequeña, de caparazón gris verdoso, y la mayoría de las liberaciones que verás son de esta especie.",
+          "Laúd: la tortuga más grande del mundo, con caparazón de piel en lugar de escamas. Sus nidos en la bahía son raros.",
+          "Carey y tortuga prieta (o negra): también se han registrado, pero en muy pocos nidos."
+        ]
+      },
+      {
+        "h": "Cuándo es la temporada",
+        "p": [
+          "La anidación va más o menos de junio o julio a noviembre, y en la Riviera Nayarit algunos campamentos empiezan a patrullar desde mayo. Como los huevos tardan unos 45 días en eclosionar, las liberaciones van aprox. de julio a diciembre, con algunos nidos tardíos que todavía nacen en enero o febrero.",
+          "Las liberaciones casi siempre son al atardecer, cuando la arena ya está fresca y hay menos aves que se coman a las crías. Es temporada de lluvias y calor húmedo, así que cuenta con algún aguacero y con moscos."
+        ]
+      },
+      {
+        "h": "Dónde ver una liberación",
+        "list": [
+          "Campamento Tortuguero Boca de Tomates: en la playa de Boca de Tomates, junto al aeropuerto y cerca de Marina Vallarta. Voluntarios patrullan la playa de noche para rescatar nidos y en temporada hacen liberaciones abiertas al público, con una plática corta. Viven de donativos.",
+          "Nuevo Vallarta: sus playas largas reciben muchos nidos, hay campamento tortuguero y varios hoteles de la zona organizan liberaciones con campamentos autorizados. Si te hospedas ahí, pregunta en recepción.",
+          "Playas de Puerto Vallarta: de Playa de Oro a Conchas Chinas se patrulla en temporada, y algunos hoteles de la Zona Hotelera hacen liberaciones con sus huéspedes.",
+          "San Pancho: el Grupo Ecológico de la Costa Verde lleva muchos años protegiendo tortugas en la Riviera Nayarit, con programa de voluntarios y educación ambiental.",
+          "Mayto: si vas más lejos, en la costa de Cabo Corrientes, ya fuera de la bahía, hay un campamento que trabaja desde 2005 y combina investigación con trabajo de la comunidad."
+        ]
+      },
+      {
+        "h": "Cómo sumarte a una liberación",
+        "p": [
+          "No hay un calendario fijo: todo depende de cuándo eclosionan los nidos. Lo más práctico es seguir las redes sociales del campamento o preguntar en tu hotel unos días antes, y confirmar el mismo día.",
+          "Llega entre 30 y 45 minutos antes de la puesta de sol para escuchar la explicación y agarrar lugar. La entrada suele ser libre o con un donativo voluntario: si puedes, deja algo, porque con eso pagan patrullajes y material. Es un plan ideal con niños, sobre todo a partir de unos seis años.",
+          "Si quieres hacer más, varios campamentos reciben voluntarios para patrullar de noche o cuidar el vivero. Solo las personas registradas y autorizadas pueden manipular tortugas, así que primero tienes que inscribirte con ellos."
+        ],
+        "tip": "Si en una playa te ofrecen cargar o liberar tortugas sin campamento ni personal identificado, mejor no: las crías solo deben manejarlas campamentos con permiso."
+      },
+      {
+        "h": "Reglas en la playa",
+        "list": [
+          "Nada de luz blanca ni flash: desorienta a las crías y las aleja del mar. Si necesitas luz, que sea roja y apuntando al suelo.",
+          "No toques a las crías ni pidas cargarlas. Deja que lleguen solas al agua, aunque se tarden.",
+          "No te pongas repelente ni bloqueador en las manos justo antes de la liberación, y no lleves mascotas.",
+          "Quédate detrás de la línea que marca el personal y no pises las zonas marcadas: puede haber nidos debajo.",
+          "No fumes ni dejes basura en la arena.",
+          "Si ves una tortuga poniendo huevos, no la molestes: apaga luces, aléjate unos diez metros y avisa al campamento más cercano, a los salvavidas o a la Profepa."
+        ]
+      }
+    ],
+    "related": {
+      "title": "Tours y hoteles cerca de las playas de anidación",
+      "categories": [
+        "tours",
+        "hoteles"
+      ],
+      "destinations": [
+        "nuevo-vallarta",
+        "marina-vallarta",
+        "san-pancho"
+      ]
+    },
+    "links": [
+      {
+        "label": "Nuevo Vallarta",
+        "href": "/destinos/nuevo-vallarta"
+      },
+      {
+        "label": "San Pancho",
+        "href": "/destinos/san-pancho"
+      },
+      {
+        "label": "Puerto Vallarta con niños",
+        "href": "/guias/vallarta-con-ninos"
+      },
+      {
+        "label": "Temporada de ballenas",
+        "href": "/guias/temporada-de-ballenas"
+      }
+    ],
+    "booking": true
+  },
+  {
+    "slug": "fiestas-y-eventos-de-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Calendario",
+    "title": "Fiestas y eventos de Puerto Vallarta, mes por mes",
+    "description": "Peregrinaciones guadalupanas, ballenas, Semana Santa, Vallarta Pride, Fiestas de Mayo, el Grito, Día de Muertos y más: el año en Puerto Vallarta.",
+    "photo": "templo-de-guadalupe",
+    "blocks": [
+      {
+        "h": "Un año con pretexto para salir",
+        "p": [
+          "En Puerto Vallarta casi siempre hay algo que festejar. Unas fiestas son religiosas y llenan el centro de música y antojitos; otras son de naturaleza, como la llegada de las ballenas; y otras son puro gusto, como los festivales de comida o el Pride de mayo.",
+          "Aquí va el calendario que se repite cada año. Te damos fechas aproximadas porque cambian un poco de un año a otro: antes de armar tu viaje, confirma el programa en las páginas oficiales de cada evento."
+        ]
+      },
+      {
+        "h": "Diciembre: Fiestas Guadalupanas",
+        "p": [
+          "Del 1 al 12 de diciembre el centro vive su fiesta más grande. Cada tarde, aprox. desde las 5 y hasta pasadas las 10 de la noche, salen peregrinaciones de barrios, escuelas, empresas y gremios que caminan por la calle Juárez hasta la Parroquia de Nuestra Señora de Guadalupe, la de la corona en la torre. Hay danzas con trajes prehispánicos, banda, mariachi y carros alegóricos.",
+          "Alrededor de la parroquia y la plaza se ponen puestos de tamales, atole, tostadas y duritos, además de artesanías y flores. La noche del 11 al 12 se cantan las mañanitas a la Virgen, y el 12 sale la Peregrinación de los Favorecidos, la más numerosa. En 2018 el Gobierno de Jalisco reconoció estas fiestas como patrimonio cultural inmaterial del estado."
+        ]
+      },
+      {
+        "h": "De diciembre a abril: ballenas, Cuaresma y Semana Santa",
+        "p": [
+          "La temporada de ballenas jorobadas va aprox. de diciembre a marzo. Llegan a la bahía de Banderas a aparearse y tener a sus crías, y los paseos de avistamiento operan con permiso federal solo durante la temporada oficial, que suele cerrar a finales de marzo. Enero y febrero son buenos meses para verlas.",
+          "Semana Santa cae en marzo o abril, según el año, y es la semana de vacaciones favorita de las familias mexicanas: playas llenas, mucho ambiente y hoteles que se agotan pronto. En esas mismas semanas de Cuaresma miles de peregrinos caminan hacia Talpa de Allende, en la sierra, para visitar a la Virgen del Rosario; es una de las peregrinaciones más grandes de Jalisco."
+        ]
+      },
+      {
+        "h": "Mayo: el mes más fiestero",
+        "p": [
+          "Vallarta Pride suele durar una semana en la segunda mitad de mayo, con desfile, conciertos, eventos culturales y fiestas en la playa; el desfile termina en la Zona Romántica y reúne a miles de personas de México y del extranjero.",
+          "Casi al mismo tiempo arrancan las Fiestas de Mayo, la feria de la ciudad: conciertos de regional mexicano, juegos mecánicos, artesanías y comida típica de Jalisco, aprox. de mediados de mayo a inicios de junio; en los últimos años se ha puesto en un recinto junto al Centro Internacional de Convenciones. El 31 de mayo se celebra el aniversario de Puerto Vallarta, que es municipio desde 1918, con eventos en el centro.",
+          "Mayo también trae el festival de danza folclórica Vallarta Azteca, a principios de mes, y el Restaurant Week, cuando decenas de restaurantes de la bahía ofrecen menús de tres tiempos a precio fijo, aprox. de mediados de mayo a junio."
+        ]
+      },
+      {
+        "h": "Septiembre: noche mexicana",
+        "p": [
+          "La noche del 15 de septiembre el presidente municipal da el Grito de Independencia desde la Presidencia Municipal, frente a la Plaza de Armas, aprox. a las 11 de la noche. El malecón se llena de familias, banderas y antojitos, y suele haber fuegos artificiales. La mañana del 16 hay ceremonia cívica y desfile por el centro.",
+          "Es temporada baja y de lluvias, así que hay menos turismo y más ambiente local. Ten en cuenta que de junio a noviembre es temporada de huracanes en el Pacífico: revisa el pronóstico antes de viajar."
+        ]
+      },
+      {
+        "h": "Noviembre: Día de Muertos, chefs y pesca",
+        "p": [
+          "Del 31 de octubre al 2 de noviembre la ciudad pone altares en el centro y el malecón, hay desfile de catrinas y las familias visitan los panteones. Puerto Vallarta forma parte del Festival de las Almas de Jalisco y ha levantado en el malecón una catrina monumental que tuvo el récord Guinness como la más alta del mundo.",
+          "A mediados de noviembre llega el Festival Gourmet International, que se hace cada año desde 1995: durante unos diez días, chefs invitados de varios países cocinan menús especiales en restaurantes de Puerto Vallarta y la Riviera Nayarit. Las cenas más buscadas se llenan, así que reserva con tiempo.",
+          "Por esas mismas fechas el Club de Pesca de Puerto Vallarta organiza su Torneo Internacional de Pesca, con casi 70 ediciones, en Marina Vallarta. El marlín y el atún son las presas estrella; aunque no pesques, ver el pesaje en el muelle es todo un espectáculo."
+        ]
+      },
+      {
+        "h": "El calendario en corto",
+        "list": [
+          "Enero a marzo: ballenas jorobadas en la bahía (temporada aprox. de diciembre a marzo).",
+          "Marzo o abril: Semana Santa y peregrinaciones a Talpa de Allende.",
+          "Mayo: Vallarta Pride, Fiestas de Mayo, Vallarta Azteca, Restaurant Week y aniversario de la ciudad (31 de mayo).",
+          "15 y 16 de septiembre: Grito de Independencia y desfile.",
+          "31 de octubre al 2 de noviembre: Día de Muertos.",
+          "Mediados de noviembre: Festival Gourmet International y Torneo Internacional de Pesca.",
+          "1 al 12 de diciembre: Fiestas Guadalupanas."
+        ]
+      },
+      {
+        "tip": "Para Semana Santa, Vallarta Pride, el puente del Grito y las fiestas de fin de año reserva hotel con semanas de anticipación. Y durante las Fiestas Guadalupanas el centro se cierra al tráfico por las tardes: llega caminando o en taxi y deja el coche lejos."
+      }
+    ],
+    "related": {
+      "title": "Planea tu viaje",
+      "categories": [
+        "hoteles",
+        "restaurantes",
+        "tours"
+      ],
+      "destinations": [
+        "centro",
+        "zona-romantica",
+        "marina-vallarta",
+        "talpa-de-allende"
+      ]
+    },
+    "links": [
+      {
+        "label": "Temporada de ballenas",
+        "href": "/guias/temporada-de-ballenas"
+      },
+      {
+        "label": "Puerto Vallarta LGBT+",
+        "href": "/guias/vallarta-lgbt"
+      },
+      {
+        "label": "Cuándo ir: clima por mes",
+        "href": "/planea/cuando-ir"
+      },
+      {
+        "label": "Talpa de Allende",
+        "href": "/destinos/talpa-de-allende"
+      },
+      {
+        "label": "Centro y Malecón",
+        "href": "/destinos/centro"
+      }
+    ],
+    "booking": true
+  },
+  {
+    "slug": "raicilla-y-tequila",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Destilados de la región",
+    "title": "Raicilla y tequila: los destilados de Puerto Vallarta y la sierra",
+    "description": "Qué es la raicilla, su denominación de origen, en qué se distingue del tequila y del mezcal, dónde se hace y cómo probarla con calma. Solo para adultos.",
+    "photo": "el-tuito",
+    "blocks": [
+      {
+        "p": [
+          "Todo mundo conoce el tequila, pero en la costa y la sierra que rodean Puerto Vallarta hay otro destilado de agave con mucha historia: la raicilla. Durante generaciones se hizo en pequeñas tabernas familiares, casi a escondidas, y hoy tiene denominación de origen propia.",
+          "Esta guía es para mayores de edad (en México, 18 años). La idea es probar despacio, conocer a quien lo hace y disfrutar sin excesos."
+        ]
+      },
+      {
+        "h": "Qué es la raicilla",
+        "p": [
+          "La raicilla es un destilado de agave de la Sierra Occidental y la costa de Jalisco. Se hace con varias especies de agave, pero nunca con el agave azul del tequila. Las más comunes son Agave maximiliana, Agave inaequidens, Agave angustifolia y Agave rhodacantha.",
+          "El 28 de junio de 2019 se publicó en el Diario Oficial de la Federación la declaratoria de su Denominación de Origen. Solo puede llamarse raicilla la que se produce en 17 municipios: 16 de Jalisco, entre ellos Puerto Vallarta, Cabo Corrientes, Tomatlán, Mascota, San Sebastián del Oeste y Talpa de Allende, y uno de Nayarit, Bahía de Banderas.",
+          "¿Y el nombre? Cuenta la historia popular que en la época colonial, cuando los destilados de agave estaban gravados o perseguidos, los productores lo llamaban \"raicilla\" para despistar a las autoridades. Es una bebida fuerte: por norma va de 35 a 55 % de alcohol, y muchas pasan de 45 %."
+        ]
+      },
+      {
+        "h": "Raicilla, tequila y mezcal: en qué se distinguen",
+        "p": [
+          "En sentido amplio, los tres son destilados de agave. La diferencia está en qué agave se usa, dónde se produce y cómo se hace, y cada uno tiene su propia denominación de origen."
+        ],
+        "list": [
+          "Tequila: solo con Agave tequilana Weber variedad azul. Su denominación de origen existe desde 1974 y abarca todo Jalisco y algunos municipios de Guanajuato, Michoacán, Nayarit y Tamaulipas. La mayoría se hace a escala industrial.",
+          "Mezcal: tiene su propia denominación de origen desde 1994, con Oaxaca como su estado más famoso. Se hace con muchos agaves y la piña suele cocerse en hornos bajo tierra, de ahí su sabor ahumado.",
+          "Raicilla: agaves silvestres o de cultivo distintos al azul, producción pequeña y artesanal, y sabores que van de lo herbal y verde a lo frutal. Suele ser menos ahumada que el mezcal, aunque depende de cada productor."
+        ]
+      },
+      {
+        "h": "De costa y de sierra",
+        "p": [
+          "La denominación reconoce dos estilos. La raicilla de costa, de lugares como Cabo Corrientes y Tomatlán, suele hacerse con Agave angustifolia y Agave rhodacantha; la piña se cuece en hornos bajo tierra y muchas tabernas destilan en alambiques tipo filipino, hechos con troncos ahuecados de árbol.",
+          "La raicilla de sierra, de Mascota, San Sebastián del Oeste y Talpa de Allende, usa sobre todo Agave maximiliana y Agave inaequidens, se cuece en hornos sobre la tierra y se destila en alambiques de cobre. Además del estilo, la etiqueta te dice la clase: joven o blanca, madurada en vidrio, reposada o añeja en madera, y abocada, cuando lleva otros ingredientes."
+        ]
+      },
+      {
+        "h": "Dónde se hace cerca de Puerto Vallarta",
+        "p": [
+          "El Tuito, cabecera de Cabo Corrientes, está aprox. a una hora al sur por la carretera 200 y es tierra de raicilla de costa; muchas tabernas están en ranchos alejados, así que lo más fácil es ir con alguien que conozca la zona.",
+          "En la sierra, Mascota es la casa del Consejo Mexicano Promotor de la Raicilla, que a finales de noviembre organiza el Festival del Día Internacional de la Raicilla. San Sebastián del Oeste y Talpa de Allende también están dentro de la denominación: pregunta por raicilla local en sus tiendas del centro.",
+          "Sin salir de la ciudad, el Festival de Raicilla Damajuana suele hacerse en marzo en la Isla del Río Cuale, con catas, coctelería y música en vivo. Y muchos restaurantes y bares de Puerto Vallarta ya tienen raicilla en su carta."
+        ]
+      },
+      {
+        "h": "Cómo probarla con calma",
+        "list": [
+          "Sírvela sola, a temperatura ambiente, en copita, caballito o jícara.",
+          "Toma sorbos pequeños: primero huele, luego deja que se abra en la boca. No es para tomarse de golpe.",
+          "Acompaña cada copa con agua y algo de comer.",
+          "Compra botellas cerradas y etiquetadas, en tiendas establecidas o directo con el productor; evita destilados a granel de origen dudoso.",
+          "Si vas a manejar, no tomes. En la sierra y la costa las carreteras tienen curvas: el que maneja, no prueba.",
+          "No la recomendamos a menores de edad, embarazadas ni a quien toma medicamentos que no se llevan con el alcohol."
+        ]
+      },
+      {
+        "h": "Catas de tequila en Puerto Vallarta",
+        "p": [
+          "Si prefieres empezar por lo conocido, en el centro hay salas de cata donde un guía te explica las diferencias entre tequilas y te sirve varios para comparar; algunas incluyen también mezcal y raicilla. Otra opción son los tours por la ciudad que pasan a una destilería cercana para ver cómo se cuece y se destila el agave.",
+          "En la etiqueta fíjate en dos cosas. \"100 % de agave\" quiere decir que todo el azúcar viene del agave azul; si solo dice \"tequila\", puede llevar otros azúcares. Y la clase: el blanco casi no reposa, el reposado pasa al menos dos meses en barrica de roble, el añejo al menos un año y el extra añejo al menos tres."
+        ]
+      },
+      {
+        "tip": "Si sales a El Tuito o a los pueblos de la sierra, compra tu botella y ábrela de regreso en el hotel. Así disfrutas el camino, apoyas al productor y nadie maneja después de tomar."
+      }
+    ],
+    "related": {
+      "title": "Para seguir explorando",
+      "categories": [
+        "tours",
+        "restaurantes"
+      ],
+      "destinations": [
+        "el-tuito",
+        "mascota",
+        "san-sebastian-del-oeste",
+        "talpa-de-allende"
+      ]
+    },
+    "links": [
+      {
+        "label": "El Tuito",
+        "href": "/destinos/el-tuito"
+      },
+      {
+        "label": "Mascota",
+        "href": "/destinos/mascota"
+      },
+      {
+        "label": "San Sebastián del Oeste",
+        "href": "/destinos/san-sebastian-del-oeste"
+      },
+      {
+        "label": "Ruta de Pueblos Mágicos de la sierra",
+        "href": "/rutas/pueblos-magicos-de-la-sierra"
+      },
+      {
+        "label": "Fiestas y eventos del año",
+        "href": "/guias/fiestas-y-eventos-de-puerto-vallarta"
+      }
+    ],
+    "booking": false
+  },
   // ───────────────────────── Guías: por perfil ─────────────────────────
   {
     slug: 'vallarta-con-ninos',

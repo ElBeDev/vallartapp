@@ -13,8 +13,8 @@ Una guía en español (y en inglés en la web) de toda la Bahía de Banderas (Pu
 | Pieza | Qué es | Dónde vive | Estado |
 | --- | --- | --- | --- |
 | **App iOS** | VallartApp, SwiftUI + Supabase | `ios/` | En App Store ([enlace](https://apps.apple.com/mx/app/vallartapp/id6825114276)) |
-| **Panel** | Administración de lugares, eventos, negocios y avisos; también sirve privacidad, términos y soporte de la app | `web-admin/` | En Vercel: https://vallartapp.vercel.app |
-| **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://puertovallartamagico.com** (desde el 7 dic 2026; antes en `vallartamagico.tech`) |
+| **Panel** | Administración de lugares, eventos, negocios y avisos; también sirve privacidad, términos y soporte de la app | `web-admin/` | En el VPS: **https://panel.puertovallartamagico.com** (desde el 7 dic 2026). `vallartapp.vercel.app` redirige ahí |
+| **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://puertovallartamagico.com**, en el VPS (desde el 7 dic 2026; antes en Vercel y en `vallartamagico.tech`) |
 | **Base de datos** | Supabase (Postgres + Auth + Storage) | `supabase/` (migraciones y seed) | ⚠️ Ver sección 8 |
 
 El modelo copia a Tequis Mágico (`/Volumes/work/tequisMagico`): app + panel + sitio público en un solo repo, y el sitio lee los mismos datos que la app para no capturar nada dos veces.
@@ -39,12 +39,14 @@ VallartApp/
 │   ├── src/app/(legal)/    # privacy, terms, support  ← la app enlaza aquí, NO MOVER
 │   └── scripts/            # Seeds y utilidades de datos (.mjs, usan el node_modules del panel)
 ├── web/                    # Sitio público Next.js 16.3 (ver sección 4)
+├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (nginx y PM2 del VPS)
 ├── supabase/               # migrations/, functions/send-push-notification, seed.sql
 └── docs/
     ├── PROYECTO.md         # ← este archivo
     ├── lanzamiento.md      # Checklist de lanzamiento de la app 1.0
     ├── app-ios/            # roadmap.md y workflow.md de la app
-    └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, afiliados-urls-2026-12-06.md
+    ├── infra/vps.md        # El VPS: mudanza, carpetas, cómo publicar
+    └── web/                # plan-de-la-web.md (brief), plan-afiliados.md, cambio-de-dominio.md, afiliados-urls-2026-12-06.md
 ```
 
 Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode también. Se movieron con `git mv` (el historial se conserva) y se subió todo en el commit `641fda6` del 6 dic 2026.
@@ -69,7 +71,7 @@ Antes del 6 dic 2026 el panel vivía en la raíz del repo y el proyecto Xcode ta
 
 - **Una sola fuente de datos.** Lo que se edita en el panel aparece en la app al instante y en la web en máximo 5 minutos (ISR, `revalidate = 300`).
 - **La web solo lee**, con la llave pública (publishable). Las políticas RLS (`supabase/migrations/20261020_rls_hardening.sql`) dejan leer `listings` y `events` a cualquiera; escribir solo a admins.
-- **El panel sirve las páginas legales de la app.** `ios/VallartApp/AppConfig.swift` apunta a `https://vallartapp.vercel.app/privacy`, `/terms`, `/support` y `/business/login`. Apple revisa esas URLs: no se pueden romper.
+- **El panel sirve las páginas legales de la app.** `ios/VallartApp/AppConfig.swift` apunta a `https://vallartapp.vercel.app/privacy`, `/terms`, `/support` y `/business/login`. Apple revisa esas URLs: no se pueden romper. Desde el 7 dic 2026 el proyecto `vallartapp` de Vercel solo es una **redirección 308** a `https://panel.puertovallartamagico.com` con la misma ruta. En la próxima versión de la app hay que cambiar esa URL (ver [`infra/vps.md`](infra/vps.md)).
 
 ---
 
@@ -174,7 +176,7 @@ Sin plantilla los enlaces funcionan pero no pagan comisión.
 | `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Leer la base (la misma llave pública de la app) |
 | `NEXT_PUBLIC_SITE_URL` | Dominio del sitio (canónicas, sitemap, robots). Hoy `https://puertovallartamagico.com` |
 | `NEXT_PUBLIC_SITE_NAME` | Nombre del sitio; cambia logo, títulos y textos de golpe |
-| `NEXT_PUBLIC_PANEL_URL` | Dónde está el panel (aviso de privacidad, portal de negocios) |
+| `NEXT_PUBLIC_PANEL_URL` | Dónde está el panel (aviso de privacidad, portal de negocios). Hoy `https://panel.puertovallartamagico.com` |
 | `AFFILIATE_BOOKING`, `AFFILIATE_EXPEDIA`, `AFFILIATE_CIVITATIS`, `AFFILIATE_GETYOURGUIDE`… | Plantillas de afiliado (formato en `web/plan-afiliados.md`) |
 
 ### Si Supabase no responde
@@ -208,28 +210,35 @@ Verificado el 6 dic 2026 después de reorganizar: `web-admin` compila (`next bui
 
 ## 6. Despliegue
 
-| Pieza | Dónde | Cómo |
+**Desde el 7 dic 2026 el sitio y el panel corren en el VPS de Hostinger** (el mismo de Suki App), ya no en Vercel. Plan, riesgos, carpetas y registro: **[`infra/vps.md`](infra/vps.md)**.
+
+| Pieza | Dónde | Cómo se publica |
 | --- | --- | --- |
-| Panel | Vercel, proyecto `vallartapp` | Automático con cada push a `main` (*Root Directory = `web-admin`*, puesto el 6 dic 2026). Si un build falla, la versión publicada anterior sigue en línea. |
-| Sitio público | Vercel, proyecto **`vallarta-web`** (cuenta de elbedev, aparte del panel). Dominio `puertovallartamagico.com` (+ `www` y `vallartamagico.tech`, que redirigen con 308) | Automático con cada push a `main` (*Root Directory = `web`*). Las variables de la sección 4 ya están en Vercel (Production, Preview y Development). Si cambias una variable, hay que volver a publicar (Redeploy en Vercel o un push) |
+| Sitio público | VPS `72.61.127.60`, PM2 `vallarta-web` (127.0.0.1:3010) detrás de nginx. Dominio `puertovallartamagico.com` (+ `www` y `vallartamagico.tech`, que redirigen con 301) | `scripts/deploy-vps.sh web` desde la raíz del repo |
+| Panel | VPS, PM2 `vallarta-panel` (127.0.0.1:3011). Dominio `panel.puertovallartamagico.com` | `scripts/deploy-vps.sh panel` |
 | App | App Store Connect | Scripts de `ios/scripts/` |
 
-Los dos proyectos de Vercel tienen *Ignored Build Step* = `git diff --quiet HEAD^ HEAD -- .`: un push que no toca `web/` no reconstruye el sitio, y uno que no toca `web-admin/` no reconstruye el panel.
+- **Un push a `main` ya no publica nada.** Los proyectos de Vercel se desconectaron de GitHub.
+- **Variables:** en el VPS, `/etc/vallarta/web.env` y `/etc/vallarta/panel.env` (`chmod 600`). Cada versión las lee como `.env.production.local`. Para cambiar una, editar el archivo y volver a publicar.
+- **El script** compila en una carpeta nueva con prioridad baja (para no estorbar a Suki), cambia el enlace, recarga PM2 y, si la versión nueva no responde, regresa sola a la anterior. Se guardan las últimas 3.
+- **Vercel** queda solo con `vallartapp.vercel.app` como redirección al panel (por las URLs que revisa Apple).
 
 ### Sitio público: dominio y DNS
 
-Detalle y registro del cambio: [`web/cambio-de-dominio.md`](web/cambio-de-dominio.md).
+Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-dominio.md).
 
-- **Dominio:** `puertovallartamagico.com`, registrado en Hostinger el 8 dic 2026 (UTC), vence el 8 dic 2027. Los DNS se quedan en Hostinger (nameservers `dns-parking.com`), no en Vercel.
-- **Registros en Hostinger:** `A @ → 216.198.79.1` y `64.29.17.1`, `CNAME www → cef4b845409bc7cf.vercel-dns-017.com.` (los que recomienda Vercel para este proyecto). Se dejaron los de correo que pone Hostinger (`MX 0 .`, SPF `-all`, DMARC `reject`): el dominio **no manda ni recibe correo**. Para tener correo `@puertovallartamagico.com` hay que cambiar esos tres.
-- **www:** en Vercel, `www.puertovallartamagico.com` redirige con 308 a `puertovallartamagico.com`.
-- **Dominio anterior:** `vallartamagico.tech` (y su `www`) sigue en el proyecto y redirige con 308 a `puertovallartamagico.com` conservando la ruta. Tiene los mismos registros DNS en Hostinger. Mantenerlo hasta que venza (7 dic 2027).
-- **HTTPS:** el certificado lo emite Vercel solo.
+- **Dominio:** `puertovallartamagico.com`, registrado en Hostinger el 8 dic 2026 (UTC), vence el 8 dic 2027. Los DNS están en Hostinger (nameservers `dns-parking.com`).
+- **Registros en Hostinger** (desde el 7 dic 2026):
+  - `A @`, `A www` y `A panel` de `puertovallartamagico.com` → `72.61.127.60`.
+  - `A @` y `A www` de `vallartamagico.tech` → `72.61.127.60`.
+  - Se dejaron los de correo que pone Hostinger (`MX 0 .`, SPF `-all`, DMARC `reject`): el dominio **no manda ni recibe correo**. Para tener correo `@puertovallartamagico.com` hay que cambiar esos tres.
+- **HTTPS:** certificados de Let's Encrypt con certbot en el VPS (`puertovallartamagico.com` + `www`, `panel.…` y `vallartamagico.tech` + `www`). Se renuevan solos con el temporizador de certbot.
+- **Redirecciones** (en nginx): `www.puertovallartamagico.com`, `vallartamagico.tech` y `www.vallartamagico.tech` → `https://puertovallartamagico.com` con la misma ruta. Mantener el `.tech` hasta que venza (7 dic 2027).
 
 **Si algún día cambia otra vez el dominio:**
-1. En Vercel → `vallarta-web` → Domains, agregar el nuevo (y su `www`) y poner en el DNS los registros que pida.
-2. Cambiar `NEXT_PUBLIC_SITE_URL` en Vercel (y `NEXT_PUBLIC_SITE_NAME` si cambia la marca) y volver a publicar. El valor por defecto está en `web/lib/site.ts`.
-3. Dejar el dominio anterior en el proyecto con redirección 308 al nuevo.
+1. Apuntar el dominio nuevo (y su `www`) a `72.61.127.60`, agregarlo en `/etc/nginx/sites-available/vallarta` (copia en `scripts/vps/nginx-vallarta.conf`) y pedir su certificado con certbot.
+2. Cambiar `NEXT_PUBLIC_SITE_URL` en `/etc/vallarta/web.env` (y `NEXT_PUBLIC_SITE_NAME` si cambia la marca) y publicar con `scripts/deploy-vps.sh web`. El valor por defecto está en `web/lib/site.ts`.
+3. Dejar el dominio anterior en nginx con redirección 301 al nuevo.
 4. Actualizar la URL del sitio en cada programa de afiliados. Los enlaces siguen pagando: el id va en el enlace, no en el dominio.
 5. Search Console: agregar el dominio nuevo y usar *Cambio de dirección* desde el anterior.
 
@@ -249,6 +258,7 @@ Detalle y registro del cambio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 | 6 dic 2026 | Afiliados con el mismo sistema de plantillas que Tequis y las mismas cuentas | Una sola contabilidad; solo hay que registrar el sitio en cada programa. Los tours van con Civitatis primero (cuenta activa, en español), luego GetYourGuide y Viator (Vallarta Adventures) |
 | 6 dic 2026 | Booking solo en hoteles; la guía LGBT+ va sin buscador de hoteles | Booking prohíbe aparecer junto a contenido de alcohol (misma regla que Tequis) |
 | 6 dic 2026 | Dominio provisional **vallartamagico.tech** en Vercel (proyecto `vallarta-web`), DNS en Hostinger | Para publicar y registrar los afiliados ya, mientras se define el nombre. Cambiarlo es una variable y una redirección (sección 6) |
+| 7 dic 2026 | **Sitio y panel al VPS de Hostinger** (el de Suki), fuera de Vercel | Más control y un solo servidor para varias webs. nginx + PM2 + certbot, compilando con prioridad baja para no afectar a Suki. Ver `infra/vps.md` |
 | 7 dic 2026 | La marca sigue siendo **Vallarta Mágico** (no "Puerto Vallarta Mágico") | Así le dicen en México y los extranjeros, y el nombre completo es muy largo para la marca. La ciudad va completa en el dominio y en los textos |
 | 7 dic 2026 | **Dominio definitivo: puertovallartamagico.com** (Hostinger); `vallartamagico.tech` redirige ahí | `.com`, con el nombre completo de la ciudad, como `tequismagico.com`, y sin chocar con `vallartamagico.com` (de la operadora). Comparación de opciones y plan en `web/cambio-de-dominio.md` |
 | 6 dic 2026 | Modelo de caché clásico (`revalidate = 300`), sin Cache Components | Igual que Tequis; `revalidate` tiene que ser un número literal |
@@ -275,7 +285,10 @@ Qué hacer: entrar a supabase.com → el proyecto → *Restore/Resume*. Los proy
 - [x] La marca se queda como **Vallarta Mágico** aunque el dominio sea `puertovallartamagico.com` (7 dic 2026).
 - [ ] Revisar la marca "Vallarta Mágico" en el IMPI (la operadora de `vallartamagico.com` ya usa el nombre).
 - [ ] Google Search Console: propiedad de dominio `puertovallartamagico.com` (registro TXT en Hostinger) y sitemap.
-- [x] `vallarta-web` conectado a GitHub (`ElBeDev/vallartapp`, rama `main`).
+- [x] Sitio y panel en el VPS (7 dic 2026); Vercel desconectado de GitHub.
+- [ ] Quitar `puertovallartamagico.com` y `vallartamagico.tech` de la cuenta de Vercel (Vercel → Domains). El CLI pide que lo apruebe una persona. No afecta el tráfico: el DNS ya apunta al VPS.
+- [ ] App iOS: en la próxima versión, `AppConfig.webBaseURL` → `https://panel.puertovallartamagico.com` y la URL de privacidad y soporte en App Store Connect.
+- [ ] Supabase (cuando vuelva): agregar `https://panel.puertovallartamagico.com` en Auth → URL Configuration.
 - [ ] Afiliados: registrar `https://puertovallartamagico.com` en Civitatis, GetYourGuide, CJ y Expedia (cuentas de Tequis), darse de alta en Viator y poner las plantillas. Orden y enlaces en [`web/plan-afiliados.md`](web/plan-afiliados.md).
 - [ ] Analítica (Umami como en Tequis) y conteo de clics en `/ir/` y `/reservar`.
 - [ ] Google Search Console y Bing Webmaster con el sitemap (trae las dos versiones).

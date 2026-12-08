@@ -502,6 +502,451 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       },
     ],
   },
+  'mejores-playas-de-puerto-vallarta': {
+    "slug": "best-beaches-puerto-vallarta",
+    "kicker": "From the Malecón to the south shore",
+    "title": "The best beaches in Puerto Vallarta and how to choose",
+    "description": "Puerto Vallarta's beaches, from Los Muertos to Colomitos and Las Ánimas: which are best for kids, swimming, snorkeling or sunset, and how to get there.",
+    "blocks": [
+      {
+        "p": [
+          "Puerto Vallarta doesn't have just one beach: it has a whole coastline. Downtown and in the Zona Romántica you get sand with restaurants, loungers and a lively scene; heading south, Highway 200 hugs the sea and small coves appear between rocks and jungle; and where the road ends, in Boca de Tomatlán, the beaches you can only reach on foot or by panga begin.",
+          "Here are the ones most worth your time, north to south, and what each one is good for. The Riviera Nayarit beaches, like Nuevo Vallarta or Sayulita, have their own guide."
+        ]
+      },
+      {
+        "h": "In-town beaches",
+        "list": [
+          "Playa Los Muertos (Zona Romántica): the most famous and the liveliest. Wide sand, restaurants with tables on the beach, vendors, and the pier with its sail-shaped structure, where the pangas to the south shore leave from. Great for spending the day, strolling and watching the sunset.",
+          "Playa Camarones: north of the Malecón, between downtown and the Hotel Zone. More laid-back than Los Muertos and usually with gentle waves, a good pick for families staying downtown. Heads-up: in some spots it gets deep suddenly.",
+          "Hotel Zone: a long strip of sand in front of the hotels, nice for an early walk. All beaches in Mexico are public, even if sometimes the way in is an alley between buildings."
+        ]
+      },
+      {
+        "h": "Heading south on the highway",
+        "list": [
+          "Conchas Chinas: just south of Los Muertos. Rocks, tide pools and clear water; at low tide it's one of the best spots for snorkeling from shore and for spotting fish and crabs in the pools. At high tide there's little sand left.",
+          "Palmares and Las Gemelas: small coves right off the highway, with public stairs down (some of them steep). On good days the water is turquoise and calm; on weekends they fill up. Las Gemelas has no facilities, so bring water and whatever you'll need.",
+          "Mismaloya: the cove where John Huston filmed The Night of the Iguana in 1963. It has beach restaurants and is the closest place to catch a boat to Los Arcos, the marine park where people go snorkeling."
+        ]
+      },
+      {
+        "h": "Where the road ends: Boca, Colomitos and Las Ánimas",
+        "p": [
+          "Boca de Tomatlán is a fishing village where the river meets the sea. It's less a beach for laying out your towel than a launch point: pangas leave from here for Las Ánimas, Quimixto, Majahuitas and Yelapa, and the coastal trail starts here too.",
+          "On the trail you reach Playa Colomitos in about 30–40 minutes, a tiny cove of green water between rocks and jungle, good for an easy swim and for snorkeling when the sea is calm. Keep walking and you pass other coves, like Playa Madagascar and La Troza, before reaching Las Ánimas: about 1.5 to 2 hours in total, depending on your pace and stops.",
+          "Las Ánimas is a long beach of light sand with palapa restaurants, reachable only by sea or on foot. It's ideal for families: you arrive by panga, eat fish by the water and head back in the afternoon. Lots of people hike out and take a panga back."
+        ]
+      },
+      {
+        "h": "Which one to pick",
+        "list": [
+          "With kids: Camarones if you're staying in town; Las Ánimas for a day trip by panga.",
+          "For swimming: Palmares, Las Gemelas and Colomitos, on calm-sea days.",
+          "For sunset: Los Muertos, or anywhere along the Malecón and the Zona Romántica.",
+          "For snorkeling from shore: Conchas Chinas at low tide, and Colomitos. To see more marine life, take a boat to Los Arcos from Mismaloya.",
+          "For peace and quiet: Colomitos early on a weekday, or Las Gemelas outside the weekend.",
+          "For a scene, food and people-watching: Los Muertos."
+        ]
+      },
+      {
+        "h": "Getting there",
+        "p": [
+          "Buses heading south leave from the Zona Romántica, at the corner of Basilio Badillo and Constitución; look for the ones marked Mismaloya or Boca. Ask the driver to drop you at the beach you want. Mismaloya is about 20–30 minutes away and Boca de Tomatlán a little more, depending on traffic.",
+          "By car or taxi it's easy since everything is along Highway 200, but parking near the coves is scarce: get there early. Las Ánimas, Quimixto and Yelapa are reached by panga from the Los Muertos pier or, with shorter and more frequent rides, from Boca de Tomatlán."
+        ],
+        "tip": "To see several beaches in one day: bus to Boca de Tomatlán, trail to Colomitos and Las Ánimas, lunch on the beach and a panga back to Boca. Ask when the last panga leaves before you settle into a hammock."
+      },
+      {
+        "h": "Before you go",
+        "list": [
+          "Check the tide if you're heading to Conchas Chinas or the coves: at high tide there's little sand and the rocks get slippery.",
+          "Follow the flags and the lifeguards where there are any. Calm-looking water doesn't mean there's no current.",
+          "Bring water shoes for the rocks, reef-safe sunscreen, water and cash: small beaches and pangas don't always take cards.",
+          "In the rainy season (about June to October) the water gets murky near the rivers and afternoon storms are common: go early."
+        ]
+      }
+    ],
+    "relatedTitle": "Beaches, tours and where to stay",
+    "links": [
+      "Zona Romántica",
+      "Mismaloya",
+      "Boca de Tomatlán",
+      "Las Ánimas",
+      "Snorkeling and diving in Puerto Vallarta",
+      "The best beaches in the Riviera Nayarit"
+    ]
+  },
+  'snorkel-y-buceo-en-puerto-vallarta': {
+    "slug": "snorkeling-diving-puerto-vallarta",
+    "kicker": "Underwater in the bay",
+    "title": "Snorkeling and diving in Puerto Vallarta: Los Arcos, the Marieta Islands and more",
+    "description": "Where to snorkel and dive in Banderas Bay: Los Arcos, the Marieta Islands, Majahuitas and El Morro. Seasons, park rules and how to choose an operator.",
+    "blocks": [
+      {
+        "p": [
+          "Banderas Bay has a lot to see underwater: rock walls, coral reefs, rays, sea turtles and, in winter, the song of humpback whales. You don't need experience to snorkel; for diving there's everything from intro dives in calm water to deep dives for advanced divers.",
+          "The two star spots are protected natural areas: Los Arcos de Mismaloya, south of the city, and the Marieta Islands, off Punta de Mita. Here's what to expect at each, when to go and what the rules are."
+        ]
+      },
+      {
+        "h": "Los Arcos de Mismaloya",
+        "p": [
+          "Los Arcos are five granite islets off Mismaloya, about 12 km (7 miles) south of the city. They've been protected since 1975 and have been a national marine park since 1984, now managed by CONANP, Mexico's protected areas agency. Right next to them is one of the deepest parts of the whole bay.",
+          "It's the easiest snorkeling in Puerto Vallarta: a few minutes by boat from the beach at Mismaloya, and tours also come from the Los Muertos pier, plus paddleboard outings. You'll see parrotfish, angelfish, Moorish idols, moray eels, octopus and, with luck, rays and sea turtles; overhead, pelicans, boobies and cormorants.",
+          "For divers there are sites for several levels, from shallow dives to the wall on the west side, which is for experienced divers only."
+        ]
+      },
+      {
+        "h": "Marieta Islands",
+        "p": [
+          "The Marieta Islands have been a national park since 2005 and are a biosphere reserve. They're about 6 km (4 miles) from Punta de Mita: about 15–20 minutes by boat from there, and about an hour from Marina Vallarta. They have coral reefs, lots of marine life and a huge bird colony; the world's largest breeding colony of brown boobies nests there, and you can also see blue-footed boobies.",
+          "There are two kinds of visit: snorkeling around the islands without going ashore, or entry to Hidden Beach (Playa del Amor), which you reach by swimming through a tunnel. The beach has a daily cap and only permitted operators can go in, so confirm your tour includes it. To dive you need a current certification and a certified instructor."
+        ]
+      },
+      {
+        "h": "Majahuitas, Las Caletas and snorkeling from shore",
+        "p": [
+          "Majahuitas is a small cove between Quimixto and Yelapa, with clear and usually calm water. It's reachable only by boat, and many south-shore tours stop here to snorkel. It's great for beginners and for kids who can already swim.",
+          "Las Caletas, also on the south shore, is where many intro dives happen: sheltered, shallow water that's good for a first dive with an instructor.",
+          "If you'd rather skip the boat, you can snorkel from shore at Conchas Chinas at low tide and at Playa Colomitos when the sea is calm. Our beach guide explains how to get there."
+        ]
+      },
+      {
+        "h": "For experienced divers: El Morro and open water",
+        "p": [
+          "El Morro is a rock formation in open water near the Marieta Islands, with caves, tunnels and walls that drop to about 40 meters (130 feet). It's for divers with an advanced certification: there's often current, and it's one of the best places in the bay to see giant manta rays, big fish and schools.",
+          "Operators also offer other open-water sites, like Los Anegados, with similar requirements. They're closer from Punta de Mita or La Cruz de Huanacaxtle than from Puerto Vallarta."
+        ]
+      },
+      {
+        "h": "When to go: seasons and visibility",
+        "list": [
+          "You can snorkel and dive year-round.",
+          "Warmest water: about July to October, around 28–30 °C (82–86 °F). In winter and spring it drops to about 22–24 °C (72–75 °F), sometimes lower; a shorty wetsuit is welcome.",
+          "Calmest seas: about November to May, the favorite season of many operators for the Marieta Islands.",
+          "Visibility: it changes week to week with currents, plankton and rain. In the rainy season (about June to October) the rivers cloud the water near shore, though offshore it can be very clear. At Los Arcos it's usually about 6 to 15 meters (20 to 50 feet).",
+          "June to November is hurricane season: if the Port Authority (Capitanía de Puerto) closes the port due to weather, no boats go out."
+        ],
+        "tip": "From December to March you can sometimes hear humpback whales singing underwater. Put your head in, stay still and listen."
+      },
+      {
+        "h": "Rules in the protected areas",
+        "list": [
+          "In the Marieta Islands every tourism activity needs a CONANP permit: always go with an authorized operator.",
+          "Ask whether your tour includes the park's conservation fee (in protected areas it's often paid with a CONANP wristband) or whether you pay it separately.",
+          "Don't touch or stand on coral, don't feed the fish and don't take anything: no shells, no rocks, no animals.",
+          "Use reef-safe sunscreen or, better, a rash guard; some operators ask you not to use lotions or sprays.",
+          "In the Marieta Islands you can only go ashore on authorized beaches, alcohol isn't allowed inside the park, and you wear a life jacket whenever the guide asks.",
+          "For scuba: a current certification and always with a certified instructor or guide."
+        ]
+      },
+      {
+        "h": "With an operator or on your own",
+        "p": [
+          "You can do Los Arcos almost on your own: take the bus to Mismaloya and hire a boat on the beach. Ask whether gear and life jackets are included, or bring your own mask. There are also snorkeling and paddleboard tours that leave from the city with everything included.",
+          "You can't go to the Marieta Islands on your own: it's always with an authorized operator. Compare where it leaves from, how many people the boat carries and whether it includes Hidden Beach.",
+          "For diving, choose a dive center with certified instructors, check the gear and be honest about your experience: deeper sites are assigned according to your certification."
+        ],
+        "tip": "After diving, wait about 12 to 18 hours before flying or heading up into the mountains (San Sebastián del Oeste or Mascota): altitude counts too."
+      }
+    ],
+    "relatedTitle": "Snorkeling, diving and boat tours",
+    "links": [
+      "Marieta Islands",
+      "Mismaloya",
+      "Majahuitas",
+      "Marieta Islands tour",
+      "The best beaches in Puerto Vallarta",
+      "Whale-watching season"
+    ]
+  },
+  'jardin-botanico-de-vallarta': {
+    "slug": "vallarta-botanical-garden",
+    "kicker": "Orchids, jungle and a river south of the bay",
+    "title": "Vallarta Botanical Garden: what to see and how to get there",
+    "description": "Orchids, jungle trails and a swimmable river less than an hour from Puerto Vallarta. How to get there by bus, taxi or tour, and how long to stay.",
+    "blocks": [
+      {
+        "p": [
+          "Past Mismaloya and Boca de Tomatlán, Highway 200 leaves the ocean behind and climbs into the mountains toward El Tuito. At kilometer 24, among oaks and jungle, you'll find the Vallarta Botanical Garden (Jardín Botánico de Vallarta), one of the most peaceful and beautiful day trips you can take from Puerto Vallarta.",
+          "It opened in 2005 in the municipality of Cabo Corrientes, about 400 meters (1,300 feet) above sea level. It runs on admission fees, memberships and visitor donations rather than government money, and it has earned its reputation: in 2022 the American Public Garden Association gave it its Garden of Excellence award, the first ever for a garden outside the United States.",
+          "Don't expect a city park with mowed lawns. This is a garden set inside the Pacific tropical dry forest, with greenhouses, dirt trails and a clear-water river at the bottom."
+        ]
+      },
+      {
+        "h": "What you'll see",
+        "list": [
+          "Orchids: they're the stars. The orchid and native plant conservatory holds hundreds of species, many of them Mexican, and several are propagated in the garden's own lab. Something is in bloom almost any time of year.",
+          "Themed greenhouses: cacti, begonias, tropical rhododendrons and jungle plants, each with its own collection.",
+          "Native trees: collections of oaks and magnolias, two groups with a huge number of species in Mexico.",
+          "Birds and butterflies: more than 230 bird species have been recorded in the garden, so bring binoculars or just walk slowly.",
+          "The terrace at the Hacienda de Oro restaurant, with views of the valley and the mountains, a good spot for lunch or a coffee halfway through your visit."
+        ]
+      },
+      {
+        "h": "Trails and the river",
+        "p": [
+          "Beyond the landscaped gardens, trails head into the jungle and down to the Los Horcones River. Some are short and flat; others have climbs, rocks and roots, so wear closed-toe shoes.",
+          "Down below, the river forms pools where people swim much of the year, at their own risk. In the rainy season it carries more water and current: if it looks high, just dip your feet.",
+          "Trails sometimes close for rain or maintenance. Ask at the entrance which ones are open before you set off."
+        ]
+      },
+      {
+        "h": "How to get there",
+        "list": [
+          "By bus: buses to El Tuito leave from the Romantic Zone, at the corner of Carranza and Aguacate, about every half hour. The ride takes about 45 minutes; tell the driver you're getting off at the Jardín Botánico and you'll be dropped at the entrance. Bring cash, ideally exact change.",
+          "Coming back: catch the bus to Puerto Vallarta on the other side of the highway, a short walk uphill from the entrance. It runs just as often, but it can be full.",
+          "By taxi or ride-hailing app: you can get there by taxi or app, but getting an app ride back is hard. The garden can help you call a taxi; agree on the fare before you get in.",
+          "By car: about 35 minutes from downtown on a winding road. The garden has parking.",
+          "On a tour: there are tours with hotel pickup and admission included; some combine it with El Tuito. It's the easiest option if you'd rather not deal with buses."
+        ]
+      },
+      {
+        "h": "How long to stay and when to go",
+        "p": [
+          "Give it half a day. In about 3 to 4 hours you can see the conservatory and greenhouses, walk down to the river, take a dip and have an unhurried lunch. If you love plants or birds, it can easily fill a whole day.",
+          "Arrive early: it's cooler and the birds are more active. From about December to April it's the dry season, the weather is milder and there are more visitors. From about July to October everything is green, the river runs full and afternoon rain is common.",
+          "Outside high season it usually closes one day a week, so check the official website before you go."
+        ],
+        "tip": "Bring a swimsuit, a small towel, bug spray, sunscreen, water and shoes you don't mind getting muddy. Mosquitoes in the mountains are relentless, especially in the rainy season."
+      },
+      {
+        "h": "Pair it with the south shore",
+        "list": [
+          "Boca de Tomatlán: the little village where the river meets the sea, on your way back. A good place for seafood or, if you go early, to catch a water taxi to Las Ánimas or Yelapa and save the garden for another day.",
+          "Mismaloya: a beach facing Los Arcos, a few minutes from Boca, to end the afternoon with your feet in the water.",
+          "Zip lines in the mountains: the area's canopy parks, such as Los Veranos, are in the same southern sierra and pair well with the garden for an adventure day.",
+          "El Tuito: keep driving south to reach this town of red-and-white houses, known for its raicilla, cheeses and panela."
+        ]
+      }
+    ],
+    "relatedTitle": "Things to do on the south shore",
+    "links": [
+      "Boca de Tomatlán",
+      "Mismaloya",
+      "El Tuito",
+      "How to get to Yelapa"
+    ]
+  },
+  'tortugas-marinas-en-puerto-vallarta': {
+    "slug": "sea-turtles-in-puerto-vallarta",
+    "kicker": "About July to December",
+    "title": "Sea turtles in Puerto Vallarta: season and hatchling releases",
+    "description": "Which sea turtles nest in Banderas Bay, when the season runs, where to see a hatchling release and how to behave on the beach.",
+    "blocks": [
+      {
+        "p": [
+          "Every summer, at night, female sea turtles crawl out of the ocean to lay their eggs on the beaches of Banderas Bay. About 45 days later the hatchlings emerge and scramble toward the water. Watching dozens of baby turtles cross the sand at sunset is something you won't forget.",
+          "It's also a fragile moment. Lights, dogs, crowds and egg poaching all put hatchlings at risk, which is why almost all the eggs are looked after in turtle camps. All sea turtles are protected in Mexico: since 1990 it has been illegal to capture them or take their eggs, and doing so is a federal crime."
+        ]
+      },
+      {
+        "h": "Which turtles come to the bay",
+        "list": [
+          "Olive ridley (golfina): by far the most common nester in Puerto Vallarta and the Riviera Nayarit. It's small, with a grayish-green shell, and most releases you'll see are of this species.",
+          "Leatherback (laúd): the largest turtle in the world, with a leathery shell instead of scutes. Nests in the bay are rare.",
+          "Hawksbill (carey) and East Pacific green turtle (prieta or negra): also recorded, but in very few nests."
+        ]
+      },
+      {
+        "h": "When the season runs",
+        "p": [
+          "Nesting runs roughly from June or July to November, and on the Riviera Nayarit some camps start patrolling as early as May. Since the eggs take about 45 days to hatch, releases run from about July to December, with a few late nests still hatching in January or February.",
+          "Releases are almost always at sunset, when the sand has cooled and there are fewer birds around to snatch the hatchlings. It's the rainy season, hot and humid, so expect the occasional downpour and some mosquitoes."
+        ]
+      },
+      {
+        "h": "Where to see a release",
+        "list": [
+          "Campamento Tortuguero Boca de Tomates: on Boca de Tomates beach, next to the airport and near Marina Vallarta. Volunteers patrol the beach at night to rescue nests, and in season they hold releases open to the public, with a short talk. They run on donations.",
+          "Nuevo Vallarta: its long beaches get plenty of nests, there's a turtle camp, and several hotels in the area hold releases with authorized camps. If you're staying there, ask at the front desk.",
+          "Puerto Vallarta's beaches: from Playa de Oro to Conchas Chinas the beaches are patrolled in season, and some hotels in the Hotel Zone hold releases for their guests.",
+          "San Pancho: Grupo Ecológico de la Costa Verde has been protecting turtles on the Riviera Nayarit for many years, with a volunteer program and environmental education.",
+          "Mayto: if you're willing to go farther, on the Cabo Corrientes coast outside the bay, there's a camp that has been working since 2005, combining research with community work."
+        ]
+      },
+      {
+        "h": "How to join a release",
+        "p": [
+          "There's no fixed schedule: it all depends on when the nests hatch. The easiest way is to follow the camp's social media or ask at your hotel a few days ahead, then confirm the same day.",
+          "Arrive 30 to 45 minutes before sunset to hear the briefing and get a good spot. Entry is usually free or by voluntary donation: if you can, give something, since it pays for patrols and supplies. It's a great outing with kids, especially from about age six.",
+          "If you want to do more, several camps take volunteers for night patrols or hatchery work. Only registered, authorized people may handle turtles, so you'll need to sign up with them first."
+        ],
+        "tip": "If someone on a beach offers to let you hold or release turtles with no camp or identified staff around, pass: hatchlings should only be handled by permitted camps."
+      },
+      {
+        "h": "Beach rules",
+        "list": [
+          "No white light or flash: it disorients the hatchlings and draws them away from the ocean. If you need light, make it red and point it at the ground.",
+          "Don't touch the hatchlings or ask to hold them. Let them reach the water on their own, even if it takes a while.",
+          "Don't put bug spray or sunscreen on your hands right before a release, and leave pets at home.",
+          "Stay behind the line the staff marks and don't step on marked areas: there may be nests underneath.",
+          "Don't smoke or leave trash on the sand.",
+          "If you see a turtle laying eggs, don't disturb her: turn off your lights, move back about ten meters (30 feet) and alert the nearest turtle camp, the lifeguards or Profepa, Mexico's environmental enforcement agency."
+        ]
+      }
+    ],
+    "relatedTitle": "Tours and hotels near the nesting beaches",
+    "links": [
+      "Nuevo Vallarta",
+      "San Pancho",
+      "Puerto Vallarta with kids",
+      "Whale-watching season"
+    ]
+  },
+  'fiestas-y-eventos-de-puerto-vallarta': {
+    "slug": "puerto-vallarta-festivals-and-events",
+    "kicker": "Calendar",
+    "title": "Puerto Vallarta festivals and events, month by month",
+    "description": "Guadalupe pilgrimages, whales, Holy Week, Vallarta Pride, Fiestas de Mayo, Independence night, Day of the Dead and more: a year in Puerto Vallarta.",
+    "blocks": [
+      {
+        "h": "A year full of reasons to go out",
+        "p": [
+          "In Puerto Vallarta there is almost always something to celebrate. Some festivals are religious and fill downtown with music and street snacks; others are about nature, like the arrival of the whales; and others are pure fun, like the food festivals or Pride in May.",
+          "Here is the calendar that repeats every year. Dates are approximate because they shift a little from year to year: before you plan your trip, check the program on each event's official pages."
+        ]
+      },
+      {
+        "h": "December: Fiestas Guadalupanas",
+        "p": [
+          "From December 1 to 12, downtown throws its biggest party. Every afternoon, from about 5 p.m. until after 10 p.m., pilgrimages from neighborhoods, schools, businesses and trade groups walk along Calle Juárez to the Parroquia de Nuestra Señora de Guadalupe, the church with the crown on its tower. There are dancers in pre-Hispanic costume, banda music, mariachis and floats.",
+          "Around the church and the main square, stalls sell tamales, atole, tostadas and duritos, plus crafts and flowers. On the night of the 11th into the 12th, people sing las mañanitas to the Virgin, and on the 12th comes the Peregrinación de los Favorecidos, the largest procession of all. In 2018 the state of Jalisco recognized these festivities as part of its intangible cultural heritage."
+        ]
+      },
+      {
+        "h": "December to April: whales, Lent and Holy Week",
+        "p": [
+          "Humpback whale season runs from about December to March. The whales come to Banderas Bay to mate and give birth, and whale-watching trips operate under a federal permit only during the official season, which usually closes in late March. January and February are good months to see them.",
+          "Semana Santa (Holy Week) falls in March or April, depending on the year, and it's Mexican families' favorite vacation week: packed beaches, a lively atmosphere and hotels that sell out early. During those same weeks of Lent, thousands of pilgrims walk to Talpa de Allende, up in the sierra, to visit the Virgen del Rosario; it's one of the largest pilgrimages in Jalisco."
+        ]
+      },
+      {
+        "h": "May: the most festive month",
+        "p": [
+          "Vallarta Pride usually lasts a week in the second half of May, with a parade, concerts, cultural events and beach parties; the parade ends in the Zona Romántica and draws thousands of people from Mexico and abroad.",
+          "Around the same time the Fiestas de Mayo kick off, the city's fair: regional Mexican concerts, carnival rides, crafts and traditional Jalisco food, from about mid-May to early June; in recent years it has been held at a venue next to the International Convention Center. May 31 is Puerto Vallarta's anniversary (it became a municipality in 1918), with events downtown.",
+          "May also brings the Vallarta Azteca folk dance festival early in the month, and Restaurant Week, when dozens of restaurants around the bay offer fixed-price three-course menus, from about mid-May into June."
+        ]
+      },
+      {
+        "h": "September: Mexican night",
+        "p": [
+          "On the night of September 15, the mayor gives the Grito de Independencia from City Hall, facing the Plaza de Armas, at about 11 p.m. The Malecón fills with families, flags and street food, and there are usually fireworks. On the morning of the 16th there's a civic ceremony and a parade through downtown.",
+          "It's low season and rainy season, so there are fewer tourists and more local flavor. Keep in mind that June through November is hurricane season in the Pacific: check the forecast before you travel."
+        ]
+      },
+      {
+        "h": "November: Day of the Dead, chefs and fishing",
+        "p": [
+          "From October 31 to November 2, the city sets up altars downtown and along the Malecón, there's a catrina parade and families visit the cemeteries. Puerto Vallarta is part of Jalisco's Festival de las Almas and has raised a giant catrina on the Malecón that held the Guinness record as the world's tallest.",
+          "In mid-November comes the Festival Gourmet International, held every year since 1995: for about ten days, guest chefs from several countries cook special menus at restaurants in Puerto Vallarta and the Riviera Nayarit. The most popular dinners fill up, so book ahead.",
+          "Around the same dates, the Puerto Vallarta Fishing Club holds its International Fishing Tournament, now nearly 70 editions old, in Marina Vallarta. Marlin and tuna are the star catches; even if you don't fish, watching the weigh-in at the dock is quite a show."
+        ]
+      },
+      {
+        "h": "The calendar at a glance",
+        "list": [
+          "January to March: humpback whales in the bay (season runs about December to March).",
+          "March or April: Holy Week and pilgrimages to Talpa de Allende.",
+          "May: Vallarta Pride, Fiestas de Mayo, Vallarta Azteca, Restaurant Week and the city's anniversary (May 31).",
+          "September 15 and 16: Grito de Independencia and parade.",
+          "October 31 to November 2: Day of the Dead.",
+          "Mid-November: Festival Gourmet International and the International Fishing Tournament.",
+          "December 1 to 12: Fiestas Guadalupanas."
+        ]
+      },
+      {
+        "tip": "For Holy Week, Vallarta Pride, the Independence long weekend and the year-end holidays, book your hotel weeks ahead. And during the Fiestas Guadalupanas downtown is closed to traffic in the afternoons and evenings: walk or take a taxi and park far away."
+      }
+    ],
+    "relatedTitle": "Plan your trip",
+    "links": [
+      "Whale season",
+      "Puerto Vallarta LGBTQ+",
+      "When to go: weather by month",
+      "Talpa de Allende",
+      "Downtown and the Malecón"
+    ]
+  },
+  'raicilla-y-tequila': {
+    "slug": "raicilla-and-tequila",
+    "kicker": "Local spirits",
+    "title": "Raicilla and tequila: the spirits of Puerto Vallarta and the sierra",
+    "description": "What raicilla is, its denomination of origin, how it differs from tequila and mezcal, where it's made and how to taste it slowly. Adults only.",
+    "blocks": [
+      {
+        "p": [
+          "Everyone knows tequila, but in the coast and mountains around Puerto Vallarta there's another agave spirit with a long history: raicilla. For generations it was made in small family-run tabernas, almost in secret, and today it has its own denomination of origin.",
+          "This guide is for adults only (the legal drinking age in Mexico is 18). The idea is to taste slowly, meet the people who make it and enjoy it without overdoing it."
+        ]
+      },
+      {
+        "h": "What raicilla is",
+        "p": [
+          "Raicilla is an agave spirit from the Sierra Occidental and the coast of Jalisco. It's made from several agave species, but never from tequila's blue agave. The most common are Agave maximiliana, Agave inaequidens, Agave angustifolia and Agave rhodacantha.",
+          "On June 28, 2019, the declaration of its Denomination of Origin was published in Mexico's Diario Oficial de la Federación. Only spirit produced in 17 municipalities can be called raicilla: 16 in Jalisco, including Puerto Vallarta, Cabo Corrientes, Tomatlán, Mascota, San Sebastián del Oeste and Talpa de Allende, and one in Nayarit, Bahía de Banderas.",
+          "And the name? Local lore says that in colonial times, when agave spirits were taxed or banned, producers called it \"raicilla\" (\"little root\") to throw off the authorities. It's a strong drink: by rule it runs from 35 to 55% alcohol, and many bottles go above 45%."
+        ]
+      },
+      {
+        "h": "Raicilla, tequila and mezcal: how they differ",
+        "p": [
+          "Broadly speaking, all three are agave spirits. The difference lies in which agave is used, where it's produced and how it's made, and each one has its own denomination of origin."
+        ],
+        "list": [
+          "Tequila: made only from Agave tequilana Weber, blue variety. Its denomination of origin dates from 1974 and covers all of Jalisco plus some municipalities in Guanajuato, Michoacán, Nayarit and Tamaulipas. Most of it is made on an industrial scale.",
+          "Mezcal: has had its own denomination of origin since 1994, with Oaxaca as its most famous state. It's made from many agaves, and the hearts are usually roasted in underground ovens, which gives it its smoky flavor.",
+          "Raicilla: wild or cultivated agaves other than blue agave, small artisanal production, and flavors that range from herbal and green to fruity. It's usually less smoky than mezcal, though it depends on the producer."
+        ]
+      },
+      {
+        "h": "Coast and sierra",
+        "p": [
+          "The denomination recognizes two styles. Coastal raicilla (raicilla de costa), from places like Cabo Corrientes and Tomatlán, is usually made with Agave angustifolia and Agave rhodacantha; the hearts are roasted in underground ovens, and many tabernas distill in Filipino-style stills made from hollowed-out tree trunks.",
+          "Mountain raicilla (raicilla de sierra), from Mascota, San Sebastián del Oeste and Talpa de Allende, mostly uses Agave maximiliana and Agave inaequidens, is roasted in above-ground ovens and distilled in copper stills. Besides the style, the label tells you the class: joven or blanco (unaged), glass-matured, reposado or añejo (wood-aged), and abocado, when other ingredients are added."
+        ]
+      },
+      {
+        "h": "Where it's made near Puerto Vallarta",
+        "p": [
+          "El Tuito, the seat of Cabo Corrientes, is about an hour south on Highway 200 and is coastal raicilla country; many tabernas are on remote ranches, so the easiest way to visit is with someone who knows the area.",
+          "In the sierra, Mascota is home to the Consejo Mexicano Promotor de la Raicilla, which holds the International Raicilla Day Festival in late November. San Sebastián del Oeste and Talpa de Allende are also inside the denomination: ask for local raicilla at the shops in town.",
+          "Without leaving the city, the Damajuana Raicilla Festival is usually held in March on Isla del Río Cuale, with tastings, cocktails and live music. And many restaurants and bars in Puerto Vallarta now carry raicilla on their menus."
+        ]
+      },
+      {
+        "h": "How to taste it slowly",
+        "list": [
+          "Serve it neat, at room temperature, in a small copita, a caballito or a jícara (gourd cup).",
+          "Take small sips: smell it first, then let it open up in your mouth. It's not meant to be shot.",
+          "Have water and something to eat with every glass.",
+          "Buy sealed, labeled bottles from established shops or directly from the producer; avoid bulk spirits of unknown origin.",
+          "If you're driving, don't drink. The roads in the sierra and along the coast are winding: whoever drives doesn't taste.",
+          "We don't recommend it for minors, pregnant women or anyone taking medication that doesn't mix with alcohol."
+        ]
+      },
+      {
+        "h": "Tequila tastings in Puerto Vallarta",
+        "p": [
+          "If you'd rather start with something familiar, downtown has tasting rooms where a guide explains the differences between tequilas and pours several for you to compare; some also include mezcal and raicilla. Another option is a city tour that stops at a nearby distillery to see how agave is roasted and distilled.",
+          "On the label, look for two things. \"100% de agave\" means all the sugar comes from blue agave; if it just says \"tequila,\" it may contain other sugars. Then the class: blanco is barely rested, reposado spends at least two months in oak barrels, añejo at least a year and extra añejo at least three."
+        ]
+      },
+      {
+        "tip": "If you head out to El Tuito or the mountain towns, buy your bottle and open it back at your hotel. That way you enjoy the drive, support the producer and nobody drives after drinking."
+      }
+    ],
+    "relatedTitle": "Keep exploring",
+    "links": [
+      "El Tuito",
+      "Mascota",
+      "San Sebastián del Oeste",
+      "Magical Towns of the sierra route",
+      "Festivals and events of the year"
+    ]
+  },
 };
 
 export const CLIMATE_EN: { month: string; note?: string }[] = [

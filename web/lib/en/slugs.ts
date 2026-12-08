@@ -3,6 +3,12 @@
 
 export const ARTICLE_SLUGS_EN: Record<'guias' | 'rutas' | 'planea', Record<string, string>> = {
   guias: {
+    'raicilla-y-tequila': 'raicilla-and-tequila',
+    'fiestas-y-eventos-de-puerto-vallarta': 'puerto-vallarta-festivals-and-events',
+    'tortugas-marinas-en-puerto-vallarta': 'sea-turtles-in-puerto-vallarta',
+    'jardin-botanico-de-vallarta': 'vallarta-botanical-garden',
+    'snorkel-y-buceo-en-puerto-vallarta': 'snorkeling-diving-puerto-vallarta',
+    'mejores-playas-de-puerto-vallarta': 'best-beaches-puerto-vallarta',
     'tour-islas-marietas': 'marieta-islands-tour',
     'donde-hospedarse-en-puerto-vallarta': 'where-to-stay-in-puerto-vallarta',
     'hoteles-todo-incluido': 'all-inclusive-resorts',

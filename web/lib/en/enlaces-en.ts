@@ -25,6 +25,13 @@ export const LINKS_EN: Record<string, OutLinkEn> = {
   'civ-gastronomico': { url: `${CIV}/puerto-vallarta/food-wine-experiences/`, label: 'Food tours', note: 'Puerto Vallarta’s cooking, on foot.' },
   'civ-visita-guiada': { url: `${CIV}/puerto-vallarta/guided-tours/`, label: 'Guided tours of downtown', note: 'The historic center and the Malecón with a guide.' },
   'civ-caletas': { url: `${CIV}/puerto-vallarta/caletas-trip/`, label: 'Las Caletas day trip', note: 'A private beach on the south coast, full day.' },
+  'civ-snorkel-arcos': { url: "https://www.civitatis.com/en/puerto-vallarta/arcos-mismaloya-snorkeling-tour/", label: "Snorkeling at Los Arcos de Mismaloya", note: "Boat, gear and a guide in the marine park." },
+  'civ-senderismo-colomitos': { url: "https://www.civitatis.com/en/puerto-vallarta/hideen-beaches-hiking-tour-snorkelling/", label: "Hike to Colomitos with snorkeling", note: "South-shore trail from Boca de Tomatlán with a guide." },
+  'civ-paddle-arcos': { url: "https://www.civitatis.com/en/puerto-vallarta/arcos-mismaloya-paddle-board-snorkelling/", label: "Paddleboard and snorkel at Los Arcos", note: "Paddle out to the islets and swim with the fish." },
+  'civ-buceo-caletas': { url: "https://www.civitatis.com/en/puerto-vallarta/caletas-scuba-diving-introduction/", label: "Intro scuba dive at Las Caletas", note: "Your first dive with an instructor, no certification needed." },
+  'civ-jardin-botanico': { url: "https://www.civitatis.com/en/puerto-vallarta/botanical-garden-tour/", label: "Botanical Garden tour", note: "Hotel pickup and admission included." },
+  'civ-degustacion-tequila': { url: "https://www.civitatis.com/en/puerto-vallarta/tequila-tasting/", label: "Tequila tasting", note: "Guided tasting of 4 tequilas downtown, 18+ only." },
+  'civ-tour-tequila-mismaloya': { url: "https://www.civitatis.com/en/puerto-vallarta/guided-tour-puerto-vallarta/", label: "Puerto Vallarta & Mismaloya + tequila distillery", note: "Full-day tour with a distillery visit." },
   // ── GetYourGuide ──
   'gyg-pv': { label: 'Tours in Puerto Vallarta', note: 'Full catalog with free cancellation on most tours.', cta: 'See on GetYourGuide' },
   'gyg-marietas': { label: 'Snorkeling at the Marieta Islands', note: 'From Puerto Vallarta.' },

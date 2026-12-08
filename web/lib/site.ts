@@ -29,5 +29,5 @@ export const APP_NAME = 'VallartApp';
 export const APP_STORE_URL = 'https://apps.apple.com/mx/app/vallartapp/id6825114276';
 
 // El panel (web-admin/) sirve el aviso de privacidad, términos y soporte de la app.
-export const PANEL_URL = process.env.NEXT_PUBLIC_PANEL_URL ?? 'https://vallartapp.vercel.app';
+export const PANEL_URL = process.env.NEXT_PUBLIC_PANEL_URL ?? 'https://panel.puertovallartamagico.com';
 export const CONTACT_EMAIL = 'elbedev90@gmail.com';

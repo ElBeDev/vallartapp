@@ -5,15 +5,15 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 ## Convenciones
 - Cada app tiene su propio `package.json` y `node_modules`: corre los comandos dentro de `web/` o `web-admin/`, nunca en la raíz.
 - La documentación va en `docs/`, en español.
-- Un push a `main` publica en Vercel el panel (proyecto `vallartapp`, Root Directory `web-admin`) y el sitio (proyecto `vallarta-web`, Root Directory `web`, dominio `puertovallartamagico.com` con DNS en Hostinger; `vallartamagico.tech` redirige ahí). Cada proyecto se salta el build si su carpeta no cambió.
+- **El sitio y el panel corren en el VPS de Hostinger** (`ssh vps`, el mismo de Suki App: no tocar lo de Suki). Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
 
 ## Puntos no obvios
-- `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí: Apple revisa esas URLs, no se mueven.
+- `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí con `vallartapp.vercel.app`: Apple revisa esas URLs. Ese proyecto de Vercel ahora solo redirige (308, misma ruta) a `panel.puertovallartamagico.com`; no lo borres.
 - La web (`web/`) solo lee Supabase con la llave pública. Si Supabase no responde, `lib/data.ts` devuelve listas vacías y el sitio sale con el contenido editorial; no lances errores desde ahí.
 - `category` en `listings` es el rawValue del enum de Swift (`"Hotels"`, `"Bars & Nightlife"`…), y `neighborhood` puede venir como rawValue (`"zonaRomantica"`) o como nombre (`"Zona Romántica"`). `web/lib/data.ts` normaliza ambos.
 - En las páginas de `web/`, `export const revalidate` tiene que ser un número literal (300); si se importa de una constante el build falla con "Invalid segment configuration export".
 - Las fotos editoriales de `web/` son solo de Wikimedia Commons con licencia libre, con autor y licencia en `web/lib/photos.ts` (salen en `/creditos`).
-- Afiliados: plantillas `AFFILIATE_<PLATAFORMA>` (mismo sistema que Tequis, `web/lib/afiliados.ts`) en variables del servidor, nunca en el repo. Los botones salen por `/reservar`, `/ir/[lugar]/[canal]` y `/ir/x/[clave]`; los enlaces de tours, traslados y autos están en `web/lib/enlaces.ts`. Booking solo en hoteles (prohíbe contenido de alcohol). Plan: `docs/web/plan-afiliados.md`.
+- Afiliados: plantillas `AFFILIATE_<PLATAFORMA>` (mismo sistema que Tequis, `web/lib/afiliados.ts`) en `/etc/vallarta/web.env` del VPS, nunca en el repo. Los botones salen por `/reservar`, `/ir/[lugar]/[canal]` y `/ir/x/[clave]`; los enlaces de tours, traslados y autos están en `web/lib/enlaces.ts`. Booking solo en hoteles (prohíbe contenido de alcohol). Plan: `docs/web/plan-afiliados.md`.
 - La marca es "Vallarta Mágico" (como Tequis Mágico) y el lugar es "Puerto Vallarta". La marca va en `NEXT_PUBLIC_SITE_NAME` / `web/lib/site.ts`: no la escribas a mano en páginas.
 - `ios/scripts/*.sh` y `app_store.py` hacen `cd` a `ios/` (su carpeta padre): ahí están el `.xcodeproj` y `build/`.
 - En los textos la ciudad es siempre "Puerto Vallarta", no "Vallarta" a secas. Nuevo Vallarta y Marina Vallarta son otros lugares.

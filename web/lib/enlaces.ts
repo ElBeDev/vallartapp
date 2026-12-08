@@ -46,6 +46,13 @@ export const LINKS: Record<string, OutLink> = {
   'civ-gastronomico': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-gastronomico-puerto-vallarta/`, label: 'Tour gastronómico', note: 'La cocina de Puerto Vallarta a pie.' },
   'civ-visita-guiada': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/visita-guiada-puerto-vallarta/`, label: 'Visita guiada por el centro', note: 'Centro histórico y malecón con guía.' },
   'civ-caletas': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-caletas/`, label: 'Excursión a Las Caletas', note: 'Playa privada en la costa sur, día completo.' },
+  'civ-snorkel-arcos': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/snorkel-arcos-mismaloya/", label: "Snorkel en Los Arcos de Mismaloya", note: "Lancha, equipo y guía en el parque marino." },
+  'civ-senderismo-colomitos': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/senderismo-playas-escondidas-snorkel-colomitos/", label: "Senderismo a Colomitos con snorkel", note: "Sendero de la costa sur desde Boca de Tomatlán, con guía." },
+  'civ-paddle-arcos': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/paddle-surf-snorkel-arcos-mismaloya/", label: "Paddle surf y snorkel en Los Arcos", note: "Remas hasta los islotes y nadas entre peces." },
+  'civ-buceo-caletas': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/bautismo-buceo-caletas/", label: "Bautismo de buceo en Las Caletas", note: "Tu primera inmersión con instructor, sin certificación." },
+  'civ-jardin-botanico': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/tour-jardin-botanico-vallarta/", label: "Tour al Jardín Botánico", note: "Con recogida en el hotel y entrada incluida." },
+  'civ-degustacion-tequila': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/degustacion-tequila-puerto-vallarta/", label: "Degustación de tequila", note: "Cata guiada de 4 tequilas en el centro, solo mayores de 18." },
+  'civ-tour-tequila-mismaloya': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/tour-puerto-vallarta-mismaloya/", label: "Puerto Vallarta y Mismaloya + destilería de tequila", note: "Tour de día completo con visita a una destilería." },
   // ── GetYourGuide ──
   'gyg-pv': { platform: 'getyourguide', url: `${GYG}/`, label: 'Tours en Puerto Vallarta', note: 'Catálogo completo con cancelación flexible.', cta: 'Ver en GetYourGuide' },
   'gyg-marietas': { platform: 'getyourguide', url: `${GYG}/desde-puerto-vallarta-viaje-de-esnorquel-a-las-islas-marietas-t415673/`, label: 'Snorkel en las Islas Marietas', note: 'Desde Puerto Vallarta.' },
@@ -108,6 +115,11 @@ export const EXPEDIA_BY_DESTINATION: Record<string, string> = {
 
 /** Tours, traslados o autos que van al final de cada guía, ruta o página de "Planea tu viaje". */
 export const LINKS_BY_ARTICLE: Record<string, string[]> = {
+  'raicilla-y-tequila': ["civ-degustacion-tequila", "civ-tour-tequila-mismaloya", "civ-san-sebastian", "gyg-san-sebastian"],
+  'fiestas-y-eventos-de-puerto-vallarta': ["civ-ballenas", "gyg-ballenas", "civ-visita-guiada"],
+  'jardin-botanico-de-vallarta': ["civ-jardin-botanico", "civ-canopy-veranos", "dc-pvr"],
+  'snorkel-y-buceo-en-puerto-vallarta': ["civ-snorkel-arcos", "civ-paddle-arcos", "civ-playa-amor", "civ-yelapa-majahuitas", "civ-buceo-caletas"],
+  'mejores-playas-de-puerto-vallarta': ["civ-senderismo-colomitos", "civ-snorkel-arcos", "civ-yelapa-majahuitas"],
   'tour-islas-marietas': ['civ-marietas-catamaran', 'civ-playa-amor', 'civ-marietas-lancha', 'gyg-marietas', 'via-marietas-va'],
   'como-llegar-a-yelapa': ['civ-yelapa-majahuitas', 'gyg-yelapa', 'via-yelapa-va'],
   'temporada-de-ballenas': ['civ-ballenas', 'gyg-ballenas'],

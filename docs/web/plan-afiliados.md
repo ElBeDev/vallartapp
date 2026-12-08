@@ -19,18 +19,20 @@
 
 | Programa | Comisión | Cuenta | Qué falta para Vallarta Mágico | Variable |
 |---|---|---|---|---|
-| **Booking.com LATAM** (por CJ) | 4 % de la estancia cumplida, solo si reservan **en la misma sesión** | ✅ La de Tequis (aprobada el 1 dic 2026) | 1. En CJ, crear la **propiedad "Vallarta Mágico"** con la URL del sitio (ya publicado). 2. Generar el enlace profundo "Evergreen" (AID 17293137) con el **PID nuevo**. 3. Poner la plantilla | `AFFILIATE_BOOKING` |
-| **Suntransfers** (por CJ) | 4 % por viaje cumplido, cookie de 30 días | ✅ La de Tequis (aprobada el 1 dic) | Mismo PID nuevo de CJ. Plantilla con el AID 17183471 | `AFFILIATE_SUNTRANSFERS` |
+| **Booking.com LATAM** (por CJ) | 4 % de la estancia cumplida, solo si reservan **en la misma sesión** | ✅ La de Tequis (aprobada el 1 dic 2026) | ✅ **Hecho el 7 dic 2026:** propiedad **"Vallarta Mágico – Puerto Vallarta travel guide", PID 101953269** en CJ (Cuenta → Sitios promocionales), con el enlace "Evergreen" (AID 17293137). Plantilla puesta y comprobada | `AFFILIATE_BOOKING="https://www.anrdoezrs.net/click-101953269-17293137?url={url}&sid={sid}"` |
+| **Suntransfers** (por CJ) | 4 % por viaje cumplido, cookie de 30 días | ✅ La de Tequis (aprobada el 1 dic) | ✅ **Hecho el 7 dic 2026:** mismo PID 101953269, AID 17183471. Plantilla puesta y comprobada | `AFFILIATE_SUNTRANSFERS="https://www.anrdoezrs.net/click-101953269-17183471?url={url}&sid={sid}"` |
 | **Discover Cars** (por CJ) | 54 % de lo que gana DiscoverCars, cookie de 120 días | ⏳ Solicitud de Tequis pendiente | Esperar la aprobación y usar el PID nuevo. Si tarda, hay alta directa: https://www.discovercars.com/es/affiliate | `AFFILIATE_DISCOVERCARS` |
-| **Expedia Group** (Travel Creator: Expedia, Hoteles.com, Vrbo) | 4 % hoteles, ~1.5 % autos; cuenta cualquier reserva de la marca hasta 7 días | ✅ La de Tequis | Agregar el sitio al perfil. Copiar `camref`/`creativeref` del Link builder (con "Shorten links" apagado), igual que en Tequis | `AFFILIATE_EXPEDIA`, `AFFILIATE_HOTELSCOM` |
-| **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | ✅ **Hecho el 7 dic 2026:** `https://puertovallartamagico.com` agregado como "Web 2" en Civitatis Pro → Mi cuenta → Mis datos, y plantilla puesta en Vercel (Production y Preview). Comprobado: los botones salen con `aid=117003&cmp=<clave>_<página>`. Opcional: marcar "Inglés" en "Idioma servicios", ahora que el sitio tiene versión en inglés | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
-| **GetYourGuide** | 8 % | ✅ La de Tequis (partner MWFKQ4L) | Agregar el sitio en el panel de socios (y, si lo pide, crear una campaña "vallarta") | `AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"` |
-| **Viator** | 8 %, cookie de 30 días | ⬜ **Darse de alta** | Es donde vende **Vallarta Adventures** (Las Caletas, Marietas, Yelapa, San Sebastián, Ritmos de la Noche). Paga por banco desde 50 USD | `AFFILIATE_VIATOR` (formato a confirmar al aprobarse) |
+| **Expedia Group** (Travel Creator: Expedia, Hoteles.com, Vrbo) | 4 % hoteles, ~1.5 % autos; cuenta cualquier reserva de la marca hasta 7 días | ✅ La de Tequis | ✅ **Hecho el 7 dic 2026:** `camref` 1101l6zosF y `creativeref` 1101l87520 sacados del Link builder con "Shorten links" apagado. Plantilla puesta y comprobada. El Creator Hub no tiene lista de sitios: no hubo que registrar nada | `AFFILIATE_EXPEDIA="https://expedia.com/affiliate?siteid=1&landingPage={url}&camref=1101l6zosF&creativeref=1101l87520&pubref={sid}"` |
+| **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | ✅ **Hecho el 7 dic 2026:** `https://puertovallartamagico.com` agregado como "Web 2" en Civitatis Pro → Mi cuenta → Mis datos, y plantilla puesta. Comprobado: los botones salen con `aid=117003&cmp=<clave>_<página>`. Opcional: marcar "Inglés" en "Idioma servicios", ahora que el sitio tiene versión en inglés | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
+| **GetYourGuide** | 8 % | ✅ La de Tequis (partner MWFKQ4L) | ✅ **Hecho el 7 dic 2026:** plantilla puesta y comprobada. El panel solo admite **una** página web y ahí está tequismagico.com: no se cambió. El `partner_id` paga igual desde cualquier sitio, y el `cmp` (`gyg-…_<página>`) separa las ventas de Vallarta en los reportes | `AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"` |
+| **Viator** | 8 %, cookie de 30 días | 🟡 **Cuenta creada (7 dic 2026)**, alta a medias | Cuestionario de alta en el paso 3 de 4: falta el **código postal** (lo pone el dueño). Ya tiene canal "Blog", nombre "Vallarta Mágico" y URL `https://puertovallartamagico.com`. Al terminar: sacar el formato del enlace y poner la plantilla | `AFFILIATE_VIATOR` (formato a confirmar) |
 | Vallarta Adventures directo (por Impact) | No es pública | ⬜ Opcional | Darse de alta en Impact y buscar "Adventures Vallarta (GLOBAL)" en su marketplace. Su programa de Awin se dio de baja en enero de 2026 | — |
 | FareHarbor (FHDN) | 15 % | ⬜ Baja prioridad | Ninguna de las operadoras grandes de Puerto Vallarta usa FareHarbor; solo Vallarta Food Tours. No vale la pena por ahora | — |
 | Klook, Tiqets | Varía | ⬜ No por ahora | Catálogo chico en Puerto Vallarta (ballenas, delfines, Aquaventuras) | — |
 
-**Los ids de afiliado nunca van en el repo.** Van como variables de entorno del sitio en el servidor (Vercel o el VPS). Los ids de Tequis están en `/etc/tequis/panel.env` en el VPS. Los de arriba (aid y partner) son públicos porque salen en cada enlace, pero los PID de CJ salen del portal.
+**Dónde viven las plantillas (desde el 7 dic 2026):** en el VPS, `/etc/vallarta/web.env`. Para cambiar una: editar ese archivo (`ssh vps`) y publicar con `scripts/deploy-vps.sh web`. Las que se pusieron en Vercel el 7 dic ya no se usan.
+
+**Los ids de afiliado nunca van en el repo.** Van como variables de entorno del sitio en el servidor (`/etc/vallarta/web.env` en el VPS). Los ids de Tequis están en `/etc/tequis/panel.env` en el VPS. Los de arriba (aid y partner) son públicos porque salen en cada enlace, pero los PID de CJ salen del portal.
 
 ---
 
@@ -111,7 +113,7 @@ Todos los enlaces de tours, traslados y autos viven en un solo archivo: **`web/l
 ## 7. Variables del sitio (resumen)
 
 ```bash
-# web: variables del servidor (Vercel → proyecto `vallarta-web` → Settings → Environment Variables; luego Redeploy)
+# web: variables del servidor (VPS: /etc/vallarta/web.env; luego scripts/deploy-vps.sh web)
 AFFILIATE_BOOKING="https://www.anrdoezrs.net/click-<PID Vallarta>-17293137?url={url}&sid={sid}"   # formato exacto: el que dé el portal de CJ
 AFFILIATE_SUNTRANSFERS="https://www.anrdoezrs.net/click-<PID Vallarta>-17183471?url={url}&sid={sid}"
 AFFILIATE_DISCOVERCARS=                                          # al aprobarse
