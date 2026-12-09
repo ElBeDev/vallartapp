@@ -19,11 +19,11 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 | `Yacht Rentals` | Yates y lanchas | 5 | 10 (10) | **15** | GetYourGuide, Viator, Civitatis |
 | `Beaches` | Playas | 6 | 25 (25) | **25** ✅ | No paga directo: lleva a tours y hoteles de su zona |
 | `Restaurants` | Restaurantes | 43 | 64 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
-| `Bars & Nightlife` | Bares | 36 | 31 (24) | **36** (revisar) | Igual que restaurantes. **Nunca Booking** |
+| `Bars & Nightlife` | Bares | 36 | 32 (24) | **36** (revisar) | Igual que restaurantes. **Nunca Booking** |
 | `Spas & Wellness` | Spas | 5 | 6 (3) | **15** | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
 | `Shopping` | Compras | 5 | 10 (8) | **15** | No paga directo |
 | `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
-| **Total** | | **122** | **245 (210)** | **~255** | |
+| **Total** | | **122** | **246 (210)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:
 - Varios son genéricos o inventados ("Whale Watching PV", "Vallarta Car Rental", "Moto Rent PV", "Sport Fishing Charter PV").
@@ -342,9 +342,9 @@ Pendientes:
 
 Pendientes del 8 dic 2026:
 
-- [ ] **Antropology** (club de striptease masculino, Centro): ¿va en la guía? Por ahora está fuera (`bares/pendientes.json`), y tampoco se confirmó que siga abierto.
-- [ ] **Banderas `is_premium` / `is_featured`** que puso el script viejo en restaurantes y bares (nadie ha pagado): ¿se quitan? Hoy siguen y esos lugares salen primero con etiqueta.
+- [x] **Antropology** (club de striptease masculino): **no va en la guía** (decidido el 8 dic 2026). Sigue en `bares/pendientes.json` y cerrada en la base.
+- [x] **Banderas `is_premium` / `is_featured`** del script viejo: **quitadas** el 8 dic 2026 en los 27 restaurantes y bares que las tenían (nadie ha pagado). Las de hoteles, playas, tours y yates se quedan como selección editorial de la portada y de la app hasta que haya fichas pagadas.
 - [x] **Reponer bares y llegar a 60 restaurantes** (8 dic, noche): 64 restaurantes y 31 bares abiertos.
-- [ ] **Strana** (antro, Zona Hotelera): opera, pero en su Facebook hay quejas de discriminación en la puerta. ¿Entra en la guía? Hoy está en `bares/pendientes.json`.
+- [x] **Strana** (antro, Zona Hotelera): **entra** (decidido el 8 dic 2026) aunque en su Facebook hay quejas de discriminación en la puerta. VM-B054, sin verificar por coordenadas.
 - [ ] **Más bares** (31 de 36): sin investigar quedan La Margarita, The Corner Bar, El Soñador, Roxy Rock House, Monzón Brewing, Act II y Bar Frida (Zona Romántica), Bar Miramar (Sayulita) y YoYo Mo's (Bucerías); el grupo Mandala (La Vaquita, Rakata, La Santa, Chicabal) entra si su Instagram muestra actividad; El Faro (Marina) por revisar.
 - [ ] **Coordenadas de las fichas sin verificar**: las 12 del 8 dic (La Madalena, Serrano's, Mesón Ibérico, Juan Tiburón, Campomar, La Cappella, Pie in the Sky, La Casa by Thierry Blouet, Tacos on the Street, El Itacate, Marisma; Paco's Ranch ya tiene punto pero no canal oficial). Se intentó el 8 dic: OpenStreetMap solo tiene la calle, no el número, y Facebook no publica el punto (La Madalena solo da teléfono y correo). Juan Tiburón enlaza un pin de Google en su sitio: no se usa (es dato de Google). Se resuelven al pedirles fotos (paso 11: pedir también la ubicación) o con alguien en el lugar. Se suman las 15 de los lotes nuevos del 8 dic en la noche: ICÚ, El Carboncito, La Terrazza di Roma, Tino's La Laguna, Punta Mercedes, Sandrina's, Luna Luna, Tacos Junior, Mr. & Mrs. Fish, Industry, El Torito, Vallarta Beer Garden, Barchelata, La Crú y La Baba del Diablo (esta por la dirección).

@@ -586,40 +586,5 @@
     ],
     "verified_at": null,
     "notes": "8 dic 2026, a pendientes por tipo, no por cierre: sí opera (Facebook 1, 4 y 26 nov 2026), pero es sobre todo cafetería (Facebook lo clasifica como 'Cafetería') y cierra temprano; falta decidir si cabe en Bars & Nightlife. Opera en 2026: publicaciones en su Facebook oficial del 1, 4 y 26 nov 2026 (Thanksgiving); reseñas en TripAdvisor de ene y abr 2026 (la de abr 2026 menciona espresso martinis). LGBT+: negocio de dueños gay según Out & About PV y listado en Out x Out; organizó un Gay+ Mixer con Vallarta Yacht Rentals (dic 2025). El teléfono es lada 341 (celular). price_range estimado."
-  },
-  {
-    "slug": "strana",
-    "name": "Strana",
-    "category": "Bars & Nightlife",
-    "neighborhood": "hotelZone",
-    "address": "Blvd. Francisco Medina Ascencio 2125 (km 3), Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": "Antro grande sobre el bulevar Medina Ascencio, en la Zona Hotelera de Puerto Vallarta, de los de mesa con botella y DJ. Lo que suena es sobre todo house y electrónica comercial, y los fines de semana se llena de gente local y turistas que salen de fiesta. Es para bailar hasta la madrugada; si buscas platicar tranquilo, no es aquí. Ve arreglado y reserva mesa si van en grupo.",
-    "description_en": "Big nightclub on Medina Ascencio Boulevard in Puerto Vallarta's Hotel Zone, the table-and-bottle-service kind with DJs. The sound is mostly house and commercial electronic music, and it fills up with locals and visitors on weekend nights. It is a place to dance until the early hours, not to chat quietly. Dress up and book a table if you are going as a group.",
-    "price_range": 3,
-    "phone": "+52 322 107 5324",
-    "website": null,
-    "instagram": null,
-    "facebook": "https://www.facebook.com/StranaPV",
-    "open_hours": null,
-    "operator": null,
-    "tags": [
-      "antro",
-      "para bailar"
-    ],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://www.facebook.com/StranaPV (perfil oficial 'Strana', 69 mil seguidores: Av Francisco Medina Ascencio Km 3, CP 48333; teléfono/WhatsApp 322 107 5324; publicaciones diarias del 3 al 7 dic 2026 con música house/comercial)",
-      "https://www.facebook.com/profile.php?id=100067046665530 (segunda página 'STRANA NightClub Puerto Vallarta': Blvd. Francisco Medina Ascencio 2125, CP 48333; teléfono 322 137 0093; enlaza strana.mx; sin publicaciones visibles)",
-      "https://www.tripadvisor.com/Attraction_Review-g150793-d4116400-Reviews-Strana-Puerto_Vallarta.html (solo evidencia de operación: reseñas fechadas ene, may, nov y dic 2026)"
-    ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
-    ],
-    "verified_at": null,
-    "notes": "Fuera del lote el 8 dic 2026: opera (Facebook con publicaciones diarias de dic 2026), pero en su Facebook hay quejas de discriminación en la puerta. Falta decidir si entra en la guía. Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Opera en 2026: publicaciones en su Facebook oficial del 3, 4, 5, 6 y 7 dic 2026; reseñas en TripAdvisor de nov y dic 2026. Ojo editorial: en las opiniones del Facebook (hace ~10–11 semanas) hay quejas de discriminación en la puerta; revisar antes de recomendarlo. No es LGBT+. No es el mismo lugar que ninguna de las fichas cerradas. price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: Strana no está en OpenStreetMap (Overpass y Nominatim sin resultado); null. / Instagram: no se encontró cuenta oficial enlazada (instagram.com/stranapv no existe). / Sitio web: strana.mx (enlazado en la página secundaria) no devolvió contenido. / Teléfono: dos páginas oficiales con números distintos (322 107 5324 en la principal, 322 137 0093 en la secundaria); se usó el de la principal. / Mención de techo retráctil y fuegos artificiales solo en reseñas de terceros; no se puso en la descripción. / Precio estimado (3): servicio de mesa/botella; las páginas de Facebook lo marcan $$$ y $$$$."
   }
 ]
