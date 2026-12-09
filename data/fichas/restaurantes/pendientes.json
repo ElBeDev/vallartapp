@@ -116,5 +116,193 @@
     ],
     "verified_at": null,
     "notes": "Sigue operando (Google no lo marca cerrado), pero se mudó: su Facebook ya no da dirección y no se pudo confirmar el local actual (¿Mercado Municipal?). Se carga cuando se confirme dónde está. — Revisado en el navegador el 8 dic 2026: Facebook abierto con sesión: Salud Super Food, 8 am–4 pm, cierra domingo, sin dirección; lo más reciente que se ve es de abril de 2025. — Notas de la investigación: No está cerrado según las reseñas recientes (hasta feb 2026). La dirección de la base (Constitución 310) no aparece en ninguna fuente. Se dejó en la Zona Romántica porque todas las fuentes la ubican ahí (antes Olas Altas 534, ahora el mercado municipal)."
+  },
+  {
+    "slug": "casa-lvnae",
+    "name": "Casa Lvnae",
+    "category": "Restaurants",
+    "neighborhood": "sayulita",
+    "address": "Calle Miramar 51, 63734 Sayulita, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante de cocina italiana en la calle Miramar de Sayulita, del chef y dueño Danilo Crosignani, que creció en Italia. Su sitio lo presenta junto con Lo Zingaro, otro restaurante italiano del pueblo, y las guías de Sayulita lo recomiendan como una cena cuidada y bonita. Pensado para parejas o para una noche especial en Sayulita, lejos del ruido de la plaza.",
+    "description_en": "Italian restaurant on Miramar street in Sayulita, run by chef-owner Danilo Crosignani, who grew up in Italy. Its website presents it together with Lo Zingaro, another Italian spot in town, and Sayulita guides recommend it for a thoughtful, pretty dinner. Made for couples or a special night out in Sayulita, away from the noise of the plaza.",
+    "price_range": 3,
+    "phone": "+52 55 1930 2813",
+    "website": "https://www.casalvnae.com",
+    "instagram": "@casalvnae",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "italiana",
+      "romántico",
+      "de autor"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.casalvnae.com (sitio oficial 'Casa Lvnae & Lo Zingaro': Miramar 51, 63734 Sayulita; WhatsApp wa.me/525519302813; enlaza Instagram @casalvnae y TikTok; sin fechas ni carta)",
+      "https://sayulitalife.com/casa-lvnae-restaurant (listado sin fecha, visto en el buscador: chef y dueño Danilo Crosignani, creció en Italia; Miramar 51; hoy la página da 404)",
+      "https://whereandwander.com/eating-sayulita/ (Where & Wander, 2026, según la auditoría del 8 dic 2026: recomienda Casa Lvnae; marca Zingaro como cerrado o temporalmente cerrado)"
+    ],
+    "por_comprobar": [
+      "que opere: no hay ninguna fecha de 2025–2026 en el sitio; el Instagram no se pudo leer sin sesión",
+      "relación con Lo Zingaro (cerrado o temporalmente cerrado según Where & Wander)",
+      "coordenadas: no está en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "No se carga: no se encontró evidencia fechada de 2026 (sitio sin fechas, Instagram sin leer, SayulitaLife sin fecha y hoy en 404, Wanderlog sin reseñas visibles). Además, el sitio junta Casa Lvnae con Lo Zingaro, que Where & Wander marca cerrado: hay que ver si es un solo restaurante. Candidato que dejó la auditoría del 8 dic 2026; se carga si en el navegador su Instagram tiene publicaciones recientes. El WhatsApp es lada 55 (CDMX)."
+  },
+  {
+    "slug": "bistro-organico",
+    "name": "Bistro Orgánico",
+    "category": "Restaurants",
+    "neighborhood": "sanPancho",
+    "address": "Asia 6 (Hotel Cielo Rojo), 63734 San Francisco, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante en el patio del Hotel Cielo Rojo, en San Pancho, con cocina de mariscos y platillos a base de plantas que mezcla sabores de México y del Mediterráneo. Sirve sobre todo desayunos y comidas, y algunas noches cenas, entre plantas y mesas al aire libre. Para un desayuno tranquilo en San Pancho, a unas cuadras de la playa.",
+    "description_en": "Restaurant in the courtyard of Hotel Cielo Rojo in San Pancho, serving seafood and plant-based dishes that blend Mexican and Mediterranean flavors. It's mostly breakfast and lunch, with dinner on some nights, among plants and open-air tables. Good for a quiet breakfast in San Pancho, a few blocks from the beach.",
+    "price_range": 2,
+    "phone": null,
+    "website": "https://www.hotelcielorojo.com",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mariscos",
+      "vegetariano",
+      "desayunos"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.hotelcielorojo.com (sitio del hotel: Asia 6, 63734 San Francisco, Nayarit; +52 311 258 4155; Instagram @hotelcielorojo; página /bistro-organico; horario de contacto: desayuno y comida diario salvo martes, cenas viernes y sábado; sin fechas de 2025–2026)",
+      "https://vallartalifestyles.com/bistro-organico-a-culinary-jewel-in-san-pancho (Vallarta Lifestyles, sin fecha visible)",
+      "https://www.opentable.com/r/bistro-organico-san-francisco (página con etiqueta 'Coming Soon!', no se entiende si reabre)",
+      "https://www.zonaturistica.com/restaurantes/nayarit/san-francisco-san-pancho/bistro-organico (mariscos y cocina a base de plantas, México y Mediterráneo; nota de 2020 con chef Leticia Velázquez)"
+    ],
+    "por_comprobar": [
+      "que opere en 2026",
+      "si tiene redes propias (instagram.com/bistroorganico no se pudo abrir)"
+    ],
+    "verified_at": null,
+    "notes": "No se carga: es el restaurante del Hotel Cielo Rojo, sin sitio ni redes propias (todo va por el sitio y el Instagram del hotel), y no se encontró evidencia fechada de 2026. La regla dice que los restaurantes de hotel sin marca propia van dentro de la ficha del hotel: si Hotel Cielo Rojo entra como hotel, mencionarlo ahí. Candidato que dejó la auditoría del 8 dic 2026."
+  },
+  {
+    "slug": "taqueria-el-cunado",
+    "name": "Taquería El Cuñado",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Puesto de tacos familiar en la Zona Romántica de Puerto Vallarta, con más de treinta años y parada fija de los recorridos de comida. Se piden tacos al pastor, de asada y de chorizo, el campechano y quesadillas, en un ambiente de banqueta y a precios de barrio. Para comer tacos como los de aquí entre la playa y el centro.",
+    "description_en": "Family-run taco stand in Puerto Vallarta's Zona Romántica, open for more than thirty years and a regular stop on food tours. Order tacos al pastor, asada or chorizo, the campechano mix and quesadillas, in a sidewalk setting at neighborhood prices. Good for local-style tacos between the beach and downtown.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "tacos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/810131/taqueria-el-cunado (Francisca Rodríguez 104, Zona Romántica; reseñas de Google del 7 feb, 8 feb, 30 abr y 4 jun 2026)",
+      "https://www.vallartadaily.com/more/four-places-in-puerto-vallarta-where-you-will-want-to-grab-a-taco/ (Vallarta Daily, sin fecha visible: puesto familiar de la Zona Romántica)",
+      "https://mexiconewsdaily.com/lifestyle/food/where-to-find-the-best-tacos-in-puerto-vallarta/ (Mexico News Daily: más de 30 años; campechano)"
+    ],
+    "por_comprobar": [
+      "dirección: Wanderlog da Francisca Rodríguez 104 y otro listado Pino Suárez 234",
+      "sitio, redes y teléfono: no se encontró ningún canal oficial",
+      "coordenadas: no está en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "No se carga por ahora: hay reseñas de 2026, pero las fuentes no coinciden en la dirección (Francisca Rodríguez 104 o Pino Suárez 234), no tiene canales oficiales ni está en OSM, y ya entran dos taquerías sin canales en el lote 03 (El Carboncito y Tacos Junior). Se carga si en el navegador se confirma dónde está. Lo pidió el dueño como 'Tacos El Cunado'."
+  },
+  {
+    "slug": "la-rustica-punta-mita",
+    "name": "La Rústica Punta Mita",
+    "category": "Restaurants",
+    "neighborhood": "puntaMita",
+    "address": "Av. El Anclote 222a, Punta de Mita, 63734 Bahía de Banderas, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Sucursal de La Rustica de Sayulita en la avenida El Anclote de Punta de Mita, abierta a fines de 2020 como club de playa frente a la ola de El Anclote. Tiene la misma cocina de inspiración italiana, con pizzas, pastas y mariscos, más una carta de playa para pasar el día. Para comer con los pies cerca de la arena después de surfear en Punta de Mita.",
+    "description_en": "Punta de Mita branch of Sayulita's La Rustica on Avenida El Anclote, opened in late 2020 as a beach club facing the El Anclote surf break. It has the same Italian-inspired cooking, with pizzas, pastas and seafood, plus a beach menu for spending the day. Good for a meal close to the sand after surfing in Punta de Mita.",
+    "price_range": 2,
+    "phone": "+52 322 131 7444",
+    "website": "https://www.larusticamita.com",
+    "instagram": "@larusticamita",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "italiana",
+      "internacional"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.larusticamita.com (sitio oficial: Ave El Anclote 222a, Punta de Mita; reservas 322 131 74 44; club de playa; cartas de comida, cena, bebidas y 'Cocina de Playa'; Instagram @larusticamita; sin fechas)",
+      "https://www.larusticasayulita.com/en/about (La Rústica Punta Mita abrió a fines de 2020)",
+      "https://lushpalm.com/punta-mita-restaurants/ (La Rústica Mita Beach Club frente a la ola de El Anclote; sin fecha)"
+    ],
+    "por_comprobar": [
+      "que opere en 2026",
+      "instagram: no se pudo leer sin sesión",
+      "coordenadas: no está en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "No se carga por ahora: no se encontró ninguna evidencia fechada de 2026 (el sitio no tiene fechas, el Instagram no se pudo leer y no salieron reseñas con fecha). La de Sayulita sí entra (lote 03). Se carga si su Instagram tiene publicaciones recientes."
+  },
+  {
+    "slug": "el-coleguita-mariscos",
+    "name": "El Coleguita Mariscos",
+    "category": "Restaurants",
+    "neighborhood": "marina",
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Marisquería familiar que empezó en Las Juntas y tiene sucursales en Marina Vallarta, con patio frente a los barcos, y sobre el bulevar de Nuevo Vallarta. Es conocida por sus charolas de mariscos para compartir, las porciones grandes y la música en vivo casi todos los días. Para una comida ruidosa y en grupo a la mexicana en el norte de la bahía.",
+    "description_en": "Family seafood restaurant that started in Las Juntas and has branches in Marina Vallarta, with a patio facing the boats, and on the boulevard in Nuevo Vallarta. It's known for seafood platters to share, big portions and live music most days. Good for a loud, Mexican-style group lunch on the north side of the bay.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mariscos",
+      "mexicana"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://fodors.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/restaurants/reviews/el-coleguita-581826 (Fodor's: El Coleguita Mariscos Marina Vallarta, patio frente a los barcos, mariachi)",
+      "https://reservandonos.com/en/place/el-coleguita-mariscos-nuevo-vallarta (Blvd. Nuevo Vallarta #62; desde 1989)",
+      "https://www.openstreetmap.org/way/592203343 ('El Coleguita Mariscos' en 20.71032, -105.2851455: es la del bulevar de Nuevo Vallarta, no la de la Marina)"
+    ],
+    "por_comprobar": [
+      "que opere cada sucursal en 2026",
+      "canales oficiales: mariscoselcoleguita.com hoy es una página de apuestas"
+    ],
+    "verified_at": null,
+    "notes": "No se carga: no se encontró evidencia fechada de 2026 ni canales oficiales (su dominio mariscoselcoleguita.com hoy es una página de apuestas). Se buscó como candidato para Marina Vallarta; en su lugar entra La Terrazza di Roma (lote 03). Si se retoma, decidir si la ficha es la de la Marina (`marina`) o la de Nuevo Vallarta (`nuevaVallarta`, la que está en OSM)."
   }
 ]

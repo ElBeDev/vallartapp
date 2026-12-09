@@ -1,0 +1,573 @@
+[
+  {
+    "slug": "icu",
+    "name": "ICÚ",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": "Venustiano Carranza 210, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante de cocina mexicana de temporada en la calle Venustiano Carranza, en la Zona Romántica de Puerto Vallarta, a menos de una cuadra del parque Lázaro Cárdenas. Lo lleva desde 2017 su chef y dueño, Mauricio Leal, que pasó por Café des Artistes; trabaja con producto local y ofrece carta y menús de degustación, uno de ellos dedicado al maíz. Tiene Bib Gourmand en la Guía Michelin México 2026. Para una cena tranquila en un comedor de techos altos.",
+    "description_en": "Seasonal Mexican restaurant on Venustiano Carranza street in Puerto Vallarta's Zona Romántica, less than a block from Lázaro Cárdenas Park. Chef-owner Mauricio Leal, a Café des Artistes alum, has run it since 2017, cooking with local produce and offering both an à la carte menu and tasting menus, including one built around corn. It holds a Bib Gourmand in the 2026 Michelin Guide Mexico. Good for a relaxed dinner in a high-ceilinged dining room.",
+    "price_range": 3,
+    "phone": null,
+    "website": "https://www.restauranteicu.com",
+    "instagram": "@restauranteicu",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mexicana",
+      "de autor",
+      "romántico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_064.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.restauranteicu.com (sitio oficial, © 2026: Venustiano Carranza 210, Zona Romántica; chef Mauricio Leal, 'cocina de temporada, producto local y sabores de México'; abrió en 2017; menús de otoño 2026: degustación de 7 tiempos, 'Experiencia Maíz' de 5 tiempos y carta; dice Bib Gourmand Michelin 2026; reservas por OpenTable; enlaza Instagram @restauranteicu)",
+      "https://www.instagram.com/restauranteicu/ (perfil leído con lector web el 8 dic 2026: bio 'MICHELIN Bib Gourmand 2026', 'Lun-Sáb 18–23'; publicaciones del 3 al 21 oct 2026)",
+      "https://guide.michelin.com/en/jalisco/puerto-vallarta_2013264/restaurant/icu (ficha en la Guía Michelin: Venustiano Carranza 210, 48380; cocina mexicana; $$; teléfono +52 322 352 3248)",
+      "https://visitpuertovallarta.com/blog/jalisco-in-the-2026-michelin-guide-introducing-the-winners (21 may 2026: icú con Bib Gourmand; Pancho's Takos en la lista de recomendados)",
+      "https://www.cronica.com.mx/tendencias/2026/10/05/icu-puerto-vallarta-asi-es-el-restaurante-reconocido-con-bib-gourmand-por-la-guia-michelin-2026/ (Crónica, 5 oct 2026: Bib Gourmand 2026, chef y dueño Mauricio Leal)",
+      "https://outandaboutpv.com/puerto-vallartas-icu-and-panchos-takos-make-2026-michelin-selection/ (Out & About PV, 27 may 2026: a menos de una cuadra del parque Lázaro Cárdenas; Leal trabajó en Café des Artistes y estudió en Ferrandi, París)",
+      "https://commons.wikimedia.org/wiki/Category:ICÚ (foto de la fachada con el letrero, mar 2023, sin personas)",
+      "https://www.instagram.com/restauranteicu/ (con sesión, 8 dic 2026: dirección en el perfil; publicación del 21 oct 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @restauranteicu, dirección Venustiano Carranza 210 en el perfil, publicación propia del 21 oct 2026. Google no lo marca cerrado. Teléfono sin canal oficial: se deja vacío. Foto de Commons revisada a ojo (fachada con letrero). Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo. Es el único de Puerto Vallarta con distintivo en la Guía Michelin México 2026 (Bib Gourmand); Pancho's Takos, el otro seleccionado, ya está en la guía. La Guía Michelin 2026 no incluyó Nayarit (Visit Puerto Vallarta, 21 may 2026), así que no hay más candidatos Michelin para la Riviera Nayarit. Algunas notas de prensa (Banderas News) lo ponen solo como 'Selected': el sitio oficial, Instagram, Visit Puerto Vallarta y Crónica dicen Bib Gourmand. Precio 3: la Michelin lo marca $$, pero tiene menús de degustación. Sin experiencias propias en plataformas (los menús de degustación se reservan en OpenTable)."
+  },
+  {
+    "slug": "canto-modern-cantonese-bistro",
+    "name": "Canto Modern Cantonese Bistro",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 446, Emiliano Zapata, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.604197,
+    "longitude": -105.2320093,
+    "description_es": "Bistró de cocina cantonesa sobre la calle Lázaro Cárdenas, en la Zona Romántica de Puerto Vallarta. La carta junta platillos al estilo de Hong Kong con los clásicos de la comida china para llevar de Estados Unidos y Canadá, así que sirve igual para probar algo distinto que para un antojo conocido. También preparan pedidos para llevar. Una buena pausa de la comida mexicana para quien lleva varios días en la zona.",
+    "description_en": "Cantonese bistro on Lázaro Cárdenas street in Puerto Vallarta's Zona Romántica. The menu pairs Hong Kong-style dishes with the Chinese takeout classics familiar from the US and Canada, so it works both for trying something new and for a familiar craving. Takeout is available too. A good break from Mexican food if you've been in the neighborhood for a few days.",
+    "price_range": 2,
+    "phone": "+52 322 433 0999",
+    "website": "https://cantopv.com",
+    "instagram": "@cantopv",
+    "facebook": "https://www.facebook.com/cantopv",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "asiática",
+      "internacional"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://cantopv.com/en/ (sitio oficial, © 2026: Lázaro Cárdenas 446, Col. Emiliano Zapata, Zona Romántica; cocina cantonesa 'the best dishes from Hong Kong' y favoritos de comida para llevar de EE. UU. y Canadá; WhatsApp +52 322 433 0999 (wa.me/523224330999); enlaza Instagram /cantopv y Facebook /cantopv; comer en el lugar miércoles a lunes desde las 17:30, martes cerrado)",
+      "https://www.instagram.com/cantopv/ (perfil leído con lector web el 8 dic 2026: publicaciones del 14 nov al 8 dic 2026)",
+      "https://www.openstreetmap.org/node/12178623371 (coordenadas: 'Canto Modern Cantonese Bistro', Lázaro Cárdenas 446)",
+      "https://www.instagram.com/cantopv/ (con sesión, 8 dic 2026: dirección en el perfil; publicación del 8 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @cantopv, Lázaro Cárdenas 446 en el perfil, publicación del 8 dic 2026. Google no lo marca cerrado. Sin foto en Commons: usa la del destino. — Notas de la investigación: Restaurante nuevo. Suma cocina asiática en la Zona Romántica (hoy solo está Tuk Tuk's en la Zona Hotelera). El sitio se dice 'award-winning' sin decir qué premio: no se usó. No se encontró el año de apertura ni el nombre del dueño. Solo dos etiquetas del vocabulario aplican."
+  },
+  {
+    "slug": "daiquiri-dicks",
+    "name": "Daiquiri Dick's",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": "Olas Altas 314, Emiliano Zapata, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6024492,
+    "longitude": -105.2381705,
+    "description_es": "Restaurante frente a Playa Los Muertos, sobre la calle Olas Altas, en la Zona Romántica de Puerto Vallarta, abierto desde hace más de cincuenta años. Cambió de dueños en 2021 y en 2026 se remodeló: ahora tiene terraza al aire libre, un bar armado dentro de una panga y un comedor interior con aire acondicionado. Sirve desayuno, comida y cena con vista al mar. Para un desayuno largo frente a la playa o una cena al atardecer.",
+    "description_en": "Restaurant facing Los Muertos Beach on Olas Altas street in Puerto Vallarta's Zona Romántica, open for more than fifty years. It changed hands in 2021 and was remodeled in 2026, adding an open-air terrace, a bar built inside a panga boat and an air-conditioned dining room. It serves breakfast, lunch and dinner with ocean views. Good for a long breakfast by the beach or a sunset dinner.",
+    "price_range": 3,
+    "phone": "+52 322 222 0566",
+    "website": "https://www.daiquiridicks.com",
+    "instagram": "@daiquiridicks",
+    "facebook": "https://www.facebook.com/DaiquiriDicks",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "internacional",
+      "desayunos"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_093.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_093.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.daiquiridicks.com (sitio oficial: 'Daiquiri Dick's on the beach', Olas Altas 314, Emiliano Zapata, Los Muertos Beach, 48380; teléfono +52 (322) 222-0566; abierto todos los días; menús de desayuno, comida y cena, y menús de Navidad y Año Nuevo 2026; 'más de 50 años'; enlaza Instagram /DaiquiriDicks y Facebook /DaiquiriDicks)",
+      "https://gaypv.com/?p=10961 (ficha de GayPV, 'GAYPV Verified: Feb 22, 2026', estado abierto: fundado en 1972, de dueños LGBTQ+ desde finales de 2021; remodelación 2026 con Panga Boat Bar, terraza al aire libre y comedor con aire acondicionado; chef Wayne Elias y Chris Diamond)",
+      "https://www.vallartadaily.com/puerto-vallarta-news/daiquiri-dicks-in-puerto-vallarta-is-changing-ownership-after-41-years/ (Vallarta Daily, abr 2021: cambio de dueños tras 41 años)",
+      "https://www.openstreetmap.org/node/3211211987 (coordenadas: 'Daiquiri Dick's')",
+      "https://commons.wikimedia.org/wiki/Category:Daiquiri_Dick%27s (foto de la fachada sobre Olas Altas, mar 2023, sin personas)",
+      "https://www.instagram.com/daiquiridicks/ (con sesión, 8 dic 2026: publicación del 19 nov 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @daiquiridicks (\"Lunch & Dinner Daily | Los Muertos Beach\"), publicación del 19 nov 2026. Google no lo marca cerrado. Foto de Commons (2023) revisada a ojo: se ve el letrero y la entrada; se queda. — Notas de la investigación: Restaurante nuevo. Clásico de Olas Altas; no está en la base ni como bar. LGBT+ friendly: GayPV dice que es de dueños LGBTQ+ desde 2021; el sitio no lo dice, decisión del dueño si se deja en true. La etiqueta 'frente al mar' sale del sitio ('beachfront') y de la foto."
+  },
+  {
+    "slug": "the-pancake-house",
+    "name": "The Pancake House",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": "Basilio Badillo 289, Emiliano Zapata, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6026526,
+    "longitude": -105.2350665,
+    "description_es": "Lugar de desayunos en la calle Basilio Badillo, en la Zona Romántica de Puerto Vallarta, abierto desde 1987 y también conocido como Memo's, por su dueño, Guillermo Barroso. La carta gira alrededor de los hot cakes y los waffles, con muchas combinaciones, y también tiene chilaquiles, machaca y huevos al gusto. Solo abre en la mañana y suele haber fila los fines de semana. Para empezar el día antes de bajar a Playa Los Muertos.",
+    "description_en": "Breakfast spot on Basilio Badillo street in Puerto Vallarta's Zona Romántica, open since 1987 and also known as Memo's, after owner Guillermo Barroso. The menu revolves around pancakes and waffles in many combinations, alongside chilaquiles, machaca and eggs any style. It only opens in the morning and there's often a line on weekends. A good way to start the day before heading down to Los Muertos Beach.",
+    "price_range": 1,
+    "phone": "+52 322 222 6272",
+    "website": "https://www.thepancakehousevallarta.com",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/thepancakehousemx/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "desayunos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Puerto_Vallarta%2C_Jalisco%2C_2025_-_025.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco,_2025_-_025.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/1197403 (Basilio Badillo 289; no marcado como cerrado; reseñas de Google del 11 abr, 2, 13 y 20 jun 2026)",
+      "https://en.wikipedia.org/wiki/The_Pancake_House (también 'Memo's Pancake House'; desde 1987; dueño Guillermo 'Memo' Barroso; Zona Romántica; editada el 11 jul 2026)",
+      "https://www.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/restaurants/reviews/memos-pancake-house-176222 (Fodor's: hot cakes y waffles, chilaquiles, machaca; se llena)",
+      "https://www.openstreetmap.org/node/4085629621 (coordenadas: 'The Pancake House', Basilio Badillo 289)",
+      "https://commons.wikimedia.org/wiki/Category:The_Pancake_House (foto del toldo con el nombre, feb 2025, sin personas)",
+      "https://www.facebook.com/thepancakehousemx/ (con sesión, 8 dic 2026: dirección, teléfono, sitio; publicación de inicios de dic 2026)",
+      "https://www.thepancakehousevallarta.com (sitio oficial, responde)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Basilio Badillo 289, teléfono 322 222 6272, sitio thepancakehousevallarta.com (abre), publicación de hace 3 días. Google no lo marca cerrado. Foto de Commons revisada a ojo (toldo con el nombre). — Notas de la investigación: Restaurante nuevo, para cubrir desayunos en la Zona Romántica junto a Fredy's Tucán. El plan pide 3–6 etiquetas; solo dos del vocabulario aplican. Hay más de veinte fotos en Category:The_Pancake_House; una del menú muestra precios (no se usó)."
+  },
+  {
+    "slug": "mariscos-cisneros",
+    "name": "Mariscos Cisneros",
+    "category": "Restaurants",
+    "neighborhood": "zonaRomantica",
+    "address": "Aguacate 271, Emiliano Zapata, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6039175,
+    "longitude": -105.2327958,
+    "description_es": "Marisquería de barrio en la calle Aguacate, en la parte alta de la Zona Romántica de Puerto Vallarta, lejos del movimiento de la playa. Es de los lugares donde comen mariscos los vecinos de la colonia Emiliano Zapata: tacos de pescado y de camarón, ceviches y platillos que se piden fuera de la carta. Sencillo y sin pretensiones. Para comer mariscos a la mexicana sin pagar precios de malecón.",
+    "description_en": "Neighborhood seafood spot on Aguacate street, in the upper part of Puerto Vallarta's Zona Romántica, away from the beach crowds. It's where locals from the Emiliano Zapata neighborhood go for seafood: fish and shrimp tacos, ceviches and dishes you can ask for off the menu. Simple and unpretentious. Good for Mexican-style seafood without beachfront prices.",
+    "price_range": 1,
+    "phone": "+52 322 120 4954",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/MariscosCisneros/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mariscos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/810132/mariscos-cisneros (Aguacate 271, Zona Romántica, Emiliano Zapata; reseñas de Google del 16 ene, 8 feb, 18 mar, 9 nov y 12 nov 2026; martes cerrado; tacos de pescado y camarón, ceviche de camarón con mango y habanero, frecuentado por locales)",
+      "https://www.openstreetmap.org/node/4087291773 (coordenadas: nodo 'Cisneros', restaurante en la Zona Romántica)",
+      "https://www.facebook.com/MariscosCisneros/ (con sesión, 8 dic 2026: dirección, WhatsApp 322 120 4954; publicación del 21 oct 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: \"Mariscos Cisneros Restaurant\", Calle Aguacate 271 entre Lázaro Cárdenas y V. Carranza (a media cuadra de la iglesia de La Santa Cruz), teléfono y WhatsApp 322 120 4954, publicación del 21 oct 2026. Google no lo marca cerrado. El nodo \"Cisneros\" de OSM cae en esa cuadra. — Notas de la investigación: Restaurante nuevo (marisquería local, como pidió el dueño). Entra con dudas, igual que Marisma: sin canales oficiales. Si en el navegador no se confirma, pasa a pendientes."
+  },
+  {
+    "slug": "planeta-vegetariano",
+    "name": "Planeta Vegetariano",
+    "category": "Restaurants",
+    "neighborhood": "centro",
+    "address": "Iturbide 270, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6086003,
+    "longitude": -105.2344323,
+    "description_es": "Restaurante vegetariano de bufé en la calle Iturbide, en el Centro de Puerto Vallarta, a unas cuadras del malecón y de la Parroquia de Guadalupe. Los platillos cambian cada día y casi todo es vegano, con unas pocas opciones que llevan lácteos o huevo. Es pequeño, sencillo y de precio accesible. Para vegetarianos y veganos de paso por el Centro, o para quien quiere una comida ligera entre paseos.",
+    "description_en": "Vegetarian buffet restaurant on Iturbide street in downtown Puerto Vallarta, a few blocks from the Malecón and the Our Lady of Guadalupe church. The dishes change every day and almost everything is vegan, with a few options that include dairy or eggs. It's small, simple and affordable. Good for vegetarians and vegans downtown, or anyone after a light meal between walks.",
+    "price_range": 1,
+    "phone": "+52 322 222 3073",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/PlanetaVegetarianoPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "vegetariano",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.happycow.net/reviews/planeta-vegetariano-puerto-vallarta-1436?page=1 (Iturbide 270; bufé casi todo vegano que cambia cada día; no marcado como cerrado; reseñas del 5 feb, 23 feb, 8 mar, 24 mar, 16–17 abr y 18 nov 2026)",
+      "https://www.facebook.com/PlanetaVegetarianoPV (página 'Planeta Vegetariano Restaurante Buffet | Puerto Vallarta'; es la que enlaza su nodo de OSM)",
+      "https://www.openstreetmap.org/node/6245873585 (coordenadas: 'Planeta Vegetariano', calle Iturbide; website = Facebook.com/PlanetaVegetarianoPV)",
+      "https://www.facebook.com/PlanetaVegetarianoPV (con sesión, 8 dic 2026: dirección, teléfono; publicación del 7 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Iturbide 270, Centro; teléfono 322 222 3073; publicación del 7 dic 2026. Google no lo marca cerrado. — Notas de la investigación: Restaurante nuevo, para la etiqueta 'vegetariano' (hoy ninguno de los 49 es vegetariano). Salud Super Food, el otro vegetariano que había, está cerrado. Solo dos etiquetas del vocabulario aplican."
+  },
+  {
+    "slug": "el-carboncito",
+    "name": "El Carboncito",
+    "category": "Restaurants",
+    "neighborhood": "centro",
+    "address": "Honduras 127, 5 de Diciembre, 48350 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Taquería de banqueta en la calle Honduras, en la colonia 5 de Diciembre, al norte del Centro de Puerto Vallarta. Su fuerte son los tacos al pastor del trompo, que se acompañan con cebollitas asadas, y abre de noche hasta tarde, así que mucha gente llega después de salir. Se come en mesas sobre la acera. Para cenar tacos como los de aquí, con vecinos y turistas en la misma banqueta.",
+    "description_en": "Sidewalk taquería on Honduras street in the 5 de Diciembre neighborhood, just north of downtown Puerto Vallarta. Its specialty is tacos al pastor carved from the spit, served with grilled spring onions, and it stays open late into the night, so plenty of people stop by after going out. You eat at tables on the sidewalk. Good for a local-style taco dinner, with neighbors and visitors sharing the same curb.",
+    "price_range": 1,
+    "phone": "+52 322 181 0954",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61595461742860",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "tacos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/1898350/el-carboncito (C. Honduras 127, 5 de Diciembre, 48350; cerrado los lunes, horario de noche; reseñas de Google del 16 mar, 4 jun y 20 jul 2026)",
+      "https://fodors.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/restaurants/reviews/el-carboncito-s917641 (Fodor's: tacos al pastor, sillas en la banqueta, platos cubiertos con bolsa)",
+      "https://mexiconewsdaily.com/lifestyle/food/where-to-find-the-best-tacos-in-puerto-vallarta/ (Mexico News Daily: abre hasta tarde; cebollitas asadas)",
+      "https://www.facebook.com/profile.php?id=61595461742860 (con sesión, 8 dic 2026: dirección, teléfono; publicación del 17 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial (\"Taquería El Carboncito\", desde 1987) abierto con sesión: Calle Honduras 127, 5 de Diciembre; teléfono 322 181 0954; publicación del 17 nov 2026. Google no lo marca cerrado. Su Instagram (@taqueriaelcarboncitopv) no tiene publicaciones: no se puso. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo (taquería local, como pidió el dueño). Zona: la colonia 5 de Diciembre va en `centro`, como El Barracuda. Entra con dudas: sin canales oficiales."
+  },
+  {
+    "slug": "la-terrazza-di-roma",
+    "name": "La Terrazza di Roma",
+    "category": "Restaurants",
+    "neighborhood": "marina",
+    "address": "Paseo de la Marina 249, Condominio Puesta del Sol, local 2, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante italiano con terraza sobre el agua de la marina, en Marina Vallarta, al norte de Puerto Vallarta. Lo abrieron en 1993 un grupo de amigos italianos y mexicanos, y hoy lo lleva una familia; la carta es de trattoria, con pasta hecha en casa, mariscos y pizza de masa delgada. Se come viendo los yates y los veleros. Para una cena tranquila si te hospedas en la Marina o en la Zona Hotelera.",
+    "description_en": "Italian restaurant with a deck over the water in Marina Vallarta, north of downtown Puerto Vallarta. A group of Italian and Mexican friends opened it in 1993 and a family runs it today; the menu is trattoria-style, with homemade pasta, seafood and thin-crust pizza. You dine looking out at the yachts and sailboats. Good for a relaxed dinner if you're staying in the Marina or the Hotel Zone.",
+    "price_range": 3,
+    "phone": "+52 322 221 0560",
+    "website": "https://www.laterrazzadiroma.com",
+    "instagram": "@laterrazzadiroma",
+    "facebook": "https://www.facebook.com/laterrazzadiromapuertovallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "italiana",
+      "mariscos",
+      "romántico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://laterrazzadiroma.com (sitio oficial, © 2024: 'Club de Tenis Puesta del Sol L-2, Marina Vallarta'; fundado en 1993 por amigos italianos y mexicanos, hoy de una familia; pasta hecha en casa, mariscos, pizza delgada, terraza sobre el agua; teléfono 322 221 0560 y WhatsApp +52 322 277 7883 (wa.me/523222777883); enlaza Facebook /laterrazzadiromapuertovallarta e Instagram /laterrazzadiroma)",
+      "https://www.opentable.com/r/la-terrazza-di-roma-puerto-vallarta (página de reservas: Av Paseo de la Marina 249, 48335; reseñas del 15, 20, 23, 28 y 29 nov 2026 y cuatro de la primera semana de dic 2026)",
+      "https://www.instagram.com/laterrazzadiroma/ (con sesión, 8 dic 2026: teléfono 322 221 0560; publicación del 25 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @laterrazzadiroma, \"Restaurante Italiano en Marina Vallarta\", tel. (322) 221 0560 (también está en su sitio, junto al 277 7883); publicación del 25 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Marina Vallarta (hoy solo está Mesón Ibérico). El sitio es © 2024, pero las reseñas de OpenTable de nov–dic 2026 muestran que opera. Teléfono: se puso el WhatsApp de reservas del sitio; el fijo es 322 221 0560."
+  },
+  {
+    "slug": "mariscos-tinos-la-laguna",
+    "name": "Mariscos Tino's La Laguna",
+    "category": "Restaurants",
+    "neighborhood": "nuevaVallarta",
+    "address": "Boulevard Nayarit 393, frente al campo de golf El Tigre, Nuevo Vallarta, 63735 Bahía de Banderas, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Marisquería a la orilla de una laguna en Nuevo Vallarta, frente al campo de golf El Tigre, de la familia que abrió Mariscos Tino's en El Pitillal en 1990. Su platillo de fama es el pescado zarandeado, que se pide al centro junto con aguachiles, ceviches y camarones; desde las mesas se ven aves y tortugas en el agua. Para una comida larga en familia o con amigos, a unos minutos de los hoteles de Nuevo Vallarta.",
+    "description_en": "Seafood restaurant on the edge of a lagoon in Nuevo Vallarta, across from El Tigre golf course, run by the family that opened Mariscos Tino's in El Pitillal in 1990. Its signature dish is pescado zarandeado, ordered for the table along with aguachiles, ceviches and shrimp; from the tables you can spot birds and turtles in the water. Good for a long lunch with family or friends, a few minutes from the Nuevo Vallarta hotels.",
+    "price_range": 2,
+    "phone": "+52 322 330 9175",
+    "website": "https://mariscostinos.mx",
+    "instagram": "@mariscostinos",
+    "facebook": "https://www.facebook.com/MariscosTinos",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mariscos",
+      "mexicana"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://reservala.mx/mariscostinos (página de reservas oficial, leída en el código de la página: sucursal 'Tinos Laguna', 'Frente al Tigre', Nuevo Vallarta, WhatsApp 523223309175, abre todos los días de 12 a 22 h; la de Pitillal con WhatsApp 523223073441)",
+      "https://www.instagram.com/mariscostinos/ (perfil leído con lector web el 8 dic 2026: bio 'La catedral de los mariscos 📍La laguna, Nuevo Vallarta 📲 3223073441'; publicaciones del 6 nov al 7 dic 2026; destacada 'Menú Laguna')",
+      "https://mariscostinos.mx (sitio oficial: solo logo y enlaces a Instagram, Facebook /MariscosTinos y TikTok)",
+      "https://www.opentable.com/r/laguna-tinos-nuevo-vallarta (Boulevard Nayarit 393, Nuevo Vallarta, NAY 63732; pescados y mariscos; reseñas viejas, la última de ene 2023)",
+      "https://www.tripexpert.com/puerto-vallarta/restaurants/mariscos-tinos-la-laguna (a la orilla de una laguna; reseñas mencionan tortugas y aves; pescado zarandeado)",
+      "data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md (comprobación en el navegador del 8 dic 2026: Instagram '📍La laguna, Nuevo Vallarta', publicación del 5 dic 2026; Tino's La Laguna sí abre)",
+      "https://www.instagram.com/mariscostinos/ (con sesión, 8 dic 2026: publicación del 1 dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mariscostinos, \"La laguna, Nuevo Vallarta\" en el perfil (también da el 322 307 3441), publicación del 1 dic 2026. Google no lo marca cerrado. Se deja el WhatsApp de su página de reservas. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. La de El Pitillal (mariscos-tinos-pitillal) sigue en pendientes por 'cerrado temporalmente'; esta es la sucursal que hoy pone por delante su Instagram. El teléfono del Instagram (322 307 3441) es el de Pitillal; se puso el WhatsApp de La Laguna de la página de reservas. Solo dos etiquetas aplican (como en la de Pitillal)."
+  },
+  {
+    "slug": "punta-mercedes",
+    "name": "Punta Mercedes",
+    "category": "Restaurants",
+    "neighborhood": "puntaMita",
+    "address": "Avenida El Anclote 14, Punta de Mita, 63734 Bahía de Banderas, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante de cocina a la leña sobre la avenida El Anclote, en el pueblo de Punta de Mita, con mesas al aire libre junto al agua. Del horno salen pizzas y pan de la casa, y de la parrilla cortes, pescados y mariscos; también hay pastas y una cava de más de doscientas etiquetas. Las mesas de afuera dan al atardecer sobre la bahía. Para una cena sin formalidades fuera de los resorts de Punta Mita.",
+    "description_en": "Wood-fired restaurant on Avenida El Anclote in the village of Punta de Mita, with outdoor tables by the water. The oven turns out pizzas and house-made bread, and the grill handles steaks, fish and seafood; there are pastas too, and a cellar of more than two hundred wine labels. The outdoor tables face the sunset over the bay. Good for a casual dinner outside the Punta Mita resorts.",
+    "price_range": 3,
+    "phone": "+52 329 291 6387",
+    "website": "https://puntamercedes.mx",
+    "instagram": "@puntamercedes",
+    "facebook": "https://www.facebook.com/profile.php?id=100063542681600",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "frente al mar",
+      "cortes",
+      "italiana",
+      "internacional"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://puntamercedes.mx (sitio oficial: Anclote No. 14, Punta de Mita; teléfono (329) 291 6387; reservaciones@puntamercedes.mx; cocina con horno de leña: pizzas, pan de la casa, platillos de temporada; más de 200 etiquetas de vino; reservas por OpenTable o teléfono; enlaza Instagram @puntamercedes y Facebook profile.php?id=100063542681600)",
+      "https://www.opentable.com/r/punta-mercedes-nayarit (página de reservas: Anclote #14, 63734; steakhouse y cortes, cocina campestre; reseñas del 30 may, 2 jul, 11 jul, 23 jul, 31 jul, 20 oct, 14 nov y 16 nov 2026)",
+      "https://travelsort.com/punta-mercedes-restaurant-review-punta-mita (Travelsort, 10 abr 2022: pizzas y pastas, carnes y mariscos a la leña, mesas afuera junto al agua con vista al atardecer)",
+      "https://www.instagram.com/puntamercedes/ (con sesión, 8 dic 2026: dirección y teléfono en el perfil; publicación del 5 oct 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @puntamercedes, \"Anclote 14, Punta De Mita\" y RSVP (329) 291 6387 en el perfil; publicación con @livepuntamita del 5 oct 2026 y propias de abril de 2026. Google no lo marca cerrado. Dirección: El Anclote 14 (perfil y sitio). Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Punta de Mita (hoy solo Tuna Blanca). No es de hotel. El sitio dice 'Desde 2020' (no se usó en la descripción). No se usaron los premios de TripAdvisor."
+  },
+  {
+    "slug": "la-rustica-sayulita",
+    "name": "La Rustica Sayulita",
+    "category": "Restaurants",
+    "neighborhood": "sayulita",
+    "address": "Av. Revolución 40C, Centro, 63734 Sayulita, Nay.",
+    "latitude": 20.869389,
+    "longitude": -105.4404718,
+    "description_es": "Restaurante al aire libre en la avenida Revolución, a unos pasos de la plaza de Sayulita. Lo fundó en 2013 Rodrigo, nacido y criado en el pueblo, y su fuerte es la pizza al horno de leña, junto con pastas, ensaladas y mariscos; el bar sirve margaritas, cócteles y cerveza artesanal local. Tiene una sucursal en Punta de Mita. Para cenar en el centro del pueblo después de un día de playa o surf.",
+    "description_en": "Open-air restaurant on Avenida Revolución, steps from the plaza in Sayulita. Rodrigo, born and raised in town, founded it in 2013; it's known for wood-fired pizza, along with pastas, salads and seafood, and the bar pours margaritas, cocktails and local craft beer. There's a second location in Punta de Mita. Good for dinner in the middle of town after a day of beach or surf.",
+    "price_range": 2,
+    "phone": "+52 322 100 7379",
+    "website": "https://www.larusticasayulita.com",
+    "instagram": "@larusticasayulita",
+    "facebook": null,
+    "open_hours": "Lunes a domingo, 16:30–23:00",
+    "operator": null,
+    "tags": [
+      "italiana",
+      "mariscos",
+      "internacional"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.larusticasayulita.com (sitio oficial: Av Revolución 40C, Centro, 63734 Sayulita; +52 322 100 7379; lunes a domingo 4:30–11:00 PM; menús de comida, cena y bebidas; 'Visit our Punta de Mita location' → larusticamita.com)",
+      "https://www.larusticasayulita.com/en/about (fundado por Rodrigo, nacido y criado en Sayulita, en abril de 2013; pizza a la leña, ensaladas, pasta y mariscos; cócteles, margaritas y cerveza artesanal local; La Rústica Punta Mita abrió a fines de 2020)",
+      "https://destinationlesstravel.com/best-restaurants-in-sayulita-mexico/ (guía 'Updated: February 12, 2026': La Rustica, mejor pasta y cocina italiana, en el centro a metros de la plaza)",
+      "https://www.openstreetmap.org/node/6814675485 (coordenadas: 'La Rustica Sayulita')",
+      "https://www.instagram.com/larusticasayulita/ (con sesión, 8 dic 2026: enlaza su sitio; publicación del 27 nov 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @larusticasayulita (\"Sayulita Downtown Restaurant\", enlaza larusticasayulita.com), publicación del 27 nov 2026. Google no lo marca cerrado. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. Sayulitalife dice que el mismo grupo tiene el bar de azotea Hula Sayulita (no se investigó). La sucursal de Punta de Mita (Av. El Anclote 222a, larusticamita.com) queda en pendientes."
+  },
+  {
+    "slug": "sandrinas",
+    "name": "Sandrina's",
+    "category": "Restaurants",
+    "neighborhood": "bucerías",
+    "address": "Lázaro Cárdenas 33, entre Morelos y Galeana, Col. Las Palmas, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante de cocina griega y mediterránea en la calle Lázaro Cárdenas de Bucerías, a unos pasos de la playa. Lo abrieron en 2001 Sandrina y Andrés, canadienses, y lo siguen llevando con su familia; se cena en un patio-jardín con velas y obra de arte, y al lado tienen una boutique de cerámica y vidrio. También organizan clases de pintura y catas de vino. Para una cena tranquila en pareja o con amigos en Bucerías.",
+    "description_en": "Greek and Mediterranean restaurant on Lázaro Cárdenas street in Bucerías, steps from the beach. Canadians Sandrina and Andrés opened it in 2001 and still run it with their family; dinner is served in a candlelit garden courtyard filled with art, and there's a boutique of ceramics and glassware next door. They also host painting classes and wine tastings. Good for a quiet dinner as a couple or with friends in Bucerías.",
+    "price_range": 2,
+    "phone": "+52 329 298 0273",
+    "website": "https://sandrinas.com",
+    "instagram": "@sandrinas_restaurant",
+    "facebook": "https://www.facebook.com/p/Sandrinas-Restaurant-and-Boutique-100063673388104/",
+    "open_hours": "Miércoles a domingo desde las 17:00 (lunes y martes cerrado)",
+    "operator": null,
+    "tags": [
+      "internacional",
+      "romántico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://sandrinas.com (sitio oficial 'Sandrinas – Restaurant & Boutique': especialidades griegas y sabores mediterráneos en un patio-jardín a pasos de la playa en Bucerías; desde 2001; lo llevan los canadienses Sandrina y Andrés con su familia; clases de arte, catas de vino, música en vivo, boutique)",
+      "https://sandrinas.com/?page_id=16 (página INFO: Lazaro Cardenas No. 33, Col. Las Palmas, Bucerías, CP 63732; tel. 329-298-0273, reservas después de las 2:00; sandrinasrestaurant@gmail.com; abre a las 5:00 de miércoles a domingo, lunes y martes cerrado)",
+      "https://www.tripadvisor.com/Restaurant_Review-g657267-d1673742-Reviews-Sandrina_s-Bucerias_Pacific_Coast.html (reseñas de ene, feb, mar, abr, jul, ago, oct y nov 2026; listado gestionado por el negocio; Lázaro Cárdenas 33, entre Morelos y Galeana)",
+      "https://www.fodors.com/world/mexico-and-central-america/mexico/puerto-vallarta/restaurants/reviews/sandrinas-176220 (Fodor's: patio trasero con velas y lucecitas)",
+      "https://www.instagram.com/sandrinas_restaurant/ (con sesión, 8 dic 2026: enlaza sandrinas.com; publicación del 25 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @sandrinas_restaurant (\"Open 2001, Mediterranean restaurant in Bucerias\", enlaza sandrinas.com), publicación del 25 nov 2026. Google no lo marca cerrado. Su Instagram tiene una sección de clases de cocina: no se encontró en plataformas. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. No hay etiqueta para griega o mediterránea en el vocabulario: se usó 'internacional'. Las clases de pintura ('Arte y Vino') se venden en su propio sitio, no en plataformas."
+  },
+  {
+    "slug": "luna-luna-bucerias",
+    "name": "Luna Luna",
+    "category": "Restaurants",
+    "neighborhood": "bucerías",
+    "address": "Francisco I. Madero 220, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Restaurante de desayunos y comidas mexicanas en la calle Madero de Bucerías, a unas cuadras de la playa. Lo abrieron Karla y Alex cuando se mudaron de Guadalajara al pueblo, y lleva más de diez años sirviendo huevos rancheros, chilaquiles, sopes y tortas en un jardín. Solo abre de mañana a media tarde. Para un desayuno sin prisas antes de ir a la playa de Bucerías.",
+    "description_en": "Mexican breakfast and lunch spot on Madero street in Bucerías, a few blocks from the beach. Karla and Alex opened it after moving from Guadalajara, and for more than ten years it has served huevos rancheros, chilaquiles, sopes and sandwiches in a garden setting. It's open from morning to mid-afternoon only. Good for an unhurried breakfast before heading to the beach in Bucerías.",
+    "price_range": 1,
+    "phone": "+52 322 171 1692",
+    "website": "https://www.lunalunabucerias.com",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/lunaluna.bucerias",
+    "open_hours": "Martes a domingo, 8:30–14:30 (lunes cerrado)",
+    "operator": null,
+    "tags": [
+      "desayunos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.lunalunabucerias.com (sitio oficial, © 2020: Francisco I. Madero #220, Bucerías, 63732; tel. 322 171 1692; martes a domingo 8:30 am–2:30 pm, lunes cerrado; desayuno y comida mexicanos: huevos rancheros, tacos, sopes, tortas; Karla y Alex se mudaron de Guadalajara; más de diez años; enlaza Facebook /lunaluna.bucerias e Instagram /luna.luna.bucerias)",
+      "https://www.tripadvisor.com/--d2146571.html (238 reseñas; la más reciente de ene 2026; desayuno y comida en un jardín a unas cuadras de la playa, chilaquiles)",
+      "https://wanderlog.com/place/details/1682302/luna-luna (restaurante de desayunos; huevos rancheros, sopes, chorizo de la casa)",
+      "https://www.facebook.com/lunaluna.bucerias (con sesión, 8 dic 2026: dirección, teléfono; publicación del 24 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Francisco I. Madero 220, Bucerías; WhatsApp 322 171 1692; publicación del 24 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. Es el más débil del lote en evidencia: si en el navegador no hay nada de la temporada 2026–2027, pasa a pendientes. Slug con '-bucerias' porque 'luna-luna' es genérico."
+  },
+  {
+    "slug": "tacos-junior-bucerias",
+    "name": "Tacos Junior",
+    "category": "Restaurants",
+    "neighborhood": "bucerías",
+    "address": "Av. Héroes de Nacozari 5, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Taquería nocturna sobre la avenida Héroes de Nacozari, la carretera que cruza Bucerías. Es conocida por sus tacos al pastor con un toque de piña y por abrir de noche hasta la madrugada, con mesas sencillas y precios de barrio. Se paga en efectivo. Para cenar tacos como los de aquí en Bucerías; si vas caminando desde la playa, conviene llegar antes de que oscurezca o tomar un taxi.",
+    "description_en": "Late-night taquería on Avenida Héroes de Nacozari, the highway that runs through Bucerías. It's known for tacos al pastor with a hint of pineapple and for staying open late into the night, with simple tables and neighborhood prices. Cash only. Good for a local-style taco dinner in Bucerías; if you're walking from the beach, go before dark or take a cab.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": "@tacos__junior__taquerias",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "tacos",
+      "mexicana",
+      "económico"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/2806690/tacos-junior (Av. Héroes de Nacozari 5, 63732 Bucerías; no marcado como cerrado; abre todos los días de tarde a 2 AM; reseñas de Google del 16 jun y 3 oct 2026; un reseñista recomienda ir de día o en taxi)",
+      "https://www.airbnb.com/things-to-do/places/4962098 (recomendaciones: tacos al pastor con piña, abre de noche hasta la madrugada, precios bajos)",
+      "https://wanderlog.com/place/details/1014751/taco-junior (sucursal de La Cruz: solo efectivo)",
+      "https://www.instagram.com/tacos__junior__taquerias/ (con sesión, 8 dic 2026: sucursales en Bucerías y La Cruz; publicación del 5 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram oficial abierto con sesión: @tacos__junior__taquerias (sucursales en Bucerías, La Cruz de Huanacaxtle y otras), publicación del 5 nov 2026. Su teléfono es para eventos: no se puso. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. Entra con dudas: sin canales oficiales. Slug con '-bucerias' por si después entra la de La Cruz. Solo dos etiquetas aplican."
+  },
+  {
+    "slug": "mr-and-mrs-fish",
+    "name": "Mr. & Mrs. Fish",
+    "category": "Restaurants",
+    "neighborhood": "bucerías",
+    "address": "Miguel Hidalgo 12, Centro, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Pequeña marisquería en la calle Hidalgo, en el centro de Bucerías, atendida por personal que habla inglés y español. Se piden el fish and chips, los tacos de pescado y de camarón y el pescado entero a la parrilla con mojo de ajo. Abre sobre todo en temporada alta y cierra en los meses de menos turismo. Para una comida informal de mariscos a unas cuadras de la playa.",
+    "description_en": "Small seafood spot on Hidalgo street in central Bucerías, with staff who speak both English and Spanish. Go for the fish and chips, the fish and shrimp tacos, or a whole grilled fish with garlic mojo. It opens mainly in high season and closes during the slower months. Good for a casual seafood lunch a few blocks from the beach.",
+    "price_range": 2,
+    "phone": "+52 322 138 9581",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Mr.FishBucerias/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "mariscos",
+      "tacos"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://wanderlog.com/place/details/2806697 (Mr. & Mrs. Fish, Miguel Hidalgo 12, Centro, 63732 Bucerías; de lunes a sábado al mediodía, domingo cerrado; un reseñista dice que cierra en temporada baja; reseñas de Google del 10 ene, 12 abr, 5 may y 23 jun 2026; fish and chips, tacos de pescado, personal bilingüe)",
+      "https://fr.airbnb.ca/things-to-do/places/3061967 (12 Miguel Hidalgo, Bucerías; pescado entero con mojo de ajo, tacos de pescado y camarón)",
+      "https://www.facebook.com/Mr.FishBucerias/ (con sesión, 8 dic 2026: dirección, teléfono; publicaciones de oct–nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Miguel Hidalgo 12, Bucerías; teléfono 322 138 9581; publicaciones de fines de oct e inicios de nov 2026 (Día de Muertos). Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026 La auditoría lo encontró al buscar 'Tacos y Mariscos La Flor de Bucerías' (tacos-y-mariscos-la-flor-de-bucerias, cerrada: nombre, dirección en Hidalgo 18 y teléfono inventados). No es el mismo lugar, así que es ficha nueva y no se reusa ese slug. Entra con dudas: sin canales oficiales."
+  }
+]

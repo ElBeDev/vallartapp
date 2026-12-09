@@ -37,5 +37,589 @@
     ],
     "verified_at": null,
     "notes": "8 dic 2026, fuera de la carga: no se pudo confirmar que siga operando y es un club de desnudos; falta decidir si entra en la guía. Si entra: zona centro (Morelos 101 está al norte del Cuale), nombre \"Antropology\" como lo escriben su Instagram, OSM y los directorios. La ficha de la base (VM-B005) traía datos inventados: Col. Emiliano Zapata, \"three levels, pop, Latin and circuit\", teléfono +52 322 222 1671, Instagram @anthropologypv, horario."
+  },
+  {
+    "slug": "la-vaquita",
+    "name": "La Vaquita",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Paseo Díaz Ordaz (malecón), Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.611474,
+    "longitude": -105.234307,
+    "description_es": "Antro abierto hacia el mar en el malecón de Puerto Vallarta, del grupo Mandala, a unos pasos de Mandala y Zoo. Se reconoce por la decoración de vacas y por su ambiente de fiesta sin formalidades: tragos de litro, la gente bailando en las mesas y música de reguetón, hip hop y R&B. Las noches de domingo son de barra libre. Para grupos jóvenes que salen a bailar al malecón.",
+    "description_en": "Open-air nightclub facing the sea on the Puerto Vallarta Malecón, run by the Mandala group a few steps from Mandala and Zoo. You'll know it by the cow-print decor and the no-frills party vibe: liter-sized drinks, people dancing on the tables, and reggaeton, hip hop and R&B. Sunday nights are open bar. For young groups heading out to dance on the Malecón.",
+    "price_range": 2,
+    "phone": "+52 56 4980 2193",
+    "website": "https://mandalatickets.com/en/vallarta/disco/la-vaquita",
+    "instagram": "@vaquitavallarta",
+    "facebook": null,
+    "open_hours": "Viernes a domingo, 20:00–04:00",
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://mandalatickets.com/en/vallarta/disco/la-vaquita (página oficial: antro al aire libre frente al mar en el malecón, decoración de vaca, tragos de litro, bailar en las mesas, R&B, hip hop y reguetón, viernes a domingo 20:00–04:00, barra libre los domingos, Instagram vaquitavallarta, WhatsApp +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta (boletera oficial del grupo Mandala: Chicabal Sunset Club, La Santa, La Vaquita, Mandala y Rakata; WhatsApp general +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta/events (eventos semanales de Mandala, La Santa, La Vaquita y Rakata, sin fechas; evento de Año Nuevo 'Mita Sounds NYE 2027' en Punta de Mita)",
+      "https://mexiconewsdaily.com/travel/night-owls-guide-best-bars-and-clubs-in-puerto-vallarta/ (29 sep 2024: La Vaquita, Zoo y Mandala, antros del malecón)",
+      "https://www.openstreetmap.org/node/3215254759 (coordenadas: 'La Vaquita', junto a Mandala y Zoo)"
+    ],
+    "por_comprobar": [
+      "abierto en 2026: la única evidencia es la boletera oficial del grupo (vende reservaciones con fecha de dic 2026 y lo lista en 'eventos semanales'); falta una publicación fechada de 2026 en su Instagram",
+      "dirección: la página oficial no da número; un listado de Airbnb da Paseo Díaz Ordaz 610"
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). El teléfono es el WhatsApp de la boletera, el mismo que se usó en Mandala."
+  },
+  {
+    "slug": "rakata-vallarta",
+    "name": "Rakata",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Paseo Díaz Ordaz (malecón), Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Antro de reguetón y música urbana en el malecón de Puerto Vallarta, el más nuevo del grupo Mandala, que también tiene Mandala y La Vaquita a unos pasos. Abre solo viernes y sábado, con barra libre esas noches y mesas que se reservan con anticipación. Piden ir arreglado. Para quien quiere perreo toda la noche en el Centro.",
+    "description_en": "Reggaeton and urban-music nightclub on the Puerto Vallarta Malecón, the newest venue from the Mandala group, which also runs Mandala and La Vaquita a few steps away. It opens only on Fridays and Saturdays, with open bar on those nights and tables you book ahead. Dress to impress. For anyone who wants reggaeton all night downtown.",
+    "price_range": 2,
+    "phone": "+52 56 4980 2193",
+    "website": "https://mandalatickets.com/en/vallarta/disco/rakata",
+    "instagram": "@rakatavallarta",
+    "facebook": "https://www.facebook.com/RakataVallarta",
+    "open_hours": "Viernes y sábado, 20:00–04:00",
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://mandalatickets.com/en/vallarta/disco/rakata (página oficial: antro de reguetón y música urbana en el malecón, viernes y sábado, barra libre, código de vestimenta, Instagram rakatavallarta, Facebook RakataVallarta, WhatsApp +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta (boletera oficial del grupo Mandala: Chicabal Sunset Club, La Santa, La Vaquita, Mandala y Rakata; WhatsApp general +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta/events (eventos semanales de Mandala, La Santa, La Vaquita y Rakata, sin fechas; evento de Año Nuevo 'Mita Sounds NYE 2027' en Punta de Mita)"
+    ],
+    "por_comprobar": [
+      "abierto en 2026: la única evidencia es la boletera oficial del grupo (vende reservaciones con fecha de dic 2026 y lo lista en 'eventos semanales'); falta una publicación fechada de 2026 en su Instagram",
+      "coordenadas: no está en OpenStreetMap",
+      "dirección: la página oficial no da número"
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base)."
+  },
+  {
+    "slug": "la-santa-vallarta",
+    "name": "La Santa",
+    "category": "Bars & Nightlife",
+    "neighborhood": "hotelZone",
+    "address": "Av. Francisco Medina Ascencio 2468, esquina Fluvial Vallarta, Zona Hotelera, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.644749,
+    "longitude": -105.236296,
+    "description_es": "Antro de noche larga sobre el bulevar Medina Ascencio, en la Zona Hotelera, del grupo Mandala. Es el más formal del grupo: piden ropa elegante, hay zona con alberca techada, áreas VIP con mesas junto a la pista y DJ con electrónica, pop y éxitos. Abre viernes y sábado y se llena ya pasada la medianoche. Para quien quiere salir arreglado y reservar mesa con su grupo.",
+    "description_en": "Late-night club on Medina Ascencio Boulevard in the Hotel Zone, run by the Mandala group. It is the dressiest of the group's venues: the dress code is elegant, there is an indoor pool area, VIP tables by the dance floor and DJs playing EDM, pop and hits. It opens Fridays and Saturdays and fills up after midnight. For anyone who wants to dress up and book a table with friends.",
+    "price_range": 4,
+    "phone": null,
+    "website": "https://mandalatickets.com/en/vallarta/disco/la-santa",
+    "instagram": "@lasantavallarta",
+    "facebook": null,
+    "open_hours": "Viernes y sábado, 22:00–05:00",
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://mandalatickets.com/en/vallarta/disco/la-santa (página oficial: en la Zona Hotelera, viernes y sábado 22:00–05:00, EDM, pop y Top 40, código de vestimenta elegante, alberca interior, áreas VIP, Instagram lasantavallarta, WhatsApp por enlace bit.ly)",
+      "https://mandalatickets.com/en/vallarta (boletera oficial del grupo Mandala: Chicabal Sunset Club, La Santa, La Vaquita, Mandala y Rakata; WhatsApp general +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta/events (eventos semanales de Mandala, La Santa, La Vaquita y Rakata, sin fechas; evento de Año Nuevo 'Mita Sounds NYE 2027' en Punta de Mita)",
+      "https://mexiconewsdaily.com/travel/night-owls-guide-best-bars-and-clubs-in-puerto-vallarta/ (29 sep 2024: antro exclusivo de la Zona Hotelera, mesas VIP junto a la pista)",
+      "https://www.openstreetmap.org/node/2826991201 (coordenadas: 'LA SANTA', Francisco Medina Ascencio 2478)"
+    ],
+    "por_comprobar": [
+      "abierto en 2026: la única evidencia es la boletera oficial del grupo (vende reservaciones con fecha de dic 2026 y lo lista en 'eventos semanales'); falta una publicación fechada de 2026 en su Instagram",
+      "dirección: OSM dice Medina Ascencio 2478 y los listados 2468, esquina Fluvial Vallarta",
+      "teléfono: la página oficial solo da un enlace de WhatsApp acortado"
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). price_range 4 porque la boletera vende sus mesas desde 11,000 (la moneda no se indica)."
+  },
+  {
+    "slug": "chicabal-sunset-club",
+    "name": "Chicabal Sunset Club",
+    "category": "Bars & Nightlife",
+    "neighborhood": "hotelZone",
+    "address": "Av. Francisco Medina Ascencio 2485, Zona Hotelera, 48333 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Club de playa del grupo Mandala en la Zona Hotelera de Puerto Vallarta, con alberca infinita, camastros y cabañas frente a la bahía. Abre de día los viernes y sábados y la fiesta va subiendo hasta el atardecer con DJ de electrónica y pop; piden ropa de playa arreglada y traje de baño. Para grupos que quieren fiesta de día con vista al mar.",
+    "description_en": "The Mandala group's beach club in Puerto Vallarta's Hotel Zone, with an infinity pool, loungers and cabanas facing the bay. It opens in the daytime on Fridays and Saturdays, and the party builds toward sunset with DJs playing EDM and pop; the dress code is smart beachwear with swimsuits. For groups who want a daytime party with a sea view.",
+    "price_range": 3,
+    "phone": "+52 56 4980 2193",
+    "website": "https://mandalatickets.com/en/vallarta/disco/chicabal",
+    "instagram": "@chicabalsunsetclub",
+    "facebook": null,
+    "open_hours": "Viernes y sábado, 13:00–21:00",
+    "operator": null,
+    "tags": [
+      "en la playa",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://mandalatickets.com/en/vallarta/disco/chicabal (página oficial: club de playa, viernes y sábado 13:00–21:00, EDM, pop y Top 40, código de vestimenta de playa, Instagram chicabalsunsetclub, WhatsApp +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta (boletera oficial del grupo Mandala: Chicabal Sunset Club, La Santa, La Vaquita, Mandala y Rakata; WhatsApp general +52 56 4980 2193)",
+      "https://visitpuertovallarta.com/blog/9-must-visit-beach-clubs-in-puerto-vallarta (13 abr 2023: club de playa con alberca infinita, camastros y cabañas)",
+      "https://www.airbnb.com/things-to-do/places/12516189 (dirección Blvd. Francisco Medina Ascencio 2485; solo como pista, no es fuente oficial)"
+    ],
+    "por_comprobar": [
+      "abierto en 2026: la única evidencia es la boletera oficial del grupo (lo vende para fechas de dic 2026); no sale en sus 'eventos semanales'; falta una publicación fechada de 2026",
+      "coordenadas: no está en OpenStreetMap",
+      "dirección: 2485 sale de Airbnb y de la auditoría; es el mismo número de Plaza Península (McCarthy's); confirmar"
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 ; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). La auditoría lo propuso como el club de playa real que la ficha inventada 'Mandala Beach Club' (VM-B001, mandala-beach-club, cerrada) confundía; no se reúsa ese slug porque era otro nombre y otro lugar inventado."
+  },
+  {
+    "slug": "philos-bar",
+    "name": "Philo's Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "laCruz",
+    "address": "Calle Delfín 15, La Cruz de Huanacaxtle, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.banderasnews.com/1603/ent-great-shows-keep-philos-legacy-alive.htm (mar 2016: dirección Delfín 15, el dueño Philo Hayward había fallecido)",
+      "https://www.vallartadaily.com/philos-bar-in-la-cruz-15-years-of-serving-the-community/ (mar 2015)"
+    ],
+    "por_comprobar": [
+      "Si sigue operando con otro nombre o cerró definitivamente"
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: sin evidencia de 2026. philosbar.com ya no resuelve (DNS), no se encontró página de Facebook del bar (solo 'Philo's La Cruz Real Estate', Calle Delfín 13B), TripAdvisor lo marca CERRADO y las últimas notas de prensa son de 2015–2016. Como opción de música en vivo en La Cruz se propone La Crú Bar de Barrio."
+  },
+  {
+    "slug": "sunsets-beach-bar",
+    "name": "Sunset's Beach Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "bucerías",
+    "address": "Av. del Pacífico 15, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100060329863435",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/profile.php?id=100060329863435 (dirección, teléfono 329 298 2888; última publicación 26 oct 2021)"
+    ],
+    "por_comprobar": [
+      "Si sigue abierto (no hay actividad desde 2021)"
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: la última publicación de su Facebook es del 26 oct 2021 y no se encontró ninguna evidencia fechada en 2026. Teléfono en su Facebook (329 298 2888) no se incluyó porque el lugar no está confirmado como activo."
+  },
+  {
+    "slug": "oye-henrys-beach-bar",
+    "name": "Oye Henry's Beach Bar & Grill",
+    "category": "Bars & Nightlife",
+    "neighborhood": "bucerías",
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [],
+    "por_comprobar": [
+      "Existencia, dirección y redes"
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: no se encontró ningún canal oficial (Facebook sin resultados para 'Oye Henry's'/'Oye Henrys') ni nota fechada en 2026; solo una mención suelta en una guía de playas sin fecha. Puede haber cerrado o cambiado de nombre."
+  },
+  {
+    "slug": "pacifico-beach-club-punta-mita",
+    "name": "Pacifico Beach Club (Punta Mita)",
+    "category": "Bars & Nightlife",
+    "neighborhood": "puntaMita",
+    "address": "Carretera Federal 200 km 19, Punta de Mita, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/search/pages/?q=Pacifico%20Beach%20Club%20Punta%20Mita (clasificado como 'hotel de playa' dentro del desarrollo Punta Mita)",
+      "Búsqueda web: Punta Mita Festival de Jazz 2026, 13–14 nov 2026, en Pacifico Beach Club (Bandsintown)"
+    ],
+    "por_comprobar": [
+      "Buscar en el pueblo de Punta de Mita (Av. El Anclote) un bar de playa o mezcalería independiente con evidencia 2026"
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: no es independiente (club de playa del desarrollo/resort Punta Mita, acceso de socios y huéspedes). No se encontró en Punta de Mita ningún bar de playa o mezcalería independiente con redes activas en 2026: las búsquedas solo dieron bares de hotel (Four Seasons Mez/Dos Catrinas, Conrad, Auberge), restaurantes (El Coral, Lobster Paradise, AJ's Pit Bar-B-Q, El Barracuda) y 'Concha Coastal Bar' sin canal oficial. Punta de Mita queda sin ficha por ahora."
+  },
+  {
+    "slug": "bar-miramar-sayulita",
+    "name": "Bar Miramar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sayulita",
+    "address": null,
+    "latitude": 20.873343,
+    "longitude": -105.435859,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/node/9258560017 (nodo amenity=bar)"
+    ],
+    "por_comprobar": [
+      "Canales oficiales y evidencia 2026"
+    ],
+    "verified_at": null,
+    "notes": "PENDIENTE: no se investigó (ya había 3 fichas fuertes en Sayulita). Solo se tiene el nodo OSM."
+  },
+  {
+    "slug": "yoyo-mos-bucerias",
+    "name": "YoYo Mo's Pizza Sports",
+    "category": "Bars & Nightlife",
+    "neighborhood": "bucerías",
+    "address": "Av. México 17, 63732 Bucerías, Nay.",
+    "latitude": 20.757317,
+    "longitude": -105.341486,
+    "description_es": null,
+    "description_en": null,
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/node/3213020418 (coordenadas)",
+      "Búsqueda de Facebook: 'YoYo Mo's Pizza Sports Bucerias', bar deportivo, Av Mexico 17"
+    ],
+    "por_comprobar": [
+      "Evidencia fechada 2026 en su Facebook",
+      "Si pesa más como pizzería que como bar"
+    ],
+    "verified_at": null,
+    "notes": "PENDIENTE: no se revisaron publicaciones fechadas. Se dejó fuera porque se presenta como pizzería y bar deportivo (Barchelata ya cubre bar deportivo en Bucerías)."
+  },
+  {
+    "slug": "almacen-cocktail-marina-vallarta",
+    "name": "Almacén Cocktail (Marina Vallarta)",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Calle Popa Local 9-10, Nima Bay Shops, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.6677406,
+    "longitude": -105.2496326,
+    "description_es": "Bar de coctelería en los locales de Nima Bay, en Marina Vallarta. Sin evidencia de operación en 2026.",
+    "description_en": "Cocktail bar in the Nima Bay shops in Marina Vallarta. No evidence it is operating in 2026.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": "@almacencocktail",
+    "facebook": "https://www.facebook.com/COCKTAILVALLARTA",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/COCKTAILVALLARTA (perfil oficial: Calle Popa Local #9-10, Nima Bay Shops, CP 48335; teléfono 322 221 2188; enlaza almacencocktail.com; última publicación 2 may 2023 anunciando cambio de página)",
+      "https://www.facebook.com/profile.php?id=100091621812986 (página nueva 'Almacén cocktail', 'Restaurante gastro bar': últimas publicaciones jun–jul 2023)",
+      "https://www.instagram.com/almacencocktail/ (perfil oficial: reservaciones 322 274 0252; publicaciones más recientes de mayo 2023)",
+      "https://www.openstreetmap.org/way/257538104 (edificio 'Nima Bay', centro 20.6677406,-105.2496326)"
+    ],
+    "por_comprobar": [
+      "Sin evidencia fechada de 2026: sus redes se quedaron en 2023 y el dominio almacencocktail.com está a la venta (HugeDomains).",
+      "Teléfono: dos números oficiales distintos (322 221 2188 en Facebook, 322 274 0252 en Instagram); se dejó null.",
+      "Coordenadas: centro del edificio Nima Bay de OSM (la dirección oficial dice 'Nima Bay Shops'); no es el punto exacto del local."
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: sin evidencia de 2026. Facebook e Instagram sin publicaciones desde mediados de 2023 y su dominio está a la venta; probablemente cerrado o sin actividad."
+  },
+  {
+    "slug": "dorothy-vallarta",
+    "name": "Dorothy",
+    "category": "Bars & Nightlife",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2468-B, Zona Hotelera, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Antro en el bulevar Medina Ascencio. Sin evidencia de operación en 2026.",
+    "description_en": "Nightclub on Medina Ascencio Boulevard. No evidence it is operating in 2026.",
+    "price_range": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "antro"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://foursquare.com/v/dorothy-vallarta/5e083ff8a9519900082bc994 (directorio: Blvd Francisco Medina Ascencio 2468; solo referencia de dirección)",
+      "https://www.shazam.com/event/66c56a6d-1f57-4aa5-9985-f49b1d3dc92f (último evento encontrado: 27 mar 2023)",
+      "https://www.facebook.com/dorothy.vta (contenido no disponible) e https://www.instagram.com/dorothy.vta/ (página no disponible), revisados 8 dic 2026"
+    ],
+    "por_comprobar": [
+      "Sin evidencia de 2026; su Facebook e Instagram ya no existen.",
+      "Relación con el grupo Mandala no confirmada en ninguna fuente."
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: sin evidencia de 2026. Sus perfiles oficiales (dorothy.vta en Facebook e Instagram) ya no están disponibles y el último evento fechado es de mar 2023. Posiblemente cerrado."
+  },
+  {
+    "slug": "brando-s-bar",
+    "name": "Brando's Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Calle Popa Local 11, Muelle J, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Bar & grill frente al muelle J de Marina Vallarta que se presenta como el más antiguo de la marina; pasan Liga MX y otros deportes. Opera en 2026, pero es sobre todo restaurante.",
+    "description_en": "Bar & grill by Dock J in Marina Vallarta that bills itself as the oldest on the marina; it shows Liga MX and other sports. Operating in 2026, but mostly a restaurant.",
+    "price_range": 2,
+    "phone": "+52 322 270 0030",
+    "website": "https://brandosbar.com",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/brandosbarvallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://brandosbar.com (sitio oficial: 'Restaurant Bar & Grill', Popa St Local 11, Dock J; teléfono 322 270 0030; info@brandosbar.com; enlaza instagram.com/brandosbar y facebook.com/brandosbarvallarta; archivo de menú 'febrero-06-26')",
+      "https://www.facebook.com/brandosbarvallarta (perfil oficial 'Bar & Grill': teléfono 322 270 0030; publicación del 2 ago 2026 sobre Liga MX)",
+      "https://www.vallartatoday.com/puerto-vallarta-dining-news/21-vallarta-bars-beer-tequila/9024-flavors-and-tunes-at-brando-s-bar-a-taste-of-puerto-vallarta (contexto: música en vivo; sin fecha)"
+    ],
+    "por_comprobar": [
+      "Instagram @brandosbar enlazado en su sitio, no revisado en el navegador.",
+      "Coordenadas: no está en OSM; null.",
+      "Un comentario del 12 oct 2026 en su Facebook pregunta si ese día abrirían: confirmar días de operación."
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO (por tipo, no por cierre): sí hay evidencia de 2026 (Facebook 2 ago 2026; menú de feb 2026), pero el propio sitio lo define como 'Restaurant Bar & Grill' y enfatiza la comida; es sobre todo restaurante. El candidato venía como 'Brandon's Bar': el nombre real es Brando's. Hay un 'Brandon's Bar' en un directorio con dirección en la Zona Romántica (Rodolfo Gómez 157) que no se investigó."
+  },
+  {
+    "slug": "el-faro-marina-vallarta",
+    "name": "El Faro Marina Vallarta",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Av. Paseo de la Marina 245, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Bar en lo alto del faro de Marina Vallarta con vista a la marina. Hoy se presenta como experiencia culinaria; evidencia de 2026 débil.",
+    "description_en": "Bar at the top of the Marina Vallarta lighthouse with marina views. It now markets itself as a dining experience; weak 2026 evidence.",
+    "price_range": 3,
+    "phone": "+52 322 104 5542",
+    "website": null,
+    "instagram": "@elfaromarinavallarta",
+    "facebook": "https://www.facebook.com/ElFaroMarinaVallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/ElFaroMarinaVallarta (perfil oficial, categoría 'Bar': Av. Paseo de la Marina 245, CP 48335; Instagram elfaromarinavallarta; teléfono 322 104 5542 en sus publicaciones de feb y nov 2025; 'experiencia culinaria'; solo cambio de portada el 27 oct 2026)"
+    ],
+    "por_comprobar": [
+      "Evidencia de 2026 solo un cambio de foto de portada (27 oct 2026); no hay publicaciones ni reseñas fechadas 2026 revisadas.",
+      "Hay una página aparte 'Chef 36 by El Faro Marina Vallarta' (restaurante): ver si el bar sigue siendo bar o ya es restaurante.",
+      "Coordenadas: el faro no aparece como man_made=lighthouse en OSM en esa zona; null."
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO por ahora: evidencia de 2026 insuficiente (solo actualización de portada del 27 oct 2026) y ahora se presenta como experiencia culinaria/restaurante. Vale la pena revisarlo en el navegador: es un lugar clásico de la marina."
+  },
+  {
+    "slug": "chappy-s-sports-bar",
+    "name": "Chappy's Sports Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Calle Ancla Local 1, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.6629502,
+    "longitude": -105.2524535,
+    "description_es": "Bar deportivo en Marina Vallarta. Sin evidencia de operación en 2026.",
+    "description_en": "Sports bar in Marina Vallarta. No evidence it is operating in 2026.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100054450432193",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/profile.php?id=100054450432193 (perfil 'Chappys sports bar': calle Ancla local 1, CP 48335; última actividad 19 ago 2020)",
+      "https://www.openstreetmap.org/node/8484900618 (\"Chappy's Sport's Bar\", Paseo de la Marina, 20.6629502,-105.2524535)"
+    ],
+    "por_comprobar": [
+      "Sin evidencia de 2026.",
+      "OSM lo ubica en Paseo de la Marina y Facebook en calle Ancla local 1."
+    ],
+    "verified_at": null,
+    "notes": "DESCARTADO: encontrado en OSM durante la búsqueda; su Facebook no publica desde 2020 y no hay evidencia de 2026."
+  },
+  {
+    "slug": "bruma-cafe-cocktails",
+    "name": "Bruma Café & Cocktails",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Calle Mástil 11, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Café-bar chiquito en Marina Vallarta, a pasos de los muelles de donde salen los paseos en barco, con vista parcial a la marina. Abrió en noviembre de 2025 y sus dueños son gay; en la mañana es café y pan horneado ahí mismo, y en la tarde pasa a carajillos, espresso martinis, spritz y vino por copa. Es buena parada antes o después de un tour en barco y un lugar tranquilo y abierto a la comunidad LGBT+.",
+    "description_en": "Small café-bar in Marina Vallarta, steps from the docks where the boat tours leave, with a partial view of the marina. It opened in November 2025 and is gay-owned; mornings are about coffee and pastries baked in-house, and in the afternoon it moves on to carajillos, espresso martinis, spritzes and wine by the glass. A good stop before or after a boat trip and a relaxed, LGBT+-welcoming spot.",
+    "price_range": 2,
+    "phone": "+52 341 105 6465",
+    "website": "https://www.bruma-cafe.com",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/BrumaCafeBar",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://outandaboutpv.com/new-gay-owned-business-brings-coffee-cocktails-and-community-to-the-marina/ (25 nov 2025: apertura en la primera semana de nov 2025, Calle Mástil 11, dueños Alfonso Vargas y Philip Manly, carta de café, carajillos, espresso martinis, vino, cerveza, cócteles y panadería propia)",
+      "https://www.bruma-cafe.com (sitio oficial: Calle Mástil 11; teléfono +52 341 1056465; correo info@bruma-cafe.com; espresso en la mañana y spritz en la tarde; enlaza Facebook BrumaCafeBar)",
+      "https://www.facebook.com/BrumaCafeBar (perfil oficial: Mástil 11, Marina Vallarta, CP 48335; teléfono 341 105 6465; publicaciones del 1, 4 y 26 nov 2026)",
+      "https://outxout.com/venue/brumacafcocktailspuertovallarta (directorio LGBT+: 'gay-owned café and cocktail bar'; solo para la etiqueta, no para contacto)",
+      "https://www.tripadvisor.com/Restaurant_Review-g150793-d34033930-Reviews-BRUMA_cafe_cocktails-Puerto_Vallarta.html (solo evidencia de operación: reseñas de ene y abr 2026)"
+    ],
+    "por_comprobar": [
+      "Coordenadas: no está en OpenStreetMap ni hay edificio con Mástil 11; null.",
+      "Instagram: el sitio y el Facebook enlazan @bruma_coffee_bar, pero esa cuenta no existe en Instagram (página no disponible); null.",
+      "Dirección: un resultado de búsqueda cita la página de contacto del sitio con 'Paseo de la Marina 3 Local 11' (la página dio error 500); todo lo demás dice Calle Mástil 11.",
+      "Horario: el artículo de nov 2025 da L–V 7–21 h y S–D 8–21 h, pero no aparece en canales oficiales; null.",
+      "Es más café que bar (Facebook lo clasifica como 'Cafetería') y cierra temprano; decidir si cabe en Bars & Nightlife."
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, a pendientes por tipo, no por cierre: sí opera (Facebook 1, 4 y 26 nov 2026), pero es sobre todo cafetería (Facebook lo clasifica como 'Cafetería') y cierra temprano; falta decidir si cabe en Bars & Nightlife. Opera en 2026: publicaciones en su Facebook oficial del 1, 4 y 26 nov 2026 (Thanksgiving); reseñas en TripAdvisor de ene y abr 2026 (la de abr 2026 menciona espresso martinis). LGBT+: negocio de dueños gay según Out & About PV y listado en Out x Out; organizó un Gay+ Mixer con Vallarta Yacht Rentals (dic 2025). El teléfono es lada 341 (celular). price_range estimado."
+  },
+  {
+    "slug": "strana",
+    "name": "Strana",
+    "category": "Bars & Nightlife",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2125 (km 3), Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Antro grande sobre el bulevar Medina Ascencio, en la Zona Hotelera de Puerto Vallarta, de los de mesa con botella y DJ. Lo que suena es sobre todo house y electrónica comercial, y los fines de semana se llena de gente local y turistas que salen de fiesta. Es para bailar hasta la madrugada; si buscas platicar tranquilo, no es aquí. Ve arreglado y reserva mesa si van en grupo.",
+    "description_en": "Big nightclub on Medina Ascencio Boulevard in Puerto Vallarta's Hotel Zone, the table-and-bottle-service kind with DJs. The sound is mostly house and commercial electronic music, and it fills up with locals and visitors on weekend nights. It is a place to dance until the early hours, not to chat quietly. Dress up and book a table if you are going as a group.",
+    "price_range": 3,
+    "phone": "+52 322 107 5324",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/StranaPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/StranaPV (perfil oficial 'Strana', 69 mil seguidores: Av Francisco Medina Ascencio Km 3, CP 48333; teléfono/WhatsApp 322 107 5324; publicaciones diarias del 3 al 7 dic 2026 con música house/comercial)",
+      "https://www.facebook.com/profile.php?id=100067046665530 (segunda página 'STRANA NightClub Puerto Vallarta': Blvd. Francisco Medina Ascencio 2125, CP 48333; teléfono 322 137 0093; enlaza strana.mx; sin publicaciones visibles)",
+      "https://www.tripadvisor.com/Attraction_Review-g150793-d4116400-Reviews-Strana-Puerto_Vallarta.html (solo evidencia de operación: reseñas fechadas ene, may, nov y dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Fuera del lote el 8 dic 2026: opera (Facebook con publicaciones diarias de dic 2026), pero en su Facebook hay quejas de discriminación en la puerta. Falta decidir si entra en la guía. Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Opera en 2026: publicaciones en su Facebook oficial del 3, 4, 5, 6 y 7 dic 2026; reseñas en TripAdvisor de nov y dic 2026. Ojo editorial: en las opiniones del Facebook (hace ~10–11 semanas) hay quejas de discriminación en la puerta; revisar antes de recomendarlo. No es LGBT+. No es el mismo lugar que ninguna de las fichas cerradas. price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: Strana no está en OpenStreetMap (Overpass y Nominatim sin resultado); null. / Instagram: no se encontró cuenta oficial enlazada (instagram.com/stranapv no existe). / Sitio web: strana.mx (enlazado en la página secundaria) no devolvió contenido. / Teléfono: dos páginas oficiales con números distintos (322 107 5324 en la principal, 322 137 0093 en la secundaria); se usó el de la principal. / Mención de techo retráctil y fuegos artificiales solo en reseñas de terceros; no se puso en la descripción. / Precio estimado (3): servicio de mesa/botella; las páginas de Facebook lo marcan $$$ y $$$$."
   }
 ]

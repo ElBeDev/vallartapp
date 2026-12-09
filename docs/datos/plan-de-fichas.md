@@ -12,18 +12,18 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 
 ## 1. Dónde estamos
 
-| Categoría (base) | En la web | Antes (7 dic) | Hoy: abiertas (verificadas), 8 dic 2026 | Meta (fase 1) | Paga comisión por |
+| Categoría (base) | En la web | Antes (7 dic) | Hoy: abiertas (verificadas), 8 dic 2026 (noche) | Meta (fase 1) | Paga comisión por |
 | --- | --- | --- | --- | --- | --- |
 | `Hotels` | Hoteles | 7 | 58 (58) | **40** ✅ | Booking (CJ), Expedia, Hoteles.com, Vrbo |
 | `Activities` | Tours y actividades | 10 | 33 (31) | **40** | Civitatis, GetYourGuide, Viator |
 | `Yacht Rentals` | Yates y lanchas | 5 | 10 (10) | **15** | GetYourGuide, Viator, Civitatis |
 | `Beaches` | Playas | 6 | 25 (25) | **25** ✅ | No paga directo: lleva a tours y hoteles de su zona |
-| `Restaurants` | Restaurantes | 43 | 49 (38) | **60** | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
-| `Bars & Nightlife` | Bares | 36 | 14 (13) | **36** (revisar) | Igual que restaurantes. **Nunca Booking** |
+| `Restaurants` | Restaurantes | 43 | 64 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
+| `Bars & Nightlife` | Bares | 36 | 31 (24) | **36** (revisar) | Igual que restaurantes. **Nunca Booking** |
 | `Spas & Wellness` | Spas | 5 | 6 (3) | **15** | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
 | `Shopping` | Compras | 5 | 10 (8) | **15** | No paga directo |
 | `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
-| **Total** | | **122** | **213 (193)** | **~255** | |
+| **Total** | | **122** | **245 (210)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:
 - Varios son genéricos o inventados ("Whale Watching PV", "Vallarta Car Rental", "Moto Rent PV", "Sport Fishing Charter PV").
@@ -263,7 +263,7 @@ Barco pirata Marigalante, catamaranes de Vallarta Adventures, yates privados por
 
 Fotos de Wikimedia (varias ya están en el sitio).
 
-### Restaurantes (meta 60: hoy 49, ver la auditoría del 8 dic 2026)
+### Restaurantes (meta 60: hoy 64, ver la auditoría del 8 dic 2026)
 
 Clásicos que faltan: La Leche, El Arrayán, Pancho's Takos, Joe Jack's Fish Shack, Marisma Fish Taco, Mariscos Tino's, Fredy's Tucan, Coco's Kitchen, El Barracuda. Más restaurantes en Bucerías, La Cruz, Sayulita y San Pancho, porque hoy casi todo es de Puerto Vallarta.
 
@@ -297,7 +297,7 @@ Las arrendadoras del aeropuerto (con el enlace de Discover Cars a PVR cuando se 
 | 7 | Playas (25) | ✅ 7 dic: 25 cargadas y verificadas |
 | 8 | Hoteles, lote 3: Punta de Mita, Sayulita, solo en lancha, sierra (~10) | ✅ 7 dic: 17 cargados y verificados |
 | 9 | Yates, spas, compras, autos | ✅ 7 dic: 34 cargados (28 verificados, 6 sin verificar); 5 en `pendientes.json` |
-| 10 | Restaurantes: auditoría + 17 nuevos | ✅ 8 dic: auditados los 79 restaurantes y bares (`data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md`); cargados 49 restaurantes (38 verificados; 18 nuevos) y 14 bares (13 verificados); cerradas 33 fichas. Faltan 11 restaurantes para la meta y reponer bares |
+| 10 | Restaurantes: auditoría + 17 nuevos | ✅ 8 dic: auditados los 79 restaurantes y bares (`data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md`); cargados 49 restaurantes (38 verificados; 18 nuevos) y 14 bares (13 verificados); cerradas 33 fichas. Esa misma noche: 15 restaurantes (`restaurantes/lote-03-nuevos.json`) y 17 bares (`bares/lote-02-nuevos.json`) más. Meta de restaurantes cumplida |
 | 11 | Pedir fotos a los negocios (plantilla de correo o WhatsApp) para reemplazar los respaldos | ⬜ |
 
 Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría). Su resultado es el JSON del paso 1 de la sección 8, con fuentes y `verified_at: null`; después se corrobora en el navegador (paso 2) y se revisa con el script antes de cargar.
@@ -313,6 +313,7 @@ Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría
 | 7 dic 2026 | Playas (`playas/lote-01-playas.json`) | 25 (6 actualizadas, 19 nuevas: VM-P007 a P025) | — | Fotos revisadas a ojo en el navegador. "Tiene Bandera Azul" pasó a "ha tenido" (no se confirmó la de esta temporada). `playa-punta-mita` ahora es Playa El Anclote |
 | 7 dic 2026 | Yates, spas, compras y autos (`*/lote-01.json`) | 34 (28 verificadas) | 3 Civitatis | Marigalante confirmado: se hundió el 10 oct 2025 y opera el Marigalante II. Sin verificar: Terra Noble, spa del Sheraton, Yoga Vallarta, Olas Altas Farmers' Market, Colectika y Gecko. Fuera (`pendientes.json`): dos de solo Airbnb, Sayulita Yoga Center, La Isla y Art & Market. Cerradas 10 genéricas (Y001, Y002, Y004, S003–S005, A001, A002, A004, C003) |
 | 8 dic 2026 | Restaurantes y bares (`restaurantes/lote-01-auditoria.json`, `restaurantes/lote-02-nuevos.json`, `bares/lote-01-auditoria.json`) | 63 (45 actualizadas, 18 nuevas: VM-R044 a R061); 51 verificadas | — (ninguno vende su propia experiencia en plataformas) | Contacto de la base casi todo inventado: se sacó de nuevo de su Instagram, Facebook o sitio, comprobados en el navegador. Fredy's Tucán y Coco's Kitchen pasan a restaurantes. 12 sin verificar por coordenadas (no están en OSM) y Paco's Ranch y Marisma por no tener canal oficial. Cerradas 33: inventadas, cerradas (Mark's, Incanto, Vista Grill), duplicadas (La Palapa, Mandala, Blue Chairs, The Top), restaurantes de hotel sin marca propia (Sheraton, Playa Los Arcos, Marriott) y L'Angolo (solo a domicilio). Pendientes: De Cántaro y Tino's Pitillal (cerrados temporalmente), Salud Super Food (sin local confirmado) y Antropology. Respaldo de las cerradas: `/var/backups/vallarta/listings-cerradas-restaurantes-bares-20261208.json` |
+| 8 dic 2026 (noche) | Restaurantes y bares nuevos (`restaurantes/lote-03-nuevos.json`, `bares/lote-02-nuevos.json`) | 32 nuevas (VM-R062 a R076, VM-B037 a B053); 17 verificadas | — | Investigadas por agentes y comprobadas en el navegador (Instagram y Facebook con sesión: perfil, dirección y fecha de la última publicación; Google solo para ver si sale cerrado). Casi todas las que según la investigación "no tenían canal oficial" sí lo tenían (Pancake House, Cisneros, El Carboncito, Mr. & Mrs. Fish, Tacos Junior, Industry, Mr. Flamingo, Garbo). 15 sin verificar, casi todas solo por coordenadas. Fuera: Strana (quejas de discriminación en la puerta, falta decidir), el grupo Mandala sin publicaciones fechadas (La Vaquita, Rakata, La Santa, Chicabal) y otros sin actividad de 2026 (`*/pendientes.json`) |
 
 ---
 
@@ -343,4 +344,7 @@ Pendientes del 8 dic 2026:
 
 - [ ] **Antropology** (club de striptease masculino, Centro): ¿va en la guía? Por ahora está fuera (`bares/pendientes.json`), y tampoco se confirmó que siga abierto.
 - [ ] **Banderas `is_premium` / `is_featured`** que puso el script viejo en restaurantes y bares (nadie ha pagado): ¿se quitan? Hoy siguen y esos lugares salen primero con etiqueta.
-- [ ] **Reponer bares** (quedan 14 de 36) y llegar a 60 restaurantes: candidatos en la auditoría del 8 dic.
+- [x] **Reponer bares y llegar a 60 restaurantes** (8 dic, noche): 64 restaurantes y 31 bares abiertos.
+- [ ] **Strana** (antro, Zona Hotelera): opera, pero en su Facebook hay quejas de discriminación en la puerta. ¿Entra en la guía? Hoy está en `bares/pendientes.json`.
+- [ ] **Más bares** (31 de 36): sin investigar quedan La Margarita, The Corner Bar, El Soñador, Roxy Rock House, Monzón Brewing, Act II y Bar Frida (Zona Romántica), Bar Miramar (Sayulita) y YoYo Mo's (Bucerías); el grupo Mandala (La Vaquita, Rakata, La Santa, Chicabal) entra si su Instagram muestra actividad; El Faro (Marina) por revisar.
+- [ ] **Coordenadas de las fichas sin verificar**: las 12 del 8 dic (La Madalena, Serrano's, Mesón Ibérico, Juan Tiburón, Campomar, La Cappella, Pie in the Sky, La Casa by Thierry Blouet, Tacos on the Street, El Itacate, Marisma; Paco's Ranch ya tiene punto pero no canal oficial). Se intentó el 8 dic: OpenStreetMap solo tiene la calle, no el número, y Facebook no publica el punto (La Madalena solo da teléfono y correo). Juan Tiburón enlaza un pin de Google en su sitio: no se usa (es dato de Google). Se resuelven al pedirles fotos (paso 11: pedir también la ubicación) o con alguien en el lugar. Se suman las 15 de los lotes nuevos del 8 dic en la noche: ICÚ, El Carboncito, La Terrazza di Roma, Tino's La Laguna, Punta Mercedes, Sandrina's, Luna Luna, Tacos Junior, Mr. & Mrs. Fish, Industry, El Torito, Vallarta Beer Garden, Barchelata, La Crú y La Baba del Diablo (esta por la dirección).

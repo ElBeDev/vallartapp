@@ -1,0 +1,635 @@
+[
+  {
+    "slug": "bar-morelos",
+    "name": "Bar Morelos",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Morelos 589, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6110691,
+    "longitude": -105.234259,
+    "description_es": "Mezcalería y bar de noche en la calle Morelos, en el Centro, a una cuadra del malecón, con dos pisos y carta de destilados mexicanos. Se va por los cócteles de mezcal y por el ambiente que se arma tarde: es de los lugares del Centro que siguen abiertos cuando el malecón ya se vació, y se reservan mesas por WhatsApp. Para grupos que quieren empezar con mezcal y terminar de fiesta sin irse del Centro.",
+    "description_en": "Mezcal bar and late-night spot on Morelos street in Centro, a block from the Malecón, spread over two floors with a list of Mexican spirits. People come for the mezcal cocktails and for the scene that builds late at night: it is one of the downtown places still going when the Malecón has emptied out, and tables can be booked by WhatsApp. For groups who want to start with mezcal and end up partying without leaving Centro.",
+    "price_range": 3,
+    "phone": "+52 322 270 4103",
+    "website": "https://barmorelos.com",
+    "instagram": "@barmorelos",
+    "facebook": "https://www.facebook.com/BarMorelosPuertoVallarta",
+    "open_hours": "Todos los días, 20:00–05:00",
+    "operator": null,
+    "tags": [
+      "mezcal",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://barmorelos.com/ (sitio oficial: Morelos 589, Centro, 48300; teléfono y WhatsApp 322 270 4103; Instagram barmorelos; Facebook BarMorelosPuertoVallarta; lunes a domingo 20:00–05:00; planos de dos pisos, 'Low Floor' y 'Top Floor'; reservaciones por WhatsApp; carta de destilados)",
+      "https://wanderlog.com/place/details/1464190 (solo evidencia de que opera: reseñas fechadas may, sep y oct 2026; conocido por sus cócteles de mezcal)",
+      "https://visitpuertovallarta.com/directory/bars-and-clubs (directorio de Visit Puerto Vallarta, © 2026: Bar Morelos, mismo teléfono, @barmorelos)",
+      "https://www.openstreetmap.org/node/3216826313 (coordenadas: nodo 'Bar M Morelos', amenity=bar, en la acera de los números impares de Morelos, frente a El Colibrí (580/582))",
+      "https://www.instagram.com/barmorelos/ (con sesión, 8 dic 2026: activo, publicación del 25 feb 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @barmorelos abierto con sesión (\"Now Open // Monday - Sunday\", enlaza barmorelos.com); publicación del 25 feb 2026 (las primeras están fijadas). El nodo \"Bar M Morelos\" de OSM cae en Morelos frente al malecón. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de mayo, septiembre y octubre de 2026 (mismo criterio que la auditoría) y directorio de Visit Puerto Vallarta © 2026. Su dirección, Morelos 589, es la que usaba la ficha inventada 'Agave Tequila Bar' (agave-tequila-bar, cerrada): la auditoría ya la marcó como inventada y no es el mismo negocio, así que no se reúsa ese slug. El dominio barmorelosvallarta.com que mencionaba la auditoría no se encontró; el sitio es barmorelos.com. price_range estimado. — Lo que quedaba por comprobar al investigar: coordenadas: el nodo de OSM se llama 'Bar M Morelos' y no tiene dirección; confirmar que es este bar / música y shows: un listado de OpenTable habla de shows (acróbatas, tambores, luces, mariachi en cumpleaños); no se puso en la descripción por no venir de fuente oficial"
+  },
+  {
+    "slug": "el-colibri-cocktail-bar",
+    "name": "El Colibrí Cocktail Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Morelos 582, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6109266,
+    "longitude": -105.2341723,
+    "description_es": "Bar de coctelería en la calle Morelos, en el Centro, a pasos del malecón; desde la calle solo se ve el letrero redondo con un colibrí. Adentro hay un patio con plantas y velas, de aire selvático y tipo speakeasy, y cócteles de autor con jarabes hechos en casa y destilados mexicanos como mezcal y raicilla. Los fines de semana pone DJ con house a volumen de plática. Para una cita o una noche de buenos tragos sin tener que gritar.",
+    "description_en": "Cocktail bar on Morelos street in Centro, steps from the Malecón; from the street all you see is a round sign with a hummingbird. Inside is a candlelit, plant-filled patio with a jungle speakeasy feel, and signature cocktails made with house syrups and Mexican spirits such as mezcal and raicilla. On weekends a DJ plays house at conversation volume. For a date or a night of good drinks without having to shout.",
+    "price_range": 3,
+    "phone": "+52 322 980 1220",
+    "website": "https://elcolibri.com",
+    "instagram": "@elcolibribar",
+    "facebook": "https://www.facebook.com/elcolibribarPV",
+    "open_hours": "Domingo a jueves 20:00–02:00; viernes y sábado 20:00–03:00",
+    "operator": null,
+    "tags": [
+      "cócteles",
+      "mezcal"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://elcolibri.com/ (sitio oficial: Morelos 582, Centro, 48300; teléfono +52 322 980 1220; Instagram elcolibribar; speakeasy de inspiración selvática con patio a la luz de las velas y techo retráctil; cócteles con ingredientes naturales y destilados artesanales mexicanos; DJ de house jueves en temporada alta, viernes y sábado; horario)",
+      "https://elcolibri.menu/ (carta oficial: cócteles de la casa con jarabes y jugos hechos ahí; enlaza Instagram elcolibribar y Facebook elcolibribarPV)",
+      "https://wanderlog.com/place/details/1556296 (solo evidencia de que opera: reseñas fechadas ene, mar, abr y may 2026)",
+      "https://mexiconewsdaily.com/travel/puerto-vallarta-bars-guide (30 mar 2025: patio jardín, cócteles botánicos con raicilla, para platicar)",
+      "https://www.openstreetmap.org/node/11918532569 (coordenadas: 'El Colibri Cocktail Bar'; OSM pone Morelos 580)",
+      "https://www.instagram.com/elcolibribar/ (con sesión, 8 dic 2026: dirección Morelos 582; publicación del 17 nov 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @elcolibribar abierto con sesión: \"Calle Morelos 582\" en el perfil; publicación del 17 nov 2026. Se queda el 582 (lo publica el bar). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de enero a mayo de 2026 y guía de Sand in My Curls actualizada el 28 jul 2026. Hay dos dominios oficiales (elcolibri.com y elcolibri.menu); se puso el principal. Sin fotos libres en Commons. price_range estimado. — Lo que quedaba por comprobar al investigar: dirección: el sitio dice Morelos 582 y OSM 580 (se usó la del sitio; las coordenadas son las del nodo de OSM)"
+  },
+  {
+    "slug": "industry-nightclub",
+    "name": "Industry Night Club",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 258, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Antro gay en la calle Lázaro Cárdenas, en plena Zona Romántica, abierto desde 2019 en una nave de varios niveles con una terraza interior que da a la pista. En el club principal suena house tribal y progresivo con DJ residentes y gogós los fines de semana, y al lado está el Pop Room, más chico, con pop y éxitos. Es la sede de las fiestas grandes de la temporada (White Party, Bear Week, Pride). Para quien quiere bailar hasta la madrugada.",
+    "description_en": "Gay nightclub on Lázaro Cárdenas street in the heart of the Zona Romántica, open since 2019 in a multi-level warehouse space with an upper deck overlooking the dance floor. The main club plays tribal and progressive house with resident DJs and go-go dancers on weekends, and next door the smaller Pop Room sticks to pop and hits. It hosts the big parties of the season (White Party, Bear Week, Pride). For anyone who wants to dance until the early hours.",
+    "price_range": 3,
+    "phone": null,
+    "website": "https://industryclubpv.com",
+    "instagram": "@industrynightclubpv",
+    "facebook": "https://www.facebook.com/industrynightclubpv/",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Industry_%28Puerto_Vallarta%29%2C_2021_-_2.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Industry_(Puerto_Vallarta),_2021_-_2.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://gaypv.com/industry-night-club-puerto-vallarta/ (GayPV, © 2026, foto de feb 2026: Lázaro Cárdenas 258, abierto en 2019, nave de varios niveles con terraza sobre la pista, house tribal y progresivo, Pop Room, gogós viernes y sábado, fiestas de temporada 2026)",
+      "https://gaypv.com/?p=41175 (guía de bares gay de GayPV, 'Last reviewed: October 2026', © 2026: el bar sale como activo; Industry Nightclub e Industry Pop Room en Lázaro Cárdenas 258)",
+      "https://www.gaytravel4u.com/event/industry-night-club-puerto-vallarta-pride-festival (eventos fechados en Industry: Bear Fest 27 ene–1 feb 2026, White Party 13–15 feb 2026, Semana Santa 2–5 abr 2026, Pride 20–24 may 2026, Thanksgiving 26–29 nov 2026)",
+      "https://commons.wikimedia.org/wiki/Category:Industry_(Puerto_Vallarta) (foto de la fachada con el letrero, 2021)",
+      "https://www.instagram.com/industrynightclubpv/ (con sesión, 8 dic 2026: bar gay, enlaza industryclubpv.com; publicación del 1 dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Sí tiene canales oficiales: Instagram @industrynightclubpv (\"Biggest Gay Nightclub in Puerto Vallarta\", enlaza industryclubpv.com/events), publicación del 1 dic 2026; Facebook /industrynightclubpv. Foto de Commons (2021) revisada a ojo: se ve el letrero. Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Evidencia de 2026: eventos fechados en Industry durante todo 2026 (Bear Fest ene–feb, White Party feb, Semana Santa abr, Pride may, Thanksgiving 26–29 nov 2026) en GayPV y gaytravel4u, y la guía de GayPV revisada en oct 2026 (mismo criterio que se usó en la auditoría para La Noche y Paco's Ranch). price_range estimado. No es club de striptease: los gogós son parte del antro. — Lo que quedaba por comprobar al investigar: coordenadas: no está en OpenStreetMap (Overpass sin resultado) / contacto: no se encontró sitio ni redes oficiales; GayPV da un WhatsApp para mesas VIP (+52 322 191 6987) pero no es canal del negocio / foto: es de 2021; confirmar que la fachada sigue igual"
+  },
+  {
+    "slug": "mantamar-beach-club",
+    "name": "Mantamar Beach Club",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Malecón 169, Playa Los Muertos, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5965803,
+    "longitude": -105.2396606,
+    "description_es": "Club de playa solo para adultos sobre la arena de Playa Los Muertos, junto al Almar Resort, con alberca infinita, jacuzzis, camastros en la playa y barra de sushi. Es el club de playa LGBT+ más conocido de Puerto Vallarta: los fines de semana hay DJ invitados y en temporada organiza fiestas de alberca durante Bear Week, Semana Santa, Pride y Año Nuevo. Para pasar el día al sol y quedarse a la fiesta del atardecer.",
+    "description_en": "Adults-only beach club on the sand at Los Muertos Beach, next to Almar Resort, with an infinity pool, jacuzzis, beach loungers and a sushi bar. It is Puerto Vallarta's best-known LGBT+ beach club: guest DJs play on weekends, and in season it throws pool parties for Bear Week, Easter week, Pride and New Year's. For spending the day in the sun and staying on for the sunset party.",
+    "price_range": 3,
+    "phone": "+52 322 222 6260",
+    "website": "https://mantamarvallarta.com",
+    "instagram": "@mantamarbc",
+    "facebook": "https://www.facebook.com/MantamarBeachClub",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en la playa",
+      "lgbt+",
+      "para bailar",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Puerto_Vallarta_%28November_2022%29_-_061.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_(November_2022)_-_061.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://mantamarvallarta.com/en (sitio oficial: club de playa solo adultos en Playa Los Muertos, alberca, camastros, gazebos, sushi bar, mixología, fiestas de alberca; teléfono 'Call us' +52 322 222 6260; Instagram mantamarbc; Facebook MantamarBeachClub)",
+      "https://mantamarvallarta.com/en/blog/fairyland-2026-at-mantamar-beach-club-puerto-vallarta-s-first-queer-house-music-festival-this-march-puerto-vallarta-will-make-history-with-the-arrival-of-fairyland (blog oficial: festival Fairyland 12–15 mar 2026)",
+      "https://visitpuertovallarta.com/events/mantamar-vallarta-pride-2026 (evento Mantamar Vallarta Pride 2026, 21–24 may 2026)",
+      "https://gaypv.com/mantamar-beach-club-puerto-vallarta/ (GayPV, © 2026, fotos de abr 2026: club de playa LGBT+, alberca infinita, jacuzzis, DJ invitados los fines de semana, solo mayores de 18, junto al Almar Resort; eventos 2026)",
+      "https://www.openstreetmap.org/way/1426301625 (coordenadas: polígono 'Mantamar Beach Club'; el nodo 4295021044 da la dirección Malecón 169)",
+      "https://commons.wikimedia.org/wiki/Category:Mantamar_Beach_Club_Bar_%26_Sushi (fotos de la playa con el letrero MANTAMAR, nov 2022)",
+      "https://www.instagram.com/mantamarbc/ (con sesión, 8 dic 2026: dirección Calle Malecón 169; publicación del 8 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @mantamarbc abierto con sesión: \"Calle Malecón 169\" en el perfil; publicación del 8 dic 2026. Fotos de Commons revisadas a ojo: se quedó una (las dos eran casi iguales). Teléfono: el \"Call us\" de su sitio. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: su propio blog anuncia Fairyland (12–15 mar 2026) y Año Nuevo; Visit Puerto Vallarta lista Mantamar Vallarta Pride 2026 (21–24 may) y Mantamar Bear Week 2026 (26 ene–1 feb); Mexico News Daily lista Bear Week el 27 ene 2026. Es del mismo grupo que el Almar Resort (ficha de hotel aparte) y The Top Sky Bar; entra como ficha propia por tener marca, sitio y público propios, igual que el club de playa de Blue Chairs. price_range estimado. — Lo que quedaba por comprobar al investigar: teléfono: el sitio muestra 'Call us +52 (322) 222 6260' y en 'Sales' enseña 222 4888 (el del Almar) pero marca al 6260; confirmar / dirección: Malecón 169 sale de OpenStreetMap; el sitio no publica dirección en texto"
+  },
+  {
+    "slug": "blondies-loft-y-slushbar",
+    "name": "Blondies Loft + Slushbar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Púlpito 115, esquina con Amapas, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5995728,
+    "longitude": -105.238351,
+    "description_es": "Bar gay de cócteles congelados en la esquina de Púlpito y Amapas, a una cuadra de Playa Los Muertos, abierto desde 2015. Abajo está la barra de slushies hechos con fruta y jugos naturales, y arriba un loft al aire libre con cócteles clásicos. Es punto de reunión a la hora feliz antes de cenar, con un ambiente juguetón y muy de la comunidad; tiene dos locales hermanos en la Zona Romántica (Los Otros Blondies y Más Blondies).",
+    "description_en": "Gay frozen-cocktail bar on the corner of Púlpito and Amapas, a block from Los Muertos Beach, open since 2015. Downstairs is the slush bar with drinks made from fresh fruit and juices, and upstairs an open-air loft serves classic cocktails. It is a happy-hour meeting point before dinner, playful and very community-minded; it has two sister bars in the Zona Romántica (Los Otros Blondies and Más Blondies).",
+    "price_range": 2,
+    "phone": null,
+    "website": "https://blondiespv.com",
+    "instagram": "@blondiespvbar",
+    "facebook": "https://www.facebook.com/BlondiesPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Blondies%2C_Puerto_Vallarta_2021_-_2.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blondies,_Puerto_Vallarta_2021_-_2.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://blondiespv.com (sitio oficial: slushbar con fruta fresca y jugos naturales, loft en el segundo piso con cócteles clásicos; enlaza facebook.com/BlondiesPV)",
+      "https://outandaboutpv.com/photos-gay-mixer-at-los-otros-blondies/ (Out & About PV, 22 abr 2026: Gay+ Mixer del 21 abr 2026 en Los Otros Blondies, Basilio Badillo 258, con unas 200 personas)",
+      "https://outandaboutpv.com/?p=143848 (Out & About PV, 7 dic 2024: Blondies Loft + Slushbar en Púlpito 115, esquina Amapas, abierto en oct 2015; Los Otros Blondies desde 2019; Más Blondies; dueños Shawn McGuire y Dino Alberti)",
+      "https://gaypv.com/?p=41175 (guía de bares gay de GayPV, 'Last reviewed: October 2026', © 2026: el bar sale como activo; Blondies Loft + Slushbar en Púlpito 115, Los Otros Blondies en Basilio Badillo 258 y Más Blondies en Lázaro Cárdenas 279C)",
+      "https://www.openstreetmap.org/node/11918208470 (coordenadas: 'Blondies Loft', Púlpito 115, 48380, Facebook BlondiesPV)",
+      "https://commons.wikimedia.org/wiki/Category:Exterior_of_Blondies_Loft_%26_Slushbar (foto de la fachada con el letrero, nov 2021)",
+      "https://www.instagram.com/blondiespvbar/ (con sesión, 8 dic 2026: dirección Púlpito 115; publicación del 8 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @blondiespvbar abierto con sesión: \"115 Pulpito\" en el perfil; publicación del 8 dic 2026. Foto de Commons revisada a ojo (fachada con letrero). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: Gay+ Mixer del 21 abr 2026 en Los Otros Blondies (Out & About PV, 22 abr 2026) y la guía de GayPV revisada en oct 2026. La ficha es del local original (Púlpito 115); los otros dos se mencionan en la descripción. El sitio tiene pie '© 2015' y no da dirección: la dirección sale de OSM y de Out & About PV. price_range estimado. — Lo que quedaba por comprobar al investigar: instagram: Out & About PV enlaza instagram.com/blondiespvbar; el sitio no lo enlaza; confirmar que es suyo / teléfono: no lo publica en el sitio"
+  },
+  {
+    "slug": "mr-flamingo",
+    "name": "Mr. Flamingo",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 247, esquina con Ignacio L. Vallarta, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6036249,
+    "longitude": -105.2360017,
+    "description_es": "Bar gay semiabierto en una esquina de la calle Lázaro Cárdenas, en el cruce donde se concentra la vida nocturna gay de la Zona Romántica. Tiene techo de palapa, flamencos de neón y una barra que da a la calle; empieza tranquilo a la hora del atardecer y conforme cae la noche se llena con pop, éxitos de los noventa y música latina, y la gente acaba bailando en la banqueta. Para empezar o cerrar la noche sin pretensiones.",
+    "description_en": "Semi-open-air gay bar on a corner of Lázaro Cárdenas street, right at the crossroads of the Zona Romántica's gay nightlife. It has a palapa roof, neon flamingos and a bar open to the street; it starts out calm around sunset and fills up as the night goes on with pop, nineties throwbacks and Latin music, with people ending up dancing on the sidewalk. A no-fuss place to start or finish the night.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": "@mrflamingopv",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Mr._Flamingo%2C_Puerto_Vallarta%2C_2023.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mr._Flamingo,_Puerto_Vallarta,_2023.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://gaypv.com/?p=41175 (guía de bares gay de GayPV, 'Last reviewed: October 2026', © 2026: el bar sale como activo; Mr. Flamingo, bar abierto para bailar en la esquina de Lázaro Cárdenas e Ignacio L. Vallarta)",
+      "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/bars/mr-flamingo (reseña de usuario de mayo de 2026; solo como evidencia de que opera)",
+      "https://en.wikipedia.org/wiki/Mr._Flamingo (Lázaro Cárdenas 247, esquina con Ignacio L. Vallarta y Venustiano Carranza; bar gay semiabierto; dueño Javier Jiménez)",
+      "https://mexiconewsdaily.com/travel/puerto-vallarta-bars-guide (30 mar 2025: bar de fiesta al aire libre, éxitos de los noventa, la gente baila en la calle)",
+      "https://www.openstreetmap.org/node/4087304846 (coordenadas: 'Mr Flamingo')",
+      "https://commons.wikimedia.org/wiki/Category:Mr._Flamingo (foto del interior vacío, mar 2023)",
+      "https://www.instagram.com/mrflamingopv/ (con sesión, 8 dic 2026: bar gay, abierto diario; publicación del 27 nov 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Sí tiene Instagram oficial: @mrflamingopv (\"Bar gay\", \"OPEN EVERYDAY\"), publicación del 27 nov 2026. La dirección 247 es la de Wikipedia y la mayoría de guías, y el punto de OSM cae en la esquina con Ignacio L. Vallarta. Foto de Commons revisada a ojo (interior). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: guía de GayPV revisada en oct 2026 y reseña de mayo de 2026 en GayOut. No se encontró ningún canal oficial: contacto en null. Mismo dueño que Garbo (Javier Jiménez, según Wikipedia y Out & About PV). price_range estimado. — Lo que quedaba por comprobar al investigar: dirección: Wikipedia y la mayoría de las guías dan Lázaro Cárdenas 247; otros directorios dan 257 o 295 / contacto: no se encontró sitio ni redes oficiales (los directorios dan 322 223 4488 y mencionan una página de Facebook sin URL)"
+  },
+  {
+    "slug": "garbo-piano-bar",
+    "name": "Garbo Piano Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Púlpito 142, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5995653,
+    "longitude": -105.2376712,
+    "description_es": "Piano bar con aire acondicionado sobre la calle Púlpito, en la parte sur de la Zona Romántica, a un par de cuadras de Playa Los Muertos. La luz es baja, se piden martinis y por la noche hay piano en vivo con jazz, música latina y canciones de Broadway; su pianista de cabecera tocó ahí más de veinte años. El público es gay y mixto, más de platicar que de bailar. Para tomar algo tranquilo después de cenar.",
+    "description_en": "Air-conditioned piano bar on Púlpito street, at the south end of the Zona Romántica, a couple of blocks from Los Muertos Beach. The lighting is low, martinis are the order of the day, and at night there is live piano with jazz, Latin music and Broadway tunes; its resident pianist played there for more than twenty years. The crowd is gay and mixed, more for conversation than dancing. For a quiet drink after dinner.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": "@garbo.pv",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo",
+      "cócteles",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Puerto_Vallarta%2C_Mexico%2C_2021_-_75_%28cropped%29.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico,_2021_-_75_(cropped).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Garbo_%28Puerto_Vallarta%29%2C_2021_1.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Garbo_(Puerto_Vallarta),_2021_1.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://gaypv.com/?p=41175 (guía de bares gay de GayPV, 'Last reviewed: October 2026', © 2026: el bar sale como activo; Garbo, piano bar en Púlpito 142)",
+      "https://en.wikipedia.org/wiki/Garbo_(Puerto_Vallarta) (bar gay y de martinis con música en vivo, aire acondicionado, público mixto; piano y jazz por la noche)",
+      "https://outandaboutpv.com/striking-the-right-chord-salvatore-rodriguezs-45-years-of-music/ (Out & About PV, 27 nov 2025: Salvatore Rodríguez, pianista residente de Garbo desde hace 24 años, toca ahí todas las noches)",
+      "https://outandaboutpv.com/salvatore-rodriguez-celebrates-50-years-at-the-piano-with-black-and-white-gala-at-cafe-des-artistes/ (Out & About PV, 28 ago 2026: menciona sus '24 años como pianista residente de Garbo', en pasado)",
+      "https://www.openstreetmap.org/node/4085464436 (coordenadas: 'Garbo Piano Bar And Jazz')",
+      "https://commons.wikimedia.org/wiki/Category:Garbo_(Puerto_Vallarta) (fachada con el logo y letrero de noche, nov 2021)",
+      "https://www.instagram.com/garbo.pv/ (con sesión, 8 dic 2026: música en vivo cada noche, Púlpito 142; publicación del 5 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Sí tiene Instagram oficial: @garbo.pv (\"Garbo piano bar & jazz\", \"Live music every night\", \"Pulpito #142\"), publicación del 5 dic 2026. Fotos de Commons revisadas a ojo (fachada con letrero). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026 más floja del lote: solo la guía de GayPV (revisada en oct 2026) lo da activo. La descripción no dice que el pianista siga tocando ahí (dice que tocó más de veinte años) por la nota de ago 2026. Mismo dueño que Mr. Flamingo según Out & About PV. price_range estimado. — Lo que quedaba por comprobar al investigar: abierto en 2026: la única fuente fechada es la guía de GayPV revisada en oct 2026; la nota de ago 2026 habla de su pianista en pasado; confirmar en redes que sigue con piano en vivo / contacto: no se encontró sitio ni redes oficiales (los directorios dan 322 223 5753)"
+  },
+  {
+    "slug": "mccarthy-s-irish-pub",
+    "name": "McCarthy's Irish Pub",
+    "category": "Bars & Nightlife",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2485, Plaza Península, Zona Hotelera, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.6471938,
+    "longitude": -105.2392532,
+    "description_es": "Pub de estilo irlandés en el primer piso de Plaza Península, sobre el bulevar de la Zona Hotelera de Puerto Vallarta. Es de los pocos lugares de esta parte de la ciudad con rock en vivo, y además pasan los partidos importantes en pantallas, así que se arma en temporada de futbol y en San Patricio. Le va bien al que busca tarros, alitas y boneless con amigos más que una barra de coctelería.",
+    "description_en": "Irish-style pub on the upper level of Plaza Península, right on the Hotel Zone boulevard in Puerto Vallarta. It is one of the few spots in this part of town with live rock bands, and it also shows the big games on screens, so it gets lively during soccer season and on St. Patrick's Day. Best for beer pints, wings and boneless bites with friends rather than crafted cocktails.",
+    "price_range": 2,
+    "phone": "+52 322 215 0425",
+    "website": null,
+    "instagram": "@mccarthyspuertovallarta",
+    "facebook": "https://www.facebook.com/McCarthysPuertoVallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/node/13798925801 (coordenadas 20.6471938,-105.2392532; nodo dentro del edificio OSM way 1509638929 'Plaza Península Vallarta'; level 1)",
+      "https://www.facebook.com/McCarthysPuertoVallarta (perfil oficial 'McCarthy's Irish Pub (Puerto Vallarta)': dirección Blvd. Francisco Medina Ascencio #2485 Plaza Península; teléfono y WhatsApp 322 215 0425; 'rock en vivo' y 'deportes en vivo'; publicaciones del 8 oct 2026 y 8 dic 2026)",
+      "https://www.instagram.com/mccarthyspuertovallarta/ (perfil oficial: dirección con 'Zona Hotelera' y CP 48333; destacados Sports, Live Rock, Promos)",
+      "https://www.tripadvisor.com/Restaurant_Review-g150793-d13279800-Reviews-McCarthy_s_Irish_Pub_Puerto_Vallarta-Puerto_Vallarta.html (solo evidencia de operación: reseñas fechadas feb, mar, abr, jul y sep 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Teléfono: el de su Facebook. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Opera en 2026: publicación en su Facebook del 8 dic 2026 (temporada de futbol) y fijada del 8 oct 2026 (promo de boneless); reseñas en TripAdvisor fechadas feb–sep 2026 (la de mar 2026 menciona música en vivo en San Patricio). Reseñas mixtas sobre servicio y comida. Es franquicia de la cadena McCarthy's (Puebla). price_range estimado. — Lo que quedaba por comprobar al investigar: Sitio web: el Facebook enlaza mccarthyspub.com.mx, pero ese sitio es de la franquicia y solo muestra la sucursal de Puebla; se dejó null. / Teléfono: OSM trae +52 322 221 3921; el Facebook oficial dice 322 215 0425 (se usó el del Facebook). Confirmar cuál contesta. / Horario: OSM dice Mo-Su 13:00-02:00 (no oficial); no se vio horario en sus perfiles. / Precio estimado (2) por promos publicadas en su Facebook (boneless ilimitados a $159)."
+  },
+  {
+    "slug": "el-torito-sports-bar",
+    "name": "El Torito Sports Bar & BBQ House",
+    "category": "Bars & Nightlife",
+    "neighborhood": "marina",
+    "address": "Quilla 112, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Bar deportivo con barbacoa en el malecón de la marina, en Marina Vallarta, con mesas viendo a los barcos. El Torito existe en Puerto Vallarta desde 1982 (antes estaba en el centro) y es conocido por sus costillas BBQ; aquí la gente viene a ver partidos y peleas de UFC en las pantallas. Es para ir en plan relajado, con cerveza fría, a ver el partido o la pelea.",
+    "description_en": "Sports bar and barbecue joint on the marina boardwalk in Marina Vallarta, with tables looking out at the boats. El Torito has been around Puerto Vallarta since 1982 (it used to be downtown) and is known for its BBQ ribs; people come here to watch games and UFC fights on the screens. A laid-back place for a cold beer and the game or the fight.",
+    "price_range": 2,
+    "phone": "+52 322 209 2244",
+    "website": "https://www.torito.com",
+    "instagram": "@el_torito_sportsbar",
+    "facebook": "https://www.facebook.com/ElToritoSportsbar",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.torito.com (sitio oficial 'El Torito SportsBar & BBQ House | Puerto Vallarta': enlaces a Instagram el_torito_sportsbar y Facebook ElToritoSportsbar)",
+      "https://www.facebook.com/ElToritoSportsbar (página verificada '#1Sportsbar & BBQ House': teléfono 322 209 2244, 'Marina Vallarta'; publicación del 1 nov 2026)",
+      "https://www.facebook.com/ElToritoMV (página de la sucursal 'El Torito Sports Bar & BBQ House (Marina Vallarta)': dirección Quilla #112, CP 48335; teléfono 322 209 2244; '#1sportsbar & BBQ House since 1982')",
+      "https://www.instagram.com/el_torito_sportsbar/ (perfil oficial: 'Serving our #wfbbqribs since 1982', enlaza torito.com)",
+      "https://www.garzablancaresort.com/blog/?p=33417 (contexto: se mudó al malecón de la marina, Quilla #112)",
+      "https://banderasnews.com/0805/rr-eltorito.htm (contexto histórico: antes estaba en Ignacio L. Vallarta 290, centro, 2008)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)",
+      "actividad: solo una publicación de 2026 en su Facebook (1 nov)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan); actividad: solo una publicación de 2026 en su Facebook (1 nov). — Notas de la investigación: Opera en 2026: publicación en la página verificada de Facebook del 1 nov 2026 (compartida en la página de la sucursal Marina Vallarta). Es bar deportivo con mucha comida (costillas); se incluye porque su categoría oficial es 'Bar deportivo'. No corresponde a la ficha cerrada champions-sports-bar (otro nombre y otro lugar). price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: no está en OpenStreetMap; la calle Quilla sí (way 25306298) pero no hay edificio con el número 112; null. / Evidencia de 2026 delgada: solo una publicación (imagen sin texto) del 1 nov 2026 en su Facebook verificado; confirmar que la sucursal de la marina sigue abierta. / Horario: no publicado en canales oficiales. / Precio estimado (2)."
+  },
+  {
+    "slug": "vallarta-beer-garden",
+    "name": "Vallarta Beer Garden",
+    "category": "Bars & Nightlife",
+    "neighborhood": "nuevaVallarta",
+    "address": "Av. México 570A, 63735 Nuevo Vallarta, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Jardín cervecero techado sobre la Av. México, del lado de Nuevo Vallarta, con cerveza artesanal y mexicana de barril, cócteles y comida de pub. La semana tiene ritmo propio: sesiones abiertas de músicos, bandas de rock, pop y country, y un bingo con rock and roll los jueves; además pasan futbol y NFL en varias pantallas y hay billar y cornhole. Ideal para grupos, familias y quien quiere ver el partido con una cerveza fría.",
+    "description_en": "A covered beer garden on Av. México on the Nuevo Vallarta side, pouring Mexican and craft beer on tap alongside cocktails and pub food. The week has its own rhythm: open jam sessions, rock, pop and country bands, and a rock-and-roll bingo night on Thursdays, plus soccer and NFL games on several screens, pool and cornhole. A good pick for groups, families and anyone who wants to catch the game with a cold beer.",
+    "price_range": 2,
+    "phone": "+52 322 333 0033",
+    "website": "https://vallartabeergarden.com",
+    "instagram": "@vallartabeergarden",
+    "facebook": "https://www.facebook.com/Vallartabeergarden",
+    "open_hours": "Lun–Mar 12:00–22:00; Mié–Jue 12:00–24:00; Vie–Sáb 9:00–24:00; Dom 9:00–22:00 (según su sitio, dic 2026)",
+    "operator": null,
+    "tags": [
+      "cerveza artesanal",
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://vallartabeergarden.com (teléfono/WhatsApp, Instagram, Facebook, horario, eventos de la semana del 8 al 13 dic 2026, bingo, pantallas, billar)",
+      "https://www.facebook.com/Vallartabeergarden (dirección Av. Mexico 570A CP 63735, teléfono 322 333 0033, Instagram, correo, actualización de portada 7 dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Evidencia 2026: Facebook oficial actualizó portada el 7 dic 2026; su sitio lista eventos del mar 8 dic (The Jammers), mié 9 dic (Bobbi & The Others), jue 10 dic (bingo) y vie 11 dic (Charlie Higgins & Sunset Station), días que coinciden con 2026. Ojo: un anuncio de Craigslist (sin fecha clara) ofrecía el negocio en venta; sigue operando. Técnicamente está en Las Jarretaderas, pero se presenta como Nuevo Vallarta. price_range estimado (FB marca $$). Anuncian un espacio arriba ('The Loft') como próximamente. — Lo que quedaba por comprobar al investigar: Coordenadas: el lugar no está en OpenStreetMap (búsqueda Overpass/Nominatim sin resultado) / Fotos libres en Wikimedia Commons: no hay"
+  },
+  {
+    "slug": "barchelata-beer-bar",
+    "name": "Barchelata Beer Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "bucerías",
+    "address": "Av. Las Palmas 93, 63732 Bucerías, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Bar deportivo en la Av. Las Palmas de Bucerías, en pie desde 2009 según su propio logo, con muchas pantallas, recuerdos deportivos en las paredes y cerveza bien fría. Aquí se viene a ver NFL, futbol de la Liga MX y europeo, beisbol y lo que esté en juego, con una clientela mezclada de vecinos y visitantes de temporada. Además apoya con donativos a un rescate de animales del pueblo. Para quien quiere ver el partido en ambiente de bar de barrio.",
+    "description_en": "A sports bar on Av. Las Palmas in Bucerías, running since 2009 according to its own logo, with lots of screens, sports memorabilia on the walls and properly cold beer. People come for NFL, Liga MX and European soccer, baseball and whatever game is on, with a mix of locals and seasonal visitors. It also donates regularly to a local animal rescue. For anyone who wants to watch the game in a neighborhood-bar setting.",
+    "price_range": 2,
+    "phone": "+52 322 134 6978",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Barchelata",
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/Barchelata (dirección Av. las Palmas 93 CP 63732, teléfono 322 134 6978, correo, publicación propia 23 mar 2026, publicación compartida 9 nov 2026, logo 'Sports & Beer est. 2009', pantallas NFL/MLB/futbol)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Evidencia 2026: publicación propia en Facebook del 23 mar 2026 (3 mil seguidores) y publicación compartida del 9 nov 2026 (donativo a Paws & Claws Bucerías vía Fix & Feast); comentario de cliente del 4 dic 2026 preguntando por un partido. Además aparece en la lista de la Asociación Restaurantera de Riviera Nayarit de lugares abiertos el 24 feb 2026. Es bar deportivo, no restaurante. price_range estimado (FB marca $$). Sin etiquetas del vocabulario que apliquen con certeza. — Lo que quedaba por comprobar al investigar: Coordenadas: no está en OpenStreetMap / Instagram/sitio: su Facebook enlaza a un linktr.ee que no se revisó / Si tiene cerveza artesanal (solo lo dicen reseñas de directorios; no se puso la etiqueta) / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "la-cru-bar-de-barrio",
+    "name": "La Crú Bar de Barrio",
+    "category": "Bars & Nightlife",
+    "neighborhood": "laCruz",
+    "address": "Calle Sierra 19, esq. Marlín, La Cruz de Huanacaxtle, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Bar de barrio en la calle Sierra, esquina con Marlín, en La Cruz de Huanacaxtle, con imagen de disco de vinil y una agenda musical apretada: duetos acústicos los viernes, bandas que tocan covers de Bowie, Amy Winehouse o Pink Floyd, sound systems de DJ y noches de lotería y karaoke. También pasan los partidos de la Liga MX. Buena opción para quien busca música en vivo en un ambiente local y relajado, lejos del bullicio de Sayulita.",
+    "description_en": "A neighborhood bar on Calle Sierra at the corner of Marlín in La Cruz de Huanacaxtle, with a vinyl-record logo and a busy music calendar: acoustic duos on Fridays, bands covering Bowie, Amy Winehouse or Pink Floyd, DJ sound-system nights, plus lotería and karaoke evenings. Liga MX games are on too. A good choice if you want live music in a relaxed, local setting, away from the Sayulita crowds.",
+    "price_range": 2,
+    "phone": "+52 322 159 4262",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61575136202767",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/profile.php?id=61575136202767 (página verificada 'La Crú • Cruz de Huanacaxtle': dirección Sierra 19, esquina Marlín, teléfono 322 159 4262, publicaciones y eventos de dic 2026: Diego Guerrero & Armando Yáñez, Piña Picante 12 dic, Akuaman Sound System 5 dic, lotería/karaoke, Liga MX)"
+    ],
+    "por_comprobar": [
+      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan). — Notas de la investigación: Evidencia 2026: Facebook oficial con publicación y evento del 8 dic 2026 (concierto acústico este viernes 7:30 pm) y carteles de eventos 4, 5 y 12 de diciembre (2026). Es un bar nuevo (página creada en 2025), con pocas reseñas. Su logo dice 'La Crú Bar de Barrio'. El 8 dic 2026 avisaron en comentarios que cambiaron horarios de eventos. Sustituye a Philo's (descartado) como opción de música en vivo en La Cruz. price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: no está en OpenStreetMap (solo aparece la calle Sierra) / Código postal / Instagram y sitio web: no se encontraron en su Facebook / Relación con 'Nueva Vista Inn' (lo etiquetan en una publicación con la dirección) / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "bar-don-pato",
+    "name": "Bar Don Pato",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sayulita",
+    "address": "Calle Marlín 12, Centro, 63734 Sayulita, Nay.",
+    "latitude": 20.868827,
+    "longitude": -105.440939,
+    "description_es": "Bar nocturno de dos pisos sobre la calle Marlín, a unos pasos de la plaza de Sayulita, con terraza abierta y logo de patito de hule. Es de los sitios donde la noche del pueblo termina bailando: bandas en vivo de cumbia y rock, sets de DJ, duelos de cumbia contra reguetón, noche de damas y lunes tequileños. Para quien quiere salir a bailar sin pretensiones y con público mezclado de locales y viajeros.",
+    "description_en": "A two-story nightspot on Calle Marlín, steps from the Sayulita plaza, with an open terrace and a rubber-duck logo. It is one of the places where a night out in town tends to end up on the dance floor: live cumbia and rock bands, DJ sets, cumbia-versus-reggaeton nights, ladies' night and tequila Mondays. For anyone who wants to go dancing without fuss, with a crowd that mixes locals and travelers.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/bardonpato",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo",
+      "para bailar",
+      "antro"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/bardonpato (dirección Marlin #12 CP 63734, categoría discoteca/club nocturno, correo, publicaciones 23, 24 y 27 nov 2026: Los Arrieros en vivo + DJ, ladies night, ofertas de empleo, carteles Bahía Kings cumbia en vivo, Cumbia vs Reggaetón, Sabaduck con Los Exquisitos)",
+      "https://www.openstreetmap.org/node/2810118188 (coordenadas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia 2026: Facebook oficial con publicaciones del 23, 24 y 27 nov 2026 (eventos con banda en vivo y DJ, ofertas de empleo). Reseñas viejas en directorios mencionan quejas por trato en la puerta; no se usaron. Nombre en FB: 'Bar Don Pato Sayulita'. price_range estimado (FB marca $). — Lo que quedaba por comprobar al investigar: Teléfono: no aparece en su Facebook / Instagram: no se encontró enlazado desde su Facebook / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "latitude-20-sayulita",
+    "name": "Latitude 20",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sayulita",
+    "address": "Av. Manuel N. Navarrete 79, Centro, 63734 Sayulita, Nay.",
+    "latitude": 20.870099,
+    "longitude": -105.440146,
+    "description_es": "Bar de barrio sobre la Av. Navarrete, a una cuadra de la playa y a dos de la plaza de Sayulita, conocido por su barbacoa estilo americano, los deportes en pantalla y una agenda constante de música. Hay sesiones al atardecer con músicos invitados, noches de karaoke y bandas en vivo. Es un punto de encuentro relajado para quien quiere una cerveza, una costilla y algo de música sin el ruido de los clubes de playa.",
+    "description_en": "A neighborhood bar on Av. Navarrete, one block from the beach and two from the Sayulita plaza, known for its American-style barbecue, sports on the screens and a steady music calendar. Expect sunset sessions with guest musicians, karaoke nights and live bands. A laid-back meeting point for anyone after a beer, some ribs and a bit of music without the volume of the beach clubs.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": "@latitude20mx",
+    "facebook": "https://www.facebook.com/latitude20sayulita",
+    "open_hours": "Todos los días 14:00–2:00; sábado y domingo 11:00–2:00 (bio de su Instagram, dic 2026)",
+    "operator": null,
+    "tags": [
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/latitude20sayulita (descripción propia: bar y restaurante de barrio con BBQ, música en vivo y deportes; dirección 79 Manuel Navarrette CP 63734; correo; publicación 8 dic 2026 'Sunset Sessions with Mateo Puelles')",
+      "https://www.instagram.com/latitude20mx/ (perfil oficial: horario, dirección, destacados de karaoke y música en vivo; publicación del 9 dic 2026 UTC = 8 dic hora local)",
+      "https://www.openstreetmap.org/node/4305070189 (coordenadas y dirección)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia 2026: publicación en Facebook del 8 dic 2026 (Sunset Sessions with Mateo Puelles) e Instagram con publicación del 8 dic 2026 (hora local). FB lo clasifica como restaurante de carnes asadas pero se presenta como bar de barrio; la barra y la música pesan tanto como la comida. Distancias a playa y plaza tomadas de Sayulita Life (directorio), coherentes con OSM. price_range estimado (FB marca $$). — Lo que quedaba por comprobar al investigar: Teléfono: no aparece en sus redes / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "goat-beach-club",
+    "name": "Goat Beach Club",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sayulita",
+    "address": "Calle Delfines s/n, frente a la playa, 63734 Sayulita, Nay.",
+    "latitude": 20.870388,
+    "longitude": -105.4414,
+    "description_es": "Club de playa en la arena de Sayulita, al final de la calle Delfines, con camastros, cócteles, comida y clases de surf en el mismo lugar. De día es para quedarse frente a las olas; de noche cambia a sesiones de DJ con música electrónica. En 2026 recibió la fiesta posterior al desfile del Pride de Sayulita. Para quien quiere pasar el día en la playa y quedarse a la fiesta sin moverse.",
+    "description_en": "A beach club right on the sand in Sayulita, at the end of Calle Delfines, with loungers, cocktails, food and surf lessons all in one spot. By day it is for lounging in front of the waves; at night it turns into DJ sessions with electronic music. In 2026 it hosted the after-party of the Sayulita Pride parade. For anyone who wants to spend the day at the beach and stay on for the party without moving.",
+    "price_range": 3,
+    "phone": "+52 322 263 7123",
+    "website": null,
+    "instagram": "@goatbeachclub",
+    "facebook": "https://www.facebook.com/profile.php?id=100090595328127",
+    "open_hours": "Diario 9:00–24:00 (según su Facebook, dic 2026)",
+    "operator": null,
+    "tags": [
+      "en la playa",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.instagram.com/goatbeachclub/ (perfil verificado 'GOAT | Beach Club Sayulita': beach club + drinks + food, clases de surf, destacados Night life y 3rd Anniversary; publicaciones del 24 nov 2026 y 3 dic 2026)",
+      "https://www.facebook.com/profile.php?id=100090595328127 (teléfono 322 263 7123, correo, Instagram, TikTok, horario diario 9 am a medianoche, YouTube goatbeachsounds)",
+      "https://outandaboutpv.com/sayulita-pride-2026-set-for-grand-parade-friday-may-29/ (28 may 2026: after-party del Pride de Sayulita en Goat Beach Club)",
+      "https://www.openstreetmap.org/node/12920058401 (coordenadas, Calle Delfines)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia 2026: Instagram oficial con publicaciones del 24 nov 2026 y 3 dic 2026; nota de Out and About PV del 28 may 2026 sobre el after-party del Pride. El teléfono de OSM (+523222637123) coincide con su Facebook. is_lgbt_friendly=true por recibir el after-party del Pride 2026 (no se puso la etiqueta lgbt+ porque no es bar gay). La noche es de DJ/electrónica; no se puso 'música en vivo'. price_range estimado (club de playa). — Lo que quedaba por comprobar al investigar: Sitio web: goatbeach.com muestra 'cuenta suspendida' (dic 2026), por eso website=null / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "cerveceria-artesanal-san-pancho",
+    "name": "Cervecería Artesanal San Pancho",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sanPancho",
+    "address": "Calle América Latina 80, 63729 San Francisco (San Pancho), Nay.",
+    "latitude": 20.90128,
+    "longitude": -105.412533,
+    "description_es": "Cervecería artesanal sobre la calle América Latina, en el centro de San Pancho, que sirve su propia cerveza de barril: pale ale, stout de invierno, lager y una ale de maracuyá, además de vuelos para probarlas. Tiene mesas afuera, hamburguesas y comida de bar, y noches con música en vivo. Un buen lugar para quien quiere probar cerveza hecha en el pueblo después de la playa, en un ambiente tranquilo y local.",
+    "description_en": "A craft brewery on Calle América Latina in central San Pancho pouring its own beer on tap: a pale ale, a winter stout, a lager and a passion-fruit ale, with tasting flights to try them. There is outdoor seating, burgers and bar food, and live music on some nights. A good stop for anyone who wants to try beer made in town after a day at the beach, in a quiet, local setting.",
+    "price_range": 2,
+    "phone": "+52 322 117 3301",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/CerveceriaArtesanalSanPancho",
+    "open_hours": "Lun–Sáb 12:00–24:00; Dom 17:00–24:00 (nuevo horario publicado en su Facebook, dic 2026)",
+    "operator": null,
+    "tags": [
+      "cerveza artesanal",
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.facebook.com/CerveceriaArtesanalSanPancho (dirección America Latina #80, teléfono 322 117 3301, correo, publicaciones del 6–8 dic 2026: cervezas de barril, nuevo horario, 'Live music tonight', 2x1 gin & tonics)",
+      "https://www.openstreetmap.org/way/376599097 (coordenadas y dirección; también node 6040231665)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Teléfono: el de su Facebook. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia 2026: publicación en Facebook del 8 dic 2026 a las 12:00 pm y otras de 'hace 1 y 2 días' (6–7 dic 2026) con carta de cervezas y 'Live music tonight'. Las cervezas de la carta (H. Pale Ale, Winter Stout, Lager, Maracuyá Ale) salen de su publicación; no se citaron precios. Directorios dicen música en vivo varios días a la semana, sin confirmar días. price_range estimado (FB marca $$). — Lo que quedaba por comprobar al investigar: Teléfono: OSM da +52 322 135 0062 pero su Facebook da 322 117 3301 (se usó el de Facebook) / Instagram y sitio web: no aparecen en su Facebook / Fotos libres en Commons: no hay"
+  },
+  {
+    "slug": "la-baba-del-diablo",
+    "name": "La Baba del Diablo",
+    "category": "Bars & Nightlife",
+    "neighborhood": "sanPancho",
+    "address": "Calle Las Palmas 130, local 2, 63729 San Francisco (San Pancho), Nay.",
+    "latitude": 20.907169,
+    "longitude": -105.412376,
+    "description_es": "Mezcalería pequeña sobre la calle Las Palmas, en San Pancho, que ya cumplió ocho aniversarios y funciona como punto de reunión del pueblo por la noche. Se especializa en mezcal, con botellas a la venta y catas para aprender a distinguirlos, y también sirve cócteles. Organiza noches de karaoke y fiestas temáticas. Para quien quiere probar mezcales con calma y conocer el ambiente nocturno local, más que salir de antro.",
+    "description_en": "A small mezcal bar on Calle Las Palmas in San Pancho that has already marked eight anniversaries and works as an evening meeting point for the town. Mezcal is the focus, with bottles for sale and tastings to learn the differences between them, and cocktails are on the menu too. It hosts karaoke nights and themed parties. For anyone who wants to sip mezcal slowly and get a feel for local nightlife rather than a club night.",
+    "price_range": 2,
+    "phone": "+52 33 1270 6117",
+    "website": "https://www.lababadeldiablo.com",
+    "instagram": "@labdeld",
+    "facebook": "https://www.facebook.com/labdeld",
+    "open_hours": "Mar–Dom 18:00–24:00 (según su sitio y Facebook, dic 2026)",
+    "operator": null,
+    "tags": [
+      "mezcal",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.lababadeldiablo.com (dirección Las Palmas 130-L 2, teléfono +52 3312706117, correo, Instagram, horario mar–dom 6 pm–12 am, secciones de mezcal y experiencia)",
+      "https://www.facebook.com/labdeld (mezcalería; dirección Calle Las Palmas 130; teléfono 33 1270 6117; publicación del 8 dic 2026 'Los esperamos de 6 pm a 12 am')",
+      "https://www.instagram.com/labdeld/ (perfil 'LaBabadelDiablo / Mezcalería', CP 63729, destacados Karaoke night, Cocteles, Aniverbaba 8)",
+      "https://www.openstreetmap.org/way/641344362 (coordenadas)"
+    ],
+    "por_comprobar": [
+      "coordenadas: OSM pone el polígono en Las Palmas 28 y el negocio dice Las Palmas 130; confirmar el punto"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: OSM pone el polígono en Las Palmas 28 y el negocio dice Las Palmas 130; confirmar el punto. — Notas de la investigación: Evidencia 2026: publicación en Facebook del 8 dic 2026 (9:01 am) con horario de esa noche. Ocho aniversarios según destacados de Instagram ('Aniverbaba 8'). price_range estimado. — Lo que quedaba por comprobar al investigar: Dirección/coordenadas: OSM pone 'Las Palmas 28' y el negocio dice 'Las Palmas 130'; confirmar que el polígono OSM es el local correcto / Código postal: su sitio dice 63732 y su Instagram 63729 (se usó 63729, el de San Pancho) / Su Instagram dice 'bar conceptual en la playa': no se puso la etiqueta 'en la playa' sin confirmar / Fotos libres en Commons: no hay"
+  }
+]
