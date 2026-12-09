@@ -118,9 +118,11 @@ Booking, Expedia y Viator bloquean a los scripts (responden 403, 429 o una pági
 3. **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0, dominio público), con autor y licencia. Sirve para playas, pueblos, atracciones y hoteles grandes.
 4. **Respaldo**: la foto del destino (la del sitio, `puertovallartamagico.com/fotos/…`), que ya tiene crédito en `/creditos`. Es lo que tienen hoy los que no traían foto.
 
+**Cambio del 8 dic 2026 (decisión del dueño de la guía, sabiendo el riesgo de derechos de autor):** se pueden usar, sin permiso expreso, las fotos que el **propio negocio** publica en su sitio oficial o en sus redes. Reglas: que sea del lugar o de su experiencia (no logotipos, anuncios con texto, capturas, ilustraciones ni fotos de banco), sin personas de frente, con `author` = el negocio, `license` = "© <negocio> (foto publicada en su sitio oficial)", `source` = la página de donde salió, y una nota en `notes`. **Si un negocio o fotógrafo lo pide, se quita** (y se cambia por la del destino). Se guardan en `data/fichas/<categoría>/fotos/<slug>-negocio.<ext>`. Pedir permiso (opción 1) sigue siendo lo mejor cuando haya contacto.
+
 **Prohibido:**
 - Fotos de Google Maps, de reseñas de usuarios, de Booking, Expedia o TripAdvisor descargadas a mano.
-- Fotos de Instagram sin permiso.
+- Fotos de clientes, influencers u otros perfiles, aunque etiqueten al negocio.
 - Bancos de imágenes genéricos (Unsplash) en fichas de lugares reales, porque engañan: un "hotel" con la foto de otro.
 
 Las de Unsplash que trajeron los scripts se reemplazan en la auditoría.
@@ -347,4 +349,5 @@ Pendientes del 8 dic 2026:
 - [x] **Reponer bares y llegar a 60 restaurantes** (8 dic, noche): 64 restaurantes y 31 bares abiertos.
 - [x] **Strana** (antro, Zona Hotelera): **entra** (decidido el 8 dic 2026) aunque en su Facebook hay quejas de discriminación en la puerta. VM-B054, sin verificar por coordenadas.
 - [ ] **Más bares** (31 de 36): sin investigar quedan La Margarita, The Corner Bar, El Soñador, Roxy Rock House, Monzón Brewing, Act II y Bar Frida (Zona Romántica), Bar Miramar (Sayulita) y YoYo Mo's (Bucerías); el grupo Mandala (La Vaquita, Rakata, La Santa, Chicabal) entra si su Instagram muestra actividad; El Faro (Marina) por revisar.
+- [ ] **Fotos de los negocios** (8 dic 2026): 76 fichas ganaron la foto de su sitio oficial (`*/fotos/*-negocio.*`). Quedan ~74 sin foto propia (usan la del destino): las de solo Instagram o Facebook (el navegador no deja sacar las imágenes de Instagram), las de marriott.com y de varios bares cuyo dominio el navegador tiene bloqueado, las que solo publican logotipos o fotos con gente, las arrendadoras de autos (sus fotos son de catálogo) y 13 sin ningún canal. Se completan a mano desde el panel o al pedirles fotos.
 - [ ] **Coordenadas de las fichas sin verificar**: las 12 del 8 dic (La Madalena, Serrano's, Mesón Ibérico, Juan Tiburón, Campomar, La Cappella, Pie in the Sky, La Casa by Thierry Blouet, Tacos on the Street, El Itacate, Marisma; Paco's Ranch ya tiene punto pero no canal oficial). Se intentó el 8 dic: OpenStreetMap solo tiene la calle, no el número, y Facebook no publica el punto (La Madalena solo da teléfono y correo). Juan Tiburón enlaza un pin de Google en su sitio: no se usa (es dato de Google). Se resuelven al pedirles fotos (paso 11: pedir también la ubicación) o con alguien en el lugar. Se suman las 15 de los lotes nuevos del 8 dic en la noche: ICÚ, El Carboncito, La Terrazza di Roma, Tino's La Laguna, Punta Mercedes, Sandrina's, Luna Luna, Tacos Junior, Mr. & Mrs. Fish, Industry, El Torito, Vallarta Beer Garden, Barchelata, La Crú y La Baba del Diablo (esta por la dirección).

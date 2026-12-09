@@ -24,7 +24,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "grand-velas-riviera-nayarit-negocio.jpg",
+        "author": "Grand Velas Riviera Nayarit",
+        "license": "© Grand Velas Riviera Nayarit (foto publicada en su sitio oficial)",
+        "source": "https://vallarta.grandvelas.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/grand-velas-all-suites-spa-resort.html",
       "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Grand-Velas-Riviera-Nayarit-All-Inclusive.h996714.Hotel-Information",
@@ -42,7 +49,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Se quitó la foto (720 px). Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (grand-velas-all-suites-spa-resort) es el nombre viejo del hotel y salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo publica el WhatsApp +52 322 226 7640; OpenStreetMap trae +52 322 226 8677 (no se encontró en el sitio) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / foto: es de 2011 (atardecer desde el jardín); confirmar que sigue representando el hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Se quitó la foto (720 px). Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (grand-velas-all-suites-spa-resort) es el nombre viejo del hotel y salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo publica el WhatsApp +52 322 226 7640; OpenStreetMap trae +52 322 226 8677 (no se encontró en el sitio) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / foto: es de 2011 (atardecer desde el jardín); confirmar que sigue representando el hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://vallarta.grandvelas.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "vidanta-nuevo-vallarta",
@@ -118,7 +125,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "riu-palace-pacifico-negocio.jpg",
+        "author": "Hotel Riu Palace Pacifico",
+        "license": "© Hotel Riu Palace Pacifico (foto publicada en su sitio oficial)",
+        "source": "https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/riu-palace-pacifico-all-inclusive-adults-only.html",
       "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Riu-Palace-Pacifico-Adults-Only-All-Inclusive.h1928037.Hotel-Information",
@@ -133,7 +147,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Riu solo tiene las de la cadena (@riuhotels); no se pusieron / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Riu solo tiene las de la cadena (@riuhotels); no se pusieron / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hard-rock-hotel-vallarta",
@@ -159,7 +173,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hard-rock-hotel-vallarta-negocio.jpg",
+        "author": "Hard Rock Hotel Vallarta",
+        "license": "© Hard Rock Hotel Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://hotel.hardrock.com/vallarta/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/vallarta-palace.html",
       "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Hard-Rock-Hotel-Vallarta-All-Inclusive.h5216008.Hotel-Information",
@@ -174,7 +195,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug vallarta-palace es el nombre viejo del edificio) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug vallarta-palace es el nombre viejo del edificio) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://hotel.hardrock.com/vallarta/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "paradise-village-beach-resort-y-spa",
@@ -200,7 +221,14 @@
       "todo incluido"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "paradise-village-beach-resort-y-spa-negocio.jpg",
+        "author": "Paradise Village Beach Resort & Spa",
+        "license": "© Paradise Village Beach Resort & Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.paradisevillage.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/paradise-village.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Paradise-Village-Beach-Resort-And-Spa.h1729.Hotel-Information",
@@ -215,7 +243,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; en Expedia hay otro listado, 'Paradise village resort and spa' (h39471928), que parece de un socio: no se usó / instagram: el sitio enlaza a @paradisegroupmx (cuenta del grupo, no solo del hotel) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: en Commons solo hay animales del zoológico del resort y la entrada de un condominio; no se usaron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; en Expedia hay otro listado, 'Paradise village resort and spa' (h39471928), que parece de un socio: no se usó / instagram: el sitio enlaza a @paradisegroupmx (cuenta del grupo, no solo del hotel) / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: en Commons solo hay animales del zoológico del resort y la entrada de un condominio; no se usaron — Foto (8 dic 2026): tomada de su sitio oficial (https://www.paradisevillage.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "marival-distinct",
@@ -241,7 +269,14 @@
       "pet friendly"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "marival-distinct-negocio.jpg",
+        "author": "Marival Distinct All-Suites & World Spa",
+        "license": "© Marival Distinct All-Suites & World Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.marivaldistinct.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/marival-distinct-luxury-residence-all-inclusive1.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Marival-Distinct-Luxury-Residences-All-Inclusive.h3030483.Hotel-Information",
@@ -256,7 +291,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug termina en '1'; confirmar que no es un listado duplicado) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / nombre: ahora es parte de la Handwritten Collection de Accor; decidir si el nombre de la ficha lo lleva / distancia a la playa: 650 pies según Booking; confirmar / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (el slug termina en '1'; confirmar que no es un listado duplicado) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / nombre: ahora es parte de la Handwritten Collection de Accor; decidir si el nombre de la ficha lo lleva / distancia a la playa: 650 pies según Booking; confirmar / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://www.marivaldistinct.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "villa-del-palmar-flamingos",
@@ -336,7 +371,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "villa-la-estancia-riviera-nayarit-negocio.jpg",
+        "author": "Villa La Estancia Beach Resort & Spa Riviera Nayarit",
+        "license": "© Villa La Estancia Beach Resort & Spa Riviera Nayarit (foto publicada en su sitio oficial)",
+        "source": "https://rivieranayarit.villalaestancia.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/villa-la-estancia-beach-resort.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Villa-La-Estancia-Beach-Resort-Spa-Riviera-Nayarit.h1737201.Hotel-Information",
@@ -351,7 +393,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Teléfono: el que publica su sitio. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap y el sitio oficial solo trae un mapa de Google; ponerlas a mano desde OSM / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; Expedia también tiene un listado de todo incluido (h24193228) / teléfono: es el mismo que el de Villa del Palmar Flamingos (conmutador del grupo) / facebook: el sitio enlaza dos páginas (VillaLaEstanciaBeachResortSpaRivieraNayarit y villalaestanciavallartanayarit); ver cuál está activa / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Teléfono: el que publica su sitio. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap y el sitio oficial solo trae un mapa de Google; ponerlas a mano desde OSM / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador; Expedia también tiene un listado de todo incluido (h24193228) / teléfono: es el mismo que el de Villa del Palmar Flamingos (conmutador del grupo) / facebook: el sitio enlaza dos páginas (VillaLaEstanciaBeachResortSpaRivieraNayarit y villalaestanciavallartanayarit); ver cuál está activa / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://rivieranayarit.villalaestancia.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-villa-varadero",
@@ -418,7 +460,14 @@
       "económico"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "grand-decameron-complex-bucerias-negocio.webp",
+        "author": "Grand Decameron Complex Bucerías",
+        "license": "© Grand Decameron Complex Bucerías (foto publicada en su sitio oficial)",
+        "source": "https://www.decameron.com/es/hoteles/bucerias/decameron-complex/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/royal-decameron-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Bucerias-Hotels-Grand-Decameron-Complex-Bucerias-A-Trademark-All-Inclusive-Resort.h485427.Hotel-Information",
@@ -435,7 +484,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (en Booking puede seguir con el nombre Royal Decameron Complex) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Decameron solo enlaza la cuenta de la cadena (@decameronhotels); no se puso / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar (en Booking puede seguir con el nombre Royal Decameron Complex) / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / redes: Decameron solo enlaza la cuenta de la cadena (@decameronhotels); no se puso / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://www.decameron.com/es/hoteles/bucerias/decameron-complex/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-palmeras-bucerias",
@@ -459,7 +508,14 @@
       "económico"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-palmeras-bucerias-negocio.webp",
+        "author": "Hotel Palmeras Bucerías",
+        "license": "© Hotel Palmeras Bucerías (foto publicada en su sitio oficial)",
+        "source": "https://hotelpalmeras.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/palmeras.html",
       "expedia": "https://www.expedia.mx/Bucerias-Hotels-Hotel-Palmeras.h53714404.Hotel-Information",
@@ -474,7 +530,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (palmeras) salió de sitios afiliados de Booking, no de booking.com: confirmar que es el de Bucerías / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / frente al mar: el motor de reservas dice 'Beachfront' y un resumen de Booking 'directly on the beach', pero el sitio dice 'a unos pasos del Pacífico'; por eso no lleva la etiqueta / solo dos etiquetas: no se confirmó nada más del vocabulario / facebook: el sitio enlaza un link de 'compartir' (facebook.com/share/19kXsgR6CU/); buscar la página real / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug (palmeras) salió de sitios afiliados de Booking, no de booking.com: confirmar que es el de Bucerías / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / frente al mar: el motor de reservas dice 'Beachfront' y un resumen de Booking 'directly on the beach', pero el sitio dice 'a unos pasos del Pacífico'; por eso no lleva la etiqueta / solo dos etiquetas: no se confirmó nada más del vocabulario / facebook: el sitio enlaza un link de 'compartir' (facebook.com/share/19kXsgR6CU/); buscar la página real / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://hotelpalmeras.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "delta-hotels-riviera-nayarit",
@@ -538,7 +594,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "villa-bella-la-cruz-negocio.webp",
+        "author": "Villa Bella B&B Suites",
+        "license": "© Villa Bella B&B Suites (foto publicada en su sitio oficial)",
+        "source": "https://www.villabella-lacruz.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/villa-bella-bed-amp-breakfast-inn.html",
       "expedia": "https://www.expedia.mx/La-Cruz-De-Huanacaxtle-Hotels-Villa-Bella-Bed-Breakfast.h968223.Hotel-Information",
@@ -553,6 +616,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las de la calle Monte Calvario en OpenStreetMap, no del hotel; afinarlas / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo da +52 55 8873 8798 (central de reservaciones, lada de la Ciudad de México); Oyster trae (329) 295 5161, sin confirmar / solo dos etiquetas; Hoteles.com dice que acepta perros sin costo, pero el sitio no lo dice: si se confirma, agregar 'pet friendly' / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las de la calle Monte Calvario en OpenStreetMap, no del hotel; afinarlas / booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar; el slug salió de un sitio afiliado de Booking, no de booking.com / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio solo da +52 55 8873 8798 (central de reservaciones, lada de la Ciudad de México); Oyster trae (329) 295 5161, sin confirmar / solo dos etiquetas; Hoteles.com dice que acepta perros sin costo, pero el sitio no lo dice: si se confirma, agregar 'pet friendly' / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — Foto (8 dic 2026): tomada de su sitio oficial (https://www.villabella-lacruz.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   }
 ]

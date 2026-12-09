@@ -66,7 +66,14 @@
       "pet friendly"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "fiesta-americana-puerto-vallarta-negocio.jpg",
+        "author": "Fiesta Americana Puerto Vallarta All Inclusive & Spa",
+        "license": "© Fiesta Americana Puerto Vallarta All Inclusive & Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/fiesta-americana-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Fiesta-Americana-Puerto-Vallarta-All-Inclusive-Spa.h19131.Hotel-Information",
@@ -82,7 +89,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.aegeanair.com); no se pudo abrir booking.com / expedia: URL armada con el id h19131; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: el sitio solo da la central de reservaciones de Posadas (443, Morelia); buscar el directo del hotel (322) / instagram y facebook: no se encontraron cuentas oficiales del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.aegeanair.com); no se pudo abrir booking.com / expedia: URL armada con el id h19131; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: el sitio solo da la central de reservaciones de Posadas (443, Morelia); buscar el directo del hotel (322) / instagram y facebook: no se encontraron cuentas oficiales del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.fiestamericanatravelty.com/en/fiesta-americana/hotels/fiesta-americana-puerto-vallarta-all-inclusive-spa) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "plaza-pelicanos-grand-beach-resort",
@@ -107,7 +114,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "plaza-pelicanos-grand-beach-resort-negocio.jpg",
+        "author": "Plaza Pelícanos Grand Beach Resort",
+        "license": "© Plaza Pelícanos Grand Beach Resort (foto publicada en su sitio oficial)",
+        "source": "https://www.plazapelicanosgrand.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/plaza-pelicanos-grand-beach-resort.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Plaza-Pelicanos-Grand-Beach-Resort-All-Inclusive.h3920992.Hotel-Information",
@@ -123,7 +137,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h3920992; no se pudo abrir / hotelscom: no se pudo abrir / coordenadas: en OSM el punto se llama 'Pelicanos Beach Resort' y está en la calle Pablo Picasso, a una cuadra de José Clemente Orozco; existe otro hotel hermano (Plaza Pelícanos Club Beach Resort): confirmar que el punto es el Grand / sitio: plazapelicanosgrand.com parece del hotel (correo de reservas de hotelesgdlplaza.com.mx), pero no dice 'oficial'; plazapelicanos.com es un dominio en venta / teléfono: es el de reservaciones del grupo (el mismo aparece para Sunset Plaza) / instagram y facebook: no se encontraron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h3920992; no se pudo abrir / hotelscom: no se pudo abrir / coordenadas: en OSM el punto se llama 'Pelicanos Beach Resort' y está en la calle Pablo Picasso, a una cuadra de José Clemente Orozco; existe otro hotel hermano (Plaza Pelícanos Club Beach Resort): confirmar que el punto es el Grand / sitio: plazapelicanosgrand.com parece del hotel (correo de reservas de hotelesgdlplaza.com.mx), pero no dice 'oficial'; plazapelicanos.com es un dominio en venta / teléfono: es el de reservaciones del grupo (el mismo aparece para Sunset Plaza) / instagram y facebook: no se encontraron — Foto (8 dic 2026): tomada de su sitio oficial (https://www.plazapelicanosgrand.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "sunset-plaza-beach-resort",
@@ -149,7 +163,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "sunset-plaza-beach-resort-negocio.jpg",
+        "author": "Sunset Plaza Beach Resort & Spa",
+        "license": "© Sunset Plaza Beach Resort & Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.hotelsunsetplaza.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/sunset-plaza-beach-resort-spa.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Sunset-Plaza-Beach-Resort-Spa-Pto-Vallarta-All-Inclusive.h3817000.Hotel-Information",
@@ -166,7 +187,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.routard.com); no se pudo abrir booking.com / expedia: URL armada con el id h3817000; no se pudo abrir / hotelscom: no se pudo abrir / dirección y teléfono: el sitio oficial no los muestra; salen de directorios (AAA, Meetings & Conventions). Oyster da otro teléfono: 322 226 2757 / instagram y facebook: no se encontraron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.routard.com); no se pudo abrir booking.com / expedia: URL armada con el id h3817000; no se pudo abrir / hotelscom: no se pudo abrir / dirección y teléfono: el sitio oficial no los muestra; salen de directorios (AAA, Meetings & Conventions). Oyster da otro teléfono: 322 226 2757 / instagram y facebook: no se encontraron — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hotelsunsetplaza.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "krystal-puerto-vallarta",
@@ -192,7 +213,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "krystal-puerto-vallarta-negocio.jpg",
+        "author": "Krystal Puerto Vallarta",
+        "license": "© Krystal Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.krystal-puertovallarta.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/nh-krystal-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Krystal-Vallarta.h11999.Hotel-Information",
@@ -208,7 +236,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El Instagram @hotelkrystalptovallarta no existe: se quitó. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.iberia.com; dice 'nh-krystal', de cuando era NH Krystal); no se pudo abrir booking.com / expedia: URL armada con el id h11999; hay otra ficha 'Krystal Vallarta - All Inclusive' (h37260169, Hoteles.com ho1193325408): ver cuál se puede reservar / hotelscom: no se pudo abrir / sitio: krystal-puertovallarta.com se presenta como 'web oficial', pero en la cabecera trae un teléfono de la CDMX (55 8957 7513): confirmar que no es de un revendedor / dirección: el sitio dice Av. Francisco Medina Ascencio s/n; otros directorios dicen Av. de las Garzas (s/n o 30) / no confundir con Krystal Grand Puerto Vallarta (Av. de las Garzas 136, antes Hilton Puerto Vallarta), que es otro hotel / instagram y facebook: confirmar actividad reciente"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El Instagram @hotelkrystalptovallarta no existe: se quitó. Quedó sin confirmar: booking: slug tomado de una marca blanca de Booking (hotel.iberia.com; dice 'nh-krystal', de cuando era NH Krystal); no se pudo abrir booking.com / expedia: URL armada con el id h11999; hay otra ficha 'Krystal Vallarta - All Inclusive' (h37260169, Hoteles.com ho1193325408): ver cuál se puede reservar / hotelscom: no se pudo abrir / sitio: krystal-puertovallarta.com se presenta como 'web oficial', pero en la cabecera trae un teléfono de la CDMX (55 8957 7513): confirmar que no es de un revendedor / dirección: el sitio dice Av. Francisco Medina Ascencio s/n; otros directorios dicen Av. de las Garzas (s/n o 30) / no confundir con Krystal Grand Puerto Vallarta (Av. de las Garzas 136, antes Hilton Puerto Vallarta), que es otro hotel / instagram y facebook: confirmar actividad reciente — Foto (8 dic 2026): tomada de su sitio oficial (https://www.krystal-puertovallarta.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "fiesta-inn-puerto-vallarta-isla",
@@ -231,7 +259,14 @@
       "económico"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "fiesta-inn-puerto-vallarta-isla-negocio.jpg",
+        "author": "Fiesta Inn Puerto Vallarta Isla",
+        "license": "© Fiesta Inn Puerto Vallarta Isla (foto publicada en su sitio oficial)",
+        "source": "https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/fiesta-inn-puerto-vallarta-isla.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Fiesta-Inn-Puerto-Vallarta-Isla.h16589425.Hotel-Information",
@@ -246,7 +281,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las del centro comercial La Isla en OSM (el hotel no está mapeado); el hotel está dentro / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h16589425; también apareció h16589419 para el mismo hotel / hotelscom: no se pudo abrir; también apareció ho531861408 / teléfono: es la central de reservaciones de Posadas (443, Morelia) / etiquetas: solo una aplica del vocabulario (no es de playa ni familiar)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: son las del centro comercial La Isla en OSM (el hotel no está mapeado); el hotel está dentro / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h16589425; también apareció h16589419 para el mismo hotel / hotelscom: no se pudo abrir; también apareció ho531861408 / teléfono: es la central de reservaciones de Posadas (443, Morelia) / etiquetas: solo una aplica del vocabulario (no es de playa ni familiar) — Foto (8 dic 2026): tomada de su sitio oficial (https://www.fiestamericanatravelty.com/en/fiesta-inn/hotels/fiesta-inn-puerto-vallarta-isla) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "westin-playa-vallarta",
@@ -471,7 +506,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "melia-puerto-vallarta-negocio.jpg",
+        "author": "Meliá Puerto Vallarta",
+        "license": "© Meliá Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.melia.com/es/hoteles/mexico/puerto-vallarta/melia-puerto-vallarta"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/melia-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Melia-Puerto-Vallarta-All-Inclusive.h69945.Hotel-Information",
@@ -486,7 +528,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio: melia.com bloquea la lectura (403); los datos salen de lo que mostró el buscador / booking: slug tomado de una marca blanca de Booking (hotels.flytap.com); no se pudo abrir booking.com / expedia: URL armada con el id h69945; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: Oyster da otro (322 226 3000) / andador de la marina: distancia no medida; confirmar en el mapa / instagram y facebook: no se encontraron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio: melia.com bloquea la lectura (403); los datos salen de lo que mostró el buscador / booking: slug tomado de una marca blanca de Booking (hotels.flytap.com); no se pudo abrir booking.com / expedia: URL armada con el id h69945; no se pudo abrir / hotelscom: no se pudo abrir / teléfono: Oyster da otro (322 226 3000) / andador de la marina: distancia no medida; confirmar en el mapa / instagram y facebook: no se encontraron — Foto (8 dic 2026): tomada de su sitio oficial (https://www.melia.com/es/hoteles/mexico/puerto-vallarta/melia-puerto-vallarta) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "grand-park-royal-puerto-vallarta",
@@ -512,7 +554,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "grand-park-royal-puerto-vallarta-negocio.webp",
+        "author": "Grand Park Royal Puerto Vallarta",
+        "license": "© Grand Park Royal Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.park-royalhotels.com/en/grand-park-royal-puerto-vallarta.html"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/grand-park-royal-luxury-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Grand-Park-Royal-Puerto-Vallarta-All-Inclusive.h27346450.Hotel-Information",
@@ -526,7 +575,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (ni por nombre ni como hotel sin nombre cerca del km 8.5) / zona: va en mismaloya por la regla de LEEME (de Punta Negra a Mismaloya); la lista de candidatos lo ponía en Marina, pero está en el km 8.5 al sur (no está en el lote 1) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h27346450; no se pudo abrir / hotelscom: no se pudo abrir / instagram y facebook: el sitio solo enlaza las cuentas de la marca Park Royal, no del hotel / actividad 2025–2026: hay reseñas recientes con respuesta del hotel, pero no se abrieron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (ni por nombre ni como hotel sin nombre cerca del km 8.5) / zona: va en mismaloya por la regla de LEEME (de Punta Negra a Mismaloya); la lista de candidatos lo ponía en Marina, pero está en el km 8.5 al sur (no está en el lote 1) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h27346450; no se pudo abrir / hotelscom: no se pudo abrir / instagram y facebook: el sitio solo enlaza las cuentas de la marca Park Royal, no del hotel / actividad 2025–2026: hay reseñas recientes con respuesta del hotel, pero no se abrieron — Foto (8 dic 2026): tomada de su sitio oficial (https://www.park-royalhotels.com/en/grand-park-royal-puerto-vallarta.html) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hilton-vallarta-riviera",

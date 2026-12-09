@@ -60,7 +60,14 @@
       "italiana"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mezzogiorno-negocio.jpg",
+        "author": "Mezzogiorno",
+        "license": "© Mezzogiorno (foto publicada en su sitio oficial)",
+        "source": "https://mezzogiorno.godaddysites.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "http://mezzogiorno.godaddysites.com/ (sitio oficial: cocina italiana y vino frente a la bahía en Bucerías; +52 329 298 0350; martes a domingo en la noche; © 2019)",
@@ -72,7 +79,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Google no lo marca cerrado. Sitio abierto: teléfono 329 298 0350. Coordenadas: cruce de Av. del Pacífico y Josefa Ortiz de Domínguez en OpenStreetMap (su dirección es la esquina). — Notas de la investigación: La dirección de la base (Av. de los Picos 131) y @mezzogiorno_bucerias son inventados; el teléfono era casi el real (329 298 1001 contra 329 298 0350). No es \"pizza a la leña\" como decía la ficha vieja: es pasta casera. Ojo: la base pone \"Señor Frog's Bucerías\" (VM-B026, otro grupo) en Av. Pacífico 33, que es la dirección de Mezzogiorno."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Google no lo marca cerrado. Sitio abierto: teléfono 329 298 0350. Coordenadas: cruce de Av. del Pacífico y Josefa Ortiz de Domínguez en OpenStreetMap (su dirección es la esquina). — Notas de la investigación: La dirección de la base (Av. de los Picos 131) y @mezzogiorno_bucerias son inventados; el teléfono era casi el real (329 298 1001 contra 329 298 0350). No es \"pizza a la leña\" como decía la ficha vieja: es pasta casera. Ojo: la base pone \"Señor Frog's Bucerías\" (VM-B026, otro grupo) en Av. Pacífico 33, que es la dirección de Mezzogiorno. — Foto (8 dic 2026): tomada de su sitio oficial (https://mezzogiorno.godaddysites.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "pie-in-the-sky",
@@ -217,7 +224,14 @@
       "italiana"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "la-cappella-restaurante-negocio.jpg",
+        "author": "La Cappella",
+        "license": "© La Cappella (foto publicada en su sitio oficial)",
+        "source": "https://www.bellviewhotelboutique.com/lacappellarestaurant"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.bellviewhotelboutique.com/lacappellarestaurant (sitio oficial: Miramar 363 B, Centro, 48300; tel. +52 322 688 6269, WhatsApp 322 304 3311; cocina italiana e internacional; al aire libre, vista al mar y al templo de Guadalupe; violín en vivo; solo adultos, se requiere reservar; Instagram y Facebook)",
@@ -230,7 +244,7 @@
       "coordenadas: no está en OpenStreetMap; poner el punto del Hotel BellView (Miramar 363 B)"
     ],
     "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @lacappellarestaurant, cocina italiana, solo adultos, Miramar 363 B, publicación del 25 nov 2026. Sitio abierto en Chrome: 5–11 pm diario, con reservación. — Notas de la investigación: Zona corregida: la base dice marina con dirección en la Zona Hotelera (Medina Ascencio 2575); está en el Centro, en Miramar 363 B. Ojo: esta ficha es de Centro aunque venía en el grupo de \"otras zonas\"; que el grupo de Centro no la duplique. Teléfono (322 226 1388) y @lacappellapv de la base no coinciden con los oficiales. price_range 4 por ser cena de alta cocina con reservación (OpenTable: \"muy caro\"). Solo 2 etiquetas del vocabulario le quedan. Sale en la guía gay de misterb&b, pero el lugar no se presenta como LGBT+: se dejó false."
+    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @lacappellarestaurant, cocina italiana, solo adultos, Miramar 363 B, publicación del 25 nov 2026. Sitio abierto en Chrome: 5–11 pm diario, con reservación. — Notas de la investigación: Zona corregida: la base dice marina con dirección en la Zona Hotelera (Medina Ascencio 2575); está en el Centro, en Miramar 363 B. Ojo: esta ficha es de Centro aunque venía en el grupo de \"otras zonas\"; que el grupo de Centro no la duplique. Teléfono (322 226 1388) y @lacappellapv de la base no coinciden con los oficiales. price_range 4 por ser cena de alta cocina con reservación (OpenTable: \"muy caro\"). Solo 2 etiquetas del vocabulario le quedan. Sale en la guía gay de misterb&b, pero el lugar no se presenta como LGBT+: se dejó false. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.bellviewhotelboutique.com/lacappellarestaurant) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "le-bistro-restaurant",
@@ -447,7 +461,14 @@
       "mexicana"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "campomar-puerto-vallarta-negocio.jpg",
+        "author": "Campomar",
+        "license": "© Campomar (foto publicada en su sitio oficial)",
+        "source": "https://www.campomar.mx/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.aaa.com/tripcanvas/restaurant/campomar-puerto-vallarta-AA35365 (Av. Francisco Medina Ascencio 2468-6, Fluvial Vallarta, 48312; +52 322 224 0122; pescados y mariscos y cortes de carne; $$$; © 2026)",
@@ -461,7 +482,7 @@
       "coordenadas: no está en OpenStreetMap; poner el punto de Medina Ascencio 2468, local 6 (Fluvial)"
     ],
     "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Google no lo marca cerrado (Medina Ascencio 2468, Fluvial). Sitio de la cadena abierto. Instagram y Facebook son de toda la cadena. — Notas de la investigación: La base lo marca como cerrado (is_open=false), en zona marina y en \"Marina Las Palmas I\": todo eso está mal. Está en Medina Ascencio 2468, en Fluvial (zona hotelZone según la regla de zonas) y hay señales de que opera en dic 2026. Al cargar, poner is_open=true. Teléfono de la base (322 221 0871) y @campomar_pv inventados. Solo 2 etiquetas del vocabulario le quedan (mariscos, mexicana)."
+    "notes": "Revisado en el navegador el 8 dic 2026: Google no lo marca cerrado (Medina Ascencio 2468, Fluvial). Sitio de la cadena abierto. Instagram y Facebook son de toda la cadena. — Notas de la investigación: La base lo marca como cerrado (is_open=false), en zona marina y en \"Marina Las Palmas I\": todo eso está mal. Está en Medina Ascencio 2468, en Fluvial (zona hotelZone según la regla de zonas) y hay señales de que opera en dic 2026. Al cargar, poner is_open=true. Teléfono de la base (322 221 0871) y @campomar_pv inventados. Solo 2 etiquetas del vocabulario le quedan (mariscos, mexicana). — Foto (8 dic 2026): tomada de su sitio oficial (https://www.campomar.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "juan-tiburon",
@@ -485,7 +506,14 @@
       "mexicana"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "juan-tiburon-negocio.jpg",
+        "author": "Juan Tiburón",
+        "license": "© Juan Tiburón (foto publicada en su sitio oficial)",
+        "source": "https://www.juantiburon.com.mx/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://juantiburon.com.mx/ (sitio oficial: Paseo de la Viena 131, Valentín Gómez Farías, 48320; WhatsApp +52 322 111 2115 para reservar; Instagram y Facebook juantiburonmx; diario 12:00–21:00; pesca del día, aguachile raicita, zarandeado, aguashimi; © 2026)",
@@ -496,7 +524,7 @@
       "coordenadas: no está en OpenStreetMap; poner el punto de la dirección"
     ],
     "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @juantiburonmx, ceviche, publicación del 15 nov 2026. Sitio: teléfono y WhatsApp 322 111 2115. — Notas de la investigación: La base lo describía como bar-restaurante de playa en Morelos 854, Centro, con teléfono e Instagram inventados. Es una cevichería de barrio en Gómez Farías, junto a Versalles. Solo dos etiquetas del vocabulario le quedan."
+    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @juantiburonmx, ceviche, publicación del 15 nov 2026. Sitio: teléfono y WhatsApp 322 111 2115. — Notas de la investigación: La base lo describía como bar-restaurante de playa en Morelos 854, Centro, con teléfono e Instagram inventados. Es una cevichería de barrio en Gómez Farías, junto a Versalles. Solo dos etiquetas del vocabulario le quedan. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.juantiburon.com.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-madalena",
@@ -627,7 +655,14 @@
       "cortes"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "karuma-the-art-of-grill-negocio.jpg",
+        "author": "Karuma The Art of Grill",
+        "license": "© Karuma The Art of Grill (foto publicada en su sitio oficial)",
+        "source": "https://www.karumatheartofgrill.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://karumatheartofgrill.com (sitio oficial: Carretera a Barra de Navidad km 7.5, TierraLuna Gardens, 48390; tel. +52 322 176 0685; Instagram y Facebook; horario; brasas de carbón y leña; chef Daniel Ibarra; nombre de palabras mayas; vista al mar; Diners' Choice 2025 de OpenTable; © 2026)",
@@ -636,7 +671,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @karumatheartofgrill, parrilla argentina, km 7.5 de la carretera a Barra de Navidad, publicación del 23 nov 2026. Sitio: teléfono 322 176 0685. — Notas de la investigación: La base lo ponía en el malecón (Paseo Díaz Ordaz 590) con teléfono e Instagram inventados (@karumapv). Es el steakhouse de Garza Blanca Preserve, en el sur. Precio 4 por ser restaurante de resort de lujo; cambiar a 3 si se prefiere igualarlo con los otros steakhouses."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @karumatheartofgrill, parrilla argentina, km 7.5 de la carretera a Barra de Navidad, publicación del 23 nov 2026. Sitio: teléfono 322 176 0685. — Notas de la investigación: La base lo ponía en el malecón (Paseo Díaz Ordaz 590) con teléfono e Instagram inventados (@karumapv). Es el steakhouse de Garza Blanca Preserve, en el sur. Precio 4 por ser restaurante de resort de lujo; cambiar a 3 si se prefiere igualarlo con los otros steakhouses. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.karumatheartofgrill.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "cafe-san-angel",
@@ -887,7 +922,14 @@
       "frente al mar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mar-y-vino-negocio.jpg",
+        "author": "Mar y Vino",
+        "license": "© Mar y Vino (foto publicada en su sitio oficial)",
+        "source": "https://maryvino.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://maryvino.com (sitio oficial: \"Olas Altas 380, Zona Romántica\", en el roof top del Hotel Playa Los Arcos frente al mar; cocina de mariscos, mixología y vinos; Instagram y Facebook; menús con fecha de ago–sep 2026; © 2026)",
@@ -898,7 +940,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @maryvinopv, abierto diario 9 am–11 pm, 'Reservaciones: 322 121 8852', publicación del 20 nov 2026. Sitio abierto. — Notas de la investigación: Zona corregida: la base dice hotelZone con una dirección inventada en Marina Vallarta (Paseo de la Marina Sur 220) y lo describe como \"en un acantilado\"; está en la azotea del Hotel Playa Los Arcos, en la Zona Romántica. Teléfono (322 221 0722), sitio y @maryvino_pv de la base no coinciden: los buenos son 322 121 8852, maryvino.com y @maryvinopv. El bar El Delfín (VM-B034, otro grupo) está en el mismo hotel: son lugares distintos."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @maryvinopv, abierto diario 9 am–11 pm, 'Reservaciones: 322 121 8852', publicación del 20 nov 2026. Sitio abierto. — Notas de la investigación: Zona corregida: la base dice hotelZone con una dirección inventada en Marina Vallarta (Paseo de la Marina Sur 220) y lo describe como \"en un acantilado\"; está en la azotea del Hotel Playa Los Arcos, en la Zona Romántica. Teléfono (322 221 0722), sitio y @maryvino_pv de la base no coinciden: los buenos son 322 121 8852, maryvino.com y @maryvinopv. El bar El Delfín (VM-B034, otro grupo) está en el mismo hotel: son lugares distintos. — Foto (8 dic 2026): tomada de su sitio oficial (https://maryvino.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "martini-en-fuego-grill-bar",
@@ -1050,7 +1092,14 @@
       "romántico"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "raices-resto-bar-negocio.jpg",
+        "author": "Raíces Resto Bar",
+        "license": "© Raíces Resto Bar (foto publicada en su sitio oficial)",
+        "source": "https://raicespuertovallarta.mx/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://raicespuertovallarta.mx (sitio oficial: Venustiano Carranza 518, Zona Romántica, 48380; teléfono y WhatsApp +52 322 204 9283; Instagram y Facebook; diario 17:00–22:00; chef Gonzalo Nogueira; cocina a la leña; casa histórica; salón con aire, lounge y patio de noviembre a mayo)",
@@ -1060,7 +1109,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @raicespuertovallarta, cocina a la leña, Zona Romántica, publicación del 1 dic 2026. Sitio: WhatsApp 322 204 9283 y su mapa da el punto (20.604467, −105.230824). — Notas de la investigación: La base lo ponía en Allende 218, Centro, con teléfono inventado; el Instagram de la base sí era el real. Categoría: aunque dice 'Resto Bar', es principalmente restaurante."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @raicespuertovallarta, cocina a la leña, Zona Romántica, publicación del 1 dic 2026. Sitio: WhatsApp 322 204 9283 y su mapa da el punto (20.604467, −105.230824). — Notas de la investigación: La base lo ponía en Allende 218, Centro, con teléfono inventado; el Instagram de la base sí era el real. Categoría: aunque dice 'Resto Bar', es principalmente restaurante. — Foto (8 dic 2026): tomada de su sitio oficial (https://raicespuertovallarta.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "si-senor-beach-mexican-restaurant",
@@ -1086,7 +1135,14 @@
       "desayunos"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "si-senor-beach-mexican-restaurant-negocio.webp",
+        "author": "Si Señor Beach",
+        "license": "© Si Señor Beach (foto publicada en su sitio oficial)",
+        "source": "https://www.theblueshrimpgroup.com/sisenorpv"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.theblueshrimpgroup.com/sisenorpv (sitio del grupo: Si Señor Beach, Amapas 114-C, Emiliano Zapata; reservaciones +52 329 116 7891, restaurante +52 322 223 8238; frente al muelle de Los Muertos; desayuno, comida, cena y club de playa)",
@@ -1096,7 +1152,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @sisenorbeachrestaurant, sucursales de Olas Altas, Bucerías y Sayulita, publicación del 19 nov 2026. Sitio del grupo abierto. — Notas de la investigación: Nombre real: \"Si Señor Beach\". La dirección de la base (Francisca Rodríguez 136), el teléfono (322 222 0693) y \"@siseñorpv\" (con ñ, imposible en Instagram) eran inventados. El grupo tiene otros Si Señor en Bucerías (Av. Pacífico 14) y Sayulita, que no están en la base. is_lgbt_friendly=true por GayGuide Vallarta (\"Gay Friendly\", \"Gay Staff\") y su fiesta de Pride."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @sisenorbeachrestaurant, sucursales de Olas Altas, Bucerías y Sayulita, publicación del 19 nov 2026. Sitio del grupo abierto. — Notas de la investigación: Nombre real: \"Si Señor Beach\". La dirección de la base (Francisca Rodríguez 136), el teléfono (322 222 0693) y \"@siseñorpv\" (con ñ, imposible en Instagram) eran inventados. El grupo tiene otros Si Señor en Bucerías (Av. Pacífico 14) y Sayulita, que no están en la base. is_lgbt_friendly=true por GayGuide Vallarta (\"Gay Friendly\", \"Gay Staff\") y su fiesta de Pride. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.theblueshrimpgroup.com/sisenorpv) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "sonorita-olas-altas",

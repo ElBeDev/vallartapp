@@ -21,7 +21,14 @@
       "cócteles"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "bar-morelos-negocio.png",
+        "author": "Bar Morelos",
+        "license": "© Bar Morelos (foto publicada en su sitio oficial)",
+        "source": "https://barmorelos.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://barmorelos.com/ (sitio oficial: Morelos 589, Centro, 48300; teléfono y WhatsApp 322 270 4103; Instagram barmorelos; Facebook BarMorelosPuertoVallarta; lunes a domingo 20:00–05:00; planos de dos pisos, 'Low Floor' y 'Top Floor'; reservaciones por WhatsApp; carta de destilados)",
@@ -32,7 +39,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @barmorelos abierto con sesión (\"Now Open // Monday - Sunday\", enlaza barmorelos.com); publicación del 25 feb 2026 (las primeras están fijadas). El nodo \"Bar M Morelos\" de OSM cae en Morelos frente al malecón. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de mayo, septiembre y octubre de 2026 (mismo criterio que la auditoría) y directorio de Visit Puerto Vallarta © 2026. Su dirección, Morelos 589, es la que usaba la ficha inventada 'Agave Tequila Bar' (agave-tequila-bar, cerrada): la auditoría ya la marcó como inventada y no es el mismo negocio, así que no se reúsa ese slug. El dominio barmorelosvallarta.com que mencionaba la auditoría no se encontró; el sitio es barmorelos.com. price_range estimado. — Lo que quedaba por comprobar al investigar: coordenadas: el nodo de OSM se llama 'Bar M Morelos' y no tiene dirección; confirmar que es este bar / música y shows: un listado de OpenTable habla de shows (acróbatas, tambores, luces, mariachi en cumpleaños); no se puso en la descripción por no venir de fuente oficial"
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @barmorelos abierto con sesión (\"Now Open // Monday - Sunday\", enlaza barmorelos.com); publicación del 25 feb 2026 (las primeras están fijadas). El nodo \"Bar M Morelos\" de OSM cae en Morelos frente al malecón. Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de mayo, septiembre y octubre de 2026 (mismo criterio que la auditoría) y directorio de Visit Puerto Vallarta © 2026. Su dirección, Morelos 589, es la que usaba la ficha inventada 'Agave Tequila Bar' (agave-tequila-bar, cerrada): la auditoría ya la marcó como inventada y no es el mismo negocio, así que no se reúsa ese slug. El dominio barmorelosvallarta.com que mencionaba la auditoría no se encontró; el sitio es barmorelos.com. price_range estimado. — Lo que quedaba por comprobar al investigar: coordenadas: el nodo de OSM se llama 'Bar M Morelos' y no tiene dirección; confirmar que es este bar / música y shows: un listado de OpenTable habla de shows (acróbatas, tambores, luces, mariachi en cumpleaños); no se puso en la descripción por no venir de fuente oficial — Foto (8 dic 2026): tomada de su sitio oficial (https://barmorelos.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "el-colibri-cocktail-bar",
@@ -56,7 +63,14 @@
       "mezcal"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "el-colibri-cocktail-bar-negocio.webp",
+        "author": "El Colibrí Cocktail Bar",
+        "license": "© El Colibrí Cocktail Bar (foto publicada en su sitio oficial)",
+        "source": "https://elcolibri.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://elcolibri.com/ (sitio oficial: Morelos 582, Centro, 48300; teléfono +52 322 980 1220; Instagram elcolibribar; speakeasy de inspiración selvática con patio a la luz de las velas y techo retráctil; cócteles con ingredientes naturales y destilados artesanales mexicanos; DJ de house jueves en temporada alta, viernes y sábado; horario)",
@@ -68,7 +82,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @elcolibribar abierto con sesión: \"Calle Morelos 582\" en el perfil; publicación del 17 nov 2026. Se queda el 582 (lo publica el bar). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de enero a mayo de 2026 y guía de Sand in My Curls actualizada el 28 jul 2026. Hay dos dominios oficiales (elcolibri.com y elcolibri.menu); se puso el principal. Sin fotos libres en Commons. price_range estimado. — Lo que quedaba por comprobar al investigar: dirección: el sitio dice Morelos 582 y OSM 580 (se usó la del sitio; las coordenadas son las del nodo de OSM)"
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram @elcolibribar abierto con sesión: \"Calle Morelos 582\" en el perfil; publicación del 17 nov 2026. Se queda el 582 (lo publica el bar). Google no lo marca cerrado (revisado el 8 dic 2026). — Notas de la investigación: Evidencia de 2026: reseñas fechadas en Wanderlog de enero a mayo de 2026 y guía de Sand in My Curls actualizada el 28 jul 2026. Hay dos dominios oficiales (elcolibri.com y elcolibri.menu); se puso el principal. Sin fotos libres en Commons. price_range estimado. — Lo que quedaba por comprobar al investigar: dirección: el sitio dice Morelos 582 y OSM 580 (se usó la del sitio; las coordenadas son las del nodo de OSM) — Foto (8 dic 2026): tomada de su sitio oficial (https://elcolibri.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "industry-nightclub",

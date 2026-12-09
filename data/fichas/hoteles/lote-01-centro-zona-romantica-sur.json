@@ -79,7 +79,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hacienda-san-angel-negocio.jpg",
+        "author": "Hacienda San Angel",
+        "license": "© Hacienda San Angel (foto publicada en su sitio oficial)",
+        "source": "https://haciendasanangel.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/hacienda-san-angel.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hacienda-San-Angel.h9780009.Hotel-Information",
@@ -97,7 +104,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (no está en OpenStreetMap). Quedó sin confirmar: coordenadas: no está en OpenStreetMap y el sitio oficial no las publica (solo un mapa por dirección); ponerlas al corroborar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / solo adultos: Booking pide 18 años para registrarse, pero el sitio no lo dice; no se puso la etiqueta / fotos: no hay en Commons; queda la del destino"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (no está en OpenStreetMap). Quedó sin confirmar: coordenadas: no está en OpenStreetMap y el sitio oficial no las publica (solo un mapa por dirección); ponerlas al corroborar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / solo adultos: Booking pide 18 años para registrarse, pero el sitio no lo dice; no se puso la etiqueta / fotos: no hay en Commons; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://haciendasanangel.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "villa-premiere",
@@ -214,7 +221,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "almar-resort-negocio.jpg",
+        "author": "Almar Resort",
+        "license": "© Almar Resort (foto publicada en su sitio oficial)",
+        "source": "https://www.almarresort.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/almar-resort-luxury-all-suites-amp-spa.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Almar-Resort-Luxury-LGBT-Beach-Front-Experience.h12488321.Hotel-Information",
@@ -230,7 +244,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Sin foto: el recorte de Commons no deja ver cuál edificio es Almar. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / nombre: el sitio usa 'Almar Resort' y 'Almar LGBT Luxury Resort'; las plataformas, 'Almar Resort Luxury LGBT Beach Front Experience' / expedia: hay otra página 'ALMAR GAY LUXURY RESORT' (h111545417) que parece un departamento suelto; se usó h12488321 / foto: recorte de una vista desde la playa (2025); confirmar que el edificio del recorte es Almar"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Sin foto: el recorte de Commons no deja ver cuál edificio es Almar. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / nombre: el sitio usa 'Almar Resort' y 'Almar LGBT Luxury Resort'; las plataformas, 'Almar Resort Luxury LGBT Beach Front Experience' / expedia: hay otra página 'ALMAR GAY LUXURY RESORT' (h111545417) que parece un departamento suelto; se usó h12488321 / foto: recorte de una vista desde la playa (2025); confirmar que el edificio del recorte es Almar — Foto (8 dic 2026): tomada de su sitio oficial (https://www.almarresort.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "blue-chairs-beachfront-resort",
@@ -303,7 +317,14 @@
       "todo incluido"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "casa-dona-susana-negocio.jpg",
+        "author": "Casa Doña Susana",
+        "license": "© Casa Doña Susana (foto publicada en su sitio oficial)",
+        "source": "https://www.casadonasusana.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/casa-dona-susana.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Casa-Dona-Susana.h14920.Hotel-Information",
@@ -319,7 +340,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / dirección: el sitio dice Manuel M. Diéguez 171; OSM tiene el punto con el número 164 / teléfono: es el de reservaciones del grupo Los Arcos (el sitio no publica uno propio del hotel; WhatsApp +52 1 322 182 4768) / todo incluido: el título del sitio lo anuncia y Expedia tiene tarifas así; confirmar que sigue / fotos: no hay en Commons; queda la del destino"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / dirección: el sitio dice Manuel M. Diéguez 171; OSM tiene el punto con el número 164 / teléfono: es el de reservaciones del grupo Los Arcos (el sitio no publica uno propio del hotel; WhatsApp +52 1 322 182 4768) / todo incluido: el título del sitio lo anuncia y Expedia tiene tarifas así; confirmar que sigue / fotos: no hay en Commons; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://www.casadonasusana.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "grand-miramar",
@@ -344,7 +365,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "grand-miramar-negocio.jpg",
+        "author": "Grand Miramar All Luxury Suites & Residences",
+        "license": "© Grand Miramar All Luxury Suites & Residences (foto publicada en su sitio oficial)",
+        "source": "https://www.grandmiramar.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/grand-miramar-club.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Grand-Miramar-All-Luxury-Suites-Residences.h3438648.Hotel-Information",
@@ -360,7 +388,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (Paseo de los Corales 139, la dirección que dan las plataformas; el sitio da Paseo de los Delfines 227). Sin foto: la de Commons medía 520 px. Quedó sin confirmar: dirección: el sitio oficial dice Paseo de los Delfines 227; Booking y Hoteles.com dicen Paseo de los Corales 139. Confirmar cuál es la entrada / coordenadas: del sitio oficial (no está en OSM); confirmar en el mapa / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / lgbt: se marcó por la certificación LGBT para bodas que muestra el sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / foto: es de 2011, pequeña (520×655) y muestra el nombre anterior 'Grand Miramar Club & Spa'; reemplazar si se consigue otra"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (Paseo de los Corales 139, la dirección que dan las plataformas; el sitio da Paseo de los Delfines 227). Sin foto: la de Commons medía 520 px. Quedó sin confirmar: dirección: el sitio oficial dice Paseo de los Delfines 227; Booking y Hoteles.com dicen Paseo de los Corales 139. Confirmar cuál es la entrada / coordenadas: del sitio oficial (no está en OSM); confirmar en el mapa / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / lgbt: se marcó por la certificación LGBT para bodas que muestra el sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / foto: es de 2011, pequeña (520×655) y muestra el nombre anterior 'Grand Miramar Club & Spa'; reemplazar si se consigue otra — Foto (8 dic 2026): tomada de su sitio oficial (https://www.grandmiramar.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hyatt-ziva-puerto-vallarta",
@@ -386,7 +414,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hyatt-ziva-puerto-vallarta-negocio.jpg",
+        "author": "Hyatt Ziva Puerto Vallarta",
+        "license": "© Hyatt Ziva Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/hyatt-ziva-puerto-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hyatt-Ziva-Puerto-Vallarta-All-Inclusive.h8822832.Hotel-Information",
@@ -403,7 +438,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Sin foto: la de Commons era de palmeras, no del hotel. Quedó sin confirmar: sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de OSM, no del sitio. Confirmarlos en hyatt.com / zona: está en el km 3.5 (Playa Las Estacas), entre Conchas Chinas y Punta Negra; se dejó en zonaRomantica (Conchas Chinas). Si se prefiere juntarlo con la costa sur, va en mismaloya / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: no se encontraron cuentas propias del hotel (solo de la marca); buscarlas / foto: muestra palmeras, jardín y playa del hotel, no el edificio; confirmar que sirve"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Sin foto: la de Commons era de palmeras, no del hotel. Quedó sin confirmar: sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de OSM, no del sitio. Confirmarlos en hyatt.com / zona: está en el km 3.5 (Playa Las Estacas), entre Conchas Chinas y Punta Negra; se dejó en zonaRomantica (Conchas Chinas). Si se prefiere juntarlo con la costa sur, va en mismaloya / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: no se encontraron cuentas propias del hotel (solo de la marca); buscarlas / foto: muestra palmeras, jardín y playa del hotel, no el edificio; confirmar que sirve — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-mousai",
@@ -430,7 +465,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-mousai-negocio.webp",
+        "author": "Hotel Mousai Puerto Vallarta",
+        "license": "© Hotel Mousai Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.hotelmousai.com/puerto-vallarta"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/mousai.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Mousai-Puerto-Vallarta.h7277386.Hotel-Information",
@@ -446,7 +488,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: es el Hotel Mousai de Puerto Vallarta (hay otro en Cancún); el sitio de la marca cubre los dos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / expedia y hotelscom: hay otra página 'Hotel Mousai Puerto Vallarta - All Inclusive - Adults Only' (Expedia h95449337, Hoteles.com ho3055378784); se usó la principal / redes: @hotelmousai y facebook.com/HotelMousai son de la marca (Puerto Vallarta y Cancún); confirmar actividad 2025–2026 / lgbt: se marcó por el sello 'Preferred Pride' que muestra su sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / zona: la base lo tenía en 'Hotel Zone'; está en el km 7.5 de la costa sur, junto a Garza Blanca: va en mismaloya / fotos: no hay en Commons; queda la del destino"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: es el Hotel Mousai de Puerto Vallarta (hay otro en Cancún); el sitio de la marca cubre los dos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / expedia y hotelscom: hay otra página 'Hotel Mousai Puerto Vallarta - All Inclusive - Adults Only' (Expedia h95449337, Hoteles.com ho3055378784); se usó la principal / redes: @hotelmousai y facebook.com/HotelMousai son de la marca (Puerto Vallarta y Cancún); confirmar actividad 2025–2026 / lgbt: se marcó por el sello 'Preferred Pride' que muestra su sitio; no es un hotel gay, por eso no lleva la etiqueta lgbt+ / zona: la base lo tenía en 'Hotel Zone'; está en el km 7.5 de la costa sur, junto a Garza Blanca: va en mismaloya / fotos: no hay en Commons; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hotelmousai.com/puerto-vallarta) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "garza-blanca-preserve-resort-y-spa",
@@ -572,7 +614,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "dreams-vallarta-bay-negocio.jpg",
+        "author": "Dreams Vallarta Bay Resort & Spa",
+        "license": "© Dreams Vallarta Bay Resort & Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/now-amber-resort.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Dreams-Vallarta-Bay-Resort-Spa-All-Inclusive.h4943508.Hotel-Information",
@@ -591,7 +640,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Quedó sin confirmar: zona: no está en el sur; está en la Zona Hotelera (Las Glorias). Se dejó en hotelZone. Puede pasar al lote 2 / sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de directorios (Travel Weekly), no del sitio. Confirmarlos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug es el del nombre anterior ('now-amber-resort'); confirmar que muestra Dreams Vallarta Bay / frente al mar: Hyatt lo describe sobre la playa; un listado dice que Playa Las Glorias está a 5 minutos a pie. Confirmar / pase al hotel vecino solo para adultos (Secrets): sale de la descripción de una plataforma; confirmar que sigue / redes: no se encontraron cuentas propias; buscarlas / fotos: en Commons solo hay una vista desde una suite (Now Amber Suite View.png), no del hotel; queda la del destino"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Quedó sin confirmar: zona: no está en el sur; está en la Zona Hotelera (Las Glorias). Se dejó en hotelZone. Puede pasar al lote 2 / sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de directorios (Travel Weekly), no del sitio. Confirmarlos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug es el del nombre anterior ('now-amber-resort'); confirmar que muestra Dreams Vallarta Bay / frente al mar: Hyatt lo describe sobre la playa; un listado dice que Playa Las Glorias está a 5 minutos a pie. Confirmar / pase al hotel vecino solo para adultos (Secrets): sale de la descripción de una plataforma; confirmar que sigue / redes: no se encontraron cuentas propias; buscarlas / fotos: en Commons solo hay una vista desde una suite (Now Amber Suite View.png), no del hotel; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-mio-vallarta",
@@ -616,7 +665,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-mio-vallarta-negocio.jpg",
+        "author": "Hotel Mio Vallarta",
+        "license": "© Hotel Mio Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://hotelmiovallarta.com.mx/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/mio-vallarta.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Mio-Vallarta.h39488040.Hotel-Information",
@@ -632,6 +688,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: zona: no está en la Zona Romántica; está en la Zona Hotelera Norte. Se dejó en hotelZone. Puede pasar al lote 2 / lgbt: la lista lo traía como LGBT+, pero su sitio no lo dice; solo Expedia lo marca como abierto a todas las orientaciones y una guía gay lo lista con datos dudosos. Se dejó en false / dirección: el sitio dice 2199; OSM y Priceline dicen 2179 (2179-A). Confirmar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: @hotelesmio es de la cadena (también Mio Riviera Nayarit); confirmar actividad 2025–2026 / fotos: no hay en Commons; queda la del destino"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: zona: no está en la Zona Romántica; está en la Zona Hotelera Norte. Se dejó en hotelZone. Puede pasar al lote 2 / lgbt: la lista lo traía como LGBT+, pero su sitio no lo dice; solo Expedia lo marca como abierto a todas las orientaciones y una guía gay lo lista con datos dudosos. Se dejó en false / dirección: el sitio dice 2199; OSM y Priceline dicen 2179 (2179-A). Confirmar / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / redes: @hotelesmio es de la cadena (también Mio Riviera Nayarit); confirmar actividad 2025–2026 / fotos: no hay en Commons; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://hotelmiovallarta.com.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   }
 ]

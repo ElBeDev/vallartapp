@@ -22,7 +22,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "canopy-river-zip-line-y-atv-negocio.jpg",
+        "author": "River Park",
+        "license": "© River Park (foto publicada en su sitio oficial)",
+        "source": "https://riverpark.mx/"
+      }
+    ],
     "links": {
       "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-aventura-canopy-river/"
     },
@@ -35,7 +42,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: nombre: el sitio y el Instagram ya dicen \"River Park\"; Civitatis y Facebook siguen como \"Canopy River\". Confirmar el nombre que usan hoy / latitude/longitude: son del Puente Jorullo (OSM), parte del parque; el parque en sí no está en OpenStreetMap / civitatis: la vende Gray Line Puerto Vallarta (revendedor); confirmar que el recorrido sigue siendo el de River Park / facebook: confirmar que /CanopyRiver tiene publicaciones de 2025–2026"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: nombre: el sitio y el Instagram ya dicen \"River Park\"; Civitatis y Facebook siguen como \"Canopy River\". Confirmar el nombre que usan hoy / latitude/longitude: son del Puente Jorullo (OSM), parte del parque; el parque en sí no está en OpenStreetMap / civitatis: la vende Gray Line Puerto Vallarta (revendedor); confirmar que el recorrido sigue siendo el de River Park / facebook: confirmar que /CanopyRiver tiene publicaciones de 2025–2026 — Foto (8 dic 2026): tomada de su sitio oficial (https://riverpark.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "los-veranos-canopy-tour",
@@ -175,7 +182,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "rancho-el-charro-negocio.jpg",
+        "author": "Rancho El Charro",
+        "license": "© Rancho El Charro (foto publicada en su sitio oficial)",
+        "source": "https://ranchoelcharro.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://ranchoelcharro.com/ (Calle Vicente Guerrero 494, Col. Playa Grande, 48327; +52 322 294 1689; Tropical Forest 3 h, Mountain Waterfall 5 h de junio a noviembre, Wild Tour 5 h para jinetes con experiencia; \"más de 30 años\", familiar; imágenes subidas en 2024 y 2025; Instagram, Facebook)",
@@ -185,7 +199,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son del paraje \"Playa Grande\" en OSM (un restaurante), no del rancho; ubicar el rancho / actividad reciente: el sitio no tiene fechas visibles (solo imágenes de 2024–2025); confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré el rancho en las tres"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son del paraje \"Playa Grande\" en OSM (un restaurante), no del rancho; ubicar el rancho / actividad reciente: el sitio no tiene fechas visibles (solo imágenes de 2024–2025); confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré el rancho en las tres — Foto (8 dic 2026): tomada de su sitio oficial (https://ranchoelcharro.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "san-sebastian-del-oeste-vallarta-adventures",
@@ -310,7 +324,14 @@
       "cultura"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "the-street-tour-de-tacos-de-noche-vallarta-food-tours-negocio.webp",
+        "author": "The Street, tour de tacos de noche — Vallarta Food Tours",
+        "license": "© The Street, tour de tacos de noche — Vallarta Food Tours (foto publicada en su sitio oficial)",
+        "source": "https://vallartafoodtours.com/food-tours/the-street"
+      }
+    ],
     "links": {
       "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-tacos-mexicanos-puerto-vallarta/",
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Taco-Adventure-Evening-Food-Tour/d630-7154P3"
@@ -325,7 +346,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 7154P3 es de Vallarta Food Tours. Se quitó GetYourGuide t258292: lo vende \"Puerto Vallarta Food Tours\" y no consta que sea el mismo operador. Quedó sin confirmar: civitatis: el operador no se pudo leer; el punto de encuentro (Mariscos El Güero) y la duración coinciden con los de Vallarta Food Tours / getyourguide: la de enlaces.ts (gyg-tacos, t258292) no se pudo abrir (403); confirmar que el operador es Vallarta Food Tours / viator: el código 7154P3 sale del buscador y el texto de la URL es supuesto; abrirla y confirmar"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Viator 7154P3 es de Vallarta Food Tours. Se quitó GetYourGuide t258292: lo vende \"Puerto Vallarta Food Tours\" y no consta que sea el mismo operador. Quedó sin confirmar: civitatis: el operador no se pudo leer; el punto de encuentro (Mariscos El Güero) y la duración coinciden con los de Vallarta Food Tours / getyourguide: la de enlaces.ts (gyg-tacos, t258292) no se pudo abrir (403); confirmar que el operador es Vallarta Food Tours / viator: el código 7154P3 sale del buscador y el texto de la URL es supuesto; abrirla y confirmar — Foto (8 dic 2026): tomada de su sitio oficial (https://vallartafoodtours.com/food-tours/the-street) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "original-downtown-tour-vallarta-food-tours",
@@ -655,7 +676,14 @@
       "privado"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "marea-surf-school-negocio.webp",
+        "author": "Marea Surf School",
+        "license": "© Marea Surf School (foto publicada en su sitio oficial)",
+        "source": "https://www.mareasayulita.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.mareasayulita.com/ (Calle Pelícanos 5, Sayulita; WhatsApp +52 322 354 0303; clases de 90 min, máximo 4 por instructor, en Sayulita o La Lancha; niños desde 5 que sepan nadar; renta de tablas y SUP; coaching 1:1; \"10+ años\"; nota en The Boston Globe del 17 ene 2025; Instagram y Facebook)",
@@ -664,7 +692,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Pelícanos (OSM), no del local / civitatis: la \"clase de surf en Sayulita\" de Civitatis sale de Sayulita Surf Center (calle Manuel N. Navarrete), no de Marea; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Pelícanos (OSM), no del local / civitatis: la \"clase de surf en Sayulita\" de Civitatis sale de Sayulita Surf Center (calle Manuel N. Navarrete), no de Marea; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles) — Foto (8 dic 2026): tomada de su sitio oficial (https://www.mareasayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "tranquilo-surf-adventures",
@@ -688,7 +716,14 @@
       "privado"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "tranquilo-surf-adventures-negocio.jpg",
+        "author": "Tranquilo Surf Adventures",
+        "license": "© Tranquilo Surf Adventures (foto publicada en su sitio oficial)",
+        "source": "https://tranquilosurf.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://tranquilosurf.com/ (clases de surf, guía de surf, renta de tablas, Marietas y ballenas; tel. 011+52+329-291-5448; Instagram, Facebook, Tripadvisor)",
@@ -699,7 +734,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio no tiene fechas; confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré esta escuela en las tres. Mita Adventures, la otra escuela de El Anclote que sale en Expedia, perdió su dominio (mitaadventures.com es una página estacionada)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio no tiene fechas; confirmar publicaciones de 2025–2026 en Instagram o Facebook / price_range: el sitio no muestra precios; 2 es estimado / getyourguide/viator/civitatis: no encontré esta escuela en las tres. Mita Adventures, la otra escuela de El Anclote que sale en Expedia, perdió su dominio (mitaadventures.com es una página estacionada) — Foto (8 dic 2026): tomada de su sitio oficial (https://tranquilosurf.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "ecoride-mexico",
@@ -723,7 +758,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "ecoride-mexico-negocio.jpg",
+        "author": "EcoRide Mexico",
+        "license": "© EcoRide Mexico (foto publicada en su sitio oficial)",
+        "source": "https://www.ecoridemex.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.ecoridemex.com/ (Guerrero 349, Col. Centro, 48300; WhatsApp +52 322 241 7160, fijo +52 322 222 7912; desde 2002; rutas Vallejo, Coyote Trail, San Pedro, Enduro Coatí y El Jorullo; caminatas a El Salto y Las Ánimas; renta de bicis Giant y Trek Rail eléctrica; © 2002–2026; reseñas de nov 2025 y feb 2026; Instagram y Facebook)",
@@ -732,7 +774,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Guerrero (OSM), no del número 349 / civitatis: el \"Bicycle Tour of Puerto Vallarta\" de Civitatis sale de Av. México 1254 (el mismo punto que el tour de cuatrimoto), no de EcoRide; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Guerrero (OSM), no del número 349 / civitatis: el \"Bicycle Tour of Puerto Vallarta\" de Civitatis sale de Av. México 1254 (el mismo punto que el tour de cuatrimoto), no de EcoRide; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles) — Foto (8 dic 2026): tomada de su sitio oficial (https://www.ecoridemex.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "bioluminiscencia-en-los-arcos-de-mismaloya",

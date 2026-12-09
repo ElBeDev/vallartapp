@@ -62,7 +62,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "four-seasons-resort-punta-mita-negocio.jpg",
+        "author": "Four Seasons Resort Punta Mita",
+        "license": "© Four Seasons Resort Punta Mita (foto publicada en su sitio oficial)",
+        "source": "https://www.fourseasons.com/puntamita/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/four-seasons-resort-punta-mita.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Four-Seasons-Resort-Punta-Mita.h519048.Hotel-Information"
@@ -77,7 +84,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. fourseasons.com no se pudo abrir (la extensión del navegador no lo permite y el sitio rechaza a los scripts): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (Booking responde 202 a los scripts); la URL sale de su lista de Punta de Mita y del buscador / expedia: no se pudo abrir (429); id h519048 del buscador. Ojo: Naviva (h105615868) es otro hotel de Four Seasons al lado / dirección: el sitio solo da 'Punta Mita, Bahía de Banderas, Nayarit, 63734'; Booking dice 'Ramal Carretera Federal 200 Km 19' / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. fourseasons.com no se pudo abrir (la extensión del navegador no lo permite y el sitio rechaza a los scripts): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (Booking responde 202 a los scripts); la URL sale de su lista de Punta de Mita y del buscador / expedia: no se pudo abrir (429); id h519048 del buscador. Ojo: Naviva (h105615868) es otro hotel de Four Seasons al lado / dirección: el sitio solo da 'Punta Mita, Bahía de Banderas, Nayarit, 63734'; Booking dice 'Ramal Carretera Federal 200 Km 19' / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.fourseasons.com/puntamita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "st-regis-punta-mita",
@@ -195,7 +202,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "susurros-del-corazon-negocio.jpg",
+        "author": "Susurros del Corazón, Auberge Collection",
+        "license": "© Susurros del Corazón, Auberge Collection (foto publicada en su sitio oficial)",
+        "source": "https://auberge.com/susurros/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/susurros-del-corazon-auberge-resorts-collection-punta-de-mita.html"
     },
@@ -205,7 +219,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: no está en OpenStreetMap; el sitio oficial solo trae un enlace de Google Maps, que no se puede usar / booking: no se pudo abrir (202); la URL sale del buscador / expedia: no se encontró su página / nombre: el sitio dice 'Auberge Collection'; Booking y Michelin aún dicen 'Auberge Resorts Collection' / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: no está en OpenStreetMap; el sitio oficial solo trae un enlace de Google Maps, que no se puede usar / booking: no se pudo abrir (202); la URL sale del buscador / expedia: no se encontró su página / nombre: el sitio dice 'Auberge Collection'; Booking y Michelin aún dicen 'Auberge Resorts Collection' / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://auberge.com/susurros/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "iberostar-selection-playa-mita",
@@ -230,7 +244,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "iberostar-selection-playa-mita-negocio.avif",
+        "author": "Iberostar Selection Playa Mita",
+        "license": "© Iberostar Selection Playa Mita (foto publicada en su sitio oficial)",
+        "source": "https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/iberostar-playa-mita.html"
     },
@@ -242,7 +263,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El punto del mapa de Booking está 3 km al poniente; OpenStreetMap lo pone junto al Conrad, en Litibú, y la dirección de Booking también: se dejaron las coordenadas de OSM. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de resorts de Booking / expedia: no se encontró su página / familiar: confirmar en el sitio que tiene club de niños (el sitio bloquea scripts) / instagram y facebook: no se pudieron sacar del sitio oficial / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El punto del mapa de Booking está 3 km al poniente; OpenStreetMap lo pone junto al Conrad, en Litibú, y la dirección de Booking también: se dejaron las coordenadas de OSM. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de resorts de Booking / expedia: no se encontró su página / familiar: confirmar en el sitio que tiene club de niños (el sitio bloquea scripts) / instagram y facebook: no se pudieron sacar del sitio oficial / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "imanta-resorts-punta-de-mita",
@@ -268,7 +289,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "imanta-resorts-punta-de-mita-negocio.jpg",
+        "author": "Imanta Resorts Punta de Mita",
+        "license": "© Imanta Resorts Punta de Mita (foto publicada en su sitio oficial)",
+        "source": "https://www.imantaresorts.com/"
+      }
+    ],
     "links": {
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Imanta-Resorts-Punta-De-Mita.h4507132.Hotel-Information",
       "hotelscom": "https://www.hotels.com/ho385731/"
@@ -282,7 +310,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. No está en Booking (ni por su nombre): se quitó ese enlace. Quedó sin confirmar: coordenadas: no está en OpenStreetMap / dirección: 'Montenahuac Lote L' sale de Booking y Virtuoso, no del sitio oficial / teléfono: el sitio da +52 322 323 7604; directorios de eventos dan +52 329 298 4200 / booking, expedia y hotelscom: no se pudieron abrir; URLs del buscador / sin foto de Commons del hotel Coordenadas de su página de Expedia."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. No está en Booking (ni por su nombre): se quitó ese enlace. Quedó sin confirmar: coordenadas: no está en OpenStreetMap / dirección: 'Montenahuac Lote L' sale de Booking y Virtuoso, no del sitio oficial / teléfono: el sitio da +52 322 323 7604; directorios de eventos dan +52 329 298 4200 / booking, expedia y hotelscom: no se pudieron abrir; URLs del buscador / sin foto de Commons del hotel Coordenadas de su página de Expedia. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.imantaresorts.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "armony-marival-punta-de-mita",
@@ -308,7 +336,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "armony-marival-punta-de-mita-negocio.jpg",
+        "author": "Armony Marival Resort & Spa Punta de Mita, MGallery",
+        "license": "© Armony Marival Resort & Spa Punta de Mita, MGallery (foto publicada en su sitio oficial)",
+        "source": "https://marivalarmony.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/marival-armony-resort-and-suites-punta-de-mita.html"
     },
@@ -319,7 +354,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (la playa de Destiladeras sí: 20.742, −105.423) / booking: no se pudo abrir (202); el slug aún dice 'marival-armony-resort-and-suites' (nombre anterior) / expedia: no se encontró su página / zona: el plan lo ponía en Bucerías/La Cruz o Litibú; está en Destiladeras, por eso va en puntaMita / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (la playa de Destiladeras sí: 20.742, −105.423) / booking: no se pudo abrir (202); el slug aún dice 'marival-armony-resort-and-suites' (nombre anterior) / expedia: no se encontró su página / zona: el plan lo ponía en Bucerías/La Cruz o Litibú; está en Destiladeras, por eso va en puntaMita / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://marivalarmony.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "haramara-retreat",
@@ -420,7 +455,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "distrito-88-sayulita-negocio.jpg",
+        "author": "Hotel Boutique Distrito 88",
+        "license": "© Hotel Boutique Distrito 88 (foto publicada en su sitio oficial)",
+        "source": "https://www.distrito88.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/distrito-88-boutique-solo-adultos.html"
     },
@@ -431,7 +473,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de Sayulita en Booking / expedia: no se encontró / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de Sayulita en Booking / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.distrito88.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-boheme-sayulita",
@@ -455,7 +497,14 @@
       "solo adultos"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "la-boheme-sayulita-negocio.webp",
+        "author": "La Bohème Sayulita",
+        "license": "© La Bohème Sayulita (foto publicada en su sitio oficial)",
+        "source": "https://www.labohemesayulita.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/la-boheme-sayulita.html"
     },
@@ -466,7 +515,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: solo adultos: lo dice Booking, no el sitio oficial / coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / dirección: el sitio pone C.P. 63437, que parece errata (Sayulita es 63734); se dejó sin C.P. / booking: no se pudo abrir (202) / facebook: no se encontró / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: solo adultos: lo dice Booking, no el sitio oficial / coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / dirección: el sitio pone C.P. 63437, que parece errata (Sayulita es 63734); se dejó sin C.P. / booking: no se pudo abrir (202) / facebook: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.labohemesayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-cielo-rojo",
@@ -489,7 +538,14 @@
       "boutique"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-cielo-rojo-negocio.webp",
+        "author": "Hotel Cielo Rojo",
+        "license": "© Hotel Cielo Rojo (foto publicada en su sitio oficial)",
+        "source": "https://www.hotelcielorojo.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/cielo-rojo.html"
     },
@@ -501,7 +557,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / solo una etiqueta del vocabulario aplica con seguridad (boutique) / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / solo una etiqueta del vocabulario aplica con seguridad (boutique) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hotelcielorojo.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-casa-san-pancho",
@@ -524,7 +580,14 @@
       "boutique"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-casa-san-pancho-negocio.jpg",
+        "author": "Hotel Casa San Pancho",
+        "license": "© Hotel Casa San Pancho (foto publicada en su sitio oficial)",
+        "source": "https://www.casasanpancho.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/hotel-casa-san-pancho.html"
     },
@@ -535,7 +598,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: actividad 2025–2026: el blog del sitio es de 2017–2019; confirmar que sigue recibiendo reservas / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: actividad 2025–2026: el blog del sitio es de 2017–2019; confirmar que sigue recibiendo reservas / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.casasanpancho.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "spa-xinalani",
@@ -560,7 +623,14 @@
       "boutique"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "spa-xinalani-negocio.jpg",
+        "author": "Xinalani Retreat",
+        "license": "© Xinalani Retreat (foto publicada en su sitio oficial)",
+        "source": "https://xinalaniretreat.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/xinalani-retreat-puerto-vallarta.html"
     },
@@ -575,7 +645,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio no publica teléfono (y la extensión no deja abrirlo): se quitó el teléfono. Quedó sin confirmar: categoría: era 'Spas & Wellness' (VM-S002); el dueño decidió que pasa a Hotels con el mismo slug / coordenadas: salen del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del lugar"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio no publica teléfono (y la extensión no deja abrirlo): se quitó el teléfono. Quedó sin confirmar: categoría: era 'Spas & Wellness' (VM-S002); el dueño decidió que pasa a Hotels con el mismo slug / coordenadas: salen del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del lugar — Foto (8 dic 2026): tomada de su sitio oficial (https://xinalaniretreat.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "amaca-beach-retreat",
@@ -600,7 +670,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "amaca-beach-retreat-negocio.webp",
+        "author": "Amaca Beach Retreat",
+        "license": "© Amaca Beach Retreat (foto publicada en su sitio oficial)",
+        "source": "https://amacabeach.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/el-grullo-natutista-vegan-wellness-centre-spa.html"
     },
@@ -611,7 +688,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (su slug viejo, el-grullo-…, es el que enlaza el propio hotel). Quedó sin confirmar: coordenadas: no está en OpenStreetMap ni en el sitio / dirección: el sitio solo dice 'Quimixto, Jalisco' / booking: no se pudo abrir (202); el slug es del nombre anterior (El Grullo naturista) pero lo enlaza el propio hotel / expedia: el sitio enlaza una URL de Expedia sin id de hotel; buscar la página .h<id> / lancha: el sitio no dice desde qué muelle son los 15 minutos (¿Boca de Tomatlán?) / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (su slug viejo, el-grullo-…, es el que enlaza el propio hotel). Quedó sin confirmar: coordenadas: no está en OpenStreetMap ni en el sitio / dirección: el sitio solo dice 'Quimixto, Jalisco' / booking: no se pudo abrir (202); el slug es del nombre anterior (El Grullo naturista) pero lo enlaza el propio hotel / expedia: el sitio enlaza una URL de Expedia sin id de hotel; buscar la página .h<id> / lancha: el sitio no dice desde qué muelle son los 15 minutos (¿Boca de Tomatlán?) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://amacabeach.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "hotel-hacienda-caudillos",
@@ -634,7 +711,14 @@
       "boutique"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-hacienda-caudillos-negocio.webp",
+        "author": "Hotel Hacienda Caudillos",
+        "license": "© Hotel Hacienda Caudillos (foto publicada en su sitio oficial)",
+        "source": "https://haciendacaudillos.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/hacienda-matel-san-sebastian-del-oeste.html"
     },
@@ -645,6 +729,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (slug con el nombre viejo, Hacienda Matel). Quedó sin confirmar: actividad 2025–2026: el sitio es de 2023 y no tiene fechas; Booking lo lista con precios 2025 / teléfono: el sitio no lo publica (solo un botón de WhatsApp sin número legible) / booking: no se pudo abrir (202); el slug dice 'hacienda-matel' (¿nombre anterior?), confirmar que es Hacienda Caudillos / coordenadas: no está en OpenStreetMap; el sitio solo trae un mapa de Google / instagram y facebook: no se encontraron / sin foto de Commons del hotel (Commons tiene fotos del pueblo)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (slug con el nombre viejo, Hacienda Matel). Quedó sin confirmar: actividad 2025–2026: el sitio es de 2023 y no tiene fechas; Booking lo lista con precios 2025 / teléfono: el sitio no lo publica (solo un botón de WhatsApp sin número legible) / booking: no se pudo abrir (202); el slug dice 'hacienda-matel' (¿nombre anterior?), confirmar que es Hacienda Caudillos / coordenadas: no está en OpenStreetMap; el sitio solo trae un mapa de Google / instagram y facebook: no se encontraron / sin foto de Commons del hotel (Commons tiene fotos del pueblo) — Foto (8 dic 2026): tomada de su sitio oficial (https://haciendacaudillos.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   }
 ]

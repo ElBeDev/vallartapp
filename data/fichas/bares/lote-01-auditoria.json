@@ -257,7 +257,14 @@
       "en la playa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "ik-mixology-bar-y-cuisine-negocio.jpg",
+        "author": "iK Mixology Bar & Cuisine",
+        "license": "© iK Mixology Bar & Cuisine (foto publicada en su sitio oficial)",
+        "source": "https://theikbar.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://theikbar.com/ (sitio oficial, © 2026: restaurante y club de playa en la azotea del Hotel Playa Los Arcos, Olas Altas 380, Zona Romántica; Instagram instagram.com/ik.mixologybar; Facebook facebook.com/IkMixologyBarAndCuisine; reservaciones por OpenTable; menús subidos en jul y nov 2026)",
@@ -269,7 +276,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @ik.mixologybar, publicación del 2 nov 2026. Sitio abierto. — Notas de la investigación: La ficha vieja lo ponía en el Centro (Leona Vicario 225) con teléfono 322 222 0835 y @ikmixology: todo inventado. Está en la azotea del hotel Playa Los Arcos, Zona Romántica. Es del mismo grupo que el hotel: su sitio enlaza también a Noroc, Mar y Vino y Kaiser Maximilian (útil para los grupos de restaurantes). Se queda como bar porque su nombre y su propuesta son la coctelería, aunque también es restaurante."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @ik.mixologybar, publicación del 2 nov 2026. Sitio abierto. — Notas de la investigación: La ficha vieja lo ponía en el Centro (Leona Vicario 225) con teléfono 322 222 0835 y @ikmixology: todo inventado. Está en la azotea del hotel Playa Los Arcos, Zona Romántica. Es del mismo grupo que el hotel: su sitio enlaza también a Noroc, Mar y Vino y Kaiser Maximilian (útil para los grupos de restaurantes). Se queda como bar porque su nombre y su propuesta son la coctelería, aunque también es restaurante. — Foto (8 dic 2026): tomada de su sitio oficial (https://theikbar.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-noche-bar",

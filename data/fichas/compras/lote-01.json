@@ -156,7 +156,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mundo-de-cristal-negocio.jpg",
+        "author": "Mundo de Cristal",
+        "license": "© Mundo de Cristal (foto publicada en su sitio oficial)",
+        "source": "https://mundodecristal.com.mx/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.mundodecristal.com.mx/ (sitio oficial: Insurgentes 333, Zona Romántica, 48380; tel. 322 222 4157; WhatsApp +52 322 124 2409; vidrio soplado y talavera de Puebla, ónix, lámparas; mayoreo y menudeo; envíos a todo México y al mundo; Instagram @mundodecristalpvr y Facebook MundoDeCristalPV)",
@@ -164,7 +171,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: actividad reciente en Instagram y Facebook / WhatsApp +52 322 124 2409 (del sitio) por si se prefiere al teléfono fijo"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: actividad reciente en Instagram y Facebook / WhatsApp +52 322 124 2409 (del sitio) por si se prefiere al teléfono fijo — Foto (8 dic 2026): tomada de su sitio oficial (https://mundodecristal.com.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "colectika",
@@ -185,7 +192,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "colectika-negocio.jpg",
+        "author": "Colectika",
+        "license": "© Colectika (foto publicada en su sitio oficial)",
+        "source": "https://peyotepeople.com/collections/colektika-pieces"
+      }
+    ],
     "links": {},
     "sources": [
       "https://peyotepeople.com/pages/locations (sitio de Peyote People, © 2026: Colectika es una de sus cuatro tiendas)",
@@ -202,7 +216,7 @@
       "antigüedad: su sitio dice 'más de dos décadas' y un artículo de 2022 dice 'abierta desde 2013' (no se menciona en la descripción)"
     ],
     "verified_at": null,
-    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Su página (dentro de peyotepeople.com) no se pudo abrir: la extensión del navegador la bloquea y responde 429 a los scripts."
+    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Su página (dentro de peyotepeople.com) no se pudo abrir: la extensión del navegador la bloquea y responde 429 a los scripts. — Foto (8 dic 2026): tomada de su sitio oficial (https://peyotepeople.com/collections/colektika-pieces) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "galerias-vallarta",
@@ -254,7 +268,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mercado-del-pueblo-sayulita-negocio.jpg",
+        "author": "Mercado del Pueblo",
+        "license": "© Mercado del Pueblo (foto publicada en su sitio oficial)",
+        "source": "https://mercadodelpueblo.org/es/home-espanol/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://mercadodelpueblo.org/ (sitio oficial: viernes de 10:00 a 14:00 de noviembre a mayo, calle Revolución al norte del puente principal, cerca de 80 vendedores, nació en 2009 y cerró su primera temporada con 16; enlaza a Instagram @mercadodelpueblosayulita)",
@@ -264,7 +285,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: que el nodo de OSM (de 2020) siga siendo el lugar actual: el sitio dice que el mercado ha cambiado de sitio con los años / actividad reciente de @mercadodelpueblosayulita y fechas de la temporada 2026-2027 / Facebook: SayulitaLife enlaza https://www.facebook.com/Mercado-del-Pueblo-108731729164555/, no comprobado"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: que el nodo de OSM (de 2020) siga siendo el lugar actual: el sitio dice que el mercado ha cambiado de sitio con los años / actividad reciente de @mercadodelpueblosayulita y fechas de la temporada 2026-2027 / Facebook: SayulitaLife enlaza https://www.facebook.com/Mercado-del-Pueblo-108731729164555/, no comprobado — Foto (8 dic 2026): tomada de su sitio oficial (https://mercadodelpueblo.org/es/home-espanol/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-cruz-market",
@@ -285,7 +306,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "la-cruz-market-negocio.jpg",
+        "author": "La Cruz Market",
+        "license": "© La Cruz Market (foto publicada en su sitio oficial)",
+        "source": "https://www.lacruzmarket.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.lacruzmarket.com/ (sitio oficial: fundado en 2009 como iniciativa vecinal, artesanía sin intermediarios, unos 170 vendedores cada domingo, proyectos sociales; enlaza Facebook lacruzmarket e Instagram @la_cruz_market)",
@@ -295,7 +323,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: son las de la marina en OSM, no del punto exacto de los puestos / dirección exacta (malecón de la marina o parque) y horario de la temporada 2026-2027 / actividad reciente de Instagram y Facebook / nombre: 'La Cruz Market' (sitio oficial); en español se le dice mercado de La Cruz o de los domingos"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: son las de la marina en OSM, no del punto exacto de los puestos / dirección exacta (malecón de la marina o parque) y horario de la temporada 2026-2027 / actividad reciente de Instagram y Facebook / nombre: 'La Cruz Market' (sitio oficial); en español se le dice mercado de La Cruz o de los domingos — Foto (8 dic 2026): tomada de su sitio oficial (https://www.lacruzmarket.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "art-vallarta",

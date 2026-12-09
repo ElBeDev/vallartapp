@@ -119,7 +119,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "maiave-spa-sheraton-buganvilias-negocio.jpg",
+        "author": "Maiavé Spa (Sheraton Buganvilias)",
+        "license": "© Maiavé Spa (Sheraton Buganvilias) (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-resort-and-convention-center/experiences/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-resort-and-convention-center/experiences (página oficial: Maiavé, spa recién renovado con ingredientes naturales como agave, lodo y aceites esenciales; con cita; dirección Blvd. Francisco Medina Ascencio 999, Las Glorias, 48333; tel. +52 322 226 0404)",
@@ -132,7 +139,7 @@
       "el hotel no está en los lotes de hoteles: si después entra con ficha propia, decidir si este spa se queda aparte (recibe visitantes) o pasa a la etiqueta 'con spa'"
     ],
     "verified_at": null,
-    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). El sitio de Marriott no dice que acepte a no huéspedes (el pase de día sale de ResortPass)."
+    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). El sitio de Marriott no dice que acepte a no huéspedes (el pase de día sale de ResortPass). — Foto (8 dic 2026): tomada de su sitio oficial (https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-resort-and-convention-center/experiences/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "yoga-vallarta",
