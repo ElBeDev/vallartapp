@@ -1,0 +1,576 @@
+[
+  {
+    "slug": "mandala-nightclub",
+    "name": "Mandala",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Paseo Díaz Ordaz 633 (malecón), Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6116797,
+    "longitude": -105.2341781,
+    "description_es": "Antro en el malecón de Puerto Vallarta, en el Centro, con la fachada abierta hacia la bahía y decoración de inspiración oriental. Es del grupo Mandala, el mismo de La Vaquita y Rakata, que están a unos pasos sobre el mismo malecón. Los DJ ponen electrónica, pop y éxitos del momento; piden ropa casual arreglada (nada de traje de baño, gorras ni sandalias) y se pueden reservar mesas con servicio de botella. Para quienes quieren bailar hasta tarde en el centro.",
+    "description_en": "Nightclub on the Puerto Vallarta Malecón, in Centro, with an open front facing the bay and Asian-inspired decor. It belongs to the Mandala group, which also runs La Vaquita and Rakata a few steps away on the same boardwalk. DJs play EDM, pop and current hits; the dress code is smart casual (no swimwear, caps or flip-flops) and you can book tables with bottle service. For anyone who wants to dance until late downtown.",
+    "price_range": 3,
+    "phone": "+52 56 4980 2193",
+    "website": "https://mandalatickets.com/en/vallarta/disco/mandala",
+    "instagram": "@mandalavallarta",
+    "facebook": null,
+    "open_hours": "Todos los días, 20:00–04:00",
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://mandalatickets.com/en/vallarta/disco/mandala (página oficial del grupo Mandala: antro en el malecón con fachada abierta, decoración oriental, DJ con EDM, pop y Top 40, todos los días de 20:00 a 04:00, código de vestimenta, mesas con botella, Instagram instagram.com/mandalavallarta, WhatsApp de reservaciones +52 56 4980 2193)",
+      "https://mandalatickets.com/en/vallarta (los cinco lugares del grupo en Puerto Vallarta: Chicabal, La Vaquita, Mandala, Rakata y La Santa; no hay Mandala Beach en Puerto Vallarta ni en Nuevo Vallarta, solo en Cancún)",
+      "https://visitpuertovallarta.com/directory/bars-and-clubs (directorio de Visit Puerto Vallarta, © 2026: Mandala, tel. 322 147 3055 —el mismo de Rakata y Chicabal—, instagram.com/mandalavallarta; ahí la dirección sale como 'Morelos 633')",
+      "https://www.openstreetmap.org/node/3215192626 (coordenadas y dirección Paseo Díaz Ordaz 633; editado jul 2026; su teléfono es +52 998 883 3333, de Cancún)",
+      "https://www.technoairlines.com/club/mandala-puerto-vallarta (guía de clubes revisada en sep 2026: Paseo Díaz Ordaz 633, abre todos los días, precios de mesas para oct 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mandalavallarta, 'Mandala Puerto Vallarta', publicación del 14 nov 2026. Su sitio de boletos (mandalatickets) da el WhatsApp +52 56 4980 2193 (se usa ese). — Notas de la investigación: Se queda esta ficha (VM-B017, slug más limpio y la única con la dirección real, 633) y se borran VM-B001 'Mandala Beach Club' (no existe un Mandala Beach en Puerto Vallarta: el grupo solo lo tiene en Cancún) y VM-B036 'Mandala Beach Club & Nightclub' (mismo antro con nombre equivocado, dirección 670 y teléfono inventados). Hoy VM-B017 está con is_open = false: el cargador la reabre al verificarla. El sitio mandalapv.com y el @mandalapv de las fichas viejas no salen en ninguna fuente. Solo una etiqueta: del vocabulario de bares únicamente 'antro' le queda (ver hallazgos)."
+  },
+  {
+    "slug": "zoo-bar-y-nightclub",
+    "name": "Zoo",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Paseo Díaz Ordaz 630 (malecón), Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6115838,
+    "longitude": -105.2342422,
+    "description_es": "Bar para bailar en el malecón de Puerto Vallarta, en el Centro, en la misma cuadra que Mandala y La Vaquita. Tiene decoración de safari con animales por todos lados, música de antro y un ambiente de fiesta que se arma ya entrada la noche, sobre todo con gente joven que va de un lugar a otro por el malecón. Es casual: no hace falta arreglarse para entrar. Para grupos que quieren fiesta sin complicarse.",
+    "description_en": "Dance bar on the Puerto Vallarta Malecón, in Centro, on the same block as Mandala and La Vaquita. It has a safari theme with animals everywhere, club music and a party crowd that builds late at night, mostly younger people hopping between spots along the boardwalk. It's casual, so there's no need to dress up to get in. For groups who want a no-fuss night out.",
+    "price_range": 2,
+    "phone": "+52 322 150 4152",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://visitpuertovallarta.com/directory/bars-and-clubs (directorio de Visit Puerto Vallarta, © 2026: 'Zoo', Malecón, Paseo Díaz Ordaz 630, Centro, 48300, tel. 322 150 41 52; sin sitio ni Instagram)",
+      "https://www.openstreetmap.org/node/3215192618 (coordenadas: bar 'Zoo' en Paseo Díaz Ordaz, junto a Mandala; el nodo es de 2014)",
+      "https://joinpearl.co/restaurants/puerto-vallarta/zoo-bar (directorio: Paseo Díaz Ordaz 630, tel. +52 322 150 4152, decoración de animales, ambiente casual)",
+      "https://www.airbnb.com/things-to-do/places/371603 (recomendaciones de locales de 2017 a 2022: antro del malecón para bailar)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Google lo muestra como discoteca, sin aviso de cierre. No tiene sitio ni redes; el teléfono es el del directorio de Visit Puerto Vallarta (© 2026). Coordenadas de OpenStreetMap. — Notas de la investigación: Nombre real: 'Zoo' (en directorios 'Zoo Bar' o 'Zoo Dance Bar'). La descripción vieja ('jaulas colgantes', 'body shots', 'spring break') y el teléfono 322 222 4945 y @zoopv no salen en ninguna fuente. Si no se confirma que opera, pasar a pendientes. Solo una etiqueta: del vocabulario de bares únicamente 'antro' le queda."
+  },
+  {
+    "slug": "andale-s-restaurant-y-bar",
+    "name": "Andale's Restaurant & Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Olas Altas 425, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6011752,
+    "longitude": -105.2376297,
+    "description_es": "Bar-restaurante abierto en 1980 sobre la calle Olas Altas, en plena Zona Romántica, a una cuadra del mar. Su terraza abierta a la banqueta es de las más concurridas del barrio para ver pasar a la gente, y sirve cocina mexicana, tacos y antojitos, mezcales y cócteles desde la mañana hasta entrada la madrugada; ya tarde se anima y se vuelve punto de reunión para seguir la fiesta. También renta habitaciones en el mismo edificio. Para quien busca un clásico del barrio, sin pretensiones.",
+    "description_en": "Bar and restaurant opened in 1980 on Olas Altas street, right in the Zona Romántica, a block from the ocean. Its open-air terrace on the sidewalk is one of the busiest in the neighborhood for people-watching, and it serves Mexican food, tacos and snacks, mezcal and cocktails from morning until the early hours; late at night it gets lively and becomes a meeting point to keep the party going. It also rents rooms in the same building. For anyone after a no-frills neighborhood classic.",
+    "price_range": 2,
+    "phone": "+52 322 222 1054",
+    "website": "https://andalesrestaurant.com",
+    "instagram": "@andalesrestaurant",
+    "facebook": "https://www.facebook.com/Andales.Restaurant.Bar",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles",
+      "mezcal"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Puerto_Vallarta%2C_Jalisco%2C_2025_-_162.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco,_2025_-_162.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://andalesrestaurant.com/ (sitio oficial, © 2025: desde 1980, bar-restaurante, cocina mexicana, tacos, antojitos, mezcales; Olas Altas 425, 48380; teléfono +52 322 222 1054; Instagram y Facebook; sección de hospedaje)",
+      "https://en.wikipedia.org/wiki/Andale%27s_Restaurant_%26_Bar (fundado en 1980; punto de reunión del barrio)",
+      "https://www.aaa.com/tripcanvas/restaurant/andale's-restaurant-%26-bar-AA72343 (dirección y teléfono; abre desde temprano hasta las 2:00)",
+      "https://www.openstreetmap.org/node/3211212165 (coordenadas: Andale, amenity=restaurant)",
+      "https://commons.wikimedia.org/wiki/Category:Andale%27s_Restaurant_%26_Bar (fotos de febrero de 2025: letrero \"Hotel, restaurant & bar\" y fachada)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @andalesrestaurant, Olas Altas 425, publicación del 31 oct 2026. Sitio abierto. Foto 1 de Commons revisada a ojo (letrero de Andale); la 2 se quitó. — Notas de la investigación: Datos de la base sin respaldo o errados: \"since 1977\" (es 1980), Instagram @andales_pv (el real es @andalesrestaurant), horario 8am–2am, \"lgbtq+ friendly\". El teléfono de la base sí coincide. En la foto de Commons de 2025 la fachada tiene bandera del Orgullo, pero el lugar no se presenta como LGBT+: se dejó is_lgbt_friendly en false."
+  },
+  {
+    "slug": "bar-la-playa",
+    "name": "Bar La Playa",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 179, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6033488,
+    "longitude": -105.2375114,
+    "description_es": "Barra pequeña con mesas sobre la banqueta en la calle Lázaro Cárdenas, a unos pasos de Olas Altas en la Zona Romántica; pese al nombre, no está en la arena. Es conocida por sus margaritas y sus cócteles con fruta machacada, servidos en tarros de vidrio, y por un ambiente de barrio ideal para ver pasar a la gente. Suele llenarse a la hora feliz y cuando pasan los recorridos gastronómicos. Buen lugar para una copa antes de cenar o para empezar la noche.",
+    "description_en": "Small bar with sidewalk tables on Lázaro Cárdenas street, a few steps from Olas Altas in the Zona Romántica; despite the name, it isn't on the sand. It's known for its margaritas and muddled-fruit cocktails served in glass jars, and for a laid-back neighborhood feel that's perfect for people-watching. It tends to fill up at happy hour and when food tours pass through. A good stop for a drink before dinner or to start the night.",
+    "price_range": 2,
+    "phone": "+52 322 100 2272",
+    "website": null,
+    "instagram": "@barlaplaya.pv",
+    "facebook": "https://www.facebook.com/BarLaPlayaPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.openstreetmap.org/node/4085629622 (coordenadas y dirección: Bar La Playa, Lázaro Cárdenas 179, amenity=bar, contact:facebook BarLaPlayaPV)",
+      "https://wanderlog.com/place/details/1464191 (Lázaro Cárdenas 179; Instagram barlaplaya.pv como sitio; bar pequeño de cócteles con fruta machacada; se llena con los tours de comida; reseñas de enero a agosto de 2026)",
+      "https://theculturetrip.com/north-america/mexico/articles/the-10-best-bars-in-puerto-vallarta-mexico (bar de banqueta, margaritas, tarros de vidrio; vía buscador, la página no abrió)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook abierto con sesión: Bar La Playa, Lázaro Cárdenas 179A, tel. 322 100 2272, publicación del 17 feb 2026. Instagram abierto con sesión: @barlaplaya.pv, 'Small Cocktail Bar', publicación de oct 2026. — Notas de la investigación: La base lo describía como bar de playa en la arena de Los Muertos (\"toes-in-the-sand\", \"frozen margaritas in chilled mugs\") con teléfono +52 322 222 4130 e Instagram @barlaplayapv: no es cierto. Es un bar de banqueta en Lázaro Cárdenas 179. No hay fotos en Commons."
+  },
+  {
+    "slug": "blue-chairs-beach-club",
+    "name": "Blue Chairs Beach Club",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Malecón 4 (esq. Almendro), Playa Los Muertos, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5973981,
+    "longitude": -105.2393519,
+    "description_es": "Club de playa del hotel Blue Chairs en el extremo sur de Playa Los Muertos, en la Zona Romántica, famoso por sus sillas y sombrillas azules y por marcar desde los años noventa el tramo de playa de la comunidad LGBT+ de Puerto Vallarta. De día hay camastros y servicio de cócteles frente al mar; al atardecer la fiesta sube al bar de la azotea del hotel, con vista a la bahía y shows de drag todas las noches, y los domingos hay brunch con drag. Para pasar el día en la playa y quedarse al show.",
+    "description_en": "The beach club of the Blue Chairs hotel at the south end of Los Muertos Beach in the Zona Romántica, known for its blue chairs and umbrellas and, since the 1990s, for marking the LGBT+ community's stretch of beach in Puerto Vallarta. By day there are loungers and cocktail service by the sea; at sunset the party moves up to the hotel's rooftop bar, with views of the bay and drag shows every night, plus a drag brunch on Sundays. Spend the day on the beach and stay for the show.",
+    "price_range": 2,
+    "phone": "+52 322 174 0634",
+    "website": "https://www.bluechairs.com",
+    "instagram": "@bluechairsresort",
+    "facebook": "https://www.facebook.com/p/Blue-Chairs-Beachfront-Resort-100048490912316/",
+    "open_hours": "Club de playa: todos los días, 8:00–19:00. Bar de la azotea: 15:00–23:00",
+    "operator": null,
+    "tags": [
+      "en la playa",
+      "lgbt+",
+      "azotea",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Puerto_Vallarta%2C_Mexico_%28February_2023%29_-_073.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_(February_2023)_-_073.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Puerto_Vallarta_-_March_2023_-_087.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_087.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.bluechairs.com/ (sitio oficial: hotel solo adultos LGBTQ+ friendly; club de playa en Los Muertos 8:00–19:00; Rooftop Bar 15:00–23:00 con shows de drag de 20:00 a 22:00; drag brunch los domingos; Malecón 4, Zona Romántica; teléfonos +52 322 222 5040 y 222 5456, WhatsApp +52 322 174 0634; Instagram, Facebook y TikTok)",
+      "https://gaypv.com/?p=41175 (guía revisada en octubre de 2026: Blue Chairs Rooftop Bar activo, shows de drag al atardecer; historia gay desde los años noventa)",
+      "https://www.openstreetmap.org/way/1426301623 (coordenadas: Blue Chairs by the Sea, leisure=beach_resort, el club de playa)",
+      "https://commons.wikimedia.org/wiki/Category:Blue_Chairs_Resort_by_the_Sea (fotos: sillas y sombrillas azules en la playa, feb 2023; letrero del hotel con cartel de drag, mar 2023)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @bluechairsresort, publicación del 11 jun 2026. Sitio: WhatsApp 322 174 0634. Fotos de Commons revisadas a ojo (las sillas azules y el letrero). Se queda como bar aparte del hotel: el club de playa y la azotea reciben a quien no se hospeda. — Notas de la investigación: Se queda esta ficha (slug más limpio) y se borra blue-chairs-beach-club-y-bar (VM-B013), que es el mismo lugar. El hotel ya tiene su propia ficha verificada en hoteles/lote-01 (blue-chairs-beachfront-resort, con Booking): esta es la del club de playa y el bar de la azotea como vida nocturna, sin enlaces de plataforma. Si se prefiere no tener dos fichas del mismo negocio, borrar también esta. Teléfono: se puso el WhatsApp de reservaciones del sitio; el hotel usa +52 322 222 5040. La dirección de la base (Olas Altas 392) y el Instagram @bluechairspv no tienen fuente."
+  },
+  {
+    "slug": "cc-slaughters",
+    "name": "CC Slaughters",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 254, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6034721,
+    "longitude": -105.2359852,
+    "description_es": "Bar gay de baile sobre la calle Lázaro Cárdenas, en el corazón de la vida nocturna LGBT+ de la Zona Romántica, con más de una década en el barrio. Al frente hay una barra más chica con pop y música latina, y al fondo un salón con aire acondicionado y la pista principal, donde casi todas las noches hay show de drag y gogós. Se llena ya tarde, cuando cierran los bares al aire libre de la cuadra, y organiza fiestas especiales como las de la semana de osos BeefDip en enero.",
+    "description_en": "Gay dance bar on Lázaro Cárdenas street, at the heart of the Zona Romántica's LGBT+ nightlife, in the neighborhood for more than a decade. Up front there's a smaller bar playing pop and Latin music, and at the back an air-conditioned room with the main dance floor, where there's a drag show and go-go dancers most nights. It fills up late, once the open-air bars on the block close, and hosts special parties such as those of the BeefDip bear week in January.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": "@ccslaughterspv",
+    "facebook": "https://www.facebook.com/CCSlaughtersPuertoVallarta",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_067.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_Jalisco_-_Mexico_-_March_2023_-_067.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://outxout.com/venue/ccslaughterspuertovallarta (directorio LGBT+: Lázaro Cárdenas 254; teléfono 322 222 3412; Facebook CCSlaughtersPuertoVallarta; desde 2011; barra al frente con pop y latina, salón al fondo con aire acondicionado; drag casi todas las noches; fiestas de BeefDip Bear Week en enero de 2027)",
+      "https://gaypv.com/?p=41175 (guía revisada en octubre de 2026: activo, abierto desde 2012, drag y gogós, público mixto)",
+      "https://gathryapp.com/venues/cc-slaughters-puerto-vallarta (mismo teléfono +52 322 222 3412)",
+      "https://www.openstreetmap.org/node/4087304802 (coordenadas: CC Slaughters, amenity=bar)",
+      "https://commons.wikimedia.org/wiki/Category:CC_Slaughters_(Puerto_Vallarta) (fotos de 2025 y 2023)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook abierto con sesión: CcSlaughters Martini Lounge, Lázaro Cárdenas 254, abierto diario 2 pm–6 am, portada del 15 nov 2026, y manda a su Instagram. Instagram abierto con sesión: @ccslaughterspv, publicación del 4 dic 2026. Sin teléfono publicado (se quitó el de directorios). Foto 2 de Commons revisada a ojo (cartel de CC Slaughters); la 1 se quitó. — Notas de la investigación: Datos de la base sin respaldo: teléfono +52 322 223 0218, Instagram @ccslaughterspv, horario \"Thu–Mon 9pm–4am\" y las \"underwear parties\" en Pride. Es la sucursal mexicana del CC Slaughters de Portland (ccslaughterspdx.com no es de este lugar)."
+  },
+  {
+    "slug": "ik-mixology-bar-y-cuisine",
+    "name": "iK Mixology Bar & Cuisine",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Hotel Playa Los Arcos (azotea), Olas Altas 380, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6016288,
+    "longitude": -105.2382145,
+    "description_es": "Bar de coctelería y restaurante en la azotea del hotel Playa Los Arcos, sobre la calle Olas Altas, en la Zona Romántica, con vista a la playa Los Muertos y a su muelle. Los cócteles de autor se acompañan de cocina de fusión con toques asiáticos, y de día funciona también como club de playa, con camastros, camas balinesas, ceviches y mariscos. Su nombre viene del glifo maya del viento. Para tomar algo al atardecer o cenar con vista al mar.",
+    "description_en": "Cocktail bar and restaurant on the rooftop of the Playa Los Arcos hotel, on Olas Altas street in the Zona Romántica, overlooking Los Muertos Beach and its pier. Signature cocktails come with fusion food with Asian touches, and by day it also runs a beach club with loungers, Balinese beds, ceviches and seafood. The name comes from the Mayan glyph for wind. A good pick for a sunset drink or dinner with an ocean view.",
+    "price_range": 3,
+    "phone": "+52 322 121 8852",
+    "website": "https://theikbar.com",
+    "instagram": "@ik.mixologybar",
+    "facebook": "https://www.facebook.com/IkMixologyBarAndCuisine",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "azotea",
+      "cócteles",
+      "en la playa"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://theikbar.com/ (sitio oficial, © 2026: restaurante y club de playa en la azotea del Hotel Playa Los Arcos, Olas Altas 380, Zona Romántica; Instagram instagram.com/ik.mixologybar; Facebook facebook.com/IkMixologyBarAndCuisine; reservaciones por OpenTable; menús subidos en jul y nov 2026)",
+      "https://theikbar.com/contacto/ (teléfono y WhatsApp 322 121 8852; horario: restaurante de 11:00 a 23:00 y club de playa de 11:00 a 17:00)",
+      "https://theikbar.com/beach-club/ (club de playa: camas balinesas, camastros, ceviches, tiraditos y mariscos)",
+      "https://wanderlog.com/place/details/1448364 (mismo teléfono y dirección; reseñas de abr a jul 2026; el nombre viene del símbolo maya del viento)",
+      "https://www.rexby.com/explorewithlora/ttd/ocean-view-bar-with-creative-cuisine (guía: azotea con vista a Los Muertos y al muelle, cocina con influencia asiática)",
+      "https://www.openstreetmap.org/way/376653381 (coordenadas: edificio del hotel Playa Los Arcos; el bar no está en OSM)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @ik.mixologybar, publicación del 2 nov 2026. Sitio abierto. — Notas de la investigación: La ficha vieja lo ponía en el Centro (Leona Vicario 225) con teléfono 322 222 0835 y @ikmixology: todo inventado. Está en la azotea del hotel Playa Los Arcos, Zona Romántica. Es del mismo grupo que el hotel: su sitio enlaza también a Noroc, Mar y Vino y Kaiser Maximilian (útil para los grupos de restaurantes). Se queda como bar porque su nombre y su propuesta son la coctelería, aunque también es restaurante."
+  },
+  {
+    "slug": "la-noche-bar",
+    "name": "La Noche",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 263, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6036471,
+    "longitude": -105.2358324,
+    "description_es": "Bar gay de tres pisos sobre la calle Lázaro Cárdenas, en el tramo de la Zona Romántica donde se juntan casi todos los bares LGBT+ de Puerto Vallarta. Abrió en 2002 como un pequeño bar de martinis y hoy tiene barra en la planta baja, shows de drag y gogós en el piso de en medio y un jardín en la azotea con vista a la sierra. Buen lugar para empezar la noche antes de ir a bailar: el público es sobre todo de hombres, pero entra todo el mundo.",
+    "description_en": "Three-story gay bar on Lázaro Cárdenas street, in the stretch of the Zona Romántica where most of Puerto Vallarta's LGBT+ bars are clustered. It opened in 2002 as a small martini lounge and now has a bar on the ground floor, drag shows and go-go dancers on the middle floor, and a rooftop garden looking out at the mountains. A good place to start the night before heading out dancing: the crowd is mostly men, but everyone is welcome.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": "@lanochebarpv",
+    "facebook": "https://www.facebook.com/lanochebarpv",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "azotea",
+      "cócteles",
+      "drag"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Puerto_Vallarta%2C_Jalisco_%28February_2023%29_-_258.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco_(February_2023)_-_258.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "http://lanochepv.com/ (sitio propio, sin actualizar desde 2015: abrió en enero de 2002 como martini lounge, azotea con vista a la ciudad y la sierra, gogós, \"all welcome\", dirección Lázaro Cárdenas #263, enlace a facebook.com/lanochebarpv)",
+      "https://outxout.com/venue/lanochepuertovallarta (directorio LGBT+ 2026: tres pisos —barra y pista abajo, drag y gogós en el segundo, jardín en la azotea—, público mayormente de hombres y mixto; Instagram @lanochebarpv)",
+      "https://gaypv.com/?p=41175 (guía de bares gay de la Zona Romántica, revisada en octubre de 2026: La Noche activa, drag, gogós, acróbatas, bar en la azotea)",
+      "https://outandaboutpv.com/la-noche-bar-for-sale/ (11 ene 2025: el bar está a la venta; historia del local)",
+      "https://en.wikipedia.org/wiki/La_Noche_(Puerto_Vallarta) (bar gay de la Zona Romántica)",
+      "https://www.openstreetmap.org/node/4087304827 (coordenadas: La Noche, amenity=bar)",
+      "https://commons.wikimedia.org/wiki/Category:La_Noche_(Puerto_Vallarta) (fotos: entrada con el número 263 en feb 2023; azotea en feb 2024)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @lanochebarpv, 'Bar gay', 'Dancing under the stars since 2002', gogos y drags, publicación del 8 dic 2026 (sigue con su nombre). Foto 1 de Commons revisada a ojo (letrero); la 2 se quitó. — Notas de la investigación: Nombre real \"La Noche\" (la base decía \"La Noche Bar\"; el slug no cambia). Datos de la base sin respaldo: el Instagram @lanochepv y el horario. La dirección 257 de la base es la del local original de 2002, donde hoy está La Cantina Margarita. Se puso el número 263 por la foto de Commons de 2023 y su sitio. El sitio lanochepv.com sigue en línea pero es de 2015: no se puso como website. Se anunció a la venta en enero de 2025: confirmar que sigue igual."
+  },
+  {
+    "slug": "los-muertos-brewing",
+    "name": "Los Muertos Brewing",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Lázaro Cárdenas 302, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6036663,
+    "longitude": -105.2349194,
+    "description_es": "La primera cervecería artesanal de Puerto Vallarta, abierta en 2012 en la calle Lázaro Cárdenas de la Zona Romántica, a unas cuadras de Playa Los Muertos. Nació con una sala de cocción construida en el sótano del edificio y sirve sus propias ales, IPA y stouts de barril, más las de temporada, junto con pizzas al horno de leña y comida de bar. Es un pub casual para tomar una pinta o un vuelo de degustación al volver de la playa o para ver un partido.",
+    "description_en": "Puerto Vallarta's first craft brewery, opened in 2012 on Lázaro Cárdenas street in the Zona Romántica, a few blocks from Los Muertos Beach. It started with a brewhouse built into the building's basement and pours its own ales, IPAs and stouts on tap, plus seasonal beers, alongside wood-fired pizzas and pub food. A casual spot for a pint or a tasting flight on the way back from the beach, or to catch a game.",
+    "price_range": 2,
+    "phone": "+52 322 222 0308",
+    "website": "https://losmuertosbrewing.com",
+    "instagram": "@losmuertosbrewing",
+    "facebook": "https://www.facebook.com/losmuertosbrewing",
+    "open_hours": "Todos los días, 11:00–24:00",
+    "operator": null,
+    "tags": [
+      "cerveza artesanal"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Puerto_Vallarta_-_March_2023_-_126_%28cropped%29.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_126_(cropped).jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/March_2023_in_Puerto_Vallarta%2C_Jalisco_-_079_%28cropped%29.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:March_2023_in_Puerto_Vallarta,_Jalisco_-_079_(cropped).jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://losmuertosbrewing.com/location (sitio oficial: Lázaro Cárdenas 302, teléfono 322-222-0308, horario 11 AM–12 AM diario; segunda sucursal en Av. Francisco Villa 524; Instagram y Facebook)",
+      "https://losmuertosbrewing.com/our-story (abrió el 2 de noviembre de 2012; sala de cocción en un sótano excavado bajo el edificio)",
+      "https://losmuertosbrewing.com/ (primera cervecería artesanal y brew pub de Puerto Vallarta; pizzas al horno de leña; cervezas de barril y de temporada; vuelos de degustación)",
+      "https://www.openstreetmap.org/node/4087304817 (coordenadas: Los Muertos Brewing, amenity=pub)",
+      "https://commons.wikimedia.org/wiki/Category:Los_Muertos_Brewing,_L%C3%A1zaro_C%C3%A1rdenas_302 (fotos)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @losmuertosbrewing, publicación de nov 2026. Facebook abierto con sesión: Lázaro Cárdenas 302, tel. 322 222 0308, losmuertosbrewing.com. Fotos de Commons revisadas a ojo. — Notas de la investigación: Datos de la base inventados o sin respaldo: teléfono +52 322 222 6516 (el real es 322 222 0308), \"rooftop terrace with ocean views\", \"LGBT Friendly\" y \"Live Music\". Tiene una segunda sucursal en Av. Francisco Villa 524 (Olímpica): esta ficha es la de la Zona Romántica. Solo una etiqueta del vocabulario le queda de verdad (cerveza artesanal)."
+  },
+  {
+    "slug": "nacho-daddy-bar-y-grill",
+    "name": "Nacho Daddy",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Basilio Badillo 287, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6026145,
+    "longitude": -105.2351426,
+    "description_es": "Restaurante de comida mex-tex y bar deportivo en la calle Basilio Badillo de la Zona Romántica, abierto desde 2009. En la planta baja hay pantallas con todos los partidos, mesa de billar y cocina abierta; arriba, un foro para unas cien personas que funciona como sala de conciertos con música en vivo, cabaret, tributos y noches de micrófono abierto. Entre semana organiza trivia y bingo con causa. Para ver el juego, cenar nachos o escuchar una banda en un ambiente relajado.",
+    "description_en": "Tex-Mex restaurant and sports bar on Basilio Badillo street in the Zona Romántica, open since 2009. Downstairs there are screens showing every game, a pool table and an open kitchen; upstairs, a room for about a hundred people works as a music venue with live bands, cabaret, tribute acts and open mic nights. During the week it hosts trivia and charity bingo. A place to watch the game, dig into nachos or catch a band in a relaxed setting.",
+    "price_range": 2,
+    "phone": "+52 322 688 5566",
+    "website": "https://www.nachodaddy.mx",
+    "instagram": "@nachodaddypv",
+    "facebook": "https://www.facebook.com/NachoDaddyPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "música en vivo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puerto_Vallarta_%28November_2022%29_-_212.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_(November_2022)_-_212.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.nachodaddy.mx/ (sitio oficial: desde 2009, Basilio Badillo 287, teléfono 322 688 5566, correo, Instagram y Facebook; bar deportivo abajo, música en vivo arriba \"Nacho Daddy Upstairs\"; trivia jueves y bingo con causa miércoles; calendario deportivo 2026–2027; coordenadas del mapa 20.6026594, -105.2351368)",
+      "https://outxout.com/venue/nachodaddypuertovallarta (ocho pantallas, billar, cocina abierta; foro de 100 lugares; fundado en 2009 por Sean Moore y Tammy Prust)",
+      "https://banderasnews.com/?p=41633 (2026: shows semanales en Nacho Daddy)",
+      "https://www.openstreetmap.org/node/4085629607 (coordenadas: Nacho Daddy, amenity=restaurant)",
+      "https://commons.wikimedia.org/wiki/Category:Nacho_Daddy (fotos: fachada feb 2025, letrero \"Mextex restaurant & bar\")"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Sitio abierto en Chrome: Basilio Badillo 287, tel. +52 322 688 5566, y enlaza su Instagram (@nachodaddypv, de la dueña; publicación de sep 2026) y su Facebook. Foto 2 de Commons revisada a ojo (letrero); la 1 se quitó. — Notas de la investigación: Nombre real \"Nacho Daddy\" (la base decía \"Nacho Daddy Bar & Grill\"; el slug no cambia). Ojo: nachodaddy.com es una cadena de Las Vegas, no este lugar; el sitio es nachodaddy.mx. Datos de la base sin respaldo: teléfono +52 322 222 3056, horario, \"trivia nights on Tuesdays, live music Thursdays\" (hoy la trivia es los jueves), \"lgbtq+ friendly\". Aparece en guías LGBT+ (Out x Out) pero no se presenta como tal."
+  },
+  {
+    "slug": "paco-s-ranch",
+    "name": "Paco's Ranch",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Ignacio L. Vallarta 237, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6037239,
+    "longitude": -105.2360219,
+    "description_es": "Antro gay de la Zona Romántica con decoración vaquera, heredero de Club Paco Paco, que abrió en 1989 y es de los lugares LGBT+ con más historia de Puerto Vallarta. Se baila pop y música country, y la pista se abre para los shows de drag que hay cada noche, ya muy tarde. Es sencillo, sin pretensiones y muy querido por la comunidad local, con público sobre todo de hombres, entre vecinos y turistas. Conviene llegar tarde, cuando más se llena.",
+    "description_en": "Cowboy-themed gay club in the Zona Romántica, the successor of Club Paco Paco, which opened in 1989 and is one of the LGBT+ venues with the longest history in Puerto Vallarta. The dance floor runs on pop and country music, and it clears for the drag shows held every night, very late. It's simple, unpretentious and much loved by the local community, with a mostly male crowd of locals and visitors. Go late, when it's at its busiest.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "antro",
+      "para bailar"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Puerto_Vallarta%2C_Mexico_-_March_2023_-_049.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_-_March_2023_-_049.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Puerto_Vallarta%2C_Mexico_%28February_2024%29_-_483.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_(February_2024)_-_483.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://outxout.com/venue/pacosranchpuertovallarta (directorio LGBT+: Ignacio L. Vallarta 237; sitio pacosranchpv.com; Instagram pacosranchpv; Facebook; temática vaquera, pop y country, drag dos veces por noche; desciende de Club Paco Paco de 1989; mayormente hombres)",
+      "https://gaypv.com/?p=41175 (guía revisada en octubre de 2026: activo, abre todas las noches hasta la madrugada, el club gay más antiguo de la ciudad, show de drag)",
+      "https://en.wikipedia.org/wiki/Paco%27s_Ranch (antes Club Paco Paco, 1989; su dueño Paco Ruiz)",
+      "https://www.openstreetmap.org/node/4087291787 (coordenadas: Pacos Ranch, amenity=nightclub)",
+      "https://commons.wikimedia.org/wiki/Category:Paco%27s_Ranch (fotos: letrero marzo 2023 y fachada febrero 2024)"
+    ],
+    "por_comprobar": [
+      "redes: su Instagram no publica desde 2016 y su Facebook es una página no oficial; buscar un canal oficial activo",
+      "dirección: 237 (página no oficial de Facebook) o 278 (lo que se ve hoy en Google)",
+      "sitio pacosranchpv.com: Cloudflare lo bloquea también en Chrome"
+    ],
+    "verified_at": null,
+    "notes": "Revisado en el navegador el 8 dic 2026: Google no lo marca cerrado, pero no tiene un canal oficial que se pueda abrir. — Notas de la investigación: La dirección de la base (Ignacio L. Vallarta 278) no coincide con ninguna fuente: es el 237. Datos de la base sin respaldo: teléfono +52 322 222 1899, horario, \"cruise bar\" y gogós. Precio: Out x Out lo marca $$ aunque lo describe como barato."
+  },
+  {
+    "slug": "the-palm-cabaret-and-bar",
+    "name": "The Palm Cabaret and Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Olas Altas 508, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6000446,
+    "longitude": -105.2375645,
+    "description_es": "Cabaret de la calle Olas Altas, en la Zona Romántica, que presenta espectáculos desde el año 2000 en una sala íntima de unas 120 a 150 butacas, con servicio de bar durante la función. La cartelera de cada temporada mezcla drag cantado en vivo, musicales al estilo Broadway, comedia y tributos, en inglés y en español, con artistas invitados de fuera y talento local. Los boletos se compran en su taquilla o en su sitio. Para una noche de show en un ambiente abierto a la comunidad LGBT+.",
+    "description_en": "Cabaret on Olas Altas street in the Zona Romántica that has been staging shows since 2000 in an intimate room of about 120 to 150 seats, with bar service during the performance. Each season mixes live-vocal drag, Broadway-style musical theater, comedy and tribute acts, in English and Spanish, with visiting performers and local talent. Tickets are sold at the box office or on its website. A night out at a show in a welcoming, LGBT+ friendly setting.",
+    "price_range": 3,
+    "phone": "+52 322 222 0200",
+    "website": "https://www.thepalmcabaret.com",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "música en vivo",
+      "cócteles",
+      "drag"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Puerto_Vallarta%2C_Jalisco%2C_2025_-_323.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco,_2025_-_323.jpg"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.thepalmcabaret.com/ (sitio oficial: Olas Altas #508, teléfono +52 322 222 02 00, correo, taquilla 10:00–22:00, temporada 27 con funciones en diciembre de 2026, venta de boletos en su propio sitio; hermana de Coco Cabaret)",
+      "https://www.thepalmcabaret.com/about/ (desde 2000; sala de 120 a 150 butacas; drag en vivo, teatro musical, comedia y tributos en inglés y español; ambiente LGBTQ+-welcoming)",
+      "https://en.wikipedia.org/wiki/Palm_Cabaret_and_Bar (historia, shows de drag)",
+      "https://www.openstreetmap.org/node/4094546678 (coordenadas: The Palm, amenity=bar; el mapa del sitio oficial pone el punto unos 200 m al oeste, sobre la arena)",
+      "https://commons.wikimedia.org/wiki/Category:Palm_Cabaret_and_Bar (fotos de febrero de 2025)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Sitio oficial abierto (temporada con funciones en diciembre de 2026). Google no lo marca cerrado. No vende su show en Viator (búsqueda en el navegador). Foto 1 de Commons revisada a ojo (letrero de The Palm); la 2 se quitó. — Notas de la investigación: Teléfono y sitio de la base coinciden con los oficiales; el horario (\"doors open 7pm\") y el Instagram no tienen fuente. Funciones en varios horarios cada noche; no se puso open_hours porque cambia con la cartelera. Precio 3: los boletos andan alrededor de 750 pesos más consumo mínimo (Eventbrite y Ticketfairy, temporadas 2024–2025). Si se encuentra su show en una plataforma, ojo: hoy fichas-lib.mjs no permite links en Bars & Nightlife."
+  },
+  {
+    "slug": "the-top-sky-bar",
+    "name": "The Top Sky Bar",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Amapas 380, piso 13 del Almar Resort, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.5962224,
+    "longitude": -105.2390205,
+    "description_es": "Bar en la azotea del Almar Resort, en el piso 13 de su torre sobre la calle Amapas, en la Zona Romántica, con vista abierta a la bahía y al muelle de Los Muertos. Además de cócteles de la casa y cocina para desayunar o cenar, tiene shows de drag, entre ellos un brunch los domingos. El Almar es un resort LGBT+ y The Top es uno de los puntos de reunión de la comunidad en Puerto Vallarta. Para ver el atardecer con un cóctel o ir al brunch con show.",
+    "description_en": "Rooftop bar on the 13th floor of the Almar Resort tower on Amapas street, in the Zona Romántica, with open views of the bay and the Los Muertos pier. Along with house cocktails and food for breakfast or dinner, it hosts drag shows, including a Sunday brunch. Almar is an LGBT+ resort, and The Top is one of the community's gathering spots in Puerto Vallarta. Go for a sunset cocktail or for the brunch and show.",
+    "price_range": 3,
+    "phone": "+52 322 222 4888",
+    "website": "https://www.thetopskybar.com/en",
+    "instagram": "@thetop_pv",
+    "facebook": "https://www.facebook.com/TheTopSkyBarPV",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "azotea",
+      "cócteles",
+      "lgbt+",
+      "drag"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.thetopskybar.com/en (sitio oficial, del grupo Almar: Amapas 380, Col. Emiliano Zapata, 48380; tel. +52 322 222 4888 ext. 3133; thetopmanager@almarresort.com; Instagram instagram.com/thetop_pv, Facebook facebook.com/TheTopSkyBarPV; Drag Brunch los domingos y 'Drag On Top' de jueves a sábado; menú de cena de 2026)",
+      "https://almarresort.com/ (sitio del resort: The Top está en el piso 13 de la torre Almar; resort LGBT)",
+      "https://almarresort.com/dining/the-top-sky-bar (página del bar en el resort: 'sobre la Zona Romántica', desayuno, brunch, cócteles, drag; para visitantes y locales)",
+      "https://www.almarresort.com/blog/dine-above-the-bay-sunset-magic-at-the-top-sky-bar (vista al Pacífico y al atardecer, drag los fines de semana, reservaciones)",
+      "https://gaypv.com/gay-bars-and-clubs/puerto-vallarta-gay-bars-rooftop-bars/ (guía LGBT 2026: Amapas 380, Zona Romántica, en la azotea del Almar; desayuno, comida y cena; brunch con drag)",
+      "https://www.openstreetmap.org/node/11918498869 (coordenadas: 'The Top Sky Bar Puerto Vallarta', Amapas 380; editado jul 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @thetop_pv, 'OPEN FOR ALL! (ADULTS)', 380 Amapas, publicación del 6 dic 2026. Sitio abierto en Chrome: drag brunch los domingos. No vende experiencias en plataformas. — Notas de la investigación: Fusión: se queda esta ficha (VM-B035, slug más limpio) y se borra VM-B031 'The Top Sky Bar & Restaurante', que es el mismo bar. Las dos estaban en 'hotelZone' con direcciones inventadas (Av. México 1301 y Medina Ascencio 2486): el bar está en la Zona Romántica, en Amapas 380. El Instagram de las fichas viejas (@thetoppv, @thetopskybar) no es el que enlaza su sitio (@thetop_pv). Sin foto: en Commons hay fotos del Almar (Category:Almar Resort), pero ninguna muestra la azotea del bar. OSM da un horario de 09:00 a 23:00 que el sitio no publica."
+  },
+  {
+    "slug": "twisted-palms-lounge",
+    "name": "Twisted Palms Rooftop Lounge",
+    "category": "Bars & Nightlife",
+    "neighborhood": "zonaRomantica",
+    "address": "Ignacio L. Vallarta 228 (azotea), Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6037924,
+    "longitude": -105.2362817,
+    "description_es": "Bar de martinis en la azotea de una pequeña plaza comercial de la Zona Romántica, a unas cuadras del río Cuale, con vista a la sierra y al mar. Su fuerte son los martinis y los cócteles hechos al gusto de cada quien, y el dueño suele atender detrás de la barra, lo que le da aire de bar de barrio donde los clientes se conocen por su nombre. Para tomar algo tranquilo al aire libre al caer la tarde, antes de salir a cenar en el barrio.",
+    "description_en": "Martini bar on the rooftop of a small shopping plaza in the Zona Romántica, a few blocks from the Cuale River, with views of the mountains and the ocean. Its specialty is martinis and cocktails made to each guest's taste, and the owner is often behind the bar himself, which gives it the feel of a neighborhood bar where regulars know each other by name. A relaxed open-air spot for a drink at dusk before heading out to dinner nearby.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/twistedpalms",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "azotea",
+      "cócteles"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.frommers.com/destinations/puerto-vallarta/nightlife/twisted-palms-rooftop-lounge (Ignacio L. Vallarta 228-18; teléfono 322-223-8019; Facebook twistedpalms; bar de martinis en azotea con vista al mar y la sierra; el dueño atiende la barra; cierra en agosto)",
+      "https://wanderlog.com/place/details/1464189 (Ignacio L. Vallarta 228, azotea de una plaza comercial; mismo teléfono; reseñas de enero y marzo de 2026)",
+      "https://www.openstreetmap.org/way/376663203 (coordenadas: no está en OSM; se geocodificó la dirección exacta, edificio Ignacio L. Vallarta 228 en Nominatim)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-08",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook abierto con sesión: Twisted Palms Rooftop Lounge, Ignacio L. Vallarta 228-18, publicación del 7 dic 2026. No publica teléfono (se quitó el de Frommer's). Coordenadas: la dirección exacta geocodificada en OpenStreetMap. — Notas de la investigación: La base lo tenía en \"Olas Altas 529\" como \"cocktail lounge and art gallery\" con teléfono +52 322 222 5400 e Instagram @twistedpalmslounge: todo eso parece inventado. El real es un bar de martinis en la azotea de Ignacio L. Vallarta 228. No se encontró que se presente como LGBT+. No hay fotos en Commons. Solo dos etiquetas del vocabulario le quedan."
+  }
+]

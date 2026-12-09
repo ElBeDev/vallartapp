@@ -30,8 +30,8 @@ export const TAGS = {
   Hotels: ['todo incluido', 'boutique', 'solo adultos', 'frente al mar', 'familiar', 'lujo', 'económico', 'con spa', 'lgbt+', 'pet friendly', 'vista a la bahía'],
   Activities: TOUR_TAGS,
   'Yacht Rentals': TOUR_TAGS,
-  Restaurants: ['mariscos', 'tacos', 'mexicana', 'internacional', 'frente al mar', 'desayunos', 'romántico', 'vegetariano', 'económico', 'de autor'],
-  'Bars & Nightlife': ['azotea', 'en la playa', 'mezcal', 'cerveza artesanal', 'música en vivo', 'antro', 'lgbt+', 'cócteles'],
+  Restaurants: ['mariscos', 'tacos', 'mexicana', 'internacional', 'frente al mar', 'desayunos', 'romántico', 'vegetariano', 'económico', 'de autor', 'italiana', 'española', 'asiática', 'cortes'],
+  'Bars & Nightlife': ['azotea', 'en la playa', 'mezcal', 'cerveza artesanal', 'música en vivo', 'antro', 'lgbt+', 'cócteles', 'drag', 'para bailar'],
   Beaches: ['para nadar', 'surf', 'snorkel', 'familiar', 'tranquila', 'solo en lancha', 'con servicios', 'atardecer'],
 };
 

@@ -1,6 +1,6 @@
 # VallartApp / Vallarta Mágico — Registro del proyecto
 
-Última actualización: 6 de diciembre de 2026.
+Última actualización: 8 de diciembre de 2026.
 
 Este archivo es el registro de todo lo que hay en el proyecto: qué piezas lo forman, dónde vive cada una, cómo se conectan, qué está hecho, qué falta y las decisiones tomadas. Si algo cambia, se actualiza aquí.
 
@@ -285,7 +285,7 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 - [ ] **SMTP para GoTrue** (enlace mágico, código y recuperar contraseña). Mientras tanto las cuentas con correo y contraseña se confirman solas.
 - [ ] **Llave `.p8` de APNs** para los avisos push (`/etc/vallarta/push.env`). Sin ella los avisos solo se guardan en la bandeja de la app.
 - [ ] **Revocar el token personal de Supabase** (`sbp_33ff…`) que estuvo escrito en `web-admin/scripts/seed_*.mjs` y sigue en el historial de git. Después se puede borrar el proyecto o la cuenta de Supabase.
-- [ ] Llenar la base con fichas reales y sus enlaces de afiliado: plan en [`datos/plan-de-fichas.md`](datos/plan-de-fichas.md) (meta ~255 fichas; hoteles y tours primero). **7 dic 2026:** base migrada (slug, `ref_code`, `listing_links`, descripciones ES/EN, créditos, verificación), zonas unificadas y calificaciones copiadas en 0; scripts `revisar_fichas.mjs` y `cargar_fichas.mjs` listos; **Cargadas el mismo día 142 fichas verificadas en el navegador** (58 hoteles, 54 de ellos con Booking; 31 tours; 25 playas; 10 yates; 8 de compras; 7 de autos; 3 spas) y publicados la web y el panel. Faltan restaurantes y bares (paso 10 del plan) y los pendientes de la sección 12.
+- [ ] Llenar la base con fichas reales y sus enlaces de afiliado: plan en [`datos/plan-de-fichas.md`](datos/plan-de-fichas.md) (meta ~255 fichas; hoteles y tours primero). **7 dic 2026:** base migrada (slug, `ref_code`, `listing_links`, descripciones ES/EN, créditos, verificación), zonas unificadas y calificaciones copiadas en 0; scripts `revisar_fichas.mjs` y `cargar_fichas.mjs` listos; **Cargadas el mismo día 142 fichas verificadas en el navegador** (58 hoteles, 54 de ellos con Booking; 31 tours; 25 playas; 10 yates; 8 de compras; 7 de autos; 3 spas) y publicados la web y el panel. **8 dic 2026:** auditados los 79 restaurantes y bares (casi todo el contacto era inventado): cargados 49 restaurantes (38 verificados, 18 nuevos) y 14 bares (13 verificados), cerradas 33 fichas inventadas, cerradas o duplicadas (`data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md`). Ningún restaurante ni bar vende su experiencia en plataformas de afiliado. Faltan 11 restaurantes para la meta, reponer bares, poner las coordenadas de 12 fichas sin verificar y los pendientes de la sección 12.
 
 ### Sitio público
 

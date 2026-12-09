@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { affiliateUrl, clickSid, cleanSrc } from '@/lib/afiliados';
 import { outLink } from '@/lib/enlaces';
+import { SITE_URL } from '@/lib/site';
 
 // GET /ir/x/<clave>?src=<página>&lang=en
 // Enlaces de afiliado que no son de un lugar de la base: tours, traslados, renta de autos (lib/enlaces.ts).
@@ -12,7 +13,8 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/ir/x/[clave]
   const { clave } = await ctx.params;
   const lang = request.nextUrl.searchParams.get('lang') === 'en' ? 'en' : 'es';
   const link = outLink(clave, lang);
-  if (!link) return NextResponse.redirect(new URL('/', request.url), { status: 302, headers: HEADERS });
+  // Base fija: detrás de nginx, request.url es http://localhost:3010.
+  if (!link) return NextResponse.redirect(new URL('/', SITE_URL), { status: 302, headers: HEADERS });
   const sid = clickSid(clave, cleanSrc(request.nextUrl.searchParams.get('src')));
   return NextResponse.redirect(affiliateUrl(link.platform, link.url, sid), { status: 302, headers: HEADERS });
 }

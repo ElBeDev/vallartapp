@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "anthropology-bar-y-disco",
+    "name": "Antropology",
+    "category": "Bars & Nightlife",
+    "neighborhood": "centro",
+    "address": "Morelos 101, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6064727,
+    "longitude": -105.2369021,
+    "description_es": "Club de striptease masculino para público gay en la calle Morelos, en el Centro, a unos pasos del río Cuale, que funciona desde alrededor del año 2000 en el mismo local donde antes estuvieron Zotano y Por Qué No. Hay shows de desnudo con bailarines en tubo y regaderas de gogós durante toda la noche, y un salón VIP. El público es sobre todo de hombres, entre locales y turistas. Solo para adultos; se pone bueno ya muy tarde.",
+    "description_en": "Gay male strip club on Morelos street in Centro, a few steps from the Cuale River, running since around 2000 in the same space that earlier housed Zotano and Por Qué No. There are nude shows with pole dancers and go-go showers throughout the night, plus a VIP lounge. The crowd is mostly men, a mix of locals and visitors. Adults only; it doesn't get going until very late.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": "@antropologyofficial",
+    "facebook": "https://www.facebook.com/profile.php?id=100063601512554",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "lgbt+",
+      "antro"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://outxout.com/venue/antropologypuertovallarta (Morelos 101, Centro, 48300; teléfono 322 245 1925; Instagram antropologyofficial; Facebook; desde ~2000; shows nudistas, tubo, dos regaderas de gogós, VIP; remodelado en 2020)",
+      "https://outandaboutpv.com/?p=128044 (1 dic 2023: Anthropology está hoy en Morelos 101, donde estuvieron Zotano y Por Que No)",
+      "https://en.wikipedia.org/wiki/LGBT_culture_in_Puerto_Vallarta (Antropology, club de striptease masculino establecido en 2000, el más grande de los tres de la ciudad en 2020)",
+      "https://www.openstreetmap.org/node/4089181154 (coordenadas: Antropology, amenity=bar; al norte del río Cuale, es Centro)"
+    ],
+    "por_comprobar": [
+      "abierto: misterb&b lo marca cerrado; GayOut lo sigue listando y el buscador reportó una reseña de enero de 2026 que dice que \"ya es un recuerdo\"; confirmar en Instagram o Facebook",
+      "teléfono: Out x Out da 322 245 1925 y GayOut 322 117 1131; no coinciden",
+      "instagram @antropologyofficial y facebook: salen de Out x Out; confirmar",
+      "decisión: si una guía turística general lista un club de striptease"
+    ],
+    "verified_at": null,
+    "notes": "8 dic 2026, fuera de la carga: no se pudo confirmar que siga operando y es un club de desnudos; falta decidir si entra en la guía. Si entra: zona centro (Morelos 101 está al norte del Cuale), nombre \"Antropology\" como lo escriben su Instagram, OSM y los directorios. La ficha de la base (VM-B005) traía datos inventados: Col. Emiliano Zapata, \"three levels, pop, Latin and circuit\", teléfono +52 322 222 1671, Instagram @anthropologypv, horario."
+  }
+]
