@@ -368,40 +368,6 @@
     "notes": "DESCARTADO (por tipo, no por cierre): sí hay evidencia de 2026 (Facebook 2 ago 2026; menú de feb 2026), pero el propio sitio lo define como 'Restaurant Bar & Grill' y enfatiza la comida; es sobre todo restaurante. El candidato venía como 'Brandon's Bar': el nombre real es Brando's. Hay un 'Brandon's Bar' en un directorio con dirección en la Zona Romántica (Rodolfo Gómez 157) que no se investigó."
   },
   {
-    "slug": "el-faro-marina-vallarta",
-    "name": "El Faro Marina Vallarta",
-    "category": "Bars & Nightlife",
-    "neighborhood": "marina",
-    "address": "Av. Paseo de la Marina 245, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": "Bar en lo alto del faro de Marina Vallarta con vista a la marina. Hoy se presenta como experiencia culinaria; evidencia de 2026 débil.",
-    "description_en": "Bar at the top of the Marina Vallarta lighthouse with marina views. It now markets itself as a dining experience; weak 2026 evidence.",
-    "price_range": 3,
-    "phone": "+52 322 104 5542",
-    "website": null,
-    "instagram": "@elfaromarinavallarta",
-    "facebook": "https://www.facebook.com/ElFaroMarinaVallarta",
-    "open_hours": null,
-    "operator": null,
-    "tags": [
-      "cócteles"
-    ],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://www.facebook.com/ElFaroMarinaVallarta (perfil oficial, categoría 'Bar': Av. Paseo de la Marina 245, CP 48335; Instagram elfaromarinavallarta; teléfono 322 104 5542 en sus publicaciones de feb y nov 2025; 'experiencia culinaria'; solo cambio de portada el 27 oct 2026)"
-    ],
-    "por_comprobar": [
-      "Evidencia de 2026 solo un cambio de foto de portada (27 oct 2026); no hay publicaciones ni reseñas fechadas 2026 revisadas.",
-      "Hay una página aparte 'Chef 36 by El Faro Marina Vallarta' (restaurante): ver si el bar sigue siendo bar o ya es restaurante.",
-      "Coordenadas: el faro no aparece como man_made=lighthouse en OSM en esa zona; null."
-    ],
-    "verified_at": null,
-    "notes": "DESCARTADO por ahora: evidencia de 2026 insuficiente (solo actualización de portada del 27 oct 2026) y ahora se presenta como experiencia culinaria/restaurante. Vale la pena revisarlo en el navegador: es un lugar clásico de la marina."
-  },
-  {
     "slug": "chappy-s-sports-bar",
     "name": "Chappy's Sports Bar",
     "category": "Bars & Nightlife",
@@ -473,87 +439,5 @@
     ],
     "verified_at": null,
     "notes": "8 dic 2026, a pendientes por tipo, no por cierre: sí opera (Facebook 1, 4 y 26 nov 2026), pero es sobre todo cafetería (Facebook lo clasifica como 'Cafetería') y cierra temprano; falta decidir si cabe en Bars & Nightlife. Opera en 2026: publicaciones en su Facebook oficial del 1, 4 y 26 nov 2026 (Thanksgiving); reseñas en TripAdvisor de ene y abr 2026 (la de abr 2026 menciona espresso martinis). LGBT+: negocio de dueños gay según Out & About PV y listado en Out x Out; organizó un Gay+ Mixer con Vallarta Yacht Rentals (dic 2025). El teléfono es lada 341 (celular). price_range estimado."
-  },
-  {
-    "slug": "act2pv",
-    "name": "Act2PV",
-    "category": "Bars & Nightlife",
-    "neighborhood": "zonaRomantica",
-    "address": "Basilio Badillo e Insurgentes (Plaza ACT2), Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
-    "latitude": 20.6029169,
-    "longitude": -105.2340329,
-    "description_es": "Complejo de espectáculos en la esquina de Basilio Badillo e Insurgentes, en la Zona Romántica de Puerto Vallarta, con un teatro principal, el cabaret Casa Karma Red Room y Maestro's Piano Bar. En temporada presenta decenas de shows en vivo: tributos musicales, cabaret, comedia y números de Broadway. El piano bar tiene noche de micrófono abierto. Para una noche de espectáculo antes de cenar o de salir por la zona.",
-    "description_en": "Entertainment complex on the corner of Basilio Badillo and Insurgentes in Puerto Vallarta's Zona Romántica, with a main stage, the Casa Karma Red Room cabaret and Maestro's Piano Bar. In season it stages dozens of live shows: music tributes, cabaret, comedy and Broadway revues. The piano bar hosts an open-mic night. Good for a night at the theater before dinner or a night out in the neighborhood.",
-    "price_range": 3,
-    "phone": "+52 322 222 1512",
-    "website": "https://act2pv.com",
-    "instagram": "@act2pv",
-    "facebook": "https://www.facebook.com/Act2pvTheater/",
-    "open_hours": null,
-    "operator": null,
-    "tags": [
-      "música en vivo"
-    ],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://act2pv.com/ (sitio oficial, '© 2012-2026 Act2PV': 'Theater And Piano Bar', 'Entertainment Complex'; Badillo & Insurgentes; +52 322 222 1512; info@act2pv.com; abierto los días de show 16:00–22:00; Main Stage, Casa Karma Red Room y Maestro's Piano Bar; boletos en su propio sitio; enlaza facebook.com/Act2pvTheater e instagram.com/act2pv)",
-      "https://act2pv.com/wp-json/wp/v2/dt_portfolio (API del sitio: fichas de shows modificadas en nov 2026, p. ej. 'Divine! The Legendary Live Era of Bette Midler' el 30 nov 2026, 'Cool Yule', 'Dueling Pianos', 'Monday Musical Mash-up Piano Bar & Open Mic')",
-      "https://www.vallartadaily.com/act-ii-stages-puerto-vallarta/ (artículo del 6 dic 2017: Insurgentes 300, esquina Basilio Badillo e Insurgentes, 2.º piso, Zona Romántica; Main Stage y The Red Room)",
-      "https://www.openstreetmap.org/way/376661801 (coordenadas: centro del edificio 'Act 2 Stages', amenity=theatre; al sur del río Cuale, Zona Romántica)"
-    ],
-    "por_comprobar": [
-      "decisión: es teatro/cabaret con piano bar; si entra, probablemente en Activities y no en bares",
-      "instagram @act2pv y facebook Act2pvTheater: enlazados desde su sitio, no se abrieron",
-      "dirección: fuentes viejas dicen Insurgentes 300 (2.º piso) y BroadwayWorld Insurgentes 339; el sitio solo dice 'Badillo & Insurgentes'",
-      "plataformas: no se vio que venda sus shows en Viator, GetYourGuide, Civitatis o Expedia (solo en su sitio); el tour de Gay Vallarta Bar Hopping que incluye un show aquí es de otro operador"
-    ],
-    "verified_at": null,
-    "notes": "9 dic 2026, a pendientes por tipo (falta decisión del dueño): 9 dic 2026, fuera de la carga por tipo: opera en 2026 (sitio © 2012-2026 y fichas de shows actualizadas en noviembre de 2026 para la temporada de invierno), pero es un complejo de teatro y cabaret que abre los días de show; el piano bar es parte del teatro. Si se decide incluirlo, va mejor como Activities. The Corner Bar (que sí se carga) está en la planta baja de su plaza."
-  },
-  {
-    "slug": "el-faro-marina-vallarta",
-    "name": "El Faro Marina Vallarta",
-    "category": "Restaurants",
-    "neighborhood": "marina",
-    "address": "Paseo de la Marina 245, esquina Timón, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": "Restaurante y lounge en lo alto del faro de Marina Vallarta, que durante unos veinte años fue un bar de cócteles clásico de la marina. Lo remodelaron nuevos dueños a finales de 2022: ahora se sube a cenar cocina internacional con toques mexicanos y mediterráneos, con música en vivo, una pequeña galería de arte de camino y vista de 360 grados sobre los barcos, la bahía y la ciudad. Muchos suben solo por un coctel al atardecer. Para parejas y ocasiones especiales.",
-    "description_en": "Restaurant and lounge at the top of the Marina Vallarta lighthouse, for some twenty years a classic cocktail bar in the marina. New owners remodeled it in late 2022: now people go up for dinner of international food with Mexican and Mediterranean touches, live music, a small art gallery on the way up and 360-degree views over the boats, the bay and the city. Plenty of people still go just for a sunset cocktail. For couples and special occasions.",
-    "price_range": 4,
-    "phone": "+52 322 104 5542",
-    "website": null,
-    "instagram": "@elfaromarinavallarta",
-    "facebook": "https://www.facebook.com/ElFaroMarinaVallarta",
-    "open_hours": null,
-    "operator": null,
-    "tags": [
-      "internacional",
-      "romántico"
-    ],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://www.facebook.com/ElFaroMarinaVallarta (investigación anterior, en pendientes.json: perfil oficial con categoría 'Bar'; Av. Paseo de la Marina 245, CP 48335; Instagram elfaromarinavallarta; teléfono 322 104 5542 en publicaciones de feb y nov 2025; se presenta como 'experiencia culinaria'; cambio de portada el 27 oct 2026. No se volvió a abrir)",
-      "https://www.tripadvisor.com/Restaurant_Review-g150793-d25339744-Reviews-El_Faro_Marina_Vallarta-Puerto_Vallarta.html (El Faro Marina Vallarta: Timón 245, La Marina, 48335; +52 322 104 5542; correo en el dominio elfaromarinavallarta.com; cocina internacional, bar de jazz, música en vivo; 'remodelado a finales de 2022 con nuevos dueños'; reseñas fechadas ene, feb, mar, abr y nov 2026, la de nov 2026 de unos tragos al atardecer; trae una marca de CERRADO que contradicen las reseñas)",
-      "https://www.tripadvisor.com/Restaurant_Review-g150793-d34348287-Reviews-36_By_El_Faro-Puerto_Vallarta.html (36 By El Faro, ficha no reclamada: Paseo de la Marina 245 esquina Timón, 48334; +52 322 429 6744; $$$$; frente al agua, música en vivo; martes a domingo desde las 16:00, lunes cerrado; reseñas de may, jul y nov 2026 de cenas y de tragos con vista; mismos meseros que la otra ficha)",
-      "https://reservandonos.com/blog/en/best-bars-puerto-vallarta/ (26 nov 2025: '36 by El Faro', restaurante en Marina Vallarta con terraza, cocina de fusión mediterránea y mexicana, carta amplia de vinos y cócteles)",
-      "https://www.opentable.com/r/el-faro-36-restaurante-lounge-puerto-vallarta (según el buscador, la página no abrió: 'El Faro / 36 Restaurante-Lounge', restaurante internacional; durante 20 años fue una institución de bar; remodelado a finales de 2022 con nuevos dueños y reabierto como restaurante, bar y galería de arte; sitio fb.com/36byelfaro)",
-      "https://www.frommers.com/destinations/puerto-vallarta/nightlife/el-faro-lighthouse-bar/ (contexto histórico: el bar de cócteles circular en lo alto del faro de la marina)"
-    ],
-    "por_comprobar": [
-      "decisión de tipo: hoy funciona sobre todo como restaurante-lounge (cenas, $$$$, maridajes); la ficha se armó como Restaurants; si se prefiere en bares, cambiar category a 'Bars & Nightlife' y etiquetas a ['cócteles', 'música en vivo']",
-      "nombre: conviven 'El Faro Marina Vallarta', '36 by El Faro', 'El Faro / 36 Restaurante-Lounge' y una página aparte 'Chef 36 by El Faro'; confirmar en su Instagram cómo se llama hoy",
-      "instagram @elfaromarinavallarta y facebook ElFaroMarinaVallarta: salen de la investigación anterior; abrir en el navegador y buscar publicaciones de 2026 (solo se había visto un cambio de portada del 27 oct 2026); revisar también fb.com/36byelfaro",
-      "teléfono: 322 104 5542 (Facebook de El Faro y TripAdvisor) contra 322 429 6744 (ficha '36 By El Faro' de TripAdvisor); confirmar el actual",
-      "sitio: elfaromarinavallarta.com resuelve pero su certificado es de otro dominio (abogadosra.com); no se pudo leer; null",
-      "coordenadas: el faro no está en OpenStreetMap (ni como man_made=lighthouse ni con nombre); null",
-      "código postal: 48335 (Facebook, TripAdvisor) o 48334 (ficha 36 By El Faro)"
-    ],
-    "verified_at": null,
-    "notes": "9 dic 2026, a pendientes por tipo (falta decisión del dueño): 9 dic 2026, a pendientes por tipo: SÍ opera en 2026 (reseñas fechadas en dos fichas de TripAdvisor del mismo lugar: ene, feb, mar, abr, may, jul y nov 2026; nombran a los mismos meseros), pero ya no es el bar de cócteles de antes: desde la remodelación de finales de 2022, con nuevos dueños, se vende como restaurante-lounge con galería de arte ('36 by El Faro'), cocina internacional de fusión mediterránea y mexicana, maridajes y precios de cena formal. Todavía se puede subir solo a tomar algo al atardecer (reseñas de nov 2026), pero su giro principal es restaurante. Propuesta: cargarlo en restaurantes (data/fichas/restaurantes) con esta ficha, o en bares si el dueño de la guía lo prefiere por su historia. Falta además evidencia en sus redes y coordenadas."
   }
 ]
