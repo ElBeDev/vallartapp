@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "nirvanna-spa-sayulita",
+    "name": "Nirvanna Spa & Massage",
+    "category": "Spas & Wellness",
+    "neighborhood": "sayulita",
+    "address": "Calle Marlín 9, segundo piso (esquina con Av. Manuel Navarrete), 63734 Sayulita, Nay.",
+    "latitude": 20.86956,
+    "longitude": -105.44124,
+    "description_es": "Spa familiar en el segundo piso de la esquina de Marlín y Manuel Navarrete, a una cuadra de la playa principal de Sayulita, que lleva más de quince años en el pueblo. Hace masajes con raíz en rituales tradicionales, rituales corporales, faciales y manicure, y también organiza temazcal comunitario o privado y pases de día en Punta Sayulita. Atiende además en casa y en carpas sobre la playa. Para quien quiere un masaje serio o su primer temazcal sin salir de Sayulita.",
+    "description_en": "Family-run spa on the second floor at the corner of Marlín and Manuel Navarrete, a block from Sayulita's main beach, and part of the village for more than fifteen years. It offers massage rooted in traditional rituals, body rituals, facials and manicures, and also runs community or private temazcal sessions and day passes at Punta Sayulita. Therapists also come to your rental or set up tents on the beach. For anyone who wants a proper massage or a first temazcal without leaving Sayulita.",
+    "price_range": 2,
+    "phone": "+52 322 109 0179",
+    "website": "https://www.nirvannaspa.mx",
+    "instagram": "@nirvannaspasayulita",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "masajes",
+      "temazcal"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "file": "nirvanna-spa-sayulita-negocio.jpg",
+        "author": "Nirvanna Spa",
+        "license": "© Nirvanna Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.nirvannaspa.mx/"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://www.sayulitalife.com/nirvanna (ficha del negocio en SayulitaLife: 'Nirvanna Spa & Massage', Manuel Navarrete y Calle Marlín #9, segundo piso; tel. +52 322 109 0179; instagram.com/nirvannaspasayulita; masajes, rituales, faciales, mani/pedi, temazcal y pases de día en Punta Sayulita, a domicilio y en carpas de playa; dueña Graciela; reseñas de marzo, abril y julio de 2026 con respuesta de la dueña del 2 ago 2026)",
+      "https://www.sayulitalife.com/sayulero/?p=3991 y https://sayulitalife.com/nirvanna-experiences (temazcal comunitario y privado guiado por un temazcaltzin; la segunda da 404 a WebFetch el 9 dic 2026)",
+      "https://wanderlog.com/place/details/769235/nirvanna-spa (mismo negocio en otro directorio)",
+      "https://api.openstreetmap.org/api/0.6/way/610058107/full.json (Av. Manuel N. Navarrete y Calle Marlín se cruzan en el nodo 1458397331: 20.8695649, -105.4412379; coordenadas de esa esquina)",
+      "https://www.instagram.com/nirvannaspasayulita/ (con sesión, 9 dic 2026: 'Nirvanna Spa Sayulita', masajes, faciales, rituales holísticos, servicio a domicilio y temazcal; enlaza nirvannaspa.mx; publicaciones del 4 y 9 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo (diciembre de 2026); confirma el temazcal. Coordenadas: la esquina de Marlín y Navarrete en OSM, que es su dirección. — Notas de la investigación: Investigado el 9 dic 2026. Etiquetas propuestas (no existen aún): 'temazcal', 'masajes'. Se puso 'cultura' por el temazcal. Evidencia 2026: reseñas fechadas en SayulitaLife hasta julio de 2026. — Foto (9 dic 2026): de su sitio oficial (la recepción) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+  },
+  {
+    "slug": "vita-spa-vallarta",
+    "name": "Vita Spa",
+    "category": "Spas & Wellness",
+    "neighborhood": "zonaRomantica",
+    "address": "Basilio Badillo 356, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Spa de masajes en la calle Basilio Badillo, en plena Zona Romántica, que fundaron y atienden tres terapeutas. Tiene cuatro cabinas individuales y una doble para parejas, y su menú va del masaje relajante o de tejido profundo al de cuatro manos, la reflexología, la exfoliación corporal y los faciales. El masaje en pareja es de lo más pedido. Práctico para quien se hospeda en la Zona Romántica y quiere un buen masaje a unas cuadras del hotel, sin precios de resort.",
+    "description_en": "Massage spa on Basilio Badillo street in the middle of the Zona Romántica, founded and run by three therapists. It has four single treatment rooms and a double for couples, and the menu runs from relaxing or deep-tissue massage to four-hands massage, reflexology, body scrubs and facials. Couples massages are among the most requested. Handy if you're staying in the Zona Romántica and want a good massage a few blocks from your hotel without resort prices.",
+    "price_range": 2,
+    "phone": "+52 322 262 2990",
+    "website": "https://vitaspavallarta.com/",
+    "instagram": "@vitaspapv",
+    "facebook": "https://www.facebook.com/vitaspapv",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "masajes"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "file": "vita-spa-vallarta-negocio.jpg",
+        "author": "Vita Spa",
+        "license": "© Vita Spa (foto publicada en su sitio oficial)",
+        "source": "https://vitaspavallarta.com/"
+      }
+    ],
+    "links": {},
+    "sources": [
+      "https://vitaspavallarta.com/ (sitio oficial: 'Vita Spa Vallarta', Facebook vitaspapv, Instagram vitaspapv, TikTok; reseñas de Google en la portada, 'based on 182 reviews'; reserva en /book-now/)",
+      "https://vitaspavallarta.com/wp-json/wp/v2/pages (portada modificada el 11 ago 2026, /services/ el 17 ago 2026 y /book-now/ el 27 jul 2026: sitio vivo en 2026)",
+      "https://vitaspavallarta.com/services/ (masaje relajante, tejido profundo, reflexología, espalda, cuatro manos, exfoliación, facial, velas de oído; versiones en pareja)",
+      "https://outandaboutpv.com/unwind-and-recharge-at-vita-spa-in-puerto-vallarta/ (Out & About PV, 28 ene 2025: Basilio Badillo 356, Zona Romántica; WhatsApp 322 262 2990; dueños Aaron Valdenegro, Eden Carballo y Edgar Corpus; cuatro cabinas sencillas y una doble)",
+      "https://www.openstreetmap.org/node/11469195974 y https://www.openstreetmap.org/node/5494440223 (Basilio Badillo 339, The Corner Bar, y 378, Hacienda Allemaña: el 356 se interpoló entre ambos)",
+      "https://www.instagram.com/vitaspapv/ (con sesión, 9 dic 2026: 'Vita Spa PV', Basilio Badillo 356, Zona Romántica, 48380; enlaza vitaspavallarta.com; publicación del 18 nov 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: Basilio Badillo 356 no tiene número en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial con publicación de noviembre de 2026; confirma la dirección. Se quitaron las coordenadas interpoladas y la etiqueta lgbt+ (no se presenta así). — Notas de la investigación: Investigado el 9 dic 2026. Evidencia 2026: el sitio se modificó en julio y agosto de 2026. Etiqueta propuesta: 'masajes'. — Foto (9 dic 2026): de su sitio oficial (una cabina de masaje) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+  },
+  {
+    "slug": "sayulita-sports-massage",
+    "name": "Sayulita Sports Massage",
+    "category": "Spas & Wellness",
+    "neighborhood": "sayulita",
+    "address": "Calle Libertad 15, local R, 63734 Sayulita, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Consultorio de masaje terapéutico en la calle Libertad, en Sayulita, pensado para surfistas, corredores y cualquiera con dolor muscular o lesiones. Además del masaje deportivo y de tejido profundo hace acupuntura, drenaje linfático, liberación de fascia, masaje tailandés, vendaje kinesiológico y masaje prenatal y posparto, con una evaluación antes de empezar. Para quien se lastimó surfeando o quiere algo más clínico que un masaje de relajación.",
+    "description_en": "Therapeutic massage practice on Calle Libertad in Sayulita, aimed at surfers, runners and anyone dealing with sore muscles or injuries. Besides sports and deep-tissue massage it offers acupuncture, lymphatic drainage, fascial release, Thai massage, kinesiology taping, and prenatal and postpartum work, starting with an assessment. For anyone who tweaked something surfing or wants something more clinical than a relaxation massage.",
+    "price_range": 2,
+    "phone": "+52 322 320 1883",
+    "website": null,
+    "instagram": "@sayulitasportsmassage",
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "masajes"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.sayulitalife.com/sports-massage (ficha del negocio: C. Libertad 15-local R, 63734 Sayulita; tel. y WhatsApp +52 322 320 1883; instagram.com/sayulitasportsmassage; masaje deportivo, acupuntura, tailandés, drenaje linfático, fascia, prenatal, kinesiotape; dueña Emily (Glos); reseñas de agosto, octubre, noviembre y diciembre de 2026)",
+      "https://www.openstreetmap.org/way/132599323 (Calle Libertad en Sayulita; sin números de casa)",
+      "https://www.instagram.com/sayulitasportsmassage/ (con sesión, 9 dic 2026: Emily Glos, masajista, Calle Libertad 15-R, Sayulita, 63734; publicaciones del 1 y 8 dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: Libertad 15 no tiene número en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo; confirma la dirección. — Notas de la investigación: Investigado el 9 dic 2026. Evidencia 2026: reseñas fechadas hasta diciembre de 2026. Etiqueta propuesta: 'masajes'."
+  },
+  {
+    "slug": "boa-salon-y-spa",
+    "name": "BOA Salon & Spa",
+    "category": "Spas & Wellness",
+    "neighborhood": "zonaRomantica",
+    "address": "Francisco I. Madero 217, Zona Romántica, Col. Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Salón de belleza y spa en la calle Francisco I. Madero en la Zona Romántica de Puerto Vallarta. Junta peluquería (corte, color y peinado) con una cabina de masaje terapéutico y de tejido profundo, reflexología y faciales, y arma paquetes cortos pensados para después de la playa, como masaje de espalda con tratamiento de pies. Se reserva en línea. Para quien quiere resolver corte y masaje en el mismo lugar, a pie desde la playa de Los Muertos.",
+    "description_en": "Hair salon and spa on Francisco I. Madero street in Puerto Vallarta's Zona Romántica. It pairs a hair studio (cuts, color and styling) with therapeutic and deep-tissue massage, reflexology and facials, and puts together short post-beach packages such as a back massage with a foot treatment. Booking is online. For anyone who wants a haircut and a massage in one stop, within walking distance of Los Muertos Beach.",
+    "price_range": 2,
+    "phone": "+52 722 609 5389",
+    "website": "https://boasalonspa.com/",
+    "instagram": "@boasalonspa",
+    "facebook": "https://www.facebook.com/boasalonspa",
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "masajes"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://boasalonspa.com/ (sitio oficial: 'BOA Salon & Spa'; corte, color, peinado, masaje terapéutico y de tejido profundo, faciales; Instagram boasalonspa y Facebook boasalonspa; reservas en gmassage.setmore.com; WhatsApp +52 1 722 609 5389)",
+      "https://outandaboutpv.com/recover-relax-and-recharge-at-boa-salon-spa/ (Out & About PV, 30 jun 2026: 'Constitución 350, Zona Romántica'; paquetes de verano con masaje de espalda, reflexología, exfoliación de pies y facial, vigentes hasta el 1 de octubre)",
+      "https://www.openstreetmap.org/node/5494440221 (Constitución 365 en OSM, 20.6023117, -105.2347273; el 350 se estimó a unos metros, hacia Basilio Badillo)",
+      "https://www.instagram.com/boasalonspa/ (con sesión, 9 dic 2026: 'BOA Salón & Spa', terapias de masaje y estética, Francisco I. Madero 217, Zona Romántica, 48380; publicaciones del 30 nov y 4 dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: Francisco I. Madero 217 no tiene número en OpenStreetMap",
+      "teléfono: el WhatsApp tiene lada 722 (Estado de México); confirmar"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo; la dirección actual es Francisco I. Madero 217 (la de Constitución 350 era vieja). Se quitaron la etiqueta lgbt+ y las coordenadas estimadas. — Notas de la investigación: Investigado el 9 dic 2026. Evidencia 2026: reportaje de Out & About PV del 30 jun 2026. Es salón de belleza además de spa. Etiqueta propuesta: 'masajes'."
+  }
+]

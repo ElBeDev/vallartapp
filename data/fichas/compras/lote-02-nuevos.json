@@ -18,7 +18,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "tierra-huichol-negocio.png",
+        "author": "Tierra Huichol",
+        "license": "© Tierra Huichol (foto publicada en su sitio oficial)",
+        "source": "https://www.tierrahuichol.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.tierrahuichol.com/ (sitio oficial, © Tierra Huichol 2026: Paseo Díaz Ordaz 592, Col. Centro; tel. general +52 322 244 6940; info@tierrahuichol.com; Instagram @tierrahuichol, Facebook TierraHuicholOficial, TikTok @tierrahuichol)",
@@ -29,7 +36,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo. Las coordenadas son del nodo 'Tierra Huichol' de OSM, que cae en el malecón (su sala de Paseo Díaz Ordaz 592). — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Una ficha para la sala principal (malecón); las otras tres salas se mencionan en la descripción. Una guía da el número 590 para la sala del malecón; se usó el 592 del sitio oficial. Etiquetas propuestas: 'arte huichol', 'artesanía'."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo. Las coordenadas son del nodo 'Tierra Huichol' de OSM, que cae en el malecón (su sala de Paseo Díaz Ordaz 592). — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Una ficha para la sala principal (malecón); las otras tres salas se mencionan en la descripción. Una guía da el número 590 para la sala del malecón; se usó el 592 del sitio oficial. Etiquetas propuestas: 'arte huichol', 'artesanía'. — Foto (9 dic 2026): de su sitio oficial (una pieza de chaquira de su catálogo) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "galeria-sergio-bustamante",
@@ -50,7 +57,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "galeria-sergio-bustamante-negocio.jpg",
+        "author": "Colección Sergio Bustamante",
+        "license": "© Colección Sergio Bustamante (foto publicada en su sitio oficial)",
+        "source": "https://coleccionsergiobustamante.com.mx/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://coleccionsergiobustamante.com.mx/pages/galerias (sitio oficial, © Galerías Sergio Bustamante 2026: 'PUERTO VALLARTA, JALISCO. JUÁREZ 275, COL. CENTRO. TEL: (322) 223-1405'; las otras galerías en Tlaquepaque y Cabo San Lucas)",
@@ -62,7 +76,7 @@
       "coordenadas: Juárez 275 no tiene número en OpenStreetMap"
     ],
     "verified_at": null,
-    "notes": "Corroborado en el navegador el 9 dic 2026: la cuenta de Instagram es de la marca (con dirección en Tlaquepaque) y publica en diciembre de 2026; la galería de Puerto Vallarta sale de su sitio. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Etiquetas propuestas: 'galería de arte', 'joyería'."
+    "notes": "Corroborado en el navegador el 9 dic 2026: la cuenta de Instagram es de la marca (con dirección en Tlaquepaque) y publica en diciembre de 2026; la galería de Puerto Vallarta sale de su sitio. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Etiquetas propuestas: 'galería de arte', 'joyería'. — Foto (9 dic 2026): de su sitio oficial (una escultura de su catálogo) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "galeria-corsica",
@@ -150,7 +164,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "galeria-de-ollas-negocio.png",
+        "author": "Galería de Ollas",
+        "license": "© Galería de Ollas (foto publicada en su sitio oficial)",
+        "source": "https://galeriadeollas.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://galeriadeollas.com/ (sitio oficial, © 2026: 'Galeria de Ollas, Corona 176, Puerto Vallarta, Jalisco CP48300'; solo cerámica de Mata Ortiz; correo orocarolina2@gmail.com; Facebook galeriadeollas e Instagram galeriadeollas)",
@@ -164,6 +185,6 @@
       "actividad: confirmar en su Facebook"
     ],
     "verified_at": null,
-    "notes": "Corroborado en el navegador el 9 dic 2026: su Instagram no publica desde 2019 (quitado); la evidencia de 2026 es su sitio y la lista del Art Walk 2026-2027. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. The Loft Galería está en Corona 176-A, el mismo edificio. 'Paquimé' y 'Casas Grandes' son la misma zona arqueológica. Etiquetas propuestas: 'galería de arte', 'cerámica', 'art walk'."
+    "notes": "Corroborado en el navegador el 9 dic 2026: su Instagram no publica desde 2019 (quitado); la evidencia de 2026 es su sitio y la lista del Art Walk 2026-2027. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. The Loft Galería está en Corona 176-A, el mismo edificio. 'Paquimé' y 'Casas Grandes' son la misma zona arqueológica. Etiquetas propuestas: 'galería de arte', 'cerámica', 'art walk'. — Foto (9 dic 2026): de su sitio oficial (una olla de Mata Ortiz de su catálogo) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   }
 ]
