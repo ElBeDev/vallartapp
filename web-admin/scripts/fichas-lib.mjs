@@ -32,6 +32,7 @@ export const TAGS = {
   'Yacht Rentals': TOUR_TAGS,
   Restaurants: ['mariscos', 'tacos', 'mexicana', 'internacional', 'frente al mar', 'desayunos', 'romántico', 'vegetariano', 'económico', 'de autor', 'italiana', 'española', 'asiática', 'cortes'],
   'Bars & Nightlife': ['azotea', 'en la playa', 'mezcal', 'cerveza artesanal', 'música en vivo', 'antro', 'lgbt+', 'cócteles', 'drag', 'para bailar'],
+  'Spas & Wellness': ['masajes', 'temazcal', 'faciales', 'yoga', 'aguas termales', 'lgbt+'],
   Beaches: ['para nadar', 'surf', 'snorkel', 'familiar', 'tranquila', 'solo en lancha', 'con servicios', 'atardecer'],
 };
 

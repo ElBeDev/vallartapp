@@ -20,10 +20,10 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 | `Beaches` | Playas | 6 | 25 (25) | **25** ✅ | No paga directo: lleva a tours y hoteles de su zona |
 | `Restaurants` | Restaurantes | 43 | 65 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
 | `Bars & Nightlife` | Bares | 36 | 43 (33) | **36** ✅ | Igual que restaurantes. **Nunca Booking** |
-| `Spas & Wellness` | Spas | 5 | 10 (4) | **15** | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
-| `Shopping` | Compras | 5 | 15 (10) | **15** ✅ | No paga directo |
+| `Spas & Wellness` | Spas | 5 | 17 (8) | **15** ✅ | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
+| `Shopping` | Compras | 5 | 16 (11) | **15** ✅ | No paga directo |
 | `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
-| **Total** | | **122** | **283 (236)** | **~255** | |
+| **Total** | | **122** | **291 (241)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:
 - Varios son genéricos o inventados ("Whale Watching PV", "Vallarta Car Rental", "Moto Rent PV", "Sport Fishing Charter PV").
@@ -159,7 +159,7 @@ Para que los filtros funcionen, solo estas (se pueden sumar aquí primero):
 - **Tours:** `en barco`, `snorkel`, `buceo`, `ballenas`, `tirolesa`, `naturaleza`, `cultura`, `comida`, `para niños`, `privado`, `día completo`, `medio día`
 - **Restaurantes:** `mariscos`, `tacos`, `mexicana`, `internacional`, `frente al mar`, `desayunos`, `romántico`, `vegetariano`, `económico`, `de autor`, `italiana`, `española`, `asiática`, `cortes` (las cuatro últimas, 8 dic 2026)
 - **Bares:** `azotea`, `en la playa`, `mezcal`, `cerveza artesanal`, `música en vivo`, `antro`, `lgbt+`, `cócteles`, `drag`, `para bailar` (las dos últimas, 8 dic 2026)
-- **Spas:** `masajes`, `temazcal`, `faciales`, `yoga`, `aguas termales` (9 dic 2026)
+- **Spas:** `masajes`, `temazcal`, `faciales`, `yoga`, `aguas termales`, `lgbt+` (9 dic 2026)
 - **Playas:** `para nadar`, `surf`, `snorkel`, `familiar`, `tranquila`, `solo en lancha`, `con servicios`, `atardecer`
 
 ---
@@ -321,6 +321,7 @@ Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría
 | 9 dic 2026 | Act2PV y El Faro (`tours/lote-03-act2pv.json`, `restaurantes/lote-04-el-faro.json`) | 2 nuevas (VM-T039, VM-R077); 1 verificada | — | Salen de `bares/pendientes.json` por decisión del dueño: Act2PV como actividad (teatro y cabaret, etiqueta `cultura`), El Faro como restaurante. El Faro sin coordenadas ni Instagram |
 | 9 dic 2026 | Tours y yates nuevos (`tours/lote-05-nuevos.json`, `yates/lote-02-nuevos.json`) | 14 (13 nuevas: VM-T040 a T047, VM-Y015 a Y019; actualizada VM-T005, Eco Explorer); 11 verificadas | Viator 11, GetYourGuide 3, Civitatis 1 | Investigadas por agentes y comprobadas en el navegador (operador en cada plataforma, reseñas de 2026). Nuevos: Finca 18 (tequila), clase de cocina de Gaby's, caminata de Boca de Tomatlán (Vallarta Nature Trips), tortugas y aves de Ecotours, Marietas desde Punta de Mita (Grimar), RZR (Dirty Monkey), crucero gay al atardecer (Vallarta Yacht Rentals, compartido: tours); yates privados de Vallarta Yacht Rentals y Chica Locca y pesca de Martin's, Punta Mita Fishing y Fishing Punta Mita. Quitados por no existir ya: GetYourGuide t469323 (Chica Locca) y t485390 (tortugas). Expedia de actividades solo en notas (el revisor no lo acepta fuera de hoteles y autos). Sin verificar por coordenadas: Finca 18, Grimar y Dirty Monkey. Pendientes: La Vida Bella y la salida privada de Grimar (sin reseñas de 2026), PV Hook Up, Punta Mita Charters, Punta Mita Expeditions, Ocean Experiences, el tour de bares gay (Viator ya no lo vende) y Hacienda Doña Engracia (sin plataforma) |
 | 9 dic 2026 (noche) | Compras, spas y dos tours (`compras/lote-02-nuevos.json`, `spas/lote-02-nuevos.json`, `tours/lote-06-chocomuseo.json`, `tours/lote-07-aguas-termales.json`) | 11 nuevas (VM-C013 a C017, VM-S012 a S015, VM-T048 y T049); 4 verificadas | Viator 2 | Compras: Tierra Huichol, galerías Sergio Bustamante, Corsica, Omar Alonso y de Ollas (casi todas sin verificar: OSM no tiene sus números). ChocoMuseo y las aguas termales con masaje van en tours: lo que se reserva es el taller y la excursión, en Viator (el revisor no acepta plataformas en Shopping). Spas: Nirvanna (temazcal, Sayulita), Vita Spa, Sayulita Sports Massage y BOA; no hay temazcales de Puerto Vallarta en Viator ni GetYourGuide y ningún spa de hotel dice en su sitio que reciba a no huéspedes (solo ResortPass). Verificados también Olas Altas Farmers Market (Facebook activo) y la actividad 2026 de Terra Noble y Yoga Vallarta. Pendientes en `spas/pendientes.json` y `compras/pendientes.json` |
+| 9 dic 2026 (noche) | Spas de hotel y decisiones (`spas/lote-03-hoteles-y-mas.json`, `compras/lote-03-plaza-caracol.json`) | 8 nuevas (VM-S016 a S022, VM-C018); 5 verificadas | — | Spas de hotel con pase para visitantes en ResortPass (ABJA, VitaMar, Ohtli, La Joya Sayulita, St. Regis), Nayarit Wild, Acqua Spa for Men y Plaza Caracol, por decisión del dueño. Vocabulario de etiquetas de spas agregado al revisor (`fichas-lib.mjs`) y aplicado a los 6 spas viejos |
 
 ---
 
@@ -349,9 +350,9 @@ Pendientes:
 
 Pendientes del 9 dic 2026:
 
-- [ ] **Spas de hotel por ResortPass** (SE Spa de Grand Velas, Apuane del Four Seasons, The St. Regis Spa, ABJA de Casa Velas, Spa Imagine de Garza Blanca, VitaMar del Hyatt Ziva, Ohtli del Marriott, Brio de Vidanta): sus sitios no dicen que reciban a no huéspedes; solo ResortPass vende el pase. ¿Se cargan como spa aparte con esa fuente o se quedan como etiqueta `con spa` del hotel? Faltan 5 spas para la meta de 15.
-- [ ] **Nayarit Wild** (temazcal en San Pancho que también ofrece ceremonias de plantas medicinales) y **Acqua Spa for Men** (solo hombres, servicios desnudos): ¿entran? Están en `spas/pendientes.json`.
-- [ ] **Plaza Caracol**: plaza de servicios para residentes (cine, bancos); ¿va como compras? En `compras/pendientes.json`.
+- [x] **Spas de hotel por ResortPass**: decidido el 9 dic 2026: **entran como ficha aparte** los que ResortPass vende a visitantes (comprobado en el navegador): ABJA (Casa Velas), VitaMar (Hyatt Ziva), Ohtli (Marriott), La Joya Sayulita y The St. Regis Spa. Sin Booking (solo hoteles). Se quedan fuera, sin ninguna fuente de que reciban visitantes: SE Spa de Grand Velas (ResortPass solo vende alberca), Apuane (Four Seasons), Spa Imagine (Garza Blanca) y Brio (Vidanta, solo sus huéspedes).
+- [x] **Nayarit Wild** y **Acqua Spa for Men**: entran (9 dic 2026). La ficha de Nayarit Wild habla solo del temazcal y los retiros; la de Acqua dice que es solo para hombres y adultos, con servicios sin ropa.
+- [x] **Plaza Caracol**: entra en compras (9 dic 2026), VM-C018.
 
 Pendientes del 8 dic 2026:
 

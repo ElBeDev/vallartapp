@@ -16,7 +16,10 @@
     "facebook": null,
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "masajes",
+      "faciales"
+    ],
     "is_lgbt_friendly": false,
     "photos": [],
     "links": {},
@@ -48,7 +51,10 @@
     "facebook": "https://www.facebook.com/hamampv",
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "masajes",
+      "lgbt+"
+    ],
     "is_lgbt_friendly": true,
     "photos": [],
     "links": {},
@@ -79,7 +85,9 @@
     "facebook": "https://www.facebook.com/terra.noble",
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "yoga"
+    ],
     "is_lgbt_friendly": false,
     "photos": [],
     "links": {},
@@ -116,7 +124,9 @@
     "facebook": null,
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "masajes"
+    ],
     "is_lgbt_friendly": false,
     "photos": [
       {
@@ -157,7 +167,9 @@
     "facebook": "https://www.facebook.com/Yoga.Vallarta/",
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "yoga"
+    ],
     "is_lgbt_friendly": false,
     "photos": [],
     "links": {},
@@ -191,7 +203,9 @@
     "facebook": null,
     "open_hours": null,
     "operator": null,
-    "tags": [],
+    "tags": [
+      "yoga"
+    ],
     "is_lgbt_friendly": false,
     "photos": [],
     "links": {},

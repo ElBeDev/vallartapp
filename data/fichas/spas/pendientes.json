@@ -306,7 +306,7 @@
     ],
     "por_comprobar": [],
     "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: el sitio oficial no dice que acepte a gente que no se hospeda; solo ResortPass vende pases. Por la decisión del 7 dic, se queda dentro de la ficha del hotel (ya tiene 'con spa') hasta confirmarlo con el hotel. Coordenadas y Booking copiados de hoteles/lote-02b."
+    "notes": "9 dic 2026, en el navegador: ResortPass solo vende pase de alberca en Grand Velas, no de spa; sigue fuera. — 9 dic 2026, fuera de la carga: el sitio oficial no dice que acepte a gente que no se hospeda; solo ResortPass vende pases. Por la decisión del 7 dic, se queda dentro de la ficha del hotel (ya tiene 'con spa') hasta confirmarlo con el hotel. Coordenadas y Booking copiados de hoteles/lote-02b."
   },
   {
     "slug": "apuane-spa-four-seasons-punta-mita",
@@ -341,69 +341,6 @@
     "notes": "9 dic 2026, fuera de la carga: no se encontró en ninguna fuente oficial que reciba a no huéspedes (Punta Mita es un desarrollo cerrado). Se queda dentro de la ficha del hotel. Confirmar en el navegador o por teléfono."
   },
   {
-    "slug": "st-regis-spa-punta-mita",
-    "name": "The St. Regis Spa (antes Remède Spa)",
-    "category": "Spas & Wellness",
-    "neighborhood": "puntaMita",
-    "address": "Lote H-4, Carretera Federal 200 km 19.5, 63734 Punta de Mita, Nay.",
-    "latitude": 20.7681689,
-    "longitude": -105.5366431,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": "+52 329 291 5800",
-    "website": "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/spa",
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {
-      "booking": "https://www.booking.com/hotel/mx/the-st-regis-punta-mita-resort.html"
-    },
-    "sources": [
-      "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/spa (página oficial: 'An appointment is required', 'Online reservations are not available'; temazcal, alberca de inmersión, vapor; no dice nada de no huéspedes)",
-      "https://www.resortpass.com/experiences/couples-spa-3238173 (ResortPass vendió un paquete de masaje en pareja con acceso al spa del 1 sep al 15 nov 2026)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: ya no se llama Remède Spa sino 'The St. Regis Spa'. El sitio oficial no dice que acepte a no huéspedes; solo ResortPass lo vendió por temporada. Se queda dentro de la ficha del hotel."
-  },
-  {
-    "slug": "abja-spa-casa-velas",
-    "name": "ABJA Spa (Casa Velas)",
-    "category": "Spas & Wellness",
-    "neighborhood": "marina",
-    "address": "Calle Pelícanos 311, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": 20.666567,
-    "longitude": -105.25631,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": "+52 322 226 6692",
-    "website": "https://www.hotelcasavelas.com/spa",
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {
-      "booking": "https://www.booking.com/hotel/mx/casa-vellas-boutique.html"
-    },
-    "sources": [
-      "https://www.hotelcasavelas.com/amp/spa (sitio oficial: 'ABJA Spa', 'full-service day spa', circuito de hidroterapia, tel. 322 226 6692, spareservationscv@velasresorts.com; no dice si acepta a no huéspedes)",
-      "https://www.hotelcasavelas.com/spa/spa-packages (paquetes 'to enhance your stay', para huéspedes)",
-      "https://www.resortpass.com/hotels/casa-velas (ResortPass vende pase de spa con circuito de hidroterapia)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: el sitio se llama 'day spa' pero no dice que reciba a no huéspedes; el pase solo está en ResortPass. Casa Velas es solo adultos. Se queda dentro de la ficha del hotel hasta confirmarlo."
-  },
-  {
     "slug": "spa-imagine-garza-blanca",
     "name": "Spa Imagine (Garza Blanca Preserve)",
     "category": "Spas & Wellness",
@@ -434,66 +371,6 @@
     "notes": "9 dic 2026, fuera de la carga: el sitio oficial carga los servicios a la habitación y no menciona visitantes. Se queda dentro de la ficha del hotel. Zona 'mismaloya' como el hotel."
   },
   {
-    "slug": "vitamar-spa-hyatt-ziva",
-    "name": "VitaMar Spa (Hyatt Ziva Puerto Vallarta)",
-    "category": "Spas & Wellness",
-    "neighborhood": "zonaRomantica",
-    "address": "Carretera a Barra de Navidad km 3.5, Zona Hotelera Sur, 48390 Puerto Vallarta, Jal.",
-    "latitude": 20.5843054,
-    "longitude": -105.2437588,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": "+52 322 226 5056",
-    "website": "https://www.hyatt.com/en-US/spas/vitamar-spa-and-fitness/about",
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {
-      "booking": "https://www.booking.com/hotel/mx/hyatt-ziva-puerto-vallarta.html"
-    },
-    "sources": [
-      "https://www.hyatt.com/en-US/spas/vitamar-spa-and-fitness/treatments (WebFetch: 403; en el buscador no dice nada de no huéspedes)",
-      "https://www.resortpass.com/experiences/spa-pass-3232824 (ResortPass vende 'Hydrotherapy Circuit Pass + Pool Access')"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: solo ResortPass vende el acceso; Hyatt no dice que reciba a no huéspedes. Zona 'zonaRomantica' como la ficha del hotel. Coordenadas y Booking copiados de hoteles/."
-  },
-  {
-    "slug": "ohtli-spa-marriott-puerto-vallarta",
-    "name": "Ohtli Spa (Marriott Puerto Vallarta Resort & Spa)",
-    "category": "Spas & Wellness",
-    "neighborhood": "marina",
-    "address": "Paseo de la Marina Norte 435, Marina Vallarta, Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": "+52 322 226 0000",
-    "website": "https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/experiences",
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://spaandbeautytoday.com/articles/spa-profile-ohtli-spa-at-marriott-puerto-vallarta-resort-spa-blends-rich-traditions-inspired-by-huichol-culture-with-mexicos-natural-ingredients-for-luxurious-wellness-experiences (revista del ramo: dice que está abierto a huéspedes y visitantes; sin fecha visible)",
-      "https://www.resortpass.com/hotels/marriott-puerto-vallarta-resort-and-spa (pase de spa)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: una revista del ramo dice que recibe visitantes, pero no la página oficial de Marriott. El hotel no está en los lotes de hoteles (hay 'Marriott Playa Vallarta': comprobar si es el mismo). Dirección y teléfono sin confirmar en fuente oficial."
-  },
-  {
     "slug": "brio-spa-vidanta-nuevo-vallarta",
     "name": "Brio Spa (Vidanta Nuevo Vallarta)",
     "category": "Spas & Wellness",
@@ -520,34 +397,6 @@
     "por_comprobar": [],
     "verified_at": null,
     "notes": "9 dic 2026, fuera de la carga: 'open to all guests' quiere decir todos los huéspedes de Vidanta, no visitantes. Se queda dentro de la ficha del hotel."
-  },
-  {
-    "slug": "la-joya-sayulita-spa",
-    "name": "Spa de La Joya Sayulita",
-    "category": "Spas & Wellness",
-    "neighborhood": "sayulita",
-    "address": null,
-    "latitude": null,
-    "longitude": null,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": null,
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://www.resortpass.com/hotels/la-joya-sayulita (ResortPass: masaje de 60 min o tailandés de 90 con pase de día, vapor, sauna y tina fría; solo adultos)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: el acceso de visitantes solo sale de ResortPass; no se encontró el sitio oficial del hotel. El hotel no está en los lotes de hoteles."
   },
   {
     "slug": "galini-spa-massage",
@@ -606,64 +455,6 @@
     "por_comprobar": [],
     "verified_at": null,
     "notes": "9 dic 2026, fuera de la carga: solo da servicio a domicilio, sin local ni plataforma con afiliado. Decidir si los servicios a domicilio sin afiliado van como ficha."
-  },
-  {
-    "slug": "nayarit-wild",
-    "name": "Nayarit Wild (temazcal en San Pancho)",
-    "category": "Spas & Wellness",
-    "neighborhood": "sanPancho",
-    "address": "San Francisco (San Pancho), Bahía de Banderas, 63729 Nay.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": "+52 55 3018 6966",
-    "website": "https://nayaritwild.com/",
-    "instagram": "@nayarit_wild",
-    "facebook": "https://www.facebook.com/177301875726833",
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://nayaritwild.com/contact-us (sitio oficial, © 2026: San Pancho, WhatsApp +52 55 3018 6966, nayaritwildmexico@gmail.com; temazcal, 'Plant Medicine Ceremony', retiros, bodas espirituales, tours)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: ofrece 'ceremonias de medicina de plantas' (sin decir cuáles) junto al temazcal; no da dirección ni detalles del temazcal ni está en plataformas. Necesita decisión del dueño antes de entrar."
-  },
-  {
-    "slug": "acqua-spa-for-men",
-    "name": "Acqua Spa for Men",
-    "category": "Spas & Wellness",
-    "neighborhood": "zonaRomantica",
-    "address": "Constitución 450, Zona Romántica, 48380 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
-    "description_es": null,
-    "description_en": null,
-    "price_range": null,
-    "phone": null,
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "open_hours": null,
-    "operator": null,
-    "tags": [],
-    "is_lgbt_friendly": false,
-    "photos": [],
-    "links": {},
-    "sources": [
-      "https://fresha.com/a/acqua-spa-for-men-puerto-vallarta-calle-constitucion-450-j1bqac9o (Fresha: solo hombres, masajes, faciales, exfoliación Vichy; miles de reseñas)",
-      "https://travelgay.com/puerto-vallarta-gay-massage-spas-wellness (guía gay: advierte que los servicios son desnudos)",
-      "https://outxout.com/venue/acquaspaformenpuertovallarta (tel. 322 178 0856; Fresha da otros)"
-    ],
-    "por_comprobar": [],
-    "verified_at": null,
-    "notes": "9 dic 2026, fuera de la carga: spa solo para hombres con servicios desnudos; como con Antropology, falta decisión del dueño. Teléfonos distintos según la fuente; sin sitio oficial encontrado."
   },
   {
     "slug": "aguas-termales-volcanicas-tequila-y-bbq",

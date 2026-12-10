@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "plaza-caracol",
+    "name": "Plaza Caracol",
+    "category": "Shopping",
+    "neighborhood": "hotelZone",
+    "address": "Blvd. Francisco Medina Ascencio 2190 y Av. Los Tules 178, Zona Hotelera Norte, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.6411018,
+    "longitude": -105.2331214,
+    "description_es": "Plaza comercial de barrio sobre el bulevar Francisco Medina Ascencio, en la Zona Hotelera Norte, con el cine Cinemex, bancos, tiendas de conveniencia, ópticas, gimnasios, salones de belleza y consultorios. Es más de servicios para quien vive en Puerto Vallarta que de compras para el visitante, pero queda a mano de los hoteles de la Zona Hotelera para ir al cine o resolver un pendiente.",
+    "description_en": "Neighborhood shopping center on Francisco Medina Ascencio boulevard in the north Hotel Zone, with a Cinemex movie theater, banks, convenience stores, opticians, gyms, beauty salons and clinics. It's more about everyday services for people who live in Puerto Vallarta than shopping for visitors, but it's handy from the Hotel Zone hotels for a movie or an errand.",
+    "price_range": 2,
+    "phone": "+52 322 225 9161",
+    "website": "https://www.plazacaracol.mx",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://www.plazacaracol.mx/en (sitio oficial: Blvd. Fco. Medina Ascencio #2190 y Av. Los Tules #178, Zona Hotelera Norte, C.P. 48333; tel. (322) 225 9161; Cinemex, bancos, gimnasios, ópticas, dentistas, salones; sin año ni redes)",
+      "https://www.openstreetmap.org/way/890561479 (coordenadas: Plaza Caracol, landuse=retail, editado el 1 sep 2026; punto central del polígono)",
+      "https://outandaboutpv.com/category/local-information (feb 2026: feria de salud comunitaria en Plaza Caracol; extracto del buscador)",
+      "https://www.plazacaracol.mx/ (9 dic 2026, en el navegador: 'Plaza Caracol - Centro comercial en Puerto Vallarta', abierto todos los días, tel. (322) 225 9161; sección 'Eventos de Diciembre'; sin enlaces a redes)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "9 dic 2026: entra por decisión del dueño de la guía aunque sea plaza de servicios. Sitio oficial abierto con eventos de diciembre de 2026. — 9 dic 2026, fuera de la carga: opera en 2026 (sitio oficial y noticias de feb y may 2026), pero es una plaza de servicios para residentes; falta decisión del dueño de la guía, como con supermercados y farmacias (sección 12). La prensa de mayo de 2026 reporta un hecho violento en su estacionamiento."
+  }
+]
