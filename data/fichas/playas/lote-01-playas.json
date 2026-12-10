@@ -474,7 +474,14 @@
       "tranquila"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Quimixto%2C_Banderas_Bay_%28Puerto_Vallarta%29%2C_Mexico_-_panoramio.jpg",
+        "author": "Steve Hedin",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Quimixto,_Banderas_Bay_(Puerto_Vallarta),_Mexico_-_panoramio.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://visitpuertovallarta.com/things-to-do/beaches/quimixto (Fideicomiso de Turismo: pueblo de pescadores a unos 20 minutos en barco al sur de Boca de Tomatlán, entre Las Ánimas y Majahuitas, arena ámbar, agua verde, olas suaves a moderadas, snorkel y buceo, surf en otoño y primavera, cascada a poco más de una milla por el pueblo y el río o a caballo, restaurante al pie de la cascada)",
@@ -482,7 +489,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: fotos: en Commons solo hay del río y de una lancha, no de la playa; queda la del destino / salida desde el muelle de Los Muertos: la fuente oficial solo menciona Boca de Tomatlán"
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: fotos: en Commons solo hay del río y de una lancha, no de la playa; queda la del destino / salida desde el muelle de Los Muertos: la fuente oficial solo menciona Boca de Tomatlán — Foto (9 dic 2026): de Wikimedia Commons (el río de Quimixto)."
   },
   {
     "slug": "playa-majahuitas",
@@ -752,7 +759,14 @@
       "con servicios"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Praia-Destiladeras-Punta-Mita-8.jpg",
+        "author": "DELVALLE",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Praia-Destiladeras-Punta-Mita-8.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.rivieranayarit.com/destinations/destiladeras-mexico/ (Riviera Nayarit: al poniente de La Cruz, unos 5 km de playa de arena dorada, nombre por una cascada de agua dulce que ya no existe, olas de hasta 1.5 m en el sur, buena para surf, kayak, restaurantes de mariscos con techo de palma, familias, atardeceres)",
@@ -760,7 +774,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: zona: la puse en laCruz (OSM la ubica en la localidad de La Cruz y está a unos 4 km de ella); muchas guías la cuentan con Punta de Mita / fotos: las de Commons (usuario DELVALLE) parecen copiadas de otros sitios; no se usaron / acceso público y estacionamiento desde la carretera: confirmar en sitio"
+    "notes": "Corroborado el 7 dic 2026: la foto se revisó en el navegador (licencia y autor en Commons, y que es de esta playa); coordenadas de OpenStreetMap. Quedó sin confirmar: zona: la puse en laCruz (OSM la ubica en la localidad de La Cruz y está a unos 4 km de ella); muchas guías la cuentan con Punta de Mita / fotos: las de Commons (usuario DELVALLE) parecen copiadas de otros sitios; no se usaron / acceso público y estacionamiento desde la carretera: confirmar en sitio — Foto (9 dic 2026): de Wikimedia Commons (la playa (dic 2016))."
   },
   {
     "slug": "playa-punta-mita",

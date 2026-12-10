@@ -640,7 +640,14 @@
       "día completo"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Aquaventura_Park_%28Parque_Acu%C3%A1tico%29.jpg",
+        "author": "Rjcastillo",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aquaventura_Park_(Parque_Acu%C3%A1tico).jpg"
+      }
+    ],
     "links": {
       "civitatis": "https://www.civitatis.com/es/riviera-nayarit/entrada-aquaventuras-park/"
     },
@@ -652,7 +659,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: civitatis: el operador no se pudo leer; confirmar qué incluye cada opción (la página habla de un encuentro con delfines) / instagram/facebook: solo encontré las cuentas generales de Dolphin Discovery; no se pusieron / phone: es la lada sin costo de Dolphin Discovery en México; confirmar si hay un teléfono local del parque"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: civitatis: el operador no se pudo leer; confirmar qué incluye cada opción (la página habla de un encuentro con delfines) / instagram/facebook: solo encontré las cuentas generales de Dolphin Discovery; no se pusieron / phone: es la lada sin costo de Dolphin Discovery en México; confirmar si hay un teléfono local del parque — Foto (9 dic 2026): de Wikimedia Commons (la entrada del parque (2012))."
   },
   {
     "slug": "marea-surf-school",

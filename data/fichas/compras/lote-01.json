@@ -88,7 +88,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park%2C_Puerto_Vallarta%2C_2025.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandstand_at_L%C3%A1zaro_C%C3%A1rdenas_Park,_Puerto_Vallarta,_2025.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://visitpuertovallarta.com/events/olas-altas-farmers-market-2025-2026 (temporada 17, del 1 nov 2025 al 4 abr 2026, sábados en la explanada del parque Lázaro Cárdenas)",
@@ -101,7 +108,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Sin sitio ni redes confirmadas. — 9 dic 2026: Facebook oficial encontrado en el navegador y activo; confirma el parque Lázaro Cárdenas. El teléfono que muestra (+32 2 222 27 84) está mal escrito: no se usa."
+    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Sin sitio ni redes confirmadas. — 9 dic 2026: Facebook oficial encontrado en el navegador y activo; confirma el parque Lázaro Cárdenas. El teléfono que muestra (+32 2 222 27 84) está mal escrito: no se usa. — Foto (9 dic 2026): de Wikimedia Commons (el kiosco del parque Lázaro Cárdenas, donde se pone el mercado (feb 2025))."
   },
   {
     "slug": "galeria-dante",
@@ -122,7 +129,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Puerto_Vallarta%2C_Mexico%2C_in_April_2023_-_061.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico,_in_April_2023_-_061.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.galleriadante.com/ (sitio oficial, © 2026: Basilio Badillo 269, tel. (322) 222 2477 y celular 322 150 5148, más de 60 artistas por más de 30 años, artistas de pintura, escultura y vidrio, sección 'Wine Bar' y 'South Side Shuffle')",
@@ -132,7 +146,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: son las del nodo de Di Vino Dante en OSM, no de la galería; confirmar que es el mismo edificio / Instagram y Facebook propios: el sitio no los enlaza y no se encontraron / que Di Vino Dante siga abierto (el sitio tiene la sección Wine Bar, sin fecha)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: son las del nodo de Di Vino Dante en OSM, no de la galería; confirmar que es el mismo edificio / Instagram y Facebook propios: el sitio no los enlaza y no se encontraron / que Di Vino Dante siga abierto (el sitio tiene la sección Wine Bar, sin fecha) — Foto (9 dic 2026): de Wikimedia Commons (la fachada de la galería (abr 2023))."
   },
   {
     "slug": "mundo-de-cristal",

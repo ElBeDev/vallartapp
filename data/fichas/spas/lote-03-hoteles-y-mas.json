@@ -102,15 +102,15 @@
     "name": "Spa de La Joya Sayulita",
     "category": "Spas & Wellness",
     "neighborhood": "sayulita",
-    "address": "Sayulita, Nay.",
+    "address": "Av. Playa Escondida 6, 63734 Sayulita, Nay.",
     "latitude": null,
     "longitude": null,
     "description_es": "Spa del hotel La Joya Sayulita, en una playa apartada a las afueras de Sayulita, que recibe a visitantes con un pase de día. Tiene circuito termal con vapor, sauna y tina de agua fría frente al Pacífico, masajes relajantes y tailandeses, alberca infinita de agua salada y acceso a su playa privada. Es solo para adultos y se respira calma, lejos del movimiento del pueblo. Para escaparse un día del ruido de Sayulita sin cambiar de hotel.",
     "description_en": "Spa at the La Joya Sayulita hotel, on a secluded beach on the outskirts of Sayulita, which welcomes visitors with a day pass. It has a thermal circuit with steam, sauna and a cold plunge facing the Pacific, relaxing and Thai massages, a saltwater infinity pool and access to its private beach. It is adults only and feels calm, far from the bustle of town. For a day away from the noise of Sayulita without changing hotels.",
     "price_range": 4,
-    "phone": null,
-    "website": null,
-    "instagram": null,
+    "phone": "+52 329 296 7441",
+    "website": "https://www.lajoyasayulita.com",
+    "instagram": "@lajoyasayulita",
     "facebook": null,
     "open_hours": null,
     "operator": null,
@@ -118,17 +118,25 @@
       "masajes"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "la-joya-sayulita-spa-negocio.jpg",
+        "author": "La Joya Sayulita",
+        "license": "© La Joya Sayulita (foto publicada en su sitio oficial)",
+        "source": "https://www.lajoyasayulita.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.resortpass.com/hotels/la-joya-sayulita (ResortPass: masaje de 60 min o tailandés de 90 con pase de día, vapor, sauna y tina fría; solo adultos)",
-      "https://www.resortpass.com/hotels/la-joya-sayulita (9 dic 2026, en el navegador: ResortPass vende a visitantes pase de día con circuito termal del spa, alberca de agua salada y playa; reseñas de visitantes del spa)"
+      "https://www.resortpass.com/hotels/la-joya-sayulita (9 dic 2026, en el navegador: ResortPass vende a visitantes pase de día con circuito termal del spa, alberca de agua salada y playa; reseñas de visitantes del spa)",
+      "https://www.lajoyasayulita.com (9 dic 2026: sitio oficial; datos estructurados: hotel boutique de bienestar con 'holistic spa', Av. Playa Escondida 6, Sayulita 63734, tel. +52 329 296 7441, Instagram lajoyasayulita)"
     ],
     "por_comprobar": [
-      "coordenadas y dirección: La Joya Sayulita no está en OpenStreetMap"
+      "coordenadas: Av. Playa Escondida 6 no está en OpenStreetMap"
     ],
     "verified_at": null,
-    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: el acceso de visitantes solo sale de ResortPass; no se encontró el sitio oficial del hotel. El hotel no está en los lotes de hoteles."
+    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: el acceso de visitantes solo sale de ResortPass; no se encontró el sitio oficial del hotel. El hotel no está en los lotes de hoteles. — 9 dic 2026: sitio oficial encontrado (lajoyasayulita.com): dirección, teléfono e Instagram tomados de sus datos estructurados. Foto: la tina de inmersión, de su sitio oficial, sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "st-regis-spa-punta-mita",

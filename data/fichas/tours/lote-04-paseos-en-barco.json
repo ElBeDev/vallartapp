@@ -186,7 +186,14 @@
       "día completo"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Los_Arcos_de_Mismaloya.jpg",
+        "author": "The Cosmonaut",
+        "license": "CC BY-SA 2.5 ca",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_de_Mismaloya.jpg"
+      }
+    ],
     "links": {
       "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/"
     },
@@ -196,6 +203,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador y nombre del catamarán: Civitatis no los nombra / zona: puse quimixto por el destino principal; sale de la Terminal Marítima (marina). Si se prefiere la zona de salida, va en marina / categoría: es un tour compartido; podría ir en Activities (como el de Yelapa y Majahuitas) / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code."
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador y nombre del catamarán: Civitatis no los nombra / zona: puse quimixto por el destino principal; sale de la Terminal Marítima (marina). Si se prefiere la zona de salida, va en marina / categoría: es un tour compartido; podría ir en Activities (como el de Yelapa y Majahuitas) / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code. — Foto (9 dic 2026): de Wikimedia Commons (Los Arcos de Mismaloya)."
   }
 ]
