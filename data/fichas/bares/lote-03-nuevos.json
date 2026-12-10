@@ -21,7 +21,14 @@
       "para bailar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Puerto_Vallarta%2C_MX_%282023%29_-_103.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_MX_(2023)_-_103.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://mandalatickets.com/en/vallarta/disco/la-vaquita (página oficial: antro al aire libre frente al mar en el malecón, decoración de vaca, tragos de litro, bailar en las mesas, R&B, hip hop y reguetón, viernes a domingo 20:00–04:00, barra libre los domingos, Instagram vaquitavallarta, WhatsApp +52 56 4980 2193)",
@@ -33,7 +40,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: Instagram @vaquitavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Dirección sin número (el 610 solo sale de Airbnb); el nodo de OSM 'La Vaquita' junto a Mandala y Zoo da el punto. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). El teléfono es el WhatsApp de la boletera, el mismo que se usó en Mandala."
+    "notes": "9 dic 2026: Instagram @vaquitavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Dirección sin número (el 610 solo sale de Airbnb); el nodo de OSM 'La Vaquita' junto a Mandala y Zoo da el punto. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). El teléfono es el WhatsApp de la boletera, el mismo que se usó en Mandala. — Foto (9 dic 2026): la fachada en el malecón, de Wikimedia Commons (categoría La Vaquita, feb 2023). Las fotos de su página en mandalatickets no se usan: una es de gente de frente y la otra no parece su local."
   },
   {
     "slug": "rakata-vallarta",
@@ -57,7 +64,14 @@
       "para bailar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "rakata-vallarta-negocio.jpg",
+        "author": "Rakata",
+        "license": "© Rakata (foto publicada en su sitio oficial)",
+        "source": "https://mandalatickets.com/en/vallarta/disco/rakata"
+      }
+    ],
     "links": {},
     "sources": [
       "https://mandalatickets.com/en/vallarta/disco/rakata (página oficial: antro de reguetón y música urbana en el malecón, viernes y sábado, barra libre, código de vestimenta, Instagram rakatavallarta, Facebook RakataVallarta, WhatsApp +52 56 4980 2193)",
@@ -70,7 +84,7 @@
       "dirección: ni la página ni el Instagram dan número"
     ],
     "verified_at": null,
-    "notes": "9 dic 2026: Instagram @rakatavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Sigue sin coordenadas: entra sin verificar. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base)."
+    "notes": "9 dic 2026: Instagram @rakatavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Sigue sin coordenadas: entra sin verificar. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). — Foto (9 dic 2026): tomada de la página oficial del grupo (mandalatickets.com, la pista con el letrero de Rakata) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-santa-vallarta",
@@ -94,7 +108,14 @@
       "para bailar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "la-santa-vallarta-negocio.jpg",
+        "author": "La Santa",
+        "license": "© La Santa (foto publicada en su sitio oficial)",
+        "source": "https://mandalatickets.com/en/vallarta/disco/la-santa"
+      }
+    ],
     "links": {},
     "sources": [
       "https://mandalatickets.com/en/vallarta/disco/la-santa (página oficial: en la Zona Hotelera, viernes y sábado 22:00–05:00, EDM, pop y Top 40, código de vestimenta elegante, alberca interior, áreas VIP, Instagram lasantavallarta, WhatsApp por enlace bit.ly)",
@@ -107,7 +128,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: Instagram @lasantavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Teléfono: el WhatsApp de su página es el del grupo (+52 56 4980 2193), como en Mandala. Dirección sin número: OSM dice 2478, los listados 2468 y el Instagram de Chicabal da 2485 para Chicabal; el punto de OSM basta. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). price_range 4 porque la boletera vende sus mesas desde 11,000 (la moneda no se indica)."
+    "notes": "9 dic 2026: Instagram @lasantavallarta abierto con sesión en el navegador, con publicaciones de noviembre y diciembre de 2026; sale de pendientes. Teléfono: el WhatsApp de su página es el del grupo (+52 56 4980 2193), como en Mandala. Dirección sin número: OSM dice 2478, los listados 2468 y el Instagram de Chicabal da 2485 para Chicabal; el punto de OSM basta. — Nota anterior: 8 dic 2026, a pendientes: no se encontró evidencia fechada de 2026 fuera de la boletera del propio grupo (mandalatickets, que lo vende para fechas de dic 2026 y lo pone en 'eventos semanales'; pie '© 2025'). El buscador no muestra sus publicaciones de Instagram y no se abrió el navegador. Si el Instagram muestra publicaciones de 2026, la ficha está lista para pasar a un lote. Es del grupo Mandala, como mandala-nightclub (VM-B017, ya en la base). price_range 4 porque la boletera vende sus mesas desde 11,000 (la moneda no se indica). — Foto (9 dic 2026): tomada de la página oficial del grupo (mandalatickets.com, la pista vista de lejos) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "la-cantina-margarita",
@@ -131,7 +152,20 @@
       "lgbt+"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Puerto_Vallarta_-_March_2023_-_119.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_-_March_2023_-_119.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/P._Vallarta%2C_Jalisco%2C_Mexico_%282021%29_-_164.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P._Vallarta,_Jalisco,_Mexico_(2021)_-_164.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://outxout.com/venue/lacantinamargaritapuertovallarta (directorio LGBT+ Out x Out, © 2026: La Cantina Margarita, Lázaro Cárdenas 257, Zona Romántica, 48380; teléfono 322 222 1367; Instagram lacantinamargaritapv; Facebook LaCantinaMargaritaPV; salón con barra circular, candiles de cráneos de agave, abierto a la banqueta; margarita de pepino; solo efectivo; público mayormente de hombres)",
@@ -144,7 +178,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram y Facebook oficiales abiertos con sesión, con publicaciones de diciembre de 2026; el Facebook confirma la dirección (257) y el teléfono. Nombre como lo escribe el bar: La Cantina Margarita. — Notas de la investigación: Evidencia de 2026: reseña fechada en Wanderlog (17 abr 2026; mismo criterio que la auditoría) y la guía de bares gay de GayPV revisada en octubre de 2026, que la lista como activa. Es la candidata 'La Margarita'; se usó 'La Cantina Margarita', el nombre que usan su Instagram y Facebook según Out x Out. No tiene sitio propio. price_range estimado ($ en Out x Out). Sin horario: los que publican los directorios no coinciden. La reseña de abril de 2026 se queja de cambios mal dados y happy hour no respetado; no habla de cierre."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram y Facebook oficiales abiertos con sesión, con publicaciones de diciembre de 2026; el Facebook confirma la dirección (257) y el teléfono. Nombre como lo escribe el bar: La Cantina Margarita. — Notas de la investigación: Evidencia de 2026: reseña fechada en Wanderlog (17 abr 2026; mismo criterio que la auditoría) y la guía de bares gay de GayPV revisada en octubre de 2026, que la lista como activa. Es la candidata 'La Margarita'; se usó 'La Cantina Margarita', el nombre que usan su Instagram y Facebook según Out x Out. No tiene sitio propio. price_range estimado ($ en Out x Out). Sin horario: los que publican los directorios no coinciden. La reseña de abril de 2026 se queja de cambios mal dados y happy hour no respetado; no habla de cierre. — Fotos (9 dic 2026): de Wikimedia Commons (categoría La Cantina Margarita): el interior con neones (mar 2023) y la fachada de noche (nov 2021)."
   },
   {
     "slug": "the-corner-bar",
@@ -168,7 +202,20 @@
       "lgbt+"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "the-corner-bar-negocio.jpg",
+        "author": "The Corner Bar",
+        "license": "© The Corner Bar (foto publicada en su sitio oficial)",
+        "source": "https://www.thecornerbarpv.com/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Puerto_Vallarta%2C_Jalisco%2C_2025_-_094.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco,_2025_-_094.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.thecornerbarpv.com/ (sitio oficial: 339 Basilio Badillo; teléfono +52 322 142 8407; thecornerbarpv@gmail.com; facebook.com/thecornerbarpv; 'Open Daily 6PM - 12AM'; abrió el 28 oct 2021; bar gay y LGBTQ+ de martinis y cócteles; 'Our outdoor patio space opens October 29, 2026'; Favorite Gay Bar 2025 y Favorite Martini Bar 2024 de We Are Puerto Vallarta)",
@@ -180,7 +227,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram (publicaciones del 8 y 9 dic 2026) y Facebook oficiales; la dirección coincide con el sitio. Se quitó de la descripción la terraza nueva: no se pudo ver que ya abriera. — Notas de la investigación: Evidencia de 2026: su sitio oficial anuncia la apertura de su terraza el 29 de octubre de 2026 y presume el premio de 2025; la guía de GayPV revisada en octubre de 2026 lo lista como activo. Está en la planta baja de la plaza de Act2PV (ver pendiente act2pv). price_range estimado ($$$ en Out x Out). No vende experiencias propias en plataformas."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram (publicaciones del 8 y 9 dic 2026) y Facebook oficiales; la dirección coincide con el sitio. Se quitó de la descripción la terraza nueva: no se pudo ver que ya abriera. — Notas de la investigación: Evidencia de 2026: su sitio oficial anuncia la apertura de su terraza el 29 de octubre de 2026 y presume el premio de 2025; la guía de GayPV revisada en octubre de 2026 lo lista como activo. Está en la planta baja de la plaza de Act2PV (ver pendiente act2pv). price_range estimado ($$$ en Out x Out). No vende experiencias propias en plataformas. — Fotos (9 dic 2026): el salón, de su sitio oficial (https://www.thecornerbarpv.com/) sin permiso expreso, por decisión del dueño de la guía (se quita si el negocio lo pide); y el mural de la esquina, de Wikimedia Commons (feb 2025)."
   },
   {
     "slug": "el-sonador",
@@ -204,7 +251,14 @@
       "cócteles"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "el-sonador-negocio.webp",
+        "author": "El Soñador",
+        "license": "© El Soñador (foto publicada en su sitio oficial)",
+        "source": "https://elsonadorpv.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://outandaboutpv.com/el-sonador-gets-lgbtq-and-sports-bar-vibe-with-new-owners/ (Out and About PV, artículo del 15 jul 2026: Ignacio L. Vallarta 229, esquina Madero, Zona Romántica; nuevos dueños John Guerrini y Nicholas Robles desde el 1 may 2026; banderas del arcoíris para hacerlo abiertamente LGBTQ+; nueve cócteles de autor; mesa de billar frente a la barra; terraza al aire libre en el segundo nivel con DJ viernes y sábado; partidos del Mundial 2026; drag en el Pride; facebook.com/elsonadorbar e instagram.com/elsonadorbar)",
@@ -217,7 +271,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram y Facebook oficiales, activos en diciembre de 2026; confirman la azotea y los DJs. Se presenta como bar de DJs, azotea y deportes, no como bar gay: queda is_lgbt_friendly (los dueños lo dicen LGBTQ+-friendly en el artículo de Out and About PV) pero sin la etiqueta lgbt+. Sitio elsonadorpv.com tomado de su Facebook. — Notas de la investigación: Evidencia de 2026: artículo de Out and About PV del 15 de julio de 2026 (fecha del artículo, no la del encabezado) sobre el cambio de dueños el 1 de mayo de 2026, ficha de Mexico News Daily del 2 de junio de 2026 y guía de GayPV revisada en octubre de 2026. El artículo menciona happy hour de domingo a jueves y 'Industry Night' los martes; no se puso en la descripción. price_range estimado. Se dejó is_lgbt_friendly en true porque el negocio se presenta como LGBTQ+-friendly desde 2026; si en sus redes no se presenta así, pasar a false y quitar la etiqueta."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram y Facebook oficiales, activos en diciembre de 2026; confirman la azotea y los DJs. Se presenta como bar de DJs, azotea y deportes, no como bar gay: queda is_lgbt_friendly (los dueños lo dicen LGBTQ+-friendly en el artículo de Out and About PV) pero sin la etiqueta lgbt+. Sitio elsonadorpv.com tomado de su Facebook. — Notas de la investigación: Evidencia de 2026: artículo de Out and About PV del 15 de julio de 2026 (fecha del artículo, no la del encabezado) sobre el cambio de dueños el 1 de mayo de 2026, ficha de Mexico News Daily del 2 de junio de 2026 y guía de GayPV revisada en octubre de 2026. El artículo menciona happy hour de domingo a jueves y 'Industry Night' los martes; no se puso en la descripción. price_range estimado. Se dejó is_lgbt_friendly en true porque el negocio se presenta como LGBTQ+-friendly desde 2026; si en sus redes no se presenta así, pasar a false y quitar la etiqueta. — Foto (9 dic 2026): tomada de su sitio oficial (https://elsonadorpv.com/, la mesa de billar) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "roxy-rock-house",
@@ -274,7 +328,14 @@
       "cerveza artesanal"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Puerto_Vallarta%2C_Jalisco_-_Mexico_%28March_2023%29_-_110.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco_-_Mexico_(March_2023)_-_110.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://monzonbrewing.com/ (sitio oficial: 'Since 2017 we've been making craft beer and fresh food'; cervecería y taproom; 8 a 14 cervezas de barril; solo vinos y destilados mexicanos; brunch en fin de semana; facebook.com/MonzonBrewing; twitter MonzonBrewingCo)",
@@ -287,7 +348,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo (publicaciones del 4 al 9 dic 2026), confirma la dirección. Teléfono en null: el sitio no lo publica. — Notas de la investigación: Evidencia de 2026: su propia carta de barril dice 'as of 4.12.26' (4 dic 2026, modificada el 2026-12-04 según la API de WordPress del sitio) y Wanderlog tiene reseñas de marzo y junio de 2026. Es cervecería con cocina (brewpub); se puso en Bars & Nightlife por la cerveza hecha en casa, igual que Los Muertos Brewing. Sin horario: el de su sitio está en una página de 2024. price_range estimado."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo (publicaciones del 4 al 9 dic 2026), confirma la dirección. Teléfono en null: el sitio no lo publica. — Notas de la investigación: Evidencia de 2026: su propia carta de barril dice 'as of 4.12.26' (4 dic 2026, modificada el 2026-12-04 según la API de WordPress del sitio) y Wanderlog tiene reseñas de marzo y junio de 2026. Es cervecería con cocina (brewpub); se puso en Bars & Nightlife por la cerveza hecha en casa, igual que Los Muertos Brewing. Sin horario: el de su sitio está en una página de 2024. price_range estimado. — Foto (9 dic 2026): la fachada, de Wikimedia Commons (categoría Monzón Brewing, mar 2023)."
   },
   {
     "slug": "bar-frida",
@@ -311,7 +372,14 @@
       "drag"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "bar-frida-negocio.jpg",
+        "author": "Bar Frida y Restaurante",
+        "license": "© Bar Frida y Restaurante (foto publicada en su sitio oficial)",
+        "source": "https://barfrida40.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://barfrida40.com/ (sitio oficial, © 2026: Bar Frida y Restaurante, 'A Friendly & Inclusive Cantina'; Francisco I. Madero 418, Zona Romántica, 48380; teléfono 322 222 5846; facebook.com/barfrida (@barfrida); temporada alta desde el 1 oct: bar 12:00–2:00, cocina 12:00–23:00, abierto los 7 días; desde 2001, '25 años'; bingo los lunes a beneficio de The Sula Society; drag karaoke los sábados con Velicity Metropolis; colecta de Toys for Tots y Vallarta Cares los miércoles 9 y 16 de diciembre (2026))",
@@ -325,7 +393,7 @@
       "coordenadas: no está en OpenStreetMap y el sitio no las publica"
     ],
     "verified_at": null,
-    "notes": "Corroborado en el navegador el 9 dic 2026: Facebook oficial (enlazado desde su sitio) con publicación del 9 dic 2026; confirma dirección y teléfono. Sigue sin verificar solo por coordenadas: OSM no tiene el bar ni el número 418. — Notas de la investigación: Evidencia de 2026: su sitio oficial (© 2026) anuncia sus 25 años y la colecta de los miércoles 9 y 16 de diciembre (2026), y Out and About PV le dedicó un artículo el 11 de mayo de 2026. Se mudó a Madero 418 el 1 de agosto de 2025: las direcciones de Insurgentes 301, Lázaro Cárdenas 481 y Naranjo/Carranza ya no sirven (GayPV aún da Lázaro Cárdenas 481 y barfridapv.com, que no responde). Nombre como lo usa su sitio; slug corto 'bar-frida'. price_range estimado (sus especiales rondan 65 pesos)."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Facebook oficial (enlazado desde su sitio) con publicación del 9 dic 2026; confirma dirección y teléfono. Sigue sin verificar solo por coordenadas: OSM no tiene el bar ni el número 418. — Notas de la investigación: Evidencia de 2026: su sitio oficial (© 2026) anuncia sus 25 años y la colecta de los miércoles 9 y 16 de diciembre (2026), y Out and About PV le dedicó un artículo el 11 de mayo de 2026. Se mudó a Madero 418 el 1 de agosto de 2025: las direcciones de Insurgentes 301, Lázaro Cárdenas 481 y Naranjo/Carranza ya no sirven (GayPV aún da Lázaro Cárdenas 481 y barfridapv.com, que no responde). Nombre como lo usa su sitio; slug corto 'bar-frida'. price_range estimado (sus especiales rondan 65 pesos). — Foto (9 dic 2026): tomada de su sitio oficial (https://barfrida40.com/, el patio del local de Madero 418 con el letrero de los 25 años) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. Se ve clientela a media distancia; es la única foto del local actual (las de Commons son del local anterior, Bar Frida 4.0)."
   },
   {
     "slug": "bar-miramar-sayulita",
