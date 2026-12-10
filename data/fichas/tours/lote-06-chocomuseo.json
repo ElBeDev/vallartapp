@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "chocomuseo-puerto-vallarta",
+    "name": "ChocoMuseo Puerto Vallarta",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Josefa Ortiz de Domínguez 128, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6121319,
+    "longitude": -105.2337668,
+    "description_es": "Museo pequeño del cacao y tienda de chocolate artesanal en el Centro, a media cuadra del malecón. Cuenta la historia del cacao en México, del grano a la tableta, y vende chocolate hecho con cacao mexicano. Lo más buscado son sus talleres: hacer tu propia barra desde el grano, trufas, mole poblano o macarons, y te llevas lo que preparas. Los salones están en pisos altos sin elevador. Bueno para familias y para una tarde de calor o de lluvia.",
+    "description_en": "Small cacao museum and artisan chocolate shop in Centro, half a block off the Malecón. It tells the story of cacao in Mexico, from bean to bar, and sells chocolate made with Mexican cacao. The big draw is the workshops: make your own bar from the bean, truffles, mole poblano or macarons, and take home what you make. The classrooms are on upper floors with no elevator. Good for families and for a hot or rainy afternoon.",
+    "price_range": 2,
+    "phone": "+52 322 400 3737",
+    "website": "https://www.chocomuseo.com/en/puerto-vallarta",
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ChocoMuseoPuertoVallarta",
+    "open_hours": null,
+    "operator": "ChocoMuseo Puerto Vallarta",
+    "tags": [
+      "comida",
+      "para niños"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Bean-to-Bar-Chocolate-Workshop/d630-69776P1"
+    },
+    "sources": [
+      "https://www.chocomuseo.com/en/puerto-vallarta (sitio oficial, © 2026: Josefa Ortiz de Domínguez 128, Centro Malecón, 48300; tels. +52 322 400 3737, +52 951 120 0905 (WhatsApp) y +52 322 148 1505; talleres Mini Chocolate, Bean to Bar, Trufas, Total Chocolate Experience, Mole Poblano, Éclairs y Macarons; tienda de chocolate artesanal; Facebook ChocoMuseoPuertoVallarta)",
+      "https://www.openstreetmap.org/node/8441833017 (coordenadas: ChocoMuseo, tourism=museum, calle Josefa Ortiz de Domínguez)",
+      "https://www.expedia.com/things-to-do/bean-to-bar-chocolate-workshop-in-puerto-vallarta.a1347336.activity-details (taller Bean to Bar de ChocoMuseo, unas 2 horas; visto solo en el buscador: 429 a los scripts)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/bean-to-bar-chocolate-workshop-in-puerto-vallarta-69776P1 (revendedor con inventario de Viator: código de producto 69776P1 = Bean to Bar; 69776P2 = trufas; 69776P3 = mole; dice que el salón está en 2.º o 3.er piso sin elevador)",
+      "data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md (los talleres de Viator y Expedia son de ChocoMuseo, no de Vallarta Factory)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Bean-to-Bar-Chocolate-Workshop/d630-69776P1 (9 dic 2026, en el navegador: 'Chocolate Workshop (Bean to Bar Experience) in Puerto Vallarta', operador ChocoMuseo Puerto Vallarta, Josefa Ortiz de Domínguez 128; 403 reseñas, las más recientes de nov 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: va en Activities (decisión del dueño: cada lugar según lo que es y lo que se reserva): lo que se vende es su taller de chocolate, en Viator con ChocoMuseo como operador y reseñas de 2026. El revisor no acepta plataformas en Shopping. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Es tienda y museo a la vez; se dejó en Shopping como pidió el plan (también podría ir en Activities por los talleres). Es una cadena (ChocoMuseo tiene sedes en otros países); esta ficha es solo la sede de Puerto Vallarta. Etiquetas propuestas si se crea vocabulario de compras: 'chocolate', 'talleres', 'para niños'. Enlaces de sus talleres, fuera de `links` porque revisar_fichas.mjs da error 'expedia/viator no va en Shopping': expedia https://www.expedia.com/things-to-do/bean-to-bar-chocolate-workshop-in-puerto-vallarta.a1347336.activity-details y viator https://www.viator.com/tours/Puerto-Vallarta/Chocolate-Workshop-Bean-to-Bar-Experience-in-Puerto-Vallarta/d669-69776P1 (URL armada; comprobar). Para usarlos hay que permitir esas plataformas en Shopping en fichas-lib.mjs o pasar la ficha a Activities."
+  }
+]

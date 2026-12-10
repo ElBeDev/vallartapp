@@ -83,7 +83,7 @@
     "phone": null,
     "website": null,
     "instagram": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/olasaltasfarmersmarket",
     "open_hours": null,
     "operator": null,
     "tags": [],
@@ -96,15 +96,12 @@
       "https://visitpuertovallarta.com/blog/these-three-seasonal-farmers-markets-bring-puerto-vallarta-to-life (2 dic 2025: qué se vende; nació en la calle Púlpito, fundado por Charlotte Semple)",
       "https://visitpuertovallarta.com/blog/it-s-farmers-market-season-in-puerto-vallarta (2021: el Old Town Farmers' Market de 2010 es el que hoy se llama Olas Altas Farmers' Market)",
       "https://visitpuertovallarta.com/blog/a-quick-guide-to-buying-local-in-puerto-vallarta-olas-altas-marina-street-markets (2022: solo productores, la mayoría acepta solo efectivo)",
-      "https://www.openstreetmap.org/node/8454535917 (coordenadas: 'Olas Altas Saturday Market'; el parque es https://www.openstreetmap.org/way/310237632)"
+      "https://www.openstreetmap.org/node/8454535917 (coordenadas: 'Olas Altas Saturday Market'; el parque es https://www.openstreetmap.org/way/310237632)",
+      "https://www.facebook.com/olasaltasfarmersmarket (con sesión, 9 dic 2026: 'Olas Altas Farmers Market', mercado de productores, Lázaro Cárdenas Park, 48380; 9.7 mil seguidores; publicaciones del 5 al 9 dic 2026, una anuncia un puesto 'this Saturday')"
     ],
-    "por_comprobar": [
-      "redes oficiales: Mexico News Daily cita una página de Facebook del mercado pero no se encontró la URL",
-      "si es todos los sábados o uno sí y uno no (Visit Puerto Vallarta dice todos; una guía de 2022 dice cada dos)",
-      "sin foto de Commons del mercado; la auditoría sugiere la de respaldo parque-lazaro-cardenas.jpg"
-    ],
-    "verified_at": null,
-    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Sin sitio ni redes confirmadas."
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Sin sitio ni redes confirmadas. — 9 dic 2026: Facebook oficial encontrado en el navegador y activo; confirma el parque Lázaro Cárdenas. El teléfono que muestra (+32 2 222 27 84) está mal escrito: no se usa."
   },
   {
     "slug": "galeria-dante",

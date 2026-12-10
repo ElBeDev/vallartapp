@@ -88,13 +88,12 @@
       "https://terranoble.com/spa/ (temazcal, masajes y terapias; 'in the heights of the jungle', vista al Pacífico)",
       "https://terranoble.com/wp-json/wp/v2/pages (la portada, /spa/ y /wellness-experiences/ se modificaron el 10 ene 2026; /contact-us/ en sep 2025)",
       "https://www.cvent.com/venues/puerto-vallarta/special-event-venue/terra-noble/venue-4a1adc04-35e2-468e-a70b-6b2d74ea1f2a (595 Tulipanes, colonia 5 de Diciembre; spa y jacuzzi)",
-      "https://mexiconewsdaily.com/lifestyle/puerto-vallartas-best-med-spas-relax-and-rejuvenate/ (marzo 2025: masajes, albercas termales y temazcal)"
+      "https://mexiconewsdaily.com/lifestyle/puerto-vallartas-best-med-spas-relax-and-rejuvenate/ (marzo 2025: masajes, albercas termales y temazcal)",
+      "https://www.instagram.com/terra_noble/ (con sesión, 9 dic 2026: 'Terra Noble - Puerto Vallarta', bodas, eventos y bienestar; publicaciones del 22 y 24 jun y 10 jul 2026)"
     ],
     "por_comprobar": [
-      "que siga activo: el sitio se actualizó en enero de 2026, pero dice © 2023 y no tiene eventos próximos; confirmar en sus redes o por WhatsApp",
       "coordenadas: Terra Noble ni la calle Tulipanes salen en OpenStreetMap",
       "colonia: el sitio solo dice 'Calle Tulipanes #595'; '5 de Diciembre' sale de Cvent y de la auditoría",
-      "Instagram y Facebook: confirmar actividad 2025–2026",
       "si recibe a visitantes de un día sin reservar paquete (el sitio tiene 'Book our Spa Therapies' y días a la medida por formulario)"
     ],
     "verified_at": null,
@@ -166,9 +165,12 @@
       "https://www.yogavallarta.com/ (sitio oficial: WhatsApp +52 322 116 5809, Instagram @yogavallarta, Facebook Yoga.Vallarta; yoga, pilates, yoga caliente, reiki, clases privadas; programa de noviembre de 2026)",
       "https://www.yogavallarta.com/schedule (horario de diciembre de 2026: '*RCWC = Rio Cuale Wellness Center, Address: 132 Atmosfera, El Caloso, 48360 (just east of Romantic Zone & Emiliano Zapata Market)'; clases de playa en Olas Altas frente a Daiquiri Dick's)",
       "https://www.yogavallarta.com/contact (clases de playa al final de Basilio Badillo; tienda de tapetes en Venustiano Carranza 306)",
-      "https://www.openstreetmap.org/way/25151509 (calle Atmósfera en El Caloso; sin número de casa)"
+      "https://www.openstreetmap.org/way/25151509 (calle Atmósfera en El Caloso; sin número de casa)",
+      "https://www.instagram.com/yogavallarta/ (con sesión, 9 dic 2026: centro de yoga, Basilio Badillo 101, 48380; yoga en la playa y al atardecer, reservar al 322 116 5809; publicaciones del 12 y 18 oct y 19 nov 2026)"
     ],
-    "por_comprobar": [],
+    "por_comprobar": [
+      "coordenadas: Basilio Badillo 101 no tiene número en OpenStreetMap"
+    ],
     "verified_at": null,
     "notes": "7 dic 2026: se carga SIN verificar (aviso y fuera de Google). Sin coordenadas: el estudio no está en OpenStreetMap ni en su sitio. Lo demás se corroboró: el sitio abre con su teléfono y su Instagram existe."
   },
