@@ -15,15 +15,15 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 | Categoría (base) | En la web | Antes (7 dic) | Hoy: abiertas (verificadas), 9 dic 2026 | Meta (fase 1) | Paga comisión por |
 | --- | --- | --- | --- | --- | --- |
 | `Hotels` | Hoteles | 7 | 58 (58) | **40** ✅ | Booking (CJ), Expedia, Hoteles.com, Vrbo |
-| `Activities` | Tours y actividades | 10 | 34 (32) | **40** | Civitatis, GetYourGuide, Viator |
-| `Yacht Rentals` | Yates y lanchas | 5 | 10 (10) | **15** | GetYourGuide, Viator, Civitatis |
+| `Activities` | Tours y actividades | 10 | 47 (43) | **40** ✅ | Civitatis, GetYourGuide, Viator |
+| `Yacht Rentals` | Yates y lanchas | 5 | 10 (10) | **15** (solo renta privada y pesca desde el 9 dic) | GetYourGuide, Viator, Civitatis |
 | `Beaches` | Playas | 6 | 25 (25) | **25** ✅ | No paga directo: lleva a tours y hoteles de su zona |
 | `Restaurants` | Restaurantes | 43 | 65 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
 | `Bars & Nightlife` | Bares | 36 | 43 (33) | **36** ✅ | Igual que restaurantes. **Nunca Booking** |
 | `Spas & Wellness` | Spas | 5 | 6 (3) | **15** | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
 | `Shopping` | Compras | 5 | 10 (8) | **15** | No paga directo |
 | `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
-| **Total** | | **122** | **259 (220)** | **~255** | |
+| **Total** | | **122** | **272 (231)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:
 - Varios son genéricos o inventados ("Whale Watching PV", "Vallarta Car Rental", "Moto Rent PV", "Sport Fishing Charter PV").
@@ -318,6 +318,7 @@ Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría
 | 8 dic 2026 (noche) | Restaurantes y bares nuevos (`restaurantes/lote-03-nuevos.json`, `bares/lote-02-nuevos.json`) | 32 nuevas (VM-R062 a R076, VM-B037 a B053); 17 verificadas | — | Investigadas por agentes y comprobadas en el navegador (Instagram y Facebook con sesión: perfil, dirección y fecha de la última publicación; Google solo para ver si sale cerrado). Casi todas las que según la investigación "no tenían canal oficial" sí lo tenían (Pancake House, Cisneros, El Carboncito, Mr. & Mrs. Fish, Tacos Junior, Industry, Mr. Flamingo, Garbo). 15 sin verificar, casi todas solo por coordenadas. Fuera: Strana (quejas de discriminación en la puerta, falta decidir), el grupo Mandala sin publicaciones fechadas (La Vaquita, Rakata, La Santa, Chicabal) y otros sin actividad de 2026 (`*/pendientes.json`) |
 | 9 dic 2026 | Bares nuevos (`bares/lote-03-nuevos.json`) | 11 nuevas (VM-B055 a B065); 9 verificadas | — | Investigadas por agentes y comprobadas en el navegador (Instagram y Facebook con sesión; fecha de cada publicación de Instagram sacada de su código). Las tres del grupo Mandala salen de pendientes. Ajustes por lo visto en las redes: sin billar en YoYo Mo's, sin terraza nueva en The Corner Bar, Roxy con "más de 20 años" de rock (su Facebook), El Soñador sin la etiqueta `lgbt+` (es gay-friendly, no bar gay). Sin verificar por coordenadas: Rakata y Bar Frida. A pendientes: Chicabal (sin publicar desde abril), Act2PV y El Faro (por tipo) |
 | 9 dic 2026 | Act2PV y El Faro (`tours/lote-03-act2pv.json`, `restaurantes/lote-04-el-faro.json`) | 2 nuevas (VM-T039, VM-R077); 1 verificada | — | Salen de `bares/pendientes.json` por decisión del dueño: Act2PV como actividad (teatro y cabaret, etiqueta `cultura`), El Faro como restaurante. El Faro sin coordenadas ni Instagram |
+| 9 dic 2026 | Tours y yates nuevos (`tours/lote-05-nuevos.json`, `yates/lote-02-nuevos.json`) | 14 (13 nuevas: VM-T040 a T047, VM-Y015 a Y019; actualizada VM-T005, Eco Explorer); 11 verificadas | Viator 11, GetYourGuide 3, Civitatis 1 | Investigadas por agentes y comprobadas en el navegador (operador en cada plataforma, reseñas de 2026). Nuevos: Finca 18 (tequila), clase de cocina de Gaby's, caminata de Boca de Tomatlán (Vallarta Nature Trips), tortugas y aves de Ecotours, Marietas desde Punta de Mita (Grimar), RZR (Dirty Monkey), crucero gay al atardecer (Vallarta Yacht Rentals, compartido: tours); yates privados de Vallarta Yacht Rentals y Chica Locca y pesca de Martin's, Punta Mita Fishing y Fishing Punta Mita. Quitados por no existir ya: GetYourGuide t469323 (Chica Locca) y t485390 (tortugas). Expedia de actividades solo en notas (el revisor no lo acepta fuera de hoteles y autos). Sin verificar por coordenadas: Finca 18, Grimar y Dirty Monkey. Pendientes: La Vida Bella y la salida privada de Grimar (sin reseñas de 2026), PV Hook Up, Punta Mita Charters, Punta Mita Expeditions, Ocean Experiences, el tour de bares gay (Viator ya no lo vende) y Hacienda Doña Engracia (sin plataforma) |
 
 ---
 

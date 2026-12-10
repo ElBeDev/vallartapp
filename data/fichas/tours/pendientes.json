@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "gay-bar-tour-puerto-vallarta",
+    "name": "Gay Bar Tour (Gay Vallarta Bar Hopping)",
+    "category": "Activities",
+    "neighborhood": "zonaRomantica",
+    "address": "Punto de encuentro: Studs Bar, Basilio Badillo 283, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": 3,
+    "phone": "+52 322 148 4960",
+    "website": "https://gaybarhop.com/",
+    "instagram": "@gaybartour",
+    "facebook": "https://www.facebook.com/GayBarTour",
+    "open_hours": null,
+    "operator": "Gay Bar Tour (Tim Wilson)",
+    "tags": [],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/tours/Puerto-Vallarta/Puerto-Vallarta-Gay-Bar-Hopping-Tour/d630-15298P1"
+    },
+    "sources": [
+      "https://www.viator.com/tours/Puerto-Vallarta/Puerto-Vallarta-Gay-Bar-Hopping-Tour/d630-15298P1 (visto en el buscador el 9 dic 2026: \"Puerto Vallarta Gay Bar Guided Tour with Drinks 2026\", pero el resumen dice \"This experience isn't bookable for now\"; ~3 h, 4 bares, encuentro en Studs Bar; 21+)",
+      "https://www.viator.com/tours/Puerto-Vallarta/Gay-Bar-Hopping-Tour-Including-Dinner-and-Cabaret/d630-15298P3 (versión con cena y cabaret, de temporada; también marcada como no disponible)",
+      "https://outxout.com/venue/gaybarhoppuertovallarta (Gay Bar HOP: gaybarhop.com, 322 148 4960, twilson@gaypv.mx, Instagram /gaybartour, Facebook /GayBarTour; encuentro diario en Studs Bar; sin eventos próximos)",
+      "https://outandaboutpv.com/?p=122494 (30 jun 2023: el tour cumple 12 años; fundado en 2011 por Christian Serrano, de Tim Wilson desde 2015)",
+      "https://outandaboutpv.com/photos-studs-gay-mixer-draws-450/ (Studs Bear Bar, Basilio Badillo 283; febrero de 2026; no menciona el tour)"
+    ],
+    "por_comprobar": [
+      "sigue operando: no se encontró evidencia fechada de 2026 del tour; gaybarhop.com da error de certificado (hospedado en 10web) y hop.gaypv.com ya no existe",
+      "viator: 15298P1 y 15298P3 salen como no reservables en el resumen del buscador; abrirlas en el navegador",
+      "expedia (solo nota): a2100593 (bar hopping) y a2100594 (cena y cabaret) vistas en el buscador; confirmar operador y disponibilidad"
+    ],
+    "verified_at": null,
+    "notes": "9 dic 2026: NO se carga. Viator lo marca como no reservable, su sitio no abre bien y la evidencia más reciente del propio tour es de 2023 (más un perfil sin fecha clara). Si en el navegador Viator lo deja reservar y las redes tienen publicaciones de 2025–2026, escribir descripciones y pasarlo a un lote. Alternativa: Puerto Vallarta Walking Adventures (\"Romantic Zone Gay Bar Discovery Tour\", rezdy 553832; Expedia a46241559), sin Viator encontrado. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/puerto-vallarta-gay-bar-hopping-tour.a2100593.activity-details"
+  },
+  {
+    "slug": "tour-de-tequila-hacienda-dona-engracia",
+    "name": "Hacienda Doña Engracia",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Carretera a Las Palmas km 10, 48282 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": null,
+    "description_en": null,
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Hacienda Doña Engracia",
+    "tags": [
+      "cultura",
+      "comida"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {},
+    "sources": [
+      "https://us.trip.com//travel-guide/attraction/puerto-vallarta/hacienda-dona-engracia-61221971/ (Carretera a Las Palmas km 10, 48282)",
+      "https://www.princess.com/shore-excursions/puerto-vallarta-mexico/countryside-tequila-tasting (excursión de crucero con cata de tequila en el campo)",
+      "https://www.puertovallarta.net/tours/horseback-riding-hacienda-dona-engracia (cabalgata a la hacienda con comida y cata; una reseña de 2023 dice que se saltaron la parte de elaboración)"
+    ],
+    "por_comprobar": [
+      "sitio oficial, redes y evidencia de 2026",
+      "si vende al público fuera de cruceros"
+    ],
+    "verified_at": null,
+    "notes": "9 dic 2026: NO se carga. No se encontró en Civitatis, GetYourGuide ni Viator: se vende sobre todo como excursión de crucero (Carnival, Princess, Holland America, NCL) y por puertovallarta.net. Sin sitio oficial ni evidencia de 2026. Para el candidato de destilería se eligió Finca 18."
+  }
+]

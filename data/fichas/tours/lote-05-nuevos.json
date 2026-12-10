@@ -1,0 +1,367 @@
+[
+  {
+    "slug": "marietas-islands-snorkel-y-hidden-beach",
+    "name": "Snorkel en Islas Marietas y Playa Escondida — Eco Explorer Vallarta",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Salida: oficina de Eco Explorer, Proa s/n local 21, Condominio Marina del Rey, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "latitude": 20.6655068,
+    "longitude": -105.2488269,
+    "description_es": "Excursión en lancha desde Marina Vallarta al Parque Nacional Islas Marietas, en la boca de la bahía, con snorkel entre arrecifes de roca y peces tropicales. Lo distinto es la Playa Escondida: el operador tiene permisos para entrar nadando por el túnel de roca hasta la playa dentro del cráter, con cupo diario limitado y cuota aparte. Eco Explorer es un operador local de turismo de naturaleza, con grupos chicos y guías que conocen el parque. Para quien nada con confianza y quiere ver las islas de cerca.",
+    "description_en": "Boat trip from Marina Vallarta to Islas Marietas National Park, at the mouth of the bay, with snorkeling over rocky reefs full of tropical fish. What sets it apart is Hidden Beach: the operator holds permits to swim through the rock tunnel to the beach inside the crater, which has a daily cap and a separate fee. Eco Explorer is a local nature-tour outfit that runs small groups with guides who know the park well. For confident swimmers who want to see the islands up close.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Eco Explorer Vallarta",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Marietas-Islands-snorkel-and-hidden-beach-optional/d630-118966P4"
+    },
+    "sources": [
+      "https://www.viator.com/tours/Puerto-Vallarta/Marietas-Islands-snorkel-and-hidden-beach-optional/d630-118966P4 (visto en el buscador el 9 dic 2026: \"Snorkeling and Exclusive Beach Access, Marietas Islands 2027 - BOOK NOW\"; producto 118966P4; 4–5 h; equipo de snorkel y cuota del parque; Playa Escondida opcional; ~4.8 con ~1.000 reseñas. La página da 403 a WebFetch)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/marietas-islands-snorkel-tour-and-hidden-beach-118966P4 (espejo de Viator con el mismo código, leído con WebFetch: \"Marietas Islands Snorkel Tour & Hidden Beach\"; opción de boleto \"MARIETAS ECO EXPLORER 9 AM\", 5 h; liga el producto 118966P4 con Eco Explorer)",
+      "https://www.expedia.com/things-to-do/marietas-islands-snorkel-tour-hidden-beach.a2459731.activity-details (visto en el buscador: sale de Marina Vallarta a las 9:00; Playa Escondida opcional, 600 MXN en efectivo, cupo de 116 personas al día; WebFetch: 429)",
+      "https://www.yumping.com/en/water-sports/eco-explorer--e19656325 (Eco Explorer, Proa SN local 21, Condominio Marina del Rey, Marina Vallarta, 48335; ficha de 2020, sin teléfono ni redes)",
+      "https://ecoexplorer.rezgo.com/index?title=Home (sistema de reservas propio: \"Eco Explorer Vallarta\", empresa 100 % mexicana de ecoturismo; sin datos de contacto en el texto)",
+      "https://wetravel.com/trips/marietas-snorkel-expedition-eco-explorer-11726162 (\"Marietas Snorkel Expedition\" de ECO EXPLORER, grupos de 14, Playa Escondida aparte; © 2026, sin fechas de reseñas)",
+      "https://www.openstreetmap.org/node/7064420085 (coordenadas: \"Ecotours de Mexico\", Proa, el local vecino del mismo condominio Marina del Rey; Eco Explorer no está en OSM)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Marietas-Islands-snorkel-and-hidden-beach-optional/d630-118966P4 (9 dic 2026, en el navegador: 'Marietas Islands Snorkel Tour & Hidden Beach', operador Tours Eco Explorer Vallarta, 1,044 reseñas, las más recientes de jul a dic 2026; se puede reservar)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: la página de Viator es de Eco Explorer Vallarta y tiene reseñas de diciembre de 2026. El Instagram @ecoexplorerpv que daba la auditoría no es el oficial (3 publicaciones, 1 seguidor): se quitó. Sin sitio ni teléfono propios; las coordenadas son las del condominio Marina del Rey (mismo edificio que su oficina, local 21). — Notas de la investigación: 9 dic 2026: reescrita sobre la VM-T005 (mismo slug). Evidencia de 2026: el título de Viator ya ofrece fechas de 2027 y WeTravel lleva © 2026; no hay reseñas fechadas a la vista. Sale de Marina Vallarta (la ficha vieja decía La Cruz y un teléfono 329). Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/marietas-islands-snorkel-tour-hidden-beach.a2459731.activity-details"
+  },
+  {
+    "slug": "tour-de-tequila-en-finca-18",
+    "name": "Finca 18, tour de tequila y cata de agave",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Carretera a Las Palmas km 18, Ixtapa, 48280 Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Rancho agavero y destilería en el campo de Ixtapa, a unos 45 minutos de Puerto Vallarta por la carretera a Las Palmas, de una familia con raíces de generaciones en la región. El recorrido va por los campos y el vivero de agave y por la destilería, donde se ve cómo se hace el destilado, y termina en una cata guiada de varios agaves, con maridaje de chocolate en la versión completa. Hay traslado desde puntos de Puerto Vallarta. Para curiosos del tequila que prefieren una finca chica a las grandes casas de la ruta de Tequila.",
+    "description_en": "Agave ranch and distillery in the countryside near Ixtapa, about 45 minutes from Puerto Vallarta on the road to Las Palmas, run by a family with generations of roots in the region. The tour walks the agave fields and nursery and the distillery, where you see how the spirit is made, and ends with a guided tasting of several agave spirits, paired with chocolate in the full version. Transport from pickup points in Puerto Vallarta is available. For tequila-curious travelers who prefer a small farm to the big houses on the Tequila route.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Finca 18",
+    "tags": [
+      "comida",
+      "cultura",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "getyourguide": "https://www.getyourguide.com/es-mx/nuevo-vallarta-l92762/tour-de-tequila-en-finca-18-con-maridaje-de-chocolate-punto-de-recogida-t649991/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Ruta-De-Raicilla-Sierra-Madre-Mezcal-Tequila-Tour-From-Puerto-Vallarta/d630-330497P1"
+    },
+    "sources": [
+      "https://www.tripadvisor.com/AttractionProductReview-g150793-d23776836-Premium_Finca_18_Tequila_Tour_Chocolate_Pairing_Pickup_Points-Puerto_Vallarta.html (leída con WebFetch el 9 dic 2026: \"Finca 18 Puerto Vallarta Tequila Tour + Chocolate Pairing\", operador Finca 18, código Viator 330497P1, 2 h; punto de encuentro \"Finca 18 - Agave Spirits Distillery, Tequila Tours, Weddings, and Cabins, Carr Las Palmas KM 18 Ixtapa, 48280 El Colorado\"; reseñas de diciembre de 2026)",
+      "https://www.tripadvisor.com/Attraction_Review-g150793-d25346839-Reviews-Finca_18-Puerto_Vallarta.html (Carr Las Palmas Km 18, Centro Ixtapa, 48280; reseñas de noviembre y diciembre de 2026; sin teléfono ni sitio)",
+      "https://www.viator.com/en-AU/tours/Puerto-Vallarta/Ruta-De-Raicilla-Sierra-Madre-Mezcal-Tequila-Tour-From-Puerto-Vallarta/d630-330497P1 (visto en el buscador: \"Tequila Farm & Distillery Tour\"; la URL guardada es la misma sin en-AU; el slug viejo dice \"Ruta de Raicilla\", el producto hoy es el de Finca 18)",
+      "https://www.getyourguide.com/puerto-vallarta-l265/finca-18-tequila-tour-w-chocolate-pairing-pickup-point-t649991/ (visto en el buscador: \"Finca 18 Tequila Tour w/ Chocolate Pairing + Pickup Point\", 2 h, cata de 5 tiempos con sommelier, finca de 12 acres, grupos de 10)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/finca-18-puerto-vallarta-tequila-tour-chocolate-pairing-330497P1 (espejo de Viator: tour de ~2 h, cata de más de 5 destilados de agave)",
+      "https://www.expedia.com/things-to-do/premium-finca-18-tequila-tour-chocolate-pairing-pickup-points.a4972234.activity-details (visto en el buscador; la misma actividad a4972234 aparece con otros títulos viejos: \"full day semi private tequila raicilla tour\")",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Ruta-De-Raicilla-Sierra-Madre-Mezcal-Tequila-Tour-From-Puerto-Vallarta/d630-330497P1 (9 dic 2026: 'Finca 18 Tequila Tour & Tasting: Chocolate Pairing + Bottle', operador Finca 18, Carr Las Palmas km 18 Ixtapa, 471 reseñas hasta may 2026)",
+      "https://www.getyourguide.com/es-mx/nuevo-vallarta-l92762/tour-de-tequila-en-finca-18-con-maridaje-de-chocolate-punto-de-recogida-t649991/ (9 dic 2026: proveedor de la actividad Finca 18)"
+    ],
+    "por_comprobar": [
+      "coordenadas: Finca 18 no está en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator y GetYourGuide con Finca 18 como operador; la dirección sale del punto de encuentro de Viator. Sin coordenadas (no está en OSM): entra sin verificar. — Notas de la investigación: 9 dic 2026: elegido para el candidato de destilería en lugar de Hacienda Doña Engracia, que no está en Civitatis, GetYourGuide ni Viator (ver pendientes). Evidencia de 2026: reseñas en Tripadvisor de noviembre y diciembre de 2026. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/premium-finca-18-tequila-tour-chocolate-pairing-pickup-points.a4972234.activity-details"
+  },
+  {
+    "slug": "clase-de-cocina-mexicana-gabys",
+    "name": "Clase de cocina mexicana con visita al mercado — Gaby's",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Gaby's Restaurant Bar, Mina 252, Centro, 48300 Puerto Vallarta, Jal.",
+    "latitude": 20.6091263,
+    "longitude": -105.2342176,
+    "description_es": "Clase de cocina en Gaby's, restaurante familiar del centro de Puerto Vallarta abierto desde 1989, a unas cuadras del malecón. Empieza con una caminata por el centro histórico y la compra de ingredientes en un mercado de barrio, y sigue en la cocina al aire libre de la azotea, con vista a la iglesia de Guadalupe, donde el chef Julio Castillón enseña salsas, tortillas hechas a mano y platos de casa. Termina con la comida y una cata de tequila o raicilla. Para quien quiere llevarse recetas y no solo probar.",
+    "description_en": "Cooking class at Gaby's, a family-run restaurant in downtown Puerto Vallarta open since 1989, a few blocks from the boardwalk. It starts with a walk through the historic center and shopping for ingredients at a neighborhood market, then moves to the open-air rooftop kitchen, with views of the Guadalupe church, where chef Julio Castillón teaches salsas, handmade tortillas and home-style dishes. It ends with the meal and a tequila or raicilla tasting. For anyone who wants to take recipes home, not just taste them.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Gaby's Mexican Cooking Classes (chef Julio Castillón)",
+    "tags": [
+      "comida",
+      "cultura",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Puerto-Vallarta-Market-Tour-and-Mexican-Cooking-Experience/d630-5592128P1"
+    },
+    "sources": [
+      "https://www.tripadvisor.com/AttractionProductReview-g150793-d33340891-Puerto_Vallarta_Market_Tour_Cooking_Class_Tequila_Tasting-Puerto_Vallarta.html (leída con WebFetch el 9 dic 2026: \"Puerto Vallarta Market Tour, Cooking Class & Tequila Tasting\", operador \"Gabys Mexican Cooking Classes By Chef Julio Castillon\", código Viator 5592128P1, 5 h, centro histórico; reseñas del 8 dic 2026)",
+      "https://www.tripadvisor.com/Attraction_Review-g150793-d33317380-Reviews-Gabys_Mexican_Cooking_Classes_By_Chef_Julio_Castillon-Puerto_Vallarta.html (cuatro clases: la de mercado con tequila, una de mariscos, una de noche de tacos y churros y una de \"Taco Tuesday\"; reseñas de enero, noviembre y diciembre de 2026)",
+      "https://www.getyourguide.com/gabys-mexican-cooking-classes-pv-s635346/ (página del proveedor en GetYourGuide: \"Market Tour & Mexican Cooking Class\", 4.5 h, azotea de Gaby's, chef Julio Castillón, restaurante familiar desde 1989; visto en el buscador)",
+      "https://vallartalifestyles.com/cooking-classes-by-chef-julio-castillon (2017: clases en Gaby's con el chef Julio Castillón, compra en el mercado Emiliano Zapata; reservas al (322) 222-0480; Facebook /Restaurant-Gaby-148765453028/)",
+      "https://www.openstreetmap.org/node/3216826317 (coordenadas: \"Gaby's\", C. Mina, Centro, por Nominatim)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Puerto-Vallarta-Market-Tour-and-Mexican-Cooking-Experience/d630-5592128P1 (9 dic 2026: 'Gaby's Signature Cultural & Culinary Experience' con el chef Julio; punto de encuentro Gaby's Restaurant, Calle Mina 252, Centro; 80 reseñas hasta dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator confirma la experiencia de Gaby's con el chef Julio (URL canónica nueva). Teléfono quitado: el de 2017 no se pudo confirmar. — Notas de la investigación: 9 dic 2026: Gaby's es también restaurante; esta ficha es la clase (Activities). Evidencia de 2026: reseñas de Tripadvisor del 8 dic 2026."
+  },
+  {
+    "slug": "senderismo-de-boca-de-tomatlan-a-las-animas",
+    "name": "Senderismo por las playas escondidas, de Boca de Tomatlán a Las Ánimas",
+    "category": "Activities",
+    "neighborhood": "lasAnimas",
+    "address": "Punto de encuentro: Calle Constitución 363, Zona Romántica, Puerto Vallarta, Jal.; el sendero sale de Boca de Tomatlán y termina en Playa Las Ánimas",
+    "latitude": 20.5079214,
+    "longitude": -105.3426852,
+    "description_es": "Caminata con guía por el sendero de la costa sur de Puerto Vallarta, que sale de Boca de Tomatlán y va por la orilla y la selva tropical hasta Playa Colomitos, una caleta diminuta de agua turquesa. Si el mar lo permite hay snorkel en un rincón escondido, y luego se sigue hasta Playa Las Ánimas para comer mariscos frente al mar antes de volver en lancha a Boca. El traslado desde la Zona Romántica va en camión. Para gente que camina a gusto y quiere ver la costa que no se ve desde la carretera.",
+    "description_en": "Guided hike on the south-shore trail of Puerto Vallarta, starting at Boca de Tomatlán and following the shoreline and tropical forest to Playa Colomitos, a tiny cove with turquoise water. If the sea allows, there is snorkeling at a hidden spot, then the trail continues to Las Ánimas Beach for seafood by the water before a boat ride back to Boca. Transport from the Zona Romántica is by bus. For people who enjoy walking and want to see the coast you can't see from the road.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallarta Nature Trips",
+    "tags": [
+      "naturaleza",
+      "snorkel",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/senderismo-playas-escondidas-snorkel-colomitos/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/senderismo-playas-escondidas-snorkel-colomitos/ (leída con WebFetch el 9 dic 2026: \"Senderismo por las playas escondidas de Puerto Vallarta + Snorkel en Colomitos\"; encuentro en Calle Constitución 363; 6–7 h; camión a Boca de Tomatlán, sendero a Colomitos, snorkel si el mar lo permite, Playa Las Ánimas (comida por cuenta propia), lancha a Boca y camión de vuelta; reseñas del 23 y 24 ene y 2 feb 2026)",
+      "https://www.civitatis.com/en/puerto-vallarta/hideen-beaches-hiking-tour-snorkelling/ (versión en inglés: el FAQ pregunta por el proveedor local, pero la respuesta no está en el HTML)",
+      "https://www.openstreetmap.org/way/391996679 (coordenadas: \"Playa Las Animas\", Quimixto, Cabo Corrientes, por Nominatim; el inicio es Boca de Tomatlán, https://www.openstreetmap.org/node/7603312977)",
+      "https://www.civitatis.com/es/puerto-vallarta/senderismo-playas-escondidas-snorkel-colomitos/ (9 dic 2026, en el navegador: '¿Con qué operador realizaré el tour?' → Vallartanaturetrips; se puede reservar)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Civitatis abre, se puede reservar y su FAQ dice que el operador es Vallartanaturetrips. — Notas de la investigación: 9 dic 2026: ya está en enlaces.ts como civ-senderismo-colomitos, pero no había ficha. Evidencia de 2026: reseñas de enero y febrero de 2026 en Civitatis. Sin operador confirmado."
+  },
+  {
+    "slug": "liberacion-de-tortugas-ecotours-vallarta",
+    "name": "Liberación de tortugas marinas — Ecotours Vallarta",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Ecotours Vallarta, Proa s/n local 20, Condominio Marina del Rey, Marina Vallarta, Puerto Vallarta, Jal.",
+    "latitude": 20.6655068,
+    "longitude": -105.2488269,
+    "description_es": "Salida al atardecer a un campamento tortuguero cerca de Marina Vallarta, con biólogos de Ecotours, operador de turismo de naturaleza en Puerto Vallarta desde 1996. Primero hay una plática sobre la tortuga golfina y el trabajo del campamento, luego una caminata corta por la playa junto al manglar y, si hubo nacimientos ese día, se acompaña a las crías hasta el mar. Parte del pago va al programa de conservación. Solo en temporada de nacimientos, de mediados a fines de año. Para familias con niños y amantes de la naturaleza.",
+    "description_en": "Sunset outing to a sea turtle camp near Marina Vallarta with biologists from Ecotours, a nature-tour operator in Puerto Vallarta since 1996. It starts with a talk about olive ridley turtles and the camp's work, then a short walk along the beach past the mangroves and, if there were hatchlings that day, you help them reach the sea. Part of the fee goes to the conservation program. It only runs in hatching season, roughly mid to late year. For families with kids and nature lovers.",
+    "price_range": 2,
+    "phone": "+52 322 209 2195",
+    "website": "https://www.ecotoursvallarta.com/tours/sea-turtle-camp/",
+    "instagram": "@ecotoursvallarta",
+    "facebook": "https://www.facebook.com/ecotoursvallarta",
+    "open_hours": null,
+    "operator": "Ecotours Vallarta",
+    "tags": [
+      "naturaleza",
+      "para niños",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Encounter-with-the-nature-at-the-Sea-turtle-Camp/d630-59695P14"
+    },
+    "sources": [
+      "https://www.ecotoursvallarta.com/ (leída con WebFetch el 9 dic 2026: Proa S/N Loc. 20, Condominio Marina del Rey, Marina Vallarta; tel. +52 322 209 2195, WhatsApp +52 322 131 8474; Instagram y Facebook /ecotoursvallarta; desde 1996; © 2026)",
+      "https://www.ecotoursvallarta.com/tours/sea-turtle-camp/ (Sea Turtle Release: temporada de agosto a enero; registro en la oficina a las 6 p. m., vuelta 8:15 p. m.; caminata corta por la playa junto al manglar)",
+      "https://www.tripadvisor.com/AttractionProductReview-g150793-d21033320-Puerto_Vallarta_Sea_Turtle_Release_Conservation_Experience-Puerto_Vallarta.html (leída con WebFetch: operador Ecotours Vallarta, código Viator 59695P14; reseñas de septiembre, octubre y noviembre de 2026)",
+      "https://www.viator.com/tours/Puerto-Vallarta/Encounter-with-the-nature-at-the-Sea-turtle-Camp/d630-59695P14 (visto en el buscador: \"Puerto Vallarta: Help Release Baby Sea Turtles 2026 - BOOK NOW\"; 2 h 30 min; biólogo bilingüe; grupos de hasta 24; WebFetch: 403)",
+      "https://www.getyourguide.com/ecotours-vallarta-s245953/ (proveedor Ecotours Vallarta en GetYourGuide; incluye \"Puerto Vallarta: Sea turtle release at Sunset\", t485390, 2 h, temporada de julio a diciembre)",
+      "https://www.expedia.com/things-to-do/encounter-with-the-nature-at-the-sea-turtle-camp.a4387415.activity-details (visto en el buscador: sale de Ecotours Vallarta / Dive Shop, Proa 20)",
+      "https://www.openstreetmap.org/node/7064420085 (coordenadas: \"Ecotours de Mexico\", Proa, por Nominatim)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Encounter-with-the-nature-at-the-Sea-turtle-Camp/d630-59695P14 (9 dic 2026: 'Puerto Vallarta Sea Turtle Release & Conservation Experience', operador Ecotours Vallarta, 139 reseñas de ago a nov 2026)",
+      "https://www.instagram.com/ecotoursvallarta/ (con sesión, 9 dic 2026: Ecotours Vallarta, Proa s/n local 20, Marina Vallarta; destacadas de aves y liberación de tortugas)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Ecotours Vallarta y reseñas de 2026; Instagram oficial activo. El enlace de GetYourGuide (t485390) ya no existe (redirige a la página de la ciudad): quitado. — Notas de la investigación: 9 dic 2026: el gyg-marietas de enlaces.ts (t415673) también es de Ecotours Vallarta. Evidencia de 2026: reseñas de Tripadvisor de septiembre a noviembre de 2026 y © 2026 en su sitio. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/encounter-with-the-nature-at-the-sea-turtle-camp.a4387415.activity-details"
+  },
+  {
+    "slug": "islas-marietas-desde-punta-de-mita-grimar-adventures",
+    "name": "Islas Marietas y Playa Escondida desde Punta de Mita — Grimar Adventures",
+    "category": "Activities",
+    "neighborhood": "islasMarietas",
+    "address": "Av. Las Pangas 18, Punta de Mita, 63734 Nay. (oficina, a una cuadra del muelle)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Paseo corto en lancha cubierta desde el muelle de Punta de Mita, el punto de tierra más cercano a las Islas Marietas, con un operador local del pueblo. En grupos chicos de hasta ocho personas se llega a las islas en pocos minutos y se entra nadando con guía por el túnel de roca hasta la Playa Escondida, con la entrada incluida, además de snorkel y vuelta por los arcos. Pide saber nadar bien y tiene límites de edad del parque. Para quien se hospeda en la Riviera Nayarit y quiere ir directo a la playa del cráter.",
+    "description_en": "Short trip in a covered panga from the Punta de Mita pier, the closest point on land to the Marietas Islands, with a local operator from the village. In small groups of up to eight you reach the islands in minutes and swim with a guide through the rock tunnel to Hidden Beach, with entry included, plus snorkeling and a loop past the arches. You need to be a good swimmer, and the park sets age limits. For anyone staying on the Riviera Nayarit who wants to go straight to the crater beach.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Grimar Adventures Punta Mita",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Half-Day-Tour-to-Islas-Marietas-Escondida-Beach-and-Snorkel/d630-404915P1"
+    },
+    "sources": [
+      "https://www.viator.com/tours/Puerto-Vallarta/Half-Day-Tour-to-Islas-Marietas-Escondida-Beach-and-Snorkel/d630-404915P1 (visto en el buscador el 9 dic 2026: \"Las Marietas: Half-Day Small-Group Tour From Punta Mita 2026 - BOOK NOW\", también titulada \"Hidden Beach Guaranteed Entrance Group Tour From Punta Mita\"; supplier Grimar Adventures Punta Mita; ~3 h; hasta 8 personas; edad 10–64; entrada a Playa Escondida, chaleco, snorkel y lancha cubierta; termina en el muelle de Punta de Mita)",
+      "https://www.tripadvisor.com/Attraction_Review-g499443-d25463911-Reviews-Grimar_Adventures_Punta_Mita-Punta_de_Mita_Pacific_Coast.html (leída con WebFetch: Punta de Mita; reseñas del 18 y 28 jun, 23 oct y 1 nov 2026; productos: Hidden Beach Guaranteed Entrance Group Tour, Marietas colectivo, ballenas y paseo costero)",
+      "https://www.pelago.com/en-IN/activity/pwops1or3-marietas-islands-private-for-2-px-hidden-beach-100-guaranteed-puerto-vallarta (proveedor: Grimar Adventures Punta Mita; sale del muelle de Punta Mita)",
+      "https://activities.marriott.com/north-america/mexico/nayarit/punta-de-mita/activities/islas_marietas_private_enter_hidden_beach_guaranteed-X3D4ZE (visto en el buscador: \"This activity is operated by Grimar Adventures Punta Mita\"; oficina en Av. Las Pangas 18, una cuadra antes del muelle)",
+      "https://www.openstreetmap.org/way/356779108 (Avenida Las Pangas, Corral del Risco, en OSM; no se usó como coordenada porque es el centro de la calle)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Half-Day-Tour-to-Islas-Marietas-Escondida-Beach-and-Snorkel/d630-404915P1 (9 dic 2026: 'Hidden Beach Guaranteed Entrance Group Tour From Punta Mita', operador Grimar Adventures Punta Mita, Av. Las Pangas 18; 120 reseñas hasta dic 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: la oficina (Av. Las Pangas 18) no está en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Grimar Adventures y reseñas de diciembre de 2026; dirección de su oficina tomada de ahí. Sin coordenadas: entra sin verificar. — Notas de la investigación: 9 dic 2026: operador local de Punta de Mita (candidato 7), distinto de Vallarta Adventures. Evidencia de 2026: reseñas en Tripadvisor de junio a noviembre de 2026 y título de Viator con 2026."
+  },
+  {
+    "slug": "tour-privado-en-rzr-por-la-sierra-madre-dirty-monkey",
+    "name": "Tour privado en RZR por la Sierra Madre — Dirty Monkey Adventure",
+    "category": "Activities",
+    "neighborhood": "sierra",
+    "address": "Felipe Ángeles 680, Paso Ancho, 48373 Puerto Vallarta, Jal. (punto de encuentro)",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Recorrido privado en RZR, el vehículo todoterreno de dos o cuatro plazas, por los caminos de terracería de la Sierra Madre detrás de Puerto Vallarta. Sale del rancho de Dirty Monkey en Paso Ancho, río Cuale arriba, y sube por El Jorullo y ranchos de la sierra hasta una cascada con pozas naturales para nadar, con cata de tequila para mayores de edad. Maneja un adulto con licencia, siempre con guía. Para parejas o familias que quieren su propio vehículo y no ir en fila con un grupo grande.",
+    "description_en": "Private RZR ride, the two- or four-seat side-by-side, along the dirt roads of the Sierra Madre behind Puerto Vallarta. It leaves from Dirty Monkey's ranch in Paso Ancho, up the Cuale River, and climbs past El Jorullo and hillside ranches to a waterfall with natural pools for a swim, with a tequila tasting for adults. A licensed adult drives, always with a guide. For couples or families who want their own vehicle instead of riding in line with a big group.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Dirty Monkey Adventure",
+    "tags": [
+      "naturaleza",
+      "privado",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Private-RZR-Tour-through-the-mountains-of-Puerto-Vallarta/d630-392523P6"
+    },
+    "sources": [
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Private-RZR-Tour-through-the-mountains-of-Puerto-Vallarta/d630-392523P6 (visto en el buscador el 9 dic 2026: \"Recorrido Privado en RZR Por la montaña de Puerto Vallarta 2026\"; operador Dirty Monkey ATV Adventure; ~3 h; Rancho El Coyote, El Jorullo y Rancho Mi Abuelo; cascada o pozas; cata de tequila 18+; licencia para manejar)",
+      "https://www.tripadvisor.com/AttractionProductReview-g150793-d25433921-Private_ATV_tour_with_waterfall_and_Tequila_tasting-Puerto_Vallarta.html (leída con WebFetch: operador \"Dirty Monkey Adventure - ATV & RZR Tours Puerto Vallarta\", Felipe Angeles 680, Paso Ancho, 48373; reseñas del operador hasta el 9 dic 2026)",
+      "https://www.aaa.com/tripcanvas/thing-to-do/private-rzr-tour-through-the-mountains-of-puerto-vallarta-392523P6 (espejo de Viator del mismo producto)",
+      "https://www.expedia.com/zh/things-to-do/private-rzr-tour-through-the-mountains-of-puerto-vallarta.a47437509.activity-details (visto en el buscador: el mismo tour privado en RZR, de Dirty Monkey)",
+      "https://www.openstreetmap.org/node/4007856431 (Paso Ancho en OSM; es el barrio, no el rancho: no se usó como coordenada)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Private-RZR-Tour-through-the-mountains-of-Puerto-Vallarta/d630-392523P6 (9 dic 2026: 'RZR tour through the Sierra Madre and Natural Pools', operador Dirty Monkey Adventure - ATV & RZR Tours Puerto Vallarta, encuentro en Felipe Ángeles 680, Paso Ancho; 158 reseñas hasta jun 2026)"
+    ],
+    "por_comprobar": [
+      "coordenadas: Felipe Ángeles 680 (Paso Ancho) no tiene número en OpenStreetMap"
+    ],
+    "verified_at": null,
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Dirty Monkey Adventure y reseñas de 2026. Sin coordenadas: entra sin verificar. — Notas de la investigación: 9 dic 2026: distinto del tour en cuatrimoto que ya está en la base (Civitatis tour-quad-sierra-madre). Evidencia de 2026: reseñas en Tripadvisor de diciembre de 2026. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/private-rzr-tour-through-the-mountains-of-puerto-vallarta.a47437509.activity-details"
+  },
+  {
+    "slug": "aves-de-la-costa-de-bahia-de-banderas-ecotours-vallarta",
+    "name": "Aves de la costa de Bahía de Banderas — Ecotours Vallarta",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Salida: Ecotours Vallarta, Proa s/n local 20, Condominio Marina del Rey, Marina Vallarta, Puerto Vallarta, Jal.",
+    "latitude": 20.6655068,
+    "longitude": -105.2488269,
+    "description_es": "Día de observación de aves con biólogos de Ecotours, que sale de Marina Vallarta y recorre los alrededores de Puerto Vallarta: un bosque en la orilla de la ciudad, un mirador sobre la bahía y los humedales y manglares de la desembocadura del río Ameca, entre Jalisco y Nayarit. La región tiene cerca de 350 especies, de garzas y aves playeras a loros y especies que solo viven en el occidente de México. Va en grupo chico, con telescopio y guías que identifican por canto. Para observadores de aves y fotógrafos de naturaleza.",
+    "description_en": "Full day of birdwatching with Ecotours biologists, leaving from Marina Vallarta and covering the outskirts of Puerto Vallarta: a forest at the edge of town, a lookout over the bay and the wetlands and mangroves at the mouth of the Ameca River, on the Jalisco–Nayarit line. The region has close to 350 species, from herons and shorebirds to parrots and birds found only in western Mexico. Small groups, with a spotting scope and guides who identify birds by song. For birders and nature photographers.",
+    "price_range": 3,
+    "phone": "+52 322 209 2195",
+    "website": "https://www.ecotoursvallarta.com/tours/bird-watching/",
+    "instagram": "@ecotoursvallarta",
+    "facebook": "https://www.facebook.com/ecotoursvallarta",
+    "open_hours": null,
+    "operator": "Ecotours Vallarta",
+    "tags": [
+      "naturaleza",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/BIRD-WATCHING-ECOTOURS/d630-59695P7"
+    },
+    "sources": [
+      "https://www.ecotoursvallarta.com/tours/bird-watching/ (leída con WebFetch el 9 dic 2026: ocho salidas de aves, entre ellas \"Local Treasures & Coastal Birds of Banderas Bay\" (bahía y estuario del río Ameca), El Tuito, el santuario de guacamayas, San Sebastián y San Blas; guías biólogos; © 2026)",
+      "https://www.tripadvisor.com/AttractionProductReview-g150793-d14007514-Local_Treasures_Coastal_Birds_of_Banderas_Bay-Puerto_Vallarta.html (leída con WebFetch: operador Ecotours Vallarta, código Viator 59695P7, 7 h; reseñas de febrero de 2026 y de 2025)",
+      "https://avionero.partner.viator.com/tours/Puerto-Vallarta/BIRD-WATCHING-ECOTOURS/d630-59695P7 (espejo de socio de Viator con el mismo código y slug)",
+      "https://www.funex.com/tickets/lt&-vi/local-treasures-coastal-birds-of-banderas-bay/59695p7-default/sms:+19493671900 (revendedor: bosque en la orilla de la ciudad, mirador de la bahía, humedales y manglares en la desembocadura del Ameca; casi 350 especies; 4.9 con 84 reseñas de Viator y Tripadvisor)",
+      "https://www.openstreetmap.org/node/7064420085 (coordenadas de la oficina, punto de salida: \"Ecotours de Mexico\", por Nominatim)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/BIRD-WATCHING-ECOTOURS/d630-59695P7 (9 dic 2026: 'Local Treasures & Coastal Birds of Banderas Bay', operador Ecotours Vallarta, 85 reseñas, la más reciente de dic 2026)",
+      "https://www.instagram.com/ecotoursvallarta/ (con sesión, 9 dic 2026)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Ecotours Vallarta y reseña de diciembre de 2026; Instagram oficial activo. — Notas de la investigación: 9 dic 2026: candidato 9 (avistamiento de aves). Mismo operador que la liberación de tortugas."
+  },
+  {
+    "slug": "crucero-al-atardecer-en-yate-vallarta-yacht-rentals",
+    "name": "Crucero al atardecer en yate — Vallarta Yacht Rentals",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Mástil 11, Marina Vallarta, 48354 Puerto Vallarta, Jal. (sale de los muelles de Marina Vallarta)",
+    "latitude": 20.6668014,
+    "longitude": -105.251203,
+    "description_es": "Paseo compartido al atardecer a bordo del Escándalo, el yate Sea Ray de 48 pies de Vallarta Yacht Rentals, que sale de Marina Vallarta y recorre la costa de Puerto Vallarta mientras se pone el sol, con barra libre y botanas. Se paga por persona y el grupo es reducido. La empresa tiene una salida pensada para la comunidad LGBT+ y otra abierta a todos. Para parejas y viajeros solos que quieren ver el atardecer desde el mar sin rentar un barco completo.",
+    "description_en": "Shared sunset cruise aboard the Escándalo, Vallarta Yacht Rentals' 48-foot Sea Ray, leaving Marina Vallarta and cruising the Puerto Vallarta coastline as the sun goes down, with an open bar and snacks. You pay per person and the group is kept small. The company runs one departure aimed at the LGBT+ community and another open to everyone. Good for couples and solo travelers who want the sunset from the water without chartering a whole boat.",
+    "price_range": 2,
+    "phone": "+52 322 199 7709",
+    "website": "https://vallartayachtrentals.com/",
+    "instagram": "@vallartayachtrentals",
+    "facebook": "https://www.facebook.com/VallartaYachtRentals",
+    "open_hours": null,
+    "operator": "Vallarta Yacht Rentals",
+    "tags": [
+      "en barco",
+      "comida"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [],
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/LGBTQ-Luxury-Sunset-Cruise-in-Puerto-Vallarta/d630-382051P6",
+      "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-paseo-en-barco-gay-al-atardecer-con-barra-libre-t1079240/"
+    },
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator y GetYourGuide confirman el operador; es salida compartida (máximo 15), por eso va en Activities. Las coordenadas son de la calle Mástil (OSM), donde está su oficina. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Paseo COMPARTIDO (se paga por lugar), por eso va en Activities y no en Yacht Rentals, según la decisión del dueño del 9 dic 2026. Mismo operador que la ficha vallarta-yacht-rentals. El sitio oficial vende 'Shared LGBT+ Luxury Sunset Cruise' y 'Luxury Sunset Cruise (group)', los dos en el Escándalo. Los enlaces de plataforma encontrados son de la salida LGBT+: Viator 382051P6 ('Gay Luxury Sunset Cruise with Premium Open Bar', del mismo proveedor que el charter privado 382051P3) y GetYourGuide t1079240 ('Gay Sunset Cruise with Open Bar', slug en italiano tal como salió en el buscador). Si se prefiere la salida abierta a todos, buscar su página en las plataformas. Etiquetas: el vocabulario de tours no tiene 'lgbt+'; va en is_lgbt_friendly.",
+    "sources": [
+      "https://vallartayachtrentals.com/ (sitio oficial: 'Shared LGBT+ Luxury Sunset Cruise' y 'Luxury Sunset Cruise (group)' en el Escándalo, © 2026)",
+      "WebSearch (viator.com): d630-382051P6 'Puerto Vallarta: Gay Luxury Sunset Cruise with Premium Open Bar 2026'",
+      "WebSearch (getyourguide.com): t1079240 'Puerto Vallarta: Gay Sunset Cruise with Open Bar'; otra búsqueda lo describe como yate de motor de 48 pies desde Marina Vallarta",
+      "https://www.openstreetmap.org/way/25713543 (coordenadas: calle Mástil, Marina Vallarta)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/LGBTQ-Luxury-Sunset-Cruise-in-Puerto-Vallarta/d630-382051P6 (9 dic 2026: 'Puerto Vallarta: Gay Luxury Sunset Cruise with Premium Open Bar', Vallarta Yacht Rentals, yate Escándalo, Mástil 11, máximo 15 personas, 29 reseñas)",
+      "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-paseo-en-barco-gay-al-atardecer-con-barra-libre-t1079240/ (9 dic 2026: proveedor Vallarta Yacht Rentals)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-09"
+  }
+]
