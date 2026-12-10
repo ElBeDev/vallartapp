@@ -334,7 +334,7 @@ Cada lote se puede investigar con agentes en paralelo (uno por zona o categoría
 Pendientes:
 
 - [ ] **Fichas que solo se venden en Airbnb** (temazcal, centro holístico de Yelapa): ¿se publican sin afiliado? Están en `spas/pendientes.json`.
-- [ ] **Tours compartidos que hoy están en `Yacht Rentals`** (Marigalante, Diana Boat Tours, velero y catamarán de Civitatis): ¿pasan a `Activities`?
+- [x] **Tours compartidos que estaban en `Yacht Rentals`**: decidido el 9 dic 2026: van en `Activities` según lo que son, como los agrupan Viator, GetYourGuide y Civitatis (paseos en barco). En `Yacht Rentals` solo queda lo que se renta completo (yate, velero o lancha privados) y la pesca deportiva. Se movieron Marigalante (VM-Y003), el velero al atardecer de Vallarta Adventures (Y007), Diana Boat Tours (Y011), el velero compartido (Y013) y el catamarán a Los Arcos, Las Ánimas y Quimixto (Y014) a `tours/lote-04-paseos-en-barco.json`; conservan su slug y su `ref_code`.
 
 - [ ] **¿Se usan las fotos de la API de Viator** en las fichas de tours? Hay que leer sus términos de socio antes; GetYourGuide y Civitatis piden su propia API o widget.
 - [ ] **¿Se pide permiso de fotos a los hoteles y restaurantes** desde ya? Conviene un correo `@puertovallartamagico.com` (ver SMTP en `../infra/backend-vps.md`).

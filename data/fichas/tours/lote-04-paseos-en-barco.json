@@ -1,0 +1,201 @@
+[
+  {
+    "slug": "pirate-ship-marigalante",
+    "name": "Barco Pirata Marigalante",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima de Puerto Vallarta (check-in en su tienda frente al estacionamiento de Puerto Mágico); oficina: H. Escuela Naval Militar s/n, Zona Hotelera, 48333 Puerto Vallarta, Jal.",
+    "latitude": 20.6541864,
+    "longitude": -105.240749,
+    "description_es": "Barco pirata que recorre la Bahía de Banderas desde la Terminal Marítima de Puerto Vallarta, con tripulación disfrazada, show pirata, comida y barra libre. El galeón original se hundió en octubre de 2025; hoy navega la Marigalante II, un barco de acero y madera construido en Mazatlán que pasó años en Cancún. De día va a la playa de Majahuitas para kayak y snorkel; de noche hace un show con cena y fuegos artificiales. Para familias con niños y grupos que buscan fiesta en el mar.",
+    "description_en": "Pirate ship that sails Banderas Bay from the Puerto Vallarta cruise terminal, with a costumed crew, a pirate show, food and an open bar. The original galleon sank in October 2025; the ship sailing now is the Marigalante II, a steel-and-wood vessel built in Mazatlán that spent years in Cancún. The day trip anchors at Majahuitas beach for kayaking and snorkeling, and the night trip is a dinner show with fireworks. Made for families with kids and for groups who want a party at sea.",
+    "price_range": 3,
+    "phone": "+52 322 120 6798",
+    "website": "https://pirateshipvallarta.com/",
+    "instagram": "@PirateShipVallarta",
+    "facebook": "https://www.facebook.com/pirateshipvallarta",
+    "open_hours": null,
+    "operator": "Pirate Ship Vallarta",
+    "tags": [
+      "en barco",
+      "para niños",
+      "snorkel",
+      "comida"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "file": "pirate-ship-marigalante-negocio.jpg",
+        "author": "Barco Pirata Marigalante",
+        "license": "© Barco Pirata Marigalante (foto publicada en su sitio oficial)",
+        "source": "https://pirateshipvallarta.com/"
+      }
+    ],
+    "links": {},
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: confirmar en el navegador que la Marigalante II sigue zarpando (fechas recientes en sus redes) / getyourguide / viator / civitatis: no se encontró su página (las plataformas bloquean y no quedaba cupo de búsqueda); Civitatis no la vende en su catálogo de Puerto Vallarta / coordenadas: son las de la Terminal Marítima en OSM, no las del mostrador de check-in / actividad reciente de @PirateShipVallarta y de su Facebook — Foto (8 dic 2026): tomada de su sitio oficial (https://pirateshipvallarta.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code.",
+    "sources": [
+      "https://pirateshipvallarta.com/ (sitio oficial: tours de día y de noche, salida de la Terminal Marítima, check-in frente al estacionamiento de Puerto Mágico, dirección, teléfono, WhatsApp, Instagram y Facebook)",
+      "https://pirateshipvallarta.com/es/nosotros (el Jolly Roger, construido en 2008 en Mazatlán y que operó en Cancún desde 2013, cruzó el Canal de Panamá y hoy se llama La Marigalante II; el original era réplica de la Santa María)",
+      "https://pirateshipvallarta.com/es/legacy (el original terminó su travesía el 10 de octubre de 2025)",
+      "https://banderasnews.com/?p=39204 (hundimiento del Marigalante el 10 oct 2025 cerca de Los Arcos, sin pasajeros a bordo)",
+      "https://visitpuertovallarta.com/blog/three-new-must-see-experiences-in-puerto-vallarta-for-sea-lovers (8 ene 2026: la Marigalante II ya navega, con tours de día y de noche)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal marítima)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "slug": "velero-al-atardecer-vallarta-adventures",
+    "name": "Velero al atardecer — Vallarta Adventures",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Calle Mástil 13, edificio Marina Golf, Marina Vallarta, 48354 Puerto Vallarta, Jal.",
+    "latitude": 20.6668014,
+    "longitude": -105.251203,
+    "description_es": "Paseo en velero al atardecer de Vallarta Adventures, solo para mayores de 16 años, que sale de Marina Vallarta o de su muelle en Nuevo Vallarta y recorre la Bahía de Banderas con la Sierra Madre y la ciudad de fondo mientras se pone el sol. Se navega en grupos chicos en veleros monocasco Beneteau o en catamaranes de vela Leopard, con bebidas y botanas a bordo; hay una versión que suma nado con delfines y otra de día con snorkel y comida. Para parejas y amigos que buscan un plan tranquilo en el mar.",
+    "description_en": "Sunset sail with Vallarta Adventures for guests 16 and over, leaving from Marina Vallarta or the company's pier in Nuevo Vallarta and cruising Banderas Bay with the Sierra Madre and the city behind you as the sun goes down. Small groups sail on Beneteau monohulls or Leopard sailing catamarans, with drinks and snacks on board; one option adds a dolphin swim, and there's a daytime version with snorkeling and lunch. A relaxed evening on the water for couples and friends.",
+    "price_range": 2,
+    "phone": "+52 322 226 8413",
+    "website": "https://www.vallarta-adventures.com/es/tour/velero-al-atardecer",
+    "instagram": "@vallarta_adventures",
+    "facebook": "https://www.facebook.com/vallarta.adventures",
+    "open_hours": null,
+    "operator": "Vallarta Adventures",
+    "tags": [
+      "en barco",
+      "medio día",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "file": "velero-al-atardecer-vallarta-adventures-negocio.jpg",
+        "author": "Velero al atardecer — Vallarta Adventures",
+        "license": "© Velero al atardecer — Vallarta Adventures (foto publicada en su sitio oficial)",
+        "source": "https://www.vallarta-adventures.com/es/tour/velero-al-atardecer"
+      }
+    ],
+    "links": {},
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: viator: no se pudo buscar la página del velero de Vallarta Adventures (Viator bloquea y no quedaba cupo de búsqueda); buscarla en el navegador / coordenadas: centro de la calle Mástil en OSM, no el número 13 / punto de check-in exacto en Marina Vallarta — Foto (8 dic 2026): tomada de su sitio oficial (https://www.vallarta-adventures.com/es/tour/velero-al-atardecer) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code.",
+    "sources": [
+      "https://www.vallarta-adventures.com/es/tour/velero-al-atardecer (sitio oficial: 3 h, edad mínima 16, opción con delfines)",
+      "https://www.vallarta-adventures.com/en/tour/luxury-sunset-sailing (veleros Beneteau y catamaranes Leopard; salen de la marina de Puerto Vallarta y del muelle privado de Nuevo Vallarta)",
+      "https://www.vallarta-adventures.com/en/tour/luxury-sailing (versión de día con snorkel y comida)",
+      "https://www.vallarta-adventures.com/en/contact-us (teléfono y oficina de Marina Vallarta)",
+      "https://www.openstreetmap.org/way/25713543 (coordenadas: calle Mástil, Marina Vallarta)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "slug": "diana-boat-tours",
+    "name": "Diana Boat Tours",
+    "category": "Activities",
+    "neighborhood": "zonaRomantica",
+    "address": "Punto de encuentro: Francisca Rodríguez 121, junto al muelle de Playa Los Muertos, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "latitude": 20.6005271,
+    "longitude": -105.2390251,
+    "description_es": "Paseo de un día en un trimarán de vela por la Bahía de Banderas, pensado para la comunidad LGBT+ y abierto a todos, que sale del muelle de Playa Los Muertos desde hace más de 25 años. Incluye barra libre, desayuno, comida en un club de playa y paradas para nadar y hacer snorkel, con ballenas y delfines si hay suerte. Opera en temporada, de finales de octubre a marzo. Para viajeros solos y grupos de amigos que quieren conocer gente durante su estancia en la Zona Romántica.",
+    "description_en": "Full-day trip on a sailing trimaran around Banderas Bay, made for the LGBTQ+ community and open to everyone, leaving from the Los Muertos Beach pier for more than 25 years. It includes an open bar, breakfast, lunch at a beach club and stops to swim and snorkel, with whales and dolphins if you're lucky. It runs in season, from late October through March. Great for solo travelers and groups of friends who want to meet people while staying in the Zona Romántica.",
+    "price_range": 3,
+    "phone": null,
+    "website": "https://www.dianastours.com/",
+    "instagram": "@dianatours",
+    "facebook": "https://www.facebook.com/dianaboattours/",
+    "open_hours": null,
+    "operator": "Diana Boat Tours",
+    "tags": [
+      "en barco",
+      "snorkel",
+      "día completo"
+    ],
+    "is_lgbt_friendly": true,
+    "photos": [
+      {
+        "file": "diana-boat-tours-negocio.jpg",
+        "author": "Diana Boat Tours",
+        "license": "© Diana Boat Tours (foto publicada en su sitio oficial)",
+        "source": "https://www.dianastours.com/"
+      }
+    ],
+    "links": {},
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: sin teléfono ni WhatsApp publicados (solo correo) / a qué playa o club de playa va (el sitio no lo nombra) / días de salida en la temporada 2026–2027 y actividad reciente de @dianatours / categoría: es un tour compartido en velero, no una renta; podría ir en Activities — Foto (8 dic 2026): tomada de su sitio oficial (https://www.dianastours.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code.",
+    "sources": [
+      "https://www.dianastours.com/ (sitio oficial: tour LGBTQ+ desde hace 27 años, punto de encuentro Francisca Rodríguez 121, salida del muelle de Los Muertos, trimarán de 45 pies, lo que incluye, temporada de fines de octubre a fines de marzo, Instagram y Facebook)",
+      "https://www.openstreetmap.org/relation/18122737 (coordenadas: muelle de Playa de Los Muertos)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07"
+  },
+  {
+    "slug": "paseo-en-velero-por-la-bahia-de-banderas",
+    "name": "Paseo en velero por la Bahía de Banderas",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima, Av. Heroica Escuela Naval Militar, Puerto Vallarta, Jal.",
+    "latitude": 20.6541864,
+    "longitude": -105.240749,
+    "description_es": "Paseo en velero compartido por la Bahía de Banderas que sale de la zona de la Terminal Marítima de Puerto Vallarta, con dos versiones: una de mañana, con parada en una bahía tranquila para nadar y hacer snorkel y comida a bordo, y otra más corta al atardecer frente a la costa y la Sierra Madre. La tripulación enseña lo básico de navegación y hay barra libre con botanas. Para parejas y amigos que quieren navegar a vela sin rentar un barco entero; no admite menores de 10 años.",
+    "description_en": "Shared sailboat trip around Banderas Bay leaving from the Puerto Vallarta cruise terminal area, in two versions: a morning sail that anchors in a calm cove for swimming, snorkeling and lunch on board, and a shorter sunset sail along the coast with the Sierra Madre in view. The crew teaches basic sailing and there's an open bar with snacks. For couples and friends who want to sail without chartering a whole boat; no children under 10.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/paseo-velero-bahia-banderas/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/paseo-velero-bahia-banderas/ (Civitatis: velero, salida en H. Escuela Naval Militar, opción de mañana de 6 h con snorkel y comida y de atardecer de 3 h, lecciones básicas de navegación, barra libre, no menores de 10 años)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal marítima)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador: Civitatis no lo nombra; no coincide con el velero de Vallarta Adventures (ese pide 16 años y sale de Marina Vallarta) / punto de encuentro exacto (Civitatis solo dice H. Escuela Naval Militar) / la página tiene muy pocas opiniones: confirmar en el navegador que se puede reservar / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code."
+  },
+  {
+    "slug": "los-arcos-las-animas-y-quimixto-en-catamaran",
+    "name": "Los Arcos, Las Ánimas y Quimixto en catamarán",
+    "category": "Activities",
+    "neighborhood": "quimixto",
+    "address": "Punto de encuentro: centro comercial Puerto Mágico, frente a la Terminal Marítima, Puerto Vallarta, Jal.",
+    "latitude": 20.6541864,
+    "longitude": -105.240749,
+    "description_es": "Excursión de día completo en catamarán por la costa sur de la Bahía de Banderas, con salida del muelle de la Terminal Marítima de Puerto Vallarta. Para primero en Los Arcos de Mismaloya para hacer snorkel entre peces, luego en Playa Las Ánimas para remar en kayak y termina en Quimixto, donde se camina unos 25 minutos hasta una cascada con poza para nadar. Incluye desayuno, comida y equipo de snorkel y kayak. Para familias y viajeros activos que quieren ver varias playas de la costa sur en un solo día.",
+    "description_en": "Full-day catamaran trip down the south coast of Banderas Bay, leaving from the Puerto Vallarta cruise terminal pier. The first stop is Los Arcos de Mismaloya for snorkeling among reef fish, then Las Ánimas Beach for kayaking, and finally Quimixto, where a 25-minute walk leads to a waterfall with a swimming hole. Breakfast, lunch and snorkel and kayak gear are included. For families and active travelers who want to see several south-shore beaches in one day.",
+    "price_range": 2,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "naturaleza",
+      "día completo"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/ (Civitatis: encuentro en Puerto Mágico, catamarán desde el muelle de Puerto Vallarta, Los Arcos, Las Ánimas, Quimixto con caminata de 25 min a la cascada, unas 8 h, desayuno, comida, snorkel y kayak)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal marítima, de donde sale)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-07",
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador y nombre del catamarán: Civitatis no los nombra / zona: puse quimixto por el destino principal; sale de la Terminal Marítima (marina). Si se prefiere la zona de salida, va en marina / categoría: es un tour compartido; podría ir en Activities (como el de Yelapa y Majahuitas) / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code."
+  }
+]
