@@ -12,18 +12,18 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 
 ## 1. Dónde estamos
 
-| Categoría (base) | En la web | Antes (7 dic) | Hoy: abiertas (verificadas), 8 dic 2026 (noche) | Meta (fase 1) | Paga comisión por |
+| Categoría (base) | En la web | Antes (7 dic) | Hoy: abiertas (verificadas), 9 dic 2026 | Meta (fase 1) | Paga comisión por |
 | --- | --- | --- | --- | --- | --- |
 | `Hotels` | Hoteles | 7 | 58 (58) | **40** ✅ | Booking (CJ), Expedia, Hoteles.com, Vrbo |
-| `Activities` | Tours y actividades | 10 | 33 (31) | **40** | Civitatis, GetYourGuide, Viator |
+| `Activities` | Tours y actividades | 10 | 34 (32) | **40** | Civitatis, GetYourGuide, Viator |
 | `Yacht Rentals` | Yates y lanchas | 5 | 10 (10) | **15** | GetYourGuide, Viator, Civitatis |
 | `Beaches` | Playas | 6 | 25 (25) | **25** ✅ | No paga directo: lleva a tours y hoteles de su zona |
-| `Restaurants` | Restaurantes | 43 | 64 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
-| `Bars & Nightlife` | Bares | 36 | 32 (24) | **36** (revisar) | Igual que restaurantes. **Nunca Booking** |
+| `Restaurants` | Restaurantes | 43 | 65 (44) | **60** ✅ | No hay afiliado: fichas pagadas y WhatsApp (plan de la web, fase 2) |
+| `Bars & Nightlife` | Bares | 36 | 43 (33) | **36** ✅ | Igual que restaurantes. **Nunca Booking** |
 | `Spas & Wellness` | Spas | 5 | 6 (3) | **15** | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
 | `Shopping` | Compras | 5 | 10 (8) | **15** | No paga directo |
 | `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
-| **Total** | | **122** | **246 (210)** | **~255** | |
+| **Total** | | **122** | **259 (220)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:
 - Varios son genéricos o inventados ("Whale Watching PV", "Vallarta Car Rental", "Moto Rent PV", "Sport Fishing Charter PV").
