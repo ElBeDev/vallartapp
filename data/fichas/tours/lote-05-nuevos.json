@@ -23,7 +23,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Parque_Nacional_Islas_Marietas_%289374840396%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_(9374840396).jpg",
+        "author": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
     "links": {
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Marietas-Islands-snorkel-and-hidden-beach-optional/d630-118966P4"
     },
@@ -39,7 +46,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: la página de Viator es de Eco Explorer Vallarta y tiene reseñas de diciembre de 2026. El Instagram @ecoexplorerpv que daba la auditoría no es el oficial (3 publicaciones, 1 seguidor): se quitó. Sin sitio ni teléfono propios; las coordenadas son las del condominio Marina del Rey (mismo edificio que su oficina, local 21). — Notas de la investigación: 9 dic 2026: reescrita sobre la VM-T005 (mismo slug). Evidencia de 2026: el título de Viator ya ofrece fechas de 2027 y WeTravel lleva © 2026; no hay reseñas fechadas a la vista. Sale de Marina Vallarta (la ficha vieja decía La Cruz y un teléfono 329). Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/marietas-islands-snorkel-tour-hidden-beach.a2459731.activity-details"
+    "notes": "Corroborado en el navegador el 9 dic 2026: la página de Viator es de Eco Explorer Vallarta y tiene reseñas de diciembre de 2026. El Instagram @ecoexplorerpv que daba la auditoría no es el oficial (3 publicaciones, 1 seguidor): se quitó. Sin sitio ni teléfono propios; las coordenadas son las del condominio Marina del Rey (mismo edificio que su oficina, local 21). — Notas de la investigación: 9 dic 2026: reescrita sobre la VM-T005 (mismo slug). Evidencia de 2026: el título de Viator ya ofrece fechas de 2027 y WeTravel lleva © 2026; no hay reseñas fechadas a la vista. Sale de Marina Vallarta (la ficha vieja decía La Cruz y un teléfono 329). Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/marietas-islands-snorkel-tour-hidden-beach.a2459731.activity-details — Foto (9 dic 2026): de Wikimedia Commons (la Playa Escondida)."
   },
   {
     "slug": "tour-de-tequila-en-finca-18",
@@ -108,7 +115,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "clase-de-cocina-mexicana-gabys-negocio.jpg",
+        "author": "Gaby's Restaurant",
+        "license": "© Gaby's Restaurant (foto publicada en su sitio oficial)",
+        "source": "https://gabysrestaurant.com/cooking-classes/"
+      }
+    ],
     "links": {
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Puerto-Vallarta-Market-Tour-and-Mexican-Cooking-Experience/d630-5592128P1"
     },
@@ -122,7 +136,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Viator confirma la experiencia de Gaby's con el chef Julio (URL canónica nueva). Teléfono quitado: el de 2017 no se pudo confirmar. — Notas de la investigación: 9 dic 2026: Gaby's es también restaurante; esta ficha es la clase (Activities). Evidencia de 2026: reseñas de Tripadvisor del 8 dic 2026."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator confirma la experiencia de Gaby's con el chef Julio (URL canónica nueva). Teléfono quitado: el de 2017 no se pudo confirmar. — Notas de la investigación: 9 dic 2026: Gaby's es también restaurante; esta ficha es la clase (Activities). Evidencia de 2026: reseñas de Tripadvisor del 8 dic 2026. — Foto (9 dic 2026): de su página de clases de cocina (el puesto de pescado del mercado que se visita) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "senderismo-de-boca-de-tomatlan-a-las-animas",
@@ -147,7 +161,14 @@
       "día completo"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Boca_de_Tomatlan_to_Las_Animas_Beach_hike.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Boca_de_Tomatlan_to_Las_Animas_Beach_hike.jpg",
+        "author": "Andy Blackledge",
+        "license": "CC BY 2.0"
+      }
+    ],
     "links": {
       "civitatis": "https://www.civitatis.com/es/puerto-vallarta/senderismo-playas-escondidas-snorkel-colomitos/"
     },
@@ -159,7 +180,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Civitatis abre, se puede reservar y su FAQ dice que el operador es Vallartanaturetrips. — Notas de la investigación: 9 dic 2026: ya está en enlaces.ts como civ-senderismo-colomitos, pero no había ficha. Evidencia de 2026: reseñas de enero y febrero de 2026 en Civitatis. Sin operador confirmado."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Civitatis abre, se puede reservar y su FAQ dice que el operador es Vallartanaturetrips. — Notas de la investigación: 9 dic 2026: ya está en enlaces.ts como civ-senderismo-colomitos, pero no había ficha. Evidencia de 2026: reseñas de enero y febrero de 2026 en Civitatis. Sin operador confirmado. — Foto (9 dic 2026): de Wikimedia Commons (vista desde el sendero de Boca de Tomatlán a Las Ánimas)."
   },
   {
     "slug": "liberacion-de-tortugas-ecotours-vallarta",
@@ -184,7 +205,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "liberacion-de-tortugas-ecotours-vallarta-negocio.webp",
+        "author": "Ecotours Vallarta",
+        "license": "© Ecotours Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.ecotoursvallarta.com/tours/sea-turtle-camp/"
+      }
+    ],
     "links": {
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Encounter-with-the-nature-at-the-Sea-turtle-Camp/d630-59695P14"
     },
@@ -201,7 +229,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Ecotours Vallarta y reseñas de 2026; Instagram oficial activo. El enlace de GetYourGuide (t485390) ya no existe (redirige a la página de la ciudad): quitado. — Notas de la investigación: 9 dic 2026: el gyg-marietas de enlaces.ts (t415673) también es de Ecotours Vallarta. Evidencia de 2026: reseñas de Tripadvisor de septiembre a noviembre de 2026 y © 2026 en su sitio. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/encounter-with-the-nature-at-the-sea-turtle-camp.a4387415.activity-details"
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Ecotours Vallarta y reseñas de 2026; Instagram oficial activo. El enlace de GetYourGuide (t485390) ya no existe (redirige a la página de la ciudad): quitado. — Notas de la investigación: 9 dic 2026: el gyg-marietas de enlaces.ts (t415673) también es de Ecotours Vallarta. Evidencia de 2026: reseñas de Tripadvisor de septiembre a noviembre de 2026 y © 2026 en su sitio. Expedia (no se guarda en links: no va en Activities según revisar_fichas.mjs): https://www.expedia.com/things-to-do/encounter-with-the-nature-at-the-sea-turtle-camp.a4387415.activity-details — Foto (9 dic 2026): de su sitio oficial (crías de tortuga entrando al mar) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
   },
   {
     "slug": "islas-marietas-desde-punta-de-mita-grimar-adventures",
@@ -227,7 +255,14 @@
       "medio día"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Parque_Nacional_Islas_Marietas_%289372086731%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Islas_Marietas_(9372086731).jpg",
+        "author": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
     "links": {
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Half-Day-Tour-to-Islas-Marietas-Escondida-Beach-and-Snorkel/d630-404915P1"
     },
@@ -243,7 +278,7 @@
       "coordenadas: la oficina (Av. Las Pangas 18) no está en OpenStreetMap"
     ],
     "verified_at": null,
-    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Grimar Adventures y reseñas de diciembre de 2026; dirección de su oficina tomada de ahí. Sin coordenadas: entra sin verificar. — Notas de la investigación: 9 dic 2026: operador local de Punta de Mita (candidato 7), distinto de Vallarta Adventures. Evidencia de 2026: reseñas en Tripadvisor de junio a noviembre de 2026 y título de Viator con 2026."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator con Grimar Adventures y reseñas de diciembre de 2026; dirección de su oficina tomada de ahí. Sin coordenadas: entra sin verificar. — Notas de la investigación: 9 dic 2026: operador local de Punta de Mita (candidato 7), distinto de Vallarta Adventures. Evidencia de 2026: reseñas en Tripadvisor de junio a noviembre de 2026 y título de Viator con 2026. — Foto (9 dic 2026): de Wikimedia Commons (la Playa Escondida vista desde el túnel)."
   },
   {
     "slug": "tour-privado-en-rzr-por-la-sierra-madre-dirty-monkey",
