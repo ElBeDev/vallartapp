@@ -1587,6 +1587,99 @@ export const ARTICLES: Article[] = [
       },
     ],
   },
+  {
+    "slug": "supermercados-farmacias-y-emergencias",
+    "section": "planea",
+    "kicker": "Planea tu viaje",
+    "title": "Supermercados, farmacias y emergencias en Puerto Vallarta",
+    "description": "Dónde hacer la compra, farmacias 24 horas, hospitales con urgencias, números de emergencia, chip de celular, agua y propinas en Puerto Vallarta y la Riviera Nayarit.",
+    "photo": "malecon-palmeras",
+    "blocks": [
+      {
+        "p": [
+          "Lo práctico para quien llega a un condominio o a una casa: dónde comprar, qué hacer si alguien se enferma y lo que conviene saber de dinero, teléfono y agua. Las sucursales y los servicios salen de los sitios de cada cadena y hospital (consultados en diciembre de 2026); los horarios cambian, así que revísalos antes de ir."
+        ]
+      },
+      {
+        "h": "Supermercados",
+        "p": [
+          "La Zona Romántica no tiene supermercado grande: ahí se compra en el mercado de la colonia Emiliano Zapata, en fruterías y en tiendas de abarrotes. Las tiendas grandes de Puerto Vallarta están en el corredor de las avenidas Francisco Villa y Francisco Medina Ascencio, entre Fluvial y la Zona Hotelera Norte, a 15 o 20 minutos en taxi del centro."
+        ],
+        "list": [
+          "Fluvial y Zona Hotelera: La Comer Vallarta Fluvial (Av. Francisco Villa 1285), Costco (Fluvial 134), Walmart Supercenter (Av. Francisco Villa 1526 y Blvd. Francisco Medina Ascencio 2900), Sam's Club (Medina Ascencio 2880, para socios) y Soriana Híper (Plaza Caracol y Pitillal).",
+          "Marina Vallarta: Soriana Híper Vallarta Marina, sobre Medina Ascencio.",
+          "Nuevo Vallarta y Bahía de Banderas: Walmart Supercenter (Av. Tepic 430) y Sam's Club (carretera federal 200).",
+          "Bucerías (Flamingos): La Comer Nuevo Vallarta y Soriana Híper, frente a frente sobre la carretera 200, al sur del pueblo.",
+          "La Cruz, Punta de Mita, Sayulita y San Pancho no tienen supermercados de cadena: hay minisúpers, fruterías y los mercados de productores de cada semana. Para una compra grande, lo más cercano está en Bucerías."
+        ],
+        "tip": "Los mercados de los sábados en Olas Altas, del viernes en Sayulita o del domingo en La Cruz tienen pan, fruta, verdura y comida hecha. Están en el calendario de eventos."
+      },
+      {
+        "h": "Farmacias 24 horas",
+        "p": [
+          "Farmacias Guadalajara publica cuáles de sus sucursales abren las 24 horas. En la zona turística:"
+        ],
+        "list": [
+          "Zona Romántica: Insurgentes 261.",
+          "Centro: Benito Juárez 569.",
+          "Zona Hotelera: Blvd. Francisco Medina Ascencio 1951 y 2940 (esta, cerca de la Marina).",
+          "Fluvial: Av. Fluvial 213 y Francisco Villa 1300.",
+          "Nuevo Vallarta: Blvd. Nayarit 31.",
+          "Bucerías (Flamingos): carretera federal Compostela–Puerto Vallarta 598.",
+          "Sayulita, San Pancho, La Cruz y Punta de Mita no tienen Farmacias Guadalajara; hay farmacias locales con horario más corto. De noche, la más cercana está en Bucerías."
+        ]
+      },
+      {
+        "h": "Hospitales con urgencias",
+        "list": [
+          "Hospital CMQ City Center, en la Zona Romántica: urgencias abiertas las 24 horas.",
+          "Hospital CMQ Premiere, Av. Francisco Villa 1749: urgencias abiertas las 24 horas.",
+          "Hospital CMQ Riviera Nayarit: urgencias abiertas las 24 horas.",
+          "Hospiten Puerto Vallarta (antes Amerimed), Blvd. Francisco Medina Ascencio 3970, en la Marina: hospital privado con área de urgencias.",
+          "Públicos: el Hospital General de Zona 42 del IMSS (Medina Ascencio y Melchor Ocampo) y el Hospital Regional de Puerto Vallarta, de la Secretaría de Salud de Jalisco. Los dos tienen urgencias."
+        ],
+        "tip": "Los hospitales privados piden pago o una garantía con tarjeta al ingresar. Si tienes seguro de viaje, llama primero a tu aseguradora: muchas tienen convenio con hospitales de aquí."
+      },
+      {
+        "h": "Números de emergencia",
+        "list": [
+          "911: policía, ambulancia y bomberos en todo México. Funciona aunque tu línea no esté registrada.",
+          "078: Ángeles Verdes de la Secretaría de Turismo, ayuda en carretera y orientación para turistas, gratis.",
+          "089: denuncia anónima, gratis y las 24 horas.",
+          "Profeco (quejas como consumidor): 800 468 8722."
+        ]
+      },
+      {
+        "h": "Chip de celular",
+        "p": [
+          "Desde el 9 de enero de 2026, toda línea nueva en México se registra con una identificación; los extranjeros, con su pasaporte vigente. Sin registro, la línea solo puede llamar a emergencias. Si usas el roaming de tu compañía o una eSIM extranjera, no tienes que registrar nada.",
+          "Telcel tiene dos centros de atención en Puerto Vallarta: en el centro comercial Galerías Vallarta y en Blvd. Francisco Medina Ascencio 1720. Lleva tu pasaporte."
+        ]
+      },
+      {
+        "h": "Agua",
+        "p": [
+          "El organismo del agua de Puerto Vallarta (SEAPAL) tiene certificada la calidad sanitaria de su red, pero el agua pasa por los tinacos y cisternas de cada edificio antes de llegar a la llave. Para tomar, usa agua embotellada, de garrafón o filtrada: pregunta en tu hotel o a tu anfitrión. Los garrafones de 20 litros se compran en el súper y en las purificadoras, y muchas los llevan a domicilio."
+        ]
+      },
+      {
+        "h": "Cajeros y dinero",
+        "list": [
+          "Usa cajeros dentro de bancos o de plazas comerciales, en lugares iluminados.",
+          "El cajero tiene que mostrar la comisión en pantalla antes de que confirmes.",
+          "No aceptes ayuda de desconocidos en el cajero, aunque te ofrezcan \"limpiar\" la tarjeta.",
+          "Si una terminal o un cajero te ofrece cobrarte en tu moneda, elige pesos.",
+          "Cambia dinero en bancos o casas de cambio establecidas, no en la calle."
+        ]
+      },
+      {
+        "h": "Propinas",
+        "p": [
+          "En México la propina es voluntaria: la Profeco recuerda que ningún negocio puede exigirla, fijar su monto ni cobrarla sin que tú estés de acuerdo. La costumbre en restaurantes y bares es dejar entre 10 y 15 % si te atendieron bien. Revisa que la cuenta no traiga ya un cargo por servicio."
+        ]
+      }
+    ]
+  },
 ];
 
 /** El artículo en el idioma pedido. El slug sigue siendo el español (la URL en inglés la arma lib/i18n.ts). */

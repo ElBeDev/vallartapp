@@ -18,7 +18,7 @@ Por qué así y no Google Analytics: no hace falta banner de cookies, no se guar
 | Base | Base `umami` con usuario `umami` en el mismo Postgres del backend (contenedor `db`) |
 | Variables | `/etc/vallarta/umami.env` (`chmod 600`): `DATABASE_URL` y `APP_SECRET`. Nunca en el repo |
 | nginx | `location /stats` en el bloque de `panel.puertovallartamagico.com` (`scripts/vps/nginx-vallarta.conf`) → `127.0.0.1:3020` |
-| Sitio en Umami | "Vallarta Mágico" (`puertovallartamagico.com`). Su `website_id` es público (va en el HTML) y está en `NEXT_PUBLIC_UMAMI_WEBSITE_ID` de `/etc/vallarta/web.env` |
+| Sitio en Umami | "Vallarta Mágico" (`puertovallartamagico.com`), `website_id` `dff78b96-442c-465b-9274-84a561b8df7f`. Es público (va en el HTML) y está en `NEXT_PUBLIC_UMAMI_WEBSITE_ID` de `/etc/vallarta/web.env` |
 | Script | `<head>` de `web/app/[lang]/layout.tsx`, solo si hay `NEXT_PUBLIC_UMAMI_WEBSITE_ID`. Con `data-domains` (no cuenta en local) y `data-do-not-track="true"` |
 
 ### Actualizar Umami

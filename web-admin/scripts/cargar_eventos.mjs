@@ -78,6 +78,7 @@ export function checkEvento(e) {
     if (!e.end_date) warnings.push('se repite y no tiene end_date: se mostrará hasta que se cierre en el panel');
   }
   if (e.is_free === false && e.ticket_price == null && !e.ticket_url) warnings.push('con costo pero sin precio ni enlace de boletos');
+  if (e.ticket_price != null && typeof e.ticket_price !== 'number') errors.push(`ticket_price debe ser un número (MXN): ${e.ticket_price}`);
   if (e.is_free == null) warnings.push('is_free sin dato: la web no dirá si es gratis o con boleto');
   if (e.ticket_url) {
     try {

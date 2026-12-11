@@ -1,0 +1,623 @@
+[
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": "@vallartaartwalk",
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": true,
+    "is_free": true,
+    "slug": "art-walk-puerto-vallarta-2026-2027",
+    "title": "Art Walk del Centro Histórico (30.ª temporada)",
+    "title_en": "Puerto Vallarta Art Walk (30th season)",
+    "description": "Cada miércoles por la noche las galerías del Centro Histórico abren sus puertas al mismo tiempo y el centro se vuelve un recorrido a pie entre pintura, escultura, vidrio y joyería, con artistas presentes en muchas salas. No hay punto de partida fijo: se toma el mapa en cualquier galería participante y se camina a ritmo propio por las calles cercanas al Malecón. Es la temporada número 30 de esta tradición de Puerto Vallarta.",
+    "description_en": "Every Wednesday evening the galleries of the historic downtown open their doors at the same time, turning the center into a walking route of painting, sculpture, glass and jewelry, often with the artists on hand. There is no fixed starting point: pick up a map at any participating gallery and stroll at your own pace through the streets near the Malecón. This is the 30th season of a much-loved Puerto Vallarta tradition.",
+    "neighborhood": "centro",
+    "address": "Galerías del Centro Histórico (unas 15–16, a pocas cuadras del Malecón), Puerto Vallarta, Jal. Sin punto de partida fijo.",
+    "start_date": "2026-10-28T18:00:00-06:00",
+    "end_date": "2027-05-26T22:00:00-06:00",
+    "recurrence_label": "Cada miércoles, de octubre a mayo",
+    "recurrence_label_en": "Every Wednesday, October to May",
+    "organizer": "Vallarta ArtWalk (asociación de galerías del Centro)",
+    "tags": [
+      "arte",
+      "cultura"
+    ],
+    "sources": [
+      {
+        "dato": "Temporada 28 oct 2026 – 26 may 2027, miércoles 6–10 pm (sitio oficial)",
+        "url": "https://vallartaartwalk.com/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Fechas, horario, 16 galerías, gratis, sin punto de partida",
+        "url": "https://banderasnews.com/puerto-vallarta-artwalk-returns-for-2026-2027-season/",
+        "fecha": "2026-10-20"
+      },
+      {
+        "dato": "Listado oficial del Fideicomiso: inicia 28-10-2026, finaliza 26-05-2027, 6–10 pm",
+        "url": "https://visitapuertovallarta.com.mx/eventos/vallarta-art-walk-2026-2027",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Sigue cada miércoles hasta el 26 may 2027 (nota de diciembre)",
+        "url": "https://www.vallartadaily.com/discover-the-creative-side-of-puerto-vallarta-this-winter/",
+        "fecha": "2026-12-07"
+      },
+      {
+        "dato": "Listado LGBT+ de la temporada 2026–27",
+        "url": "https://gaypv.com/?p=58395",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: visitapuertovallarta.com.mx (Fideicomiso de Turismo): \"Inicia: 28-10-2026 · Finaliza: 26-05-2027\". Notas de la investigación: Sin coordenadas: es un recorrido por varias galerías, no un solo punto. · La lista de galerías del sitio oficial tiene 15 nombres y la prensa dice 16; el sitio oficial muestra datos de contacto de plantilla (dirección en Seattle). · Instagram tomado del enlace del sitio oficial; confirmar que la cuenta esté activa."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": "@artandmarketpv",
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "art-market-marina-vallarta-2026-2027",
+    "title": "Art & Market Marina Vallarta",
+    "title_en": "Art & Market Marina Vallarta",
+    "description": "Los jueves por la noche el malecón de Marina Vallarta se llena con unos doscientos puestos de arte, artesanía, ropa, joyería, dulces y comida hecha por productores locales, a lo largo de cerca de un kilómetro junto a los yates. Es un paseo nocturno tranquilo y familiar, con música en vivo en algunos tramos, ideal para cenar algo ligero, comprar regalos y ver el atardecer sobre la marina.",
+    "description_en": "On Thursday evenings the Marina Vallarta boardwalk fills with around two hundred stalls of art, crafts, clothing, jewelry, sweets and food made by local producers, stretching for about a kilometer alongside the yachts. It is a relaxed, family-friendly night stroll, with live music along some stretches, ideal for a light dinner, picking up gifts and watching the sunset over the marina.",
+    "neighborhood": "marina",
+    "address": "Malecón de Marina Vallarta, Calle Popa s/n, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
+    "start_date": "2026-10-29T18:00:00-06:00",
+    "end_date": "2027-05-13T22:00:00-06:00",
+    "recurrence_label": "Cada jueves, de octubre a mayo",
+    "recurrence_label_en": "Every Thursday, October to May",
+    "organizer": "Art & Market Marina Vallarta",
+    "tags": [
+      "mercado",
+      "arte",
+      "familiar"
+    ],
+    "sources": [
+      {
+        "dato": "Abre la temporada 2026–27 el 29 oct, jueves 6–10 pm, hasta el segundo jueves de mayo 2027",
+        "url": "https://www.puertovallarta.net/news/marina-vallarta-art-market-thursdays/",
+        "fecha": "2026-10-27"
+      },
+      {
+        "dato": "Cada jueves hasta el 13 may 2027, más de 200 expositores",
+        "url": "https://www.vallartadaily.com/marina-vallartas-night-market-returns-with-200-plus-vendors/",
+        "fecha": "2026-10-29"
+      },
+      {
+        "dato": "Listado oficial del Fideicomiso: inicia 29-10-2026, finaliza 13-05-2027, 6–10 pm, un km del malecón",
+        "url": "https://visitapuertovallarta.com.mx/eventos/art-market-marina-vallarta-2026",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Dirección Calle Popa s/n e Instagram @artandmarketpv",
+        "url": "https://vallartahub.com/en/events/art-market-marina-vallarta/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: visitapuertovallarta.com.mx (Fideicomiso de Turismo): \"Inicia: 29-10-2026 · Finaliza: 13-05-2027\". Notas de la investigación: Sin coordenadas: en OSM solo aparecen la calle Popa y el polígono de la marina, no el andador del malecón. · La 'música en vivo en algunos tramos' es de temporadas anteriores; confirmar."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": 20.6028398,
+    "longitude": -105.2375615,
+    "is_lgbt_friendly": true,
+    "is_free": true,
+    "slug": "olas-altas-farmers-market-2026-2027",
+    "title": "Olas Altas Farmers Market",
+    "title_en": "Olas Altas Farmers Market",
+    "description": "Cada sábado por la mañana el Parque Lázaro Cárdenas, en la Zona Romántica, recibe el mercado de productores de Puerto Vallarta: fruta y verdura de la región, pan, café, quesos, salsas, comida preparada, textiles, joyería y arte, todo hecho por quienes lo venden. Es punto de encuentro de vecinos y visitantes, a una cuadra de la playa de Olas Altas, y vale la pena llegar temprano para encontrar más variedad.",
+    "description_en": "Every Saturday morning Lázaro Cárdenas Park in the Romantic Zone hosts Puerto Vallarta's producers' market: regional fruit and vegetables, bread, coffee, cheese, salsas, ready-to-eat food, textiles, jewelry and art, all made by the people selling them. It is a meeting point for locals and visitors one block from Olas Altas beach, and arriving early gives you the best selection.",
+    "neighborhood": "zonaRomantica",
+    "address": "Parque Lázaro Cárdenas (Olas Altas y Venustiano Carranza), Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "start_date": "2026-11-07T09:00:00-06:00",
+    "end_date": "2027-05-08T14:00:00-06:00",
+    "recurrence_label": "Cada sábado, de noviembre a mayo",
+    "recurrence_label_en": "Every Saturday, November to May",
+    "organizer": "Olas Altas Farmers Market",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Temporada 2026–2027: inicio 07-11-2026, fin 08-05-2027, cada sábado (Fideicomiso)",
+        "url": "https://visitpuertovallarta.com/events/olas-altas-farmers-market-2026-2027",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Sábados 9:00–14:00, del 7 nov 2026 al 8 may 2027",
+        "url": "https://www.puertovallarta.net/fast-facts/events/olas-altas-farmers-market-2026-11-07/",
+        "fecha": "verificado por el sitio 2026-10-20"
+      },
+      {
+        "dato": "Abre la temporada 2026–27 el 7 nov, Parque Lázaro Cárdenas",
+        "url": "https://www.riotimesonline.com/what-to-do-in-puerto-vallarta-in-november-2026/",
+        "fecha": "2026-10-26"
+      },
+      {
+        "dato": "Coordenadas: OSM way 310237632 (Parque Lázaro Cárdenas)",
+        "url": "https://www.openstreetmap.org/way/310237632",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: visitpuertovallarta.com/events: \"Start: 11-07-2026 · End: 05-08-2027\". Notas de la investigación: Ya está en la base como lugar (ficha); este registro es solo el evento semanal. · Algunas guías dicen que abre a las 9:30; se usó 9:00 (puertovallarta.net). · No se encontró Instagram propio; Facebook: facebook.com/olasaltasfarmersmarket."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": "https://puertodeluna.com/moviepicnic",
+    "instagram": "@puertodeluna",
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": false,
+    "slug": "movie-picnic-puerto-vallarta-2026-2027",
+    "title": "Movie Picnic: cine al aire libre (12.ª temporada)",
+    "title_en": "Movie Picnic: open-air cinema (12th season)",
+    "description": "Cine bajo las estrellas en el Jardín de la Luna del Hotel Puerto de Luna, en la Zona Hotelera: se ve la película sobre petates, puffs o sillas en el pasto, con palomitas, aguas frescas y comida del Foodpark de al lado. Hay función todos los jueves y algunas noches de viernes y sábado con cine mexicano, familiar o infantil. Se permiten mascotas con correa y la entrada se compra en taquilla el mismo día.",
+    "description_en": "Cinema under the stars in the Jardín de la Luna garden at Hotel Puerto de Luna in the Hotel Zone: watch the film from woven mats, beanbags or chairs on the lawn, with popcorn, aguas frescas and food from the food park next door. There is a screening every Thursday plus some Friday and Saturday nights with Mexican, family or kids' films. Leashed pets are welcome and tickets are sold at the gate on the day.",
+    "neighborhood": "hotelZone",
+    "address": "Jardín de la Luna, Hotel Puerto de Luna, Av. Francisco Medina Ascencio 2500, Zona Hotelera Norte, 48333 Puerto Vallarta, Jal.",
+    "start_date": "2026-11-12T19:30:00-06:00",
+    "end_date": "2027-05-27T21:30:00-06:00",
+    "recurrence_label": "Cada jueves (y algunos viernes y sábados), de noviembre a mayo",
+    "recurrence_label_en": "Every Thursday (plus some Fridays and Saturdays), November to May",
+    "organizer": "Movie Picnic / Hotel Puerto de Luna",
+    "tags": [
+      "cultura",
+      "familiar"
+    ],
+    "sources": [
+      {
+        "dato": "Temporada 12 nov 2026 – 29 may 2027; todos los jueves y algunos viernes y sábados; 7:30 pm (organizador)",
+        "url": "https://puertodeluna.com/moviepicnic",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Movie Picnic 2026–2027, jueves desde el 12 nov",
+        "url": "https://www.puertovallarta.net/fast-facts/events/movie-picnic-2026-11-12/",
+        "fecha": "verificado por el sitio 2026-10-20"
+      },
+      {
+        "dato": "12.ª temporada desde el 12 nov 2026",
+        "url": "https://www.riotimesonline.com/what-to-do-in-puerto-vallarta-in-november-2026/",
+        "fecha": "2026-10-26"
+      },
+      {
+        "dato": "54 funciones, jueves/viernes/sábado, sin función 24 y 31 dic, dirección",
+        "url": "https://vallartahub.com/en/events/movie-picnic/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: visitpuertovallarta.com/events: \"Start: 11-12-2026 · End: 05-27-2027\", cada jueves en el Jardín de Luna del hotel Puerto de Luna (se usa el cierre del 27 may que da la oficina de turismo). Notas de la investigación: Hora de fin no publicada: se puso 21:30 como estimado (duración de una película). · Precio en conflicto (50 MXN en puertovallarta.net, 70 MXN en Vallartahub): ticket_price queda null. Solo efectivo, en taquilla. · Fin: el organizador dice 29 may 2027; puertovallarta.net dice 27 may 2027. · Instagram: el organizador enlaza @puertodeluna; Vallartahub cita @moviepicnic. · Sin coordenadas: el hotel no aparece en OpenStreetMap."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": 960,
+    "ticket_url": "https://ifcvallarta.org/content.aspx?page_id=22&club_id=241797&module_id=687654",
+    "instagram": null,
+    "latitude": 20.6041646,
+    "longitude": -105.2383436,
+    "is_lgbt_friendly": false,
+    "is_free": false,
+    "slug": "ifc-home-tours-puerto-vallarta-2026-2027",
+    "title": "Home Tours del International Friendship Club",
+    "title_en": "International Friendship Club Home Tours",
+    "description": "Recorrido guiado por casas particulares de Puerto Vallarta que sus dueños abren a visitantes, con arquitectura, jardines, arte y vistas a la bahía. Sale en autobús desde un restaurante del Malecón tras una breve charla y dura unas cuatro horas. Lo organiza el International Friendship Club y lo recaudado apoya su programa de labio y paladar hendido y otras causas locales. Se requiere buena movilidad por calles empinadas.",
+    "description_en": "A guided tour of private Puerto Vallarta homes opened to visitors by their owners, featuring architecture, gardens, art and views over the bay. It leaves by bus from a Malecón restaurant after a short talk and lasts about four hours. It is run by the International Friendship Club, and proceeds support its cleft palate program and other local causes. Good mobility is needed for steep, cobbled streets.",
+    "neighborhood": "zonaRomantica",
+    "address": "Punto de reunión: restaurante The Sea Monkey, Aquiles Serdán 174, en el Malecón, Zona Romántica, Puerto Vallarta, Jal.",
+    "start_date": "2026-11-17T09:15:00-06:00",
+    "end_date": "2027-03-24T13:30:00-06:00",
+    "recurrence_label": "Cada martes y miércoles, de noviembre a marzo",
+    "recurrence_label_en": "Every Tuesday and Wednesday, November to March",
+    "organizer": "International Friendship Club (IFC) Puerto Vallarta",
+    "tags": [
+      "cultura",
+      "arte"
+    ],
+    "sources": [
+      {
+        "dato": "Temporada 17 nov 2026 – 24 mar 2027, martes y miércoles, registro 9:15–9:30, Sea Monkey",
+        "url": "https://www.puertovallarta.net/fast-facts/events/ifc-vallarta-home-tours-2026-11-17/",
+        "fecha": "verificado por el sitio 2026-10-20"
+      },
+      {
+        "dato": "Horario, punto de reunión, precios, venta solo en línea (organizador)",
+        "url": "https://ifcvallarta.org/content.aspx?page_id=22&club_id=241797&module_id=687654",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Coordenadas: OSM node 4087304828 (The Sea Monkey)",
+        "url": "https://www.openstreetmap.org/node/4087304828",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: visitpuertovallarta.com/events: \"Start: 11-17-2026 · End: 03-24-2027\", martes y miércoles. Notas de la investigación: La página del IFC no muestra las fechas 2026–27 (están en 'Dates & Tickets'); las fechas vienen de puertovallarta.net. · Hora de fin estimada (salida 10:00 + ~4 h). · Las casas están sobre todo en el Centro y las colinas; el barrio es el del punto de reunión. Precio: 960 MXN para no socios y 800 MXN para socios del IFC (se guarda el de no socios)."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": 20.7487729,
+    "longitude": -105.3791374,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "la-cruz-market-domingos-2026-2027",
+    "title": "La Cruz Sunday Market en la marina",
+    "title_en": "La Cruz Sunday Market at the marina",
+    "description": "Los domingos la Marina Riviera Nayarit, en La Cruz de Huanacaxtle, se llena con más de ciento setenta puestos de artesanía, textiles, joyería, pan, mariscos y comida preparada, frente a los veleros y con vista a la bahía. Suele haber música en vivo y talleres para niños a media mañana. Es uno de los mercados más concurridos de la Riviera Nayarit, así que conviene llegar temprano y traer efectivo: dentro de la marina no hay cajero.",
+    "description_en": "On Sundays the Marina Riviera Nayarit in La Cruz de Huanacaxtle fills with more than one hundred seventy stalls of crafts, textiles, jewelry, bread, seafood and ready-to-eat food, right by the sailboats with views of the bay. There is usually live music and kids' workshops mid-morning. It is one of the busiest markets on the Riviera Nayarit, so arrive early and bring cash: there is no ATM inside the marina.",
+    "neighborhood": "laCruz",
+    "address": "Marina Riviera Nayarit, Marlin 39-A, La Cruz de Huanacaxtle, Bahía de Banderas, Nay.",
+    "start_date": "2026-12-13T09:00:00-06:00",
+    "end_date": "2027-04-25T14:00:00-06:00",
+    "recurrence_label": "Cada domingo, de noviembre a abril",
+    "recurrence_label_en": "Every Sunday, November to April",
+    "organizer": "La Cruz Market (Marina Riviera Nayarit)",
+    "tags": [
+      "mercado",
+      "comida",
+      "familiar"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'the Sunday market runs 9 a.m.–2 p.m.' en la marina de La Cruz",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Domingos 9:00–14:00, noviembre a abril, Marlin 39-A, más de 200 puestos",
+        "url": "https://turismo.bahiadebanderas.gob.mx/la-cruz-market",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Sitio del mercado: domingos, noviembre a abril, 9–14 h, 170 vendedores, sin cajero en la marina",
+        "url": "https://www.lacruzmarket.com/la-cruz-market.html",
+        "fecha": "consultado 2026-12-10 (sin fecha)"
+      },
+      {
+        "dato": "Coordenadas: OSM way 376743803 (Marina Cruz de Huanacaxtle)",
+        "url": "https://www.openstreetmap.org/way/376743803",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Fecha exacta de apertura 2026 no publicada (antes abría el primer domingo de noviembre); start_date = próximo domingo. Ya funcionaba el 15 nov 2026 según Sol Mexico News. · Fin 'noviembre a abril' sin fecha: se usó el último domingo de abril 2027. · Algunas guías dicen 10:00–14:00. · Instagram @lacruzmarketienda es de su tienda en línea; no se puso."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": "@mercadodelpueblosayulita",
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "mercado-del-pueblo-sayulita-2026-2027",
+    "title": "Mercado del Pueblo de Sayulita",
+    "title_en": "Sayulita Mercado del Pueblo",
+    "description": "Los viernes por la mañana, junto al puente principal de Sayulita, el Mercado del Pueblo reúne a productores de la zona con verdura orgánica, pan, quesos, café, comida casera, plantas y artesanía, con música en vivo. Es un mercado comunitario sin fines de lucro que cumple dieciocho temporadas siguiendo el ciclo de cosecha local. Es buen plan para desayunar antes de ir a la playa y comprar directamente a quien cultiva.",
+    "description_en": "On Friday mornings, next to Sayulita's main bridge, the Mercado del Pueblo brings together local producers with organic vegetables, bread, cheese, coffee, home cooking, plants and crafts, plus live music. It is a not-for-profit community market now in its eighteenth season, following the local growing cycle. It makes a good breakfast stop before the beach and a chance to buy straight from the growers.",
+    "neighborhood": "sayulita",
+    "address": "Calle Revolución 15A (al norte del puente principal, cerca de la plaza), Sayulita, Bahía de Banderas, Nay.",
+    "start_date": "2026-11-06T10:00:00-06:00",
+    "end_date": "2027-05-28T14:00:00-06:00",
+    "recurrence_label": "Cada viernes, de noviembre a mayo",
+    "recurrence_label_en": "Every Friday, November to May",
+    "organizer": "Mercado del Pueblo Sayulita (sin fines de lucro)",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Abre su 18.ª temporada el viernes 6 nov 2026, 10–14 h, de noviembre a mayo",
+        "url": "https://www.sayulitalife.com/sayulero/mercado-del-pueblo-reopens-november-6-for-its-18th-season-in-sayulita/",
+        "fecha": "2026-10-13"
+      },
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'Sayulita's Mercado del Pueblo runs 10 a.m.–2 p.m. on Calle Revolución'",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Sitio oficial: viernes 10–14 h, noviembre a mayo; Instagram",
+        "url": "https://mercadodelpueblo.org/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Calendario municipal: Calle Revolución 15A, viernes 10–14 h",
+        "url": "https://turismo.bahiadebanderas.gob.mx/mercado-del-pueblo-sayulita/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada es la que anunció SayulitaLife el 13 oct 2026 (18.ª temporada, viernes, de noviembre a mayo). Notas de la investigación: Fin 'noviembre a mayo' sin fecha: se usó el último viernes de mayo 2027. El municipio dice noviembre a abril y el título del sitio dice 'hasta marzo'. · Tripadvisor indica que cierra en Semana Santa y Pascua. · Sin coordenadas: en OSM solo está la calle Revolución completa."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": 20.9022802,
+    "longitude": -105.4134053,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "mercado-artesanal-san-pancho-2026-2027",
+    "title": "Mercado artesanal de San Pancho",
+    "title_en": "San Pancho artisan market",
+    "description": "Los martes por la mañana la plaza de San Pancho se llena con más de cien puestos de artesanos, productores y emprendedores del pueblo y de la región: ropa, joyería, cerámica, pan, café, plantas y comida para desayunar ahí mismo. Es un mercado de comunidad, sin prisas, a pocas cuadras de la playa, que muestra el lado artístico y relajado de este pueblo de la Riviera Nayarit.",
+    "description_en": "On Tuesday mornings San Pancho's plaza fills with more than one hundred stalls run by artisans, growers and small makers from the town and the region: clothing, jewelry, ceramics, bread, coffee, plants and food to eat on the spot. It is an unhurried community market a few blocks from the beach that shows the artsy, laid-back side of this Riviera Nayarit town.",
+    "neighborhood": "sanPancho",
+    "address": "Plaza del Sol, entre calles Cuba y México, centro de San Francisco (San Pancho), Bahía de Banderas, Nay.",
+    "start_date": "2026-12-15T09:30:00-06:00",
+    "end_date": "2027-04-27T14:00:00-06:00",
+    "recurrence_label": "Cada martes, de noviembre a abril",
+    "recurrence_label_en": "Every Tuesday, November to April",
+    "organizer": "Artesanos y productores de San Pancho",
+    "tags": [
+      "mercado",
+      "arte",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'San Pancho's artisan market runs 9:30 a.m.–2 p.m.' (martes)",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Martes 9:30–14:00, noviembre a abril, Plaza del Sol, ~115 puestos",
+        "url": "https://turismo.bahiadebanderas.gob.mx/mercado-artesanal-san-pancho/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Coordenadas: OSM way 641339990 (San Francisco plaza)",
+        "url": "https://www.openstreetmap.org/way/641339990",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Fecha de apertura 2026 no publicada; start_date = próximo martes. · Fin 'noviembre a abril' sin fecha: último martes de abril 2027 (una guía dice hasta junio). · Confirmar que 'Plaza del Sol' es la plaza principal que marca OSM."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "riviera-farmers-market-nuevo-vallarta-2026-2027",
+    "title": "Riviera Farmers Market",
+    "title_en": "Riviera Farmers Market",
+    "description": "Cada martes, detrás del Centro Empresarial de Nuevo Vallarta, el Riviera Farmers Market junta cerca de doscientos puestos de productores y artesanos: fruta y verdura, panadería, quesos, carnes, salsas, comida internacional, plantas, ropa y arte. Lleva más de una década y es el mercado semanal más grande de Nuevo Vallarta, cómodo para quien se hospeda en los hoteles de la zona y quiere comprar local.",
+    "description_en": "Every Tuesday, behind the Centro Empresarial in Nuevo Vallarta, the Riviera Farmers Market gathers about two hundred stalls of growers and makers: fruit and vegetables, baked goods, cheese, meats, salsas, international food, plants, clothing and art. It has been running for more than a decade and is the biggest weekly market in Nuevo Vallarta, handy for anyone staying at the nearby resorts who wants to shop local.",
+    "neighborhood": "nuevaVallarta",
+    "address": "Estacionamiento posterior del Centro Empresarial Nuevo Vallarta, Paseo de los Cocoteros 55, Nuevo Vallarta, Bahía de Banderas, Nay.",
+    "start_date": "2026-12-15T09:00:00-06:00",
+    "end_date": "2027-04-27T14:00:00-06:00",
+    "recurrence_label": "Cada martes, de noviembre a abril",
+    "recurrence_label_en": "Every Tuesday, November to April",
+    "organizer": "Riviera Farmers Market",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'the Riviera Farmers Market runs 9 a.m.–2 p.m. behind the Centro Empresarial, Paseo de los Cocoteros 55'",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Cada martes 9:00–14:00, noviembre a abril, ~200 puestos, 12 años",
+        "url": "https://turismo.bahiadebanderas.gob.mx/riviera-farmers-market/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Fecha de apertura 2026 no publicada; start_date = próximo martes. · Fin 'noviembre a abril' sin fecha: último martes de abril 2027. · Sin coordenadas: el Centro Empresarial no aparece en OSM."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": 20.7475957,
+    "longitude": -105.3100914,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "bucerias-farmers-market-miercoles-2026-2027",
+    "title": "Bucerías Farmers Market (Forever Spring)",
+    "title_en": "Bucerías Farmers Market (Forever Spring)",
+    "description": "Los miércoles por la mañana, en el estacionamiento de La Comer sobre Paseo Flamingos, el mercado de productores de Bucerías reúne unos sesenta puestos con verdura y fruta de la región, pan, huevos, quesos, miel, comida preparada y artesanía. Es pequeño y práctico, pensado para hacer la compra de la semana, y muy frecuentado por quienes pasan el invierno en Bucerías y Nuevo Vallarta.",
+    "description_en": "On Wednesday mornings, in the La Comer parking lot on Paseo Flamingos, the Bucerías farmers market brings together some sixty stalls with regional fruit and vegetables, bread, eggs, cheese, honey, prepared food and crafts. It is small and practical, geared to the weekly shop, and popular with people spending the winter in Bucerías and Nuevo Vallarta.",
+    "neighborhood": "bucerías",
+    "address": "Estacionamiento de La Comer, Paseo Flamingos, Bucerías, Bahía de Banderas, Nay.",
+    "start_date": "2026-12-16T09:00:00-06:00",
+    "end_date": "2027-04-28T13:00:00-06:00",
+    "recurrence_label": "Cada miércoles, de noviembre a abril",
+    "recurrence_label_en": "Every Wednesday, November to April",
+    "organizer": "Forever Spring Farmers Market",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'The Bucerías Farmers Market runs 9 a.m.–1 p.m.' (miércoles)",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Miércoles 9:00–13:00, noviembre a abril, estacionamiento de La Comer en Paseo Flamingos, ~60 puestos",
+        "url": "https://turismo.bahiadebanderas.gob.mx/bucerias-farmers-market/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Coordenadas: OSM way 899621906 (La Comer)",
+        "url": "https://www.openstreetmap.org/way/899621906",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Fecha de apertura 2026 no publicada; start_date = próximo miércoles. · Fin 'noviembre a abril' sin fecha: último miércoles de abril 2027. · Nombre 'Forever Spring' y organizador vienen de guías; el municipio no lo nombra. Facebook: facebook.com/foreverspringfarmersmarket. · Las coordenadas son las del supermercado (el mercado está en su estacionamiento)."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "corredor-gastronomico-bucerias-2026-2027",
+    "title": "Corredor Gastronómico de Bucerías",
+    "title_en": "Bucerías Food Corridor market",
+    "description": "Los lunes por la mañana, en la Zona Dorada de Bucerías, una veintena de productores locales instala un pequeño mercado de comida: productos caseros y orgánicos, fruta y verdura fresca, panes, postres y platillos para comer ahí, con música en vivo. Está sobre la calle Lázaro Cárdenas, a pasos de la playa y de las galerías, y es una buena forma de empezar la semana probando sabores de la región.",
+    "description_en": "On Monday mornings in Bucerías' Zona Dorada, some twenty local producers set up a small food market: homemade and organic goods, fresh fruit and vegetables, breads, desserts and dishes to eat on the spot, with live music. It sits on Lázaro Cárdenas street, steps from the beach and the galleries, and is a good way to start the week tasting the flavors of the region.",
+    "neighborhood": "bucerías",
+    "address": "Lázaro Cárdenas 50A, Zona Dorada, Bucerías, Bahía de Banderas, Nay.",
+    "start_date": "2026-12-14T09:00:00-06:00",
+    "end_date": "2027-04-26T14:00:00-06:00",
+    "recurrence_label": "Cada lunes, de noviembre a abril",
+    "recurrence_label_en": "Every Monday, November to April",
+    "organizer": "Productores del Corredor Gastronómico de Bucerías",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: 'Bucerías' Corredor Gastronómico is listed for 9 a.m.–2 p.m.' (lunes)",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Lunes 9:00–14:00, noviembre a abril, Lázaro Cárdenas 50A, ~20 puestos, música en vivo",
+        "url": "https://turismo.bahiadebanderas.gob.mx/corredor-gastronomico-bucerias/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Fecha de apertura 2026 no publicada; start_date = próximo lunes. · Fin 'noviembre a abril' sin fecha: último lunes de abril 2027. · Mercado nuevo (unos dos años) y pequeño; sin coordenadas de OSM para el número 50A."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "mercado-punta-de-mita-sabados-2026-2027",
+    "title": "Mercado de Punta de Mita",
+    "title_en": "Punta de Mita Saturday market",
+    "description": "Los sábados por la mañana, en Corral del Risco, el pueblo de Punta de Mita, se instala un mercado pequeño de artesanos, comerciantes y emprendedores locales frente al Hotel Ancora, sobre la avenida El Anclote. Hay artesanía, ropa de playa, joyería y antojos, a unos pasos de la playa y de los restaurantes de mariscos. Es una parada fácil antes o después de un paseo en lancha o una clase de surf.",
+    "description_en": "On Saturday mornings in Corral del Risco, the village of Punta de Mita, a small market of local artisans, vendors and makers sets up across from Hotel Ancora on El Anclote avenue. You will find crafts, beachwear, jewelry and snacks, a few steps from the beach and the seafood restaurants. It is an easy stop before or after a boat trip or a surf lesson.",
+    "neighborhood": "puntaMita",
+    "address": "Av. El Anclote 22, frente al Hotel Ancora, Corral del Risco, Punta de Mita, Bahía de Banderas, Nay.",
+    "start_date": "2026-12-12T09:00:00-06:00",
+    "end_date": "2027-04-24T14:00:00-06:00",
+    "recurrence_label": "Cada sábado, de noviembre a abril",
+    "recurrence_label_en": "Every Saturday, November to April",
+    "organizer": "Mercado Punta de Mita (artesanos locales)",
+    "tags": [
+      "mercado",
+      "arte"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: Sábado 21 nov 2026: '... and Mercado Punta de Mita' (9 a.m.–2 p.m.)",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Cada sábado, noviembre a abril, Av. El Anclote 22 frente al Hotel Ancora, ~15 puestos",
+        "url": "https://turismo.bahiadebanderas.gob.mx/mercado-artesanal-punta-de-mita/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Calendario municipal general: sábado 9:00–14:00",
+        "url": "https://turismo.bahiadebanderas.gob.mx/mercados-artesanales/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Horario en conflicto: la ficha municipal dice 9:00–16:00 y el calendario general y Sol Mexico News 9:00–14:00; se usó 14:00. · Fecha de apertura 2026 no publicada; start_date = próximo sábado. Fin: último sábado de abril 2027. · Muy pequeño (~15 puestos); evidencia 2026 solo por mención en Sol Mexico News. · Sin coordenadas del número 22 en OSM."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-10",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "quiosco-farmers-market-nuevo-vallarta-2026-2027",
+    "title": "Quiosco Farmers Market",
+    "title_en": "Quiosco Farmers Market",
+    "description": "Los sábados por la mañana, en una plazoleta junto al bulevar Nayarit, el Quiosco Farmers Market reúne a unos sesenta y siete artesanos, productores y emprendedores de la zona de Nuevo Vallarta con fruta, verdura, panadería, comida preparada, plantas y artesanía. Es un mercado de barrio, más local que turístico, útil para hacer la compra del fin de semana en la Riviera Nayarit sin ir hasta Bucerías.",
+    "description_en": "On Saturday mornings, in a small plaza by Nayarit boulevard, the Quiosco Farmers Market brings together some sixty-seven artisans, growers and makers from the Nuevo Vallarta area with fruit, vegetables, baked goods, prepared food, plants and crafts. It is a neighborhood market, more local than touristy, handy for weekend shopping on the Riviera Nayarit without driving to Bucerías.",
+    "neighborhood": "nuevaVallarta",
+    "address": "Villa 5, plazoleta de Blvd. Nayarit y calle José María Morelos, Nuevo Nayarit (Nuevo Vallarta), Bahía de Banderas, Nay.",
+    "start_date": "2026-12-12T09:00:00-06:00",
+    "end_date": "2027-04-24T14:00:00-06:00",
+    "recurrence_label": "Cada sábado, de noviembre a abril",
+    "recurrence_label_en": "Every Saturday, November to April",
+    "organizer": "Quiosco Farmers Market",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Listado de la semana 15–21 nov 2026: Sábado 21 nov 2026: 'Quiosco Farmers Market in Nuevo Nayarit' (9 a.m.–2 p.m.)",
+        "url": "https://www.solmexiconews.com/riviera-nayarit-community-news-events/",
+        "fecha": "2026-11-08 (act. 2026-11-14)"
+      },
+      {
+        "dato": "Sábado 9:00–14:00, noviembre a abril, dirección, ~67 puestos",
+        "url": "https://turismo.bahiadebanderas.gob.mx/quiosco-farmers-market/",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Ubicación poco clara ('Villa 5' en Nuevo Nayarit): confirmar en el navegador que sea Nuevo Vallarta y no otra localidad. · Fecha de apertura 2026 no publicada; start_date = próximo sábado. Fin: último sábado de abril 2027. · Evidencia 2026 solo por mención en Sol Mexico News; sin redes propias encontradas."
+  }
+]

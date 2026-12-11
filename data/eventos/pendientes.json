@@ -205,5 +205,243 @@
     "fuentes": [
       "https://www.puntamita.com/gourmetandgolf/"
     ]
+  },
+  {
+    "is_recurring": true,
+    "verified_at": null,
+    "ticket_price": "600 MXN",
+    "ticket_url": "https://act2pv.com",
+    "instagram": "act2pv",
+    "latitude": 20.6029169,
+    "longitude": -105.2340329,
+    "is_lgbt_friendly": true,
+    "is_free": false,
+    "slug": "best-of-broadway-act2pv-2026-2027",
+    "title": "The Best of Broadway en Act2PV",
+    "title_en": "The Best of Broadway at Act2PV",
+    "description": "Revista musical en inglés con canciones de más de treinta y cinco obras de Broadway, interpretadas en vivo por un elenco de cinco cantantes en el escenario principal de Act2PV, el teatro de la calle Basilio Badillo en la Zona Romántica. Lleva nueve temporadas y se presenta los lunes al atardecer, así que deja tiempo para cenar después en el barrio. El teatro está en un segundo piso sin elevador.",
+    "description_en": "An English-language musical revue with songs from more than thirty-five Broadway shows, performed live by a five-singer cast on the main stage of Act2PV, the theater on Basilio Badillo street in the Romantic Zone. Now in its ninth season, it plays on Monday evenings, leaving time for dinner in the neighborhood afterward. The theater is on a second floor with no elevator.",
+    "neighborhood": "zonaRomantica",
+    "address": "Act2PV, Basilio Badillo 339 esq. Insurgentes, Zona Romántica, 48380 Puerto Vallarta, Jal.",
+    "start_date": "2026-12-14T17:30:00-06:00",
+    "end_date": "2027-05-24T19:30:00-06:00",
+    "recurrence_label": "Cada lunes, de diciembre a mayo",
+    "recurrence_label_en": "Every Monday, December to May",
+    "organizer": "Act2PV",
+    "tags": [
+      "música",
+      "cultura"
+    ],
+    "sources": [
+      {
+        "dato": "Lunes 5:30–7:30 pm, del 14 dic (2026) al 24 may 2027; encabezado 'Nov 2026 – May 2027'",
+        "url": "https://vallartahub.com/en/events/the-best-of-broadway/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Cartelera del teatro: The Best of Broadway, lunes 5:30 pm",
+        "url": "https://act2pv.com",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Listado en la sección de arte y cultura 2026–27 ('Through May 24, 2027')",
+        "url": "https://vallartahub.com/en/events/categories/arts-and-culture/",
+        "fecha": "consultado 2026-12-10"
+      },
+      {
+        "dato": "Coordenadas: OSM way 376661801 (Act 2 Stages)",
+        "url": "https://www.openstreetmap.org/way/376661801",
+        "fecha": "consultado 2026-12-10"
+      }
+    ],
+    "por_comprobar": [
+      "La cartelera de act2pv.com no pone años ni fechas de temporada; las fechas vienen de Vallartahub (agregador).",
+      "Inicio en conflicto: 14 dic 2026 vs 'noviembre 2026' en el mismo listado.",
+      "is_lgbt_friendly=true por estar en la Zona Romántica y su público; no hay fuente explícita."
+    ],
+    "notes": "PENDIENTE (10 dic 2026): solo lo publica un agregador (vallartahub) con fechas; act2pv.com no da años. "
+  },
+  {
+    "is_recurring": true,
+    "verified_at": null,
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "liberacion-tortugas-puerto-vallarta-2026",
+    "title": "Liberación de tortugas marinas",
+    "title_en": "Sea turtle hatchling releases",
+    "description": "De verano a principios de invierno, los campamentos tortugueros y varios hoteles de playa de Puerto Vallarta liberan crías de tortuga golfina al atardecer, cuando la arena se enfría y hay menos depredadores. Los visitantes miran desde detrás de una línea marcada, sin tocar a las crías ni usar flash. Las fechas dependen de cuándo eclosiona cada nido, por eso conviene preguntar el mismo día al campamento o al hotel.",
+    "description_en": "From summer into early winter, turtle camps and several beach hotels in Puerto Vallarta release olive ridley hatchlings at sunset, when the sand cools and there are fewer predators. Visitors watch from behind a marked line, without touching the hatchlings or using flash. Dates depend on when each nest hatches, so it is best to check with the camp or hotel on the day itself.",
+    "neighborhood": "marina",
+    "address": "Campamento Tortuguero Boca de Tomates y hoteles con programa de protección (Marina Vallarta y Zona Hotelera), Puerto Vallarta, Jal.",
+    "start_date": "2026-12-10T18:00:00-06:00",
+    "end_date": "2026-12-31T19:30:00-06:00",
+    "recurrence_label": "Al atardecer, cuando eclosionan nidos, de julio a diciembre",
+    "recurrence_label_en": "At sunset when nests hatch, July to December",
+    "organizer": "Campamento Tortuguero Boca de Tomates, hoteles participantes y Gobierno Municipal de Puerto Vallarta",
+    "tags": [
+      "naturaleza",
+      "familiar"
+    ],
+    "sources": [
+      {
+        "dato": "Inicia la temporada de liberación 2026; al atardecer; Boca de Tomates y hoteles; consultar a cada campamento",
+        "url": "https://vallarta.meridiano.mx/2026/09/11/inicia-la-liberacion-de-tortugas-marinas-en-puerto-vallarta/",
+        "fecha": "2026-09-11"
+      },
+      {
+        "dato": "Temporada empezó; Marina Vallarta con CEMBAB A.C.; reglas para el público",
+        "url": "https://es.outandaboutpv.com/empieza-la-temporada-de-liberacion-de-tortugas-marinas-en-puerto-vallarta/",
+        "fecha": "2026-09-12"
+      },
+      {
+        "dato": "Campamento de Playa Holi lleva ~31 mil crías liberadas desde el 15 jul",
+        "url": "https://vallartaindependiente.com/2026/10/21/campamento-tortuguero-de-playa-holi-libera-cerca-de-31-mil-crias-en-puerto-vallarta/",
+        "fecha": "2026-10-21"
+      },
+      {
+        "dato": "Temporada de julio (o mayo) a diciembre (guía de la ciudad)",
+        "url": "https://www.puertovallarta.net/fast-facts/events/",
+        "fecha": "actualizado 2026-12-01"
+      }
+    ],
+    "por_comprobar": [
+      "No es semanal: depende de la eclosión. Se puso start_date = hoy y end_date = 31 dic 2026 porque la guía de puertovallarta.net da 'julio a diciembre'; ninguna nota de 2026 da fecha de cierre.",
+      "No hay nota de diciembre 2026 que confirme liberaciones esta semana.",
+      "Algunas experiencias de hotel u operador (Ecotours, Bionature) cobran; las del campamento suelen ser gratuitas: confirmar.",
+      "Sin coordenadas: varias sedes."
+    ],
+    "notes": "PENDIENTE (10 dic 2026): no tiene fecha ni sede fija y la temporada termina este mes; ya hay fichas de tours de tortugas. "
+  },
+  {
+    "is_recurring": true,
+    "verified_at": null,
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": null,
+    "longitude": null,
+    "is_lgbt_friendly": false,
+    "is_free": false,
+    "slug": "temporada-ballenas-bahia-de-banderas-2026-2027",
+    "title": "Temporada de avistamiento de ballena jorobada",
+    "title_en": "Humpback whale watching season",
+    "description": "Cada invierno las ballenas jorobadas llegan del Pacífico norte a la Bahía de Banderas para aparearse y tener a sus crías. Durante la temporada oficial salen paseos de observación desde Puerto Vallarta, Nuevo Vallarta, La Cruz de Huanacaxtle y Punta de Mita, y a veces se ven saltos desde la costa. Hay zonas restringidas alrededor de las Islas Marietas y en la franja costera de Punta de Mita al río Ameca para proteger a madres y crías.",
+    "description_en": "Every winter humpback whales travel from the North Pacific to Banderas Bay to mate and give birth. During the official season, whale-watching trips leave from Puerto Vallarta, Nuevo Vallarta, La Cruz de Huanacaxtle and Punta de Mita, and breaches can sometimes be seen from shore. Restricted zones around the Marietas Islands and along the coast from Punta de Mita to the Ameca River protect mothers and calves.",
+    "neighborhood": "marina",
+    "address": "Bahía de Banderas (salidas desde Marina Vallarta, Nuevo Vallarta, La Cruz de Huanacaxtle y Punta de Mita)",
+    "start_date": "2026-12-08T08:00:00-06:00",
+    "end_date": "2027-03-23T18:00:00-06:00",
+    "recurrence_label": "A diario, del 8 de diciembre al 23 de marzo",
+    "recurrence_label_en": "Daily, December 8 to March 23",
+    "organizer": "CONANP (calendario oficial); paseos con operadores autorizados",
+    "tags": [
+      "naturaleza",
+      "familiar"
+    ],
+    "sources": [
+      {
+        "dato": "Temporada 8 dic 2026 – 23 mar 2027, aviso DOF 30 oct 2026, zonas restringidas",
+        "url": "https://tribunademexico.com/inicia-temporada-ballenas-jorobadas/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "dato": "Primeras ballenas de la temporada en la bahía",
+        "url": "https://noticiasal.com.mx/index.php/2026/12/10/las-primeras-ballenas-de-la-temporada-ya-llegaron-a-la-bahia-de-banderas/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "dato": "Temporada 8 dic 2026 – 23 mar 2027 (aviso del 30 oct 2026, vía Milenio)",
+        "url": "https://internetpv.com/events/",
+        "fecha": "actualizado nov 2026"
+      }
+    ],
+    "por_comprobar": [
+      "No es un evento semanal sino una temporada diaria; incluir solo si el calendario acepta temporadas naturales.",
+      "Horas 8:00–18:00 son estimadas (horario diurno de paseos); el aviso no se leyó directamente en el DOF.",
+      "Barrio 'marina' elegido por ser la salida principal; abarca toda la bahía. Los paseos se pagan (sin precio fijo)."
+    ],
+    "notes": "PENDIENTE (10 dic 2026): es una temporada natural, no un evento; está en la guía de ballenas y en las fichas de tours. "
+  },
+  {
+    "nombre": "Bucerías Art Walk (jueves, noviembre a abril, 18:00–21:00, calle Lázaro Cárdenas)",
+    "razon": "Solo guías sin fecha (Beach Please Mexico, Vallarta Lifestyles); artwalkbucerias.com redirige a una guía. Ninguna fuente de oct–dic 2026 anuncia la temporada 2026-2027 y no aparece en el calendario municipal ni en Sol Mexico News de noviembre 2026.",
+    "urls": [
+      "https://beachpleasemexico.com/art-walk-bucerias/",
+      "https://cms.vallartalifestyles.com/bucerias-art-walk-a-tradition-celebrating-local-talent/"
+    ]
+  },
+  {
+    "nombre": "South Side Shuffle (viernes alternos, Basilio Badillo, Zona Romántica)",
+    "razon": "La última temporada publicada es 2025-2026 (21 nov 2025 – 17 abr 2026). internetpv.com (nov 2026) la marca como 'esperada, aún no anunciada' para fines de noviembre 2026.",
+    "urls": [
+      "https://www.puertovallarta.net/news/south-side-shuffle-is-back-in-pvs-romantic-zone/",
+      "https://internetpv.com/events/"
+    ]
+  },
+  {
+    "nombre": "Old Town Farmers Market / Tianguis Cultural (sábados)",
+    "razon": "Solo notas de 2014–2016; el sábado en el Parque Lázaro Cárdenas hoy lo ocupa el Olas Altas Farmers Market. No hay rastro de la temporada 2026-2027; probablemente ya no existe con ese nombre. 'Mercado del Pueblo Viejo' no aparece como nombre oficial.",
+    "urls": [
+      "https://www.vallartadaily.com/puerto-vallarta-news/puerto-vallartas-old-town-farmers-market-returns-saturday-nov-1",
+      "https://visitpuertovallarta.com/blog/the-old-town-farmers-market-tianguis-cultural-puerto-vallartas-favorite-weekend-attraction"
+    ]
+  },
+  {
+    "nombre": "Banda Municipal y danzón en la Plaza de Armas (jueves y domingos, 18:00)",
+    "razon": "El listado del Fideicomiso tiene fechas de 2016. En 2026 solo hay evidencia de una presentación especial (domingo 1 nov 2026, Día de Muertos), no de un programa semanal.",
+    "urls": [
+      "https://visitpuertovallarta.com/events/banda-municipal",
+      "https://tribunadelabahia.com.mx/que-hacer-este-domingo-puerto-vallarta-dia-de-muertos-2026/"
+    ]
+  },
+  {
+    "nombre": "Ballet Folclórico Municipal Xiutla (viernes en Plaza Lázaro Cárdenas, domingos en Los Arcos)",
+    "razon": "Las fuentes del horario semanal son de ~2012 y sin fecha. En 2026 solo hay funciones especiales (6 nov 2026 en el Parque Lázaro Cárdenas, festival de Día de Muertos); no hay programa semanal 2026-2027.",
+    "urls": [
+      "https://pvangels.com/news/807/the-municipal-ballet-xiutla-is-a-100-vallarta-show-and-its-free",
+      "https://www.banderasnews.com/1211/ent-balletxiutlapresentations.htm"
+    ]
+  },
+  {
+    "nombre": "Voladores de Papantla en el Malecón (a diario, ~18:00)",
+    "razon": "El listado del Fideicomiso es de 2017 ('todo el año'); guías de 2026 los mencionan pero sin horario ni temporada. Además es diario y de todo el año, no de temporada.",
+    "urls": [
+      "https://visitpuertovallarta.com/events/papantla-flyers",
+      "https://internetpv.com/malecon/"
+    ]
+  },
+  {
+    "nombre": "La Cruz Downtown Market / Tianguis artesanal (domingos 9:00–14:00, plaza principal de La Cruz de Huanacaxtle)",
+    "razon": "Solo aparece en la ficha municipal, sin temporada ni año; no está en el listado de Sol Mexico News de noviembre 2026.",
+    "urls": [
+      "https://turismo.bahiadebanderas.gob.mx/la-cruz-downtown-market"
+    ]
+  },
+  {
+    "nombre": "Música en vivo semanal en sitios conocidos (jazz en Le Bistro / River Café de Isla Cuale, salsa en La Catrina Cantina, etc.)",
+    "razon": "No se encontró ninguna serie semanal con temporada 2026-2027 publicada; son restaurantes o bares con música casi a diario (mejor como lugar que como evento). 'Music in the Park' de Isla Cuale solo aparece como fechas sueltas.",
+    "urls": [
+      "https://www.lebistropv.com/",
+      "https://www.puertovallarta.net/fast-facts/events/"
+    ]
+  },
+  {
+    "nombre": "Misas o danzas de los domingos en la plaza / Parroquia de Guadalupe",
+    "razon": "No hay programa dominical especial publicado. Lo que sí hay en 2026 son las peregrinaciones anuales a Guadalupe (1–12 dic), que son un evento anual, no semanal.",
+    "urls": [
+      "https://www.riotimesonline.com/what-to-do-in-puerto-vallarta-in-december-2026/"
+    ]
+  },
+  {
+    "nombre": "Otros shows semanales de Act2PV (Motown & Beyond, Dueling Pianos, The Beatles: Now and Then, Monday Musical Mash-Up, etc.)",
+    "razon": "La cartelera de act2pv.com no pone años ni fechas de cierre; solo se incluyó The Best of Broadway porque un agregador publica su temporada 2026-2027.",
+    "urls": [
+      "https://act2pv.com"
+    ]
   }
 ]

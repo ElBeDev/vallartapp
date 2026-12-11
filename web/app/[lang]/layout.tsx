@@ -30,6 +30,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[lang]'>): Prom
     openGraph: { type: 'website', locale: lang === 'en' ? 'en_US' : 'es_MX', alternateLocale: lang === 'en' ? 'es_MX' : 'en_US', siteName: SITE_NAME, images: ['/fotos/vallarta-aerea.jpg'] },
     twitter: { card: 'summary_large_image' },
     alternates: alternates(lang, '/'),
+    // Bing Webmaster Tools (10 dic 2026): verificación por etiqueta meta. No la quites: Bing la revisa de vez en cuando.
+    verification: { other: { 'msvalidate.01': 'BE9BCE65316BD46A7B16FB785A2752DF' } },
   };
 }
 

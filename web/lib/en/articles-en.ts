@@ -801,6 +801,97 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
     ],
     relatedTitle: 'Car and motorcycle rentals',
   },
+  'supermercados-farmacias-y-emergencias': {
+    "slug": "groceries-pharmacies-and-emergencies",
+    "kicker": "Plan your trip",
+    "title": "Groceries, pharmacies and emergencies in Puerto Vallarta",
+    "description": "Where to shop for groceries, 24-hour pharmacies, hospitals with ERs, emergency numbers, SIM cards, water and tipping in Puerto Vallarta and the Riviera Nayarit.",
+    "blocks": [
+      {
+        "p": [
+          "The practical side for anyone staying in a condo or a rental: where to shop, what to do if someone gets sick, and what to know about money, phones and water. Branches and services come from each chain's and hospital's own website (checked in December 2026); hours change, so check before you go."
+        ]
+      },
+      {
+        "h": "Supermarkets",
+        "p": [
+          "The Zona Romántica has no big supermarket: people shop at the Emiliano Zapata neighborhood market, fruit stands and corner stores. Puerto Vallarta's large stores are along Francisco Villa and Francisco Medina Ascencio avenues, between Fluvial and the North Hotel Zone, 15 to 20 minutes by taxi from downtown."
+        ],
+        "list": [
+          "Fluvial and the Hotel Zone: La Comer Vallarta Fluvial (Av. Francisco Villa 1285), Costco (Fluvial 134), Walmart Supercenter (Av. Francisco Villa 1526 and Blvd. Francisco Medina Ascencio 2900), Sam's Club (Medina Ascencio 2880, members only) and Soriana Híper (Plaza Caracol and Pitillal).",
+          "Marina Vallarta: Soriana Híper Vallarta Marina, on Medina Ascencio.",
+          "Nuevo Vallarta and Bahía de Banderas: Walmart Supercenter (Av. Tepic 430) and Sam's Club (Federal Highway 200).",
+          "Bucerías (Flamingos): La Comer Nuevo Vallarta and Soriana Híper, facing each other on Highway 200 just south of town.",
+          "La Cruz, Punta de Mita, Sayulita and San Pancho have no chain supermarkets: there are mini-markets, fruit stands and the weekly farmers markets. For a big shop, the closest stores are in Bucerías."
+        ],
+        "tip": "The Saturday market in Olas Altas, the Friday one in Sayulita and the Sunday one in La Cruz have bread, fruit, vegetables and prepared food. They're in the events calendar."
+      },
+      {
+        "h": "24-hour pharmacies",
+        "p": [
+          "Farmacias Guadalajara lists which of its branches are open 24 hours. In the tourist areas:"
+        ],
+        "list": [
+          "Zona Romántica: Insurgentes 261.",
+          "Downtown: Benito Juárez 569.",
+          "Hotel Zone: Blvd. Francisco Medina Ascencio 1951 and 2940 (the latter near the Marina).",
+          "Fluvial: Av. Fluvial 213 and Francisco Villa 1300.",
+          "Nuevo Vallarta: Blvd. Nayarit 31.",
+          "Bucerías (Flamingos): Compostela–Puerto Vallarta Federal Highway 598.",
+          "Sayulita, San Pancho, La Cruz and Punta de Mita have no Farmacias Guadalajara; local pharmacies keep shorter hours. At night, the closest one is in Bucerías."
+        ]
+      },
+      {
+        "h": "Hospitals with emergency rooms",
+        "list": [
+          "Hospital CMQ City Center, in the Zona Romántica: ER open 24 hours.",
+          "Hospital CMQ Premiere, Av. Francisco Villa 1749: ER open 24 hours.",
+          "Hospital CMQ Riviera Nayarit: ER open 24 hours.",
+          "Hospiten Puerto Vallarta (formerly Amerimed), Blvd. Francisco Medina Ascencio 3970, in the Marina: private hospital with an emergency department.",
+          "Public: the IMSS General Hospital 42 (Medina Ascencio and Melchor Ocampo) and the Puerto Vallarta Regional Hospital, run by the Jalisco health department. Both have emergency rooms."
+        ],
+        "tip": "Private hospitals ask for payment or a card guarantee on admission. If you have travel insurance, call your insurer first: many have agreements with local hospitals."
+      },
+      {
+        "h": "Emergency numbers",
+        "list": [
+          "911: police, ambulance and fire anywhere in Mexico. It works even if your line isn't registered.",
+          "078: the Tourism Ministry's Green Angels, free roadside help and guidance for travelers.",
+          "089: anonymous tip line, free and 24 hours.",
+          "Profeco (consumer complaints): 800 468 8722."
+        ]
+      },
+      {
+        "h": "SIM cards",
+        "p": [
+          "Since January 9, 2026, every new phone line in Mexico has to be registered with an ID; foreigners register with a valid passport. Unregistered lines can only call emergency numbers. If you use your carrier's roaming or a foreign eSIM, you don't need to register anything.",
+          "Telcel has two customer service centers in Puerto Vallarta: at the Galerías Vallarta mall and at Blvd. Francisco Medina Ascencio 1720. Bring your passport."
+        ]
+      },
+      {
+        "h": "Water",
+        "p": [
+          "Puerto Vallarta's water utility (SEAPAL) has its network's water certified as safe, but water passes through each building's rooftop tanks and cisterns before it reaches the tap. For drinking, use bottled, jug (garrafón) or filtered water: ask your hotel or host. The 20-liter jugs are sold at supermarkets and water purifiers, and many will deliver."
+        ]
+      },
+      {
+        "h": "ATMs and money",
+        "list": [
+          "Use ATMs inside banks or shopping centers, in well-lit places.",
+          "The ATM has to show its fee on screen before you confirm.",
+          "Don't accept help from strangers at the ATM, even if they offer to \"clean\" your card.",
+          "If a card terminal or ATM offers to charge you in your home currency, choose pesos.",
+          "Exchange money at banks or established exchange houses, never on the street."
+        ]
+      },
+      {
+        "h": "Tipping",
+        "p": [
+          "In Mexico tips are voluntary: Profeco, the consumer protection agency, reminds businesses that they can't demand a tip, set the amount or add it without your consent. The custom in restaurants and bars is 10 to 15% for good service. Check that the bill doesn't already include a service charge."
+        ]
+      }
+    ]
+  },
   consejos: {
     slug: 'travel-tips',
     kicker: 'Plan your trip',

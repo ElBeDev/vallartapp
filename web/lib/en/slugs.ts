@@ -36,6 +36,7 @@ export const ARTICLE_SLUGS_EN: Record<'guias' | 'rutas' | 'planea', Record<strin
     traslados: 'airport-transfers',
     moverse: 'getting-around',
     consejos: 'travel-tips',
+    'supermercados-farmacias-y-emergencias': 'groceries-pharmacies-and-emergencies',
   },
 };
 
