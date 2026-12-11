@@ -1,6 +1,6 @@
 # VallartApp / Vallarta Mágico — Registro del proyecto
 
-Última actualización: 10 de diciembre de 2026.
+Última actualización: 10 de diciembre de 2026 (noche).
 
 Este archivo es el registro de todo lo que hay en el proyecto: qué piezas lo forman, dónde vive cada una, cómo se conectan, qué está hecho, qué falta y las decisiones tomadas. Si algo cambia, se actualiza aquí.
 
@@ -104,8 +104,8 @@ Paleta (`web/app/globals.css`): arena `#f6f4ef` (fondo), noche `#0e1a2b` (texto/
 | `/destinos`, `/destinos/[slug]` | 23 destinos en 6 regiones (Puerto Vallarta, Nayarit sur, Nayarit norte, Solo en lancha, Islas Marietas, Sierra) | Editorial (`lib/destinations.ts`) + lugares y eventos de esa zona |
 | `/que-hacer`, `/que-hacer/[categoria]` | 9 categorías con filtro por destino | Base (`listings`) |
 | `/lugar/[slug]` | Ficha de cada lugar: fotos, info, mapa, botones de reserva | Base |
-| `/eventos`, `/eventos/[slug]` | Calendario por mes | Base (`events`) |
-| `/guias`, `/guias/[slug]` | 6 artículos + 6 guías por perfil | Editorial (`lib/articles.ts`) + lugares relacionados |
+| `/eventos`, `/eventos/[slug]` | Calendario por mes y sección "Cada semana y cada temporada" para lo que se repite (mercados, Art Walk) | Base (`events`), cargada desde `data/eventos/` con `cargar_eventos.mjs` (10 dic 2026) |
+| `/guias`, `/guias/[slug]` | Artículos (entre ellos Dónde comer y Vida nocturna, que enlazan a cada ficha con `blocks[].places`) y guías por perfil | Editorial (`lib/articles.ts`) + lugares relacionados |
 | `/rutas`, `/rutas/[slug]` | 4 rutas con paradas | Editorial |
 | `/planea`, `/planea/[slug]` | Cómo llegar, traslados del aeropuerto, cuándo ir (tabla de clima), moverse, consejos | Editorial |
 | `/mapa` | Mapa con destinos y todos los lugares | MapLibre + OpenFreeMap (gratis, sin llave) |
@@ -302,8 +302,10 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 - [ ] Quitar `puertovallartamagico.com` y `vallartamagico.tech` de la cuenta de Vercel (Vercel → Domains). El CLI pide que lo apruebe una persona. No afecta el tráfico: el DNS ya apunta al VPS.
 - [x] `AppConfig.webBaseURL` → `https://panel.puertovallartamagico.com` en el código (falta la versión nueva y la URL de privacidad y soporte en App Store Connect).
 - [x] Afiliados: Booking, Suntransfers, Expedia, Civitatis, GetYourGuide y Viator cobrando (7 dic 2026). Falta Discover Cars (pendiente en CJ). Ver [`web/plan-afiliados.md`](web/plan-afiliados.md).
-- [ ] Analítica (Umami como en Tequis) y conteo de clics en `/ir/` y `/reservar`.
-- [ ] Bing Webmaster con el sitemap (Search Console ya lo tiene desde el 9 dic 2026).
+- [x] Analítica (10 dic 2026): visitas con **Umami** en `https://panel.puertovallartamagico.com/stats` (contenedor en el VPS; la contraseña de `admin` está en `/etc/vallarta/umami-admin`: cámbiala) y **clics de salida** en la tabla `clicks`, que se ven en el panel → Clics. Detalle: [`web/analitica.md`](web/analitica.md).
+- [x] Bing Webmaster: sitio verificado con la etiqueta meta `msvalidate.01` (en `app/[lang]/layout.tsx`, no quitarla) y sitemap enviado el 10 dic 2026.
+- [x] **Eventos reales** (10 dic 2026): los 6 del seed (inventados) quedaron ocultos (`is_public = false`, respaldo en `/var/backups/vallarta/events-seed-20261210.json`, se borra a los 14 días con el resto). Cargados 35 eventos corroborados en el navegador: 22 con fecha (de las Fiestas Guadalupanas a la Banderas Bay Regatta) y 13 que se repiten (Art Walk, Art & Market de la Marina, mercados de Olas Altas, La Cruz, Sayulita, San Pancho, Bucerías, Nuevo Vallarta y Punta de Mita, Movie Picnic, Home Tours). Base: columnas `slug`, `*_es`, `*_en` y `verified_at` en `events` (`supabase/schema/2026-12-10-eventos.sql`); `title`/`description` siguen en inglés para la app. Pendientes con la razón en `data/eventos/pendientes.json` (Vallarta Pride 2027, carnaval, Semana Santa… sin fecha publicada todavía). **Hay que sumar eventos cada mes** (`data/eventos/LEEME.md`).
+- [x] Guías nuevas (10 dic 2026): Dónde comer, Vida nocturna y Supermercados, farmacias y emergencias (en "Planea"), en los dos idiomas y en el menú.
 - [x] Versión en inglés de todo el sitio (6 dic 2026).
 - [ ] Revisar las traducciones con alguien nativo, sobre todo las guías que más visitas reciban.
 - [ ] Logo definitivo (el actual es provisional: sol poniéndose en el mar).
