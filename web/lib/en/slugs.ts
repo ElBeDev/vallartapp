@@ -21,6 +21,8 @@ export const ARTICLE_SLUGS_EN: Record<'guias' | 'rutas' | 'planea', Record<strin
     'vallarta-lgbt': 'gay-puerto-vallarta',
     'vallarta-con-poco-presupuesto': 'puerto-vallarta-on-a-budget',
     'luna-de-miel': 'puerto-vallarta-honeymoon',
+    'donde-comer-en-puerto-vallarta': 'where-to-eat-in-puerto-vallarta',
+    'vida-nocturna-en-puerto-vallarta': 'puerto-vallarta-nightlife',
   },
   rutas: {
     'puerto-vallarta-en-3-dias': 'puerto-vallarta-in-3-days',

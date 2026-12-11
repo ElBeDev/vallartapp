@@ -1,0 +1,50 @@
+# Analítica del sitio: visitas (Umami) y clics de salida
+
+Desde el 10 dic 2026 puertovallartamagico.com cuenta dos cosas, las dos en nuestro VPS y sin cookies:
+
+1. **Visitas** a las páginas, con **Umami 3.5.1** (código abierto, como en Tequis Mágico).
+2. **Clics de salida**: cada botón que manda a Booking, Viator, WhatsApp, etc., en nuestra propia base.
+
+Por qué así y no Google Analytics: no hace falta banner de cookies, no se guarda la IP y los datos se quedan en nuestro servidor. Está explicado en el aviso de privacidad (`/privacidad`, ES y EN).
+
+## Visitas: Umami
+
+| Qué | Dónde |
+| --- | --- |
+| Tablero | **https://panel.puertovallartamagico.com/stats** (usuario `admin`; la contraseña la generó el servidor y está en `/etc/vallarta/umami-admin`, `chmod 600`: léela con `ssh vps cat /etc/vallarta/umami-admin` y cámbiala en Umami → Configuración → Perfil) |
+| Código | `/opt/vallarta-umami/src` en el VPS (tag `v3.5.1` de github.com/umami-software/umami) |
+| Imagen | `vallarta-umami:v3.5.1`, construida en el VPS con `--build-arg BASE_PATH=/stats` (la imagen oficial no acepta otra ruta y un subdominio nuevo pedía tocar el DNS) |
+| Contenedor | `vallarta-umami` (Docker, `--restart unless-stopped`), en la red `vallarta-backend_default` y publicado solo en `127.0.0.1:3020` |
+| Base | Base `umami` con usuario `umami` en el mismo Postgres del backend (contenedor `db`) |
+| Variables | `/etc/vallarta/umami.env` (`chmod 600`): `DATABASE_URL` y `APP_SECRET`. Nunca en el repo |
+| nginx | `location /stats` en el bloque de `panel.puertovallartamagico.com` (`scripts/vps/nginx-vallarta.conf`) → `127.0.0.1:3020` |
+| Sitio en Umami | "Vallarta Mágico" (`puertovallartamagico.com`). Su `website_id` es público (va en el HTML) y está en `NEXT_PUBLIC_UMAMI_WEBSITE_ID` de `/etc/vallarta/web.env` |
+| Script | `<head>` de `web/app/[lang]/layout.tsx`, solo si hay `NEXT_PUBLIC_UMAMI_WEBSITE_ID`. Con `data-domains` (no cuenta en local) y `data-do-not-track="true"` |
+
+### Actualizar Umami
+
+```bash
+ssh vps
+cd /opt/vallarta-umami/src && git fetch --depth 1 origin tag vX.Y.Z && git checkout vX.Y.Z
+nice -n 19 docker build --build-arg BASE_PATH=/stats -t vallarta-umami:vX.Y.Z .
+docker rm -f vallarta-umami
+docker run -d --name vallarta-umami --restart unless-stopped --network vallarta-backend_default \
+  -p 127.0.0.1:3020:3000 --env-file /etc/vallarta/umami.env vallarta-umami:vX.Y.Z
+```
+
+La compilación tarda varios minutos y usa memoria: hazla con `nice` para no estorbar a Suki. Las migraciones de la base corren solas al arrancar el contenedor.
+
+## Clics de salida
+
+| Qué | Dónde |
+| --- | --- |
+| Tabla | `public.clicks` (`supabase/schema/2026-12-10-clics.sql`, sección 9 de `vps-schema.sql`): `kind` (`lugar`, `enlace`, `buscador`), `target` (slug, clave del enlace o destino), `channel` (booking, viator, whatsapp…), `ref_code`, `src` (página de origen), `lang`, `created_at` |
+| Quién escribe | La web, con la llave `anon`, desde `/ir/<lugar>/<canal>`, `/ir/x/<clave>` y `/reservar` (`web/lib/clics.ts`). Solo puede **insertar**; la escritura va en `after()`, cuando la redirección ya salió |
+| Quién lee | Solo admins: página **Clics** del panel (`/clics`, últimos 30 días) o SQL en el contenedor `db` |
+| Qué no se guarda | IP, cookies, navegador o cualquier dato de la persona. Los bots y los prefetch del navegador no se cuentan |
+
+El `ref_code` de la ficha también va en el `sid` de cada plataforma, así que los clics del panel se pueden cruzar con las comisiones de cada programa.
+
+## Respaldo
+
+El respaldo diario del backend (`/var/backups/vallarta`) incluye la tabla `clicks` porque está en la base `postgres`. Desde el 10 dic 2026 también guarda la base `umami` (`umami-<fecha>.dump`).

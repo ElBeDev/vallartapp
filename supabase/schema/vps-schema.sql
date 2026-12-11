@@ -101,7 +101,18 @@ ALTER TABLE public.events
   ADD COLUMN IF NOT EXISTS is_recurring     boolean DEFAULT false,
   ADD COLUMN IF NOT EXISTS recurrence_label text,
   ADD COLUMN IF NOT EXISTS created_at       timestamptz DEFAULT now(),
-  ADD COLUMN IF NOT EXISTS updated_at       timestamptz DEFAULT now();  -- lo manda el panel
+  ADD COLUMN IF NOT EXISTS updated_at       timestamptz DEFAULT now(),  -- lo manda el panel
+  -- Desde el 10 dic 2026 (2026-12-10-eventos.sql): slug estable, textos en inglés y verificación.
+  -- title, description y recurrence_label son los de la app (en inglés); la web usa *_es y *_en.
+  ADD COLUMN IF NOT EXISTS slug                text,
+  ADD COLUMN IF NOT EXISTS title_es            text,
+  ADD COLUMN IF NOT EXISTS title_en            text,
+  ADD COLUMN IF NOT EXISTS description_es      text,
+  ADD COLUMN IF NOT EXISTS description_en      text,
+  ADD COLUMN IF NOT EXISTS recurrence_label_es text,
+  ADD COLUMN IF NOT EXISTS recurrence_label_en text,
+  ADD COLUMN IF NOT EXISTS verified_at         date;
+CREATE UNIQUE INDEX IF NOT EXISTS events_slug_key ON public.events (slug) WHERE slug IS NOT NULL;
 
 -- ── profiles: un renglón por usuario. Lo crea la app (AuthService.ensureProfile, upsert),
 --    no un trigger. Favoritos en saved_listing_ids; premium_* y is_business_owner solo los pone un admin.
@@ -802,6 +813,35 @@ BEGIN
     GRANT ALL ON TABLE public.listing_links TO postgres;
   END IF;
 END $$;
+
+
+-- ============================================================================
+-- 9. CLICS (10 dic 2026): salidas de la web por /ir/ y /reservar (web/lib/clics.ts).
+--    La web solo inserta; leen los admins. (La sección 8, eventos, está en la tabla events.)
+-- ============================================================================
+CREATE TABLE IF NOT EXISTS public.clicks (
+  id         bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  kind       text NOT NULL CHECK (kind IN ('lugar', 'enlace', 'buscador')),
+  target     text NOT NULL CHECK (length(target) BETWEEN 1 AND 120),  -- slug del lugar, clave del enlace o destino del buscador
+  channel    text CHECK (length(channel) <= 40),                      -- booking, viator, whatsapp, web… (o la plataforma del enlace)
+  ref_code   text CHECK (length(ref_code) <= 20),                     -- VM-H001 (solo lugares)
+  src        text CHECK (length(src) <= 80),                          -- página de donde salió el clic
+  lang       text CHECK (lang IN ('es', 'en'))
+);
+CREATE INDEX IF NOT EXISTS idx_clicks_created_at ON public.clicks (created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_clicks_target     ON public.clicks (kind, target);
+
+ALTER TABLE public.clicks ENABLE ROW LEVEL SECURITY;
+GRANT INSERT ON public.clicks TO anon, authenticated;
+GRANT SELECT ON public.clicks TO authenticated;
+REVOKE UPDATE, DELETE ON public.clicks FROM anon, authenticated;
+
+DROP POLICY IF EXISTS clicks_insert ON public.clicks;
+CREATE POLICY clicks_insert ON public.clicks FOR INSERT TO anon, authenticated WITH CHECK (created_at > now() - interval '1 minute');
+DROP POLICY IF EXISTS clicks_admin_read ON public.clicks;
+CREATE POLICY clicks_admin_read ON public.clicks FOR SELECT TO authenticated USING (public.is_admin());
+GRANT ALL ON TABLE public.clicks TO service_role;
 
 
 -- PostgREST vuelve a leer el esquema al confirmar.

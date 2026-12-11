@@ -6,7 +6,7 @@ import { createClient } from '@/lib/supabase/client'
 import { useRouter } from 'next/navigation'
 import {
   LayoutDashboard, MapPin, Calendar, Users,
-  Bell, LogOut, Menu, X, Building2
+  Bell, LogOut, Menu, X, Building2, MousePointerClick
 } from 'lucide-react'
 import { useState } from 'react'
 import { cn } from '@/lib/utils'
@@ -19,6 +19,7 @@ const navItems = [
   { href: '/events',            label: 'Events',          icon: Calendar },
   { href: '/business-owners',  label: 'Business Owners', icon: Building2 },
   { href: '/notifications',    label: 'Notifications',   icon: Bell },
+  { href: '/clics',             label: 'Clics',           icon: MousePointerClick },
 ]
 
 export default function Sidebar() {

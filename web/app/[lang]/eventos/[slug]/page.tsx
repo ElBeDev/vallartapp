@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CalendarDays, MapPin, Ticket, User } from 'lucide-react';
 import { PageHero } from '@/components/PageHero';
-import { getEvents } from '@/lib/data';
+import { eventText, getEvents } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { alternates, href, langOf, LOCALE, tr } from '@/lib/i18n';
 import { SITE_URL } from '@/lib/site';
@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/eventos/[s
   const lang = langOf(p);
   const e = await getEvent(p.slug);
   if (!e) return { title: lang === 'en' ? 'Event not found' : 'Evento no encontrado' };
-  return { title: e.title, description: excerpt(e.description, 155), alternates: alternates(lang, `/eventos/${e.slug}`) };
+  const text = eventText(e, lang);
+  return { title: text.title, description: excerpt(text.description, 155), alternates: alternates(lang, `/eventos/${e.slug}`) };
 }
 
 export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[slug]'>) {
@@ -29,7 +30,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
   const e = await getEvent(p.slug);
   if (!e) notFound();
   const dest = e.destination ? destinationBySlug(e.destination, lang) : undefined;
-  const when = e.recurrence ?? formatDate(e.start, { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }, lang);
+  const text = eventText(e, lang);
+  const when = text.recurrence ?? formatDate(e.start, { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }, lang);
 
   return (
     <>
@@ -39,19 +41,19 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Event',
-            name: e.title,
-            description: e.description || undefined,
+            name: text.title,
+            description: text.description || undefined,
             startDate: e.start,
             endDate: e.end ?? undefined,
             url: `${SITE_URL}${href(lang, `/eventos/${e.slug}`)}`,
             image: e.photos.length ? e.photos : undefined,
             location: { '@type': 'Place', name: dest?.name ?? 'Puerto Vallarta', address: e.address ?? dest?.name ?? 'Puerto Vallarta, Jalisco' },
             organizer: e.organizer ? { '@type': 'Organization', name: e.organizer } : undefined,
-            isAccessibleForFree: e.isFree,
+            isAccessibleForFree: e.isFree ?? undefined,
           }),
         }}
       />
-      <PageHero lang={lang} photoKey={dest?.photo ?? 'malecon-atardecer'} kicker={t('Evento', 'Event')} title={e.title} crumbs={[{ label: t('Eventos', 'Events'), href: '/eventos' }]} />
+      <PageHero lang={lang} photoKey={dest?.photo ?? 'malecon-atardecer'} kicker={t('Evento', 'Event')} title={text.title} crumbs={[{ label: t('Eventos', 'Events'), href: '/eventos' }]} />
       <div className="wrap grid gap-12 py-14 lg:grid-cols-[1fr_360px]">
         <div>
           {e.photos[0] && (
@@ -59,7 +61,7 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             <img src={e.photos[0]} alt="" className="mb-8 aspect-[16/9] w-full rounded-[var(--radius-xl2)] object-cover" />
           )}
           <div className="prose-vm">
-            {e.description.split(/\n+/).map((para, i) => (
+            {text.description.split(/\n+/).map((para, i) => (
               <p key={i} className="!text-lg">
                 {para}
               </p>
@@ -83,10 +85,12 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
               <span>{e.organizer}</span>
             </p>
           )}
-          <p className="flex gap-3">
-            <Ticket aria-hidden className="h-5 w-5 shrink-0 text-mango-2" />
-            <span>{e.isFree ? t('Entrada libre', 'Free entry') : e.ticketPrice ? `${t('Desde', 'From')} $${e.ticketPrice.toLocaleString(LOCALE[lang])} MXN` : t('Con boleto', 'Ticketed')}</span>
-          </p>
+          {e.isFree !== null && (
+            <p className="flex gap-3">
+              <Ticket aria-hidden className="h-5 w-5 shrink-0 text-mango-2" />
+              <span>{e.isFree ? t('Entrada libre', 'Free entry') : e.ticketPrice ? `${t('Desde', 'From')} $${e.ticketPrice.toLocaleString(LOCALE[lang])} MXN` : t('Con boleto', 'Ticketed')}</span>
+            </p>
+          )}
           {e.ticketUrl && (
             <a href={e.ticketUrl} target="_blank" rel="noopener" className="btn w-full">
               {t('Comprar boletos', 'Buy tickets')}

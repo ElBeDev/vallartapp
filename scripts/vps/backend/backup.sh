@@ -8,6 +8,10 @@ mkdir -p "$DEST"
 cd /opt/vallarta-backend
 # Base completa (incluye auth y storage), comprimida.
 docker compose exec -T db pg_dump -U supabase_admin -d postgres -Fc > "$DEST/db-$STAMP.dump"
+# Estadísticas de Umami (base aparte, docs/web/analitica.md), si existe.
+if docker compose exec -T db psql -U supabase_admin -d postgres -Atc "select 1 from pg_database where datname = 'umami'" | grep -q 1; then
+  docker compose exec -T db pg_dump -U supabase_admin -d umami -Fc > "$DEST/umami-$STAMP.dump"
+fi
 # Fotos subidas al Storage.
 tar -czf "$DEST/storage-$STAMP.tar.gz" -C volumes storage
 # Secretos y configuración (permisos 600 en la carpeta).

@@ -29,8 +29,11 @@ export default function EventForm({ initialData, isEdit = false }: EventFormProp
   const [tagInput, setTagInput] = useState('')
 
   const [form, setForm] = useState({
-    title:            (initialData?.title as string)           ?? '',
-    description:      (initialData?.description as string)     ?? '',
+    // Español e inglés (dic 2026). title / description / recurrence_label (los de la app) se calculan al guardar.
+    title_es:         (initialData?.title_es as string)        ?? (initialData?.title as string) ?? '',
+    title_en:         (initialData?.title_en as string)        ?? (initialData?.title as string) ?? '',
+    description_es:   (initialData?.description_es as string)  ?? (initialData?.description as string) ?? '',
+    description_en:   (initialData?.description_en as string)  ?? (initialData?.description as string) ?? '',
     neighborhood:     (initialData?.neighborhood as string)    ?? 'centro',
     address:          (initialData?.address as string)         ?? '',
     latitude:         String(initialData?.latitude             ?? '20.6534'),
@@ -42,7 +45,8 @@ export default function EventForm({ initialData, isEdit = false }: EventFormProp
     instagram:        (initialData?.instagram as string)       ?? '',
     ticket_price:     String(initialData?.ticket_price         ?? ''),
     ticket_url:       (initialData?.ticket_url as string)      ?? '',
-    recurrence_label: (initialData?.recurrence_label as string) ?? '',
+    recurrence_label_es: (initialData?.recurrence_label_es as string) ?? (initialData?.recurrence_label as string) ?? '',
+    recurrence_label_en: (initialData?.recurrence_label_en as string) ?? (initialData?.recurrence_label as string) ?? '',
     is_public:        Boolean(initialData?.is_public           ?? true),
     is_free:          Boolean(initialData?.is_free             ?? true),
     is_featured:      Boolean(initialData?.is_featured         ?? false),
@@ -65,10 +69,14 @@ export default function EventForm({ initialData, isEdit = false }: EventFormProp
   }
 
   const handleSave = async () => {
-    if (!form.title.trim()) { toast.error('Title is required'); return }
+    if (!form.title_es.trim() && !form.title_en.trim()) { toast.error('Title is required'); return }
     setSaving(true)
     const payload = {
       ...form,
+      // La app lee title, description y recurrence_label (en inglés, como las fichas); la web, *_es y *_en.
+      title:            form.title_en.trim() || form.title_es.trim(),
+      description:      form.description_en.trim() || form.description_es.trim(),
+      recurrence_label: form.recurrence_label_en.trim() || form.recurrence_label_es.trim(),
       latitude:     parseFloat(form.latitude)  || 20.6534,
       longitude:    parseFloat(form.longitude) || -105.2253,
       ticket_price: form.ticket_price ? parseFloat(form.ticket_price) : null,
@@ -110,13 +118,23 @@ export default function EventForm({ initialData, isEdit = false }: EventFormProp
       {/* Basic */}
       <section className="bg-white rounded-xl border p-6 shadow-sm space-y-4">
         <h2 className="font-semibold text-slate-800 text-lg">Event Details</h2>
-        <div>
-          <Label>Title *</Label>
-          <Input value={form.title} onChange={set('title')} placeholder="Vallarta Pride 2026" className="mt-1.5" />
+        <div className="grid grid-cols-2 gap-4">
+          <div>
+            <Label>Título (español) *</Label>
+            <Input value={form.title_es} onChange={set('title_es')} placeholder="Fiestas de la Virgen de Guadalupe" className="mt-1.5" />
+          </div>
+          <div>
+            <Label>Title (English)</Label>
+            <Input value={form.title_en} onChange={set('title_en')} placeholder="Our Lady of Guadalupe Festival" className="mt-1.5" />
+          </div>
         </div>
         <div>
-          <Label>Description</Label>
-          <Textarea value={form.description} onChange={set('description')} rows={4} placeholder="Describe this event..." className="mt-1.5" />
+          <Label>Descripción (español)</Label>
+          <Textarea value={form.description_es} onChange={set('description_es')} rows={4} placeholder="La que sale en la web en español" className="mt-1.5" />
+        </div>
+        <div>
+          <Label>Description (English)</Label>
+          <Textarea value={form.description_en} onChange={set('description_en')} rows={4} placeholder="Shown on the English site and in the app" className="mt-1.5" />
         </div>
         <div className="grid grid-cols-2 gap-4">
           <div>
@@ -146,7 +164,8 @@ export default function EventForm({ initialData, isEdit = false }: EventFormProp
           <div><Label>Instagram</Label><Input value={form.instagram} onChange={set('instagram')} placeholder="@handle" className="mt-1.5" /></div>
           <div><Label>Ticket URL</Label><Input value={form.ticket_url} onChange={set('ticket_url')} placeholder="https://tickets.com" className="mt-1.5" /></div>
           <div><Label>Ticket Price (MXN)</Label><Input value={form.ticket_price} onChange={set('ticket_price')} type="number" min="0" placeholder="0 = Free" className="mt-1.5" /></div>
-          <div><Label>Recurrence Label</Label><Input value={form.recurrence_label} onChange={set('recurrence_label')} placeholder="Annual / Monthly / Weekly" className="mt-1.5" /></div>
+          <div><Label>Se repite (español)</Label><Input value={form.recurrence_label_es} onChange={set('recurrence_label_es')} placeholder="Cada miércoles, de octubre a mayo" className="mt-1.5" /></div>
+          <div><Label>Recurrence (English)</Label><Input value={form.recurrence_label_en} onChange={set('recurrence_label_en')} placeholder="Every Wednesday, October to May" className="mt-1.5" /></div>
         </div>
       </section>
 

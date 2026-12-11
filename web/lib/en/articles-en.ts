@@ -370,6 +370,323 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
     ],
     relatedTitle: 'Tours and car rentals for the mountains',
   },
+  'donde-comer-en-puerto-vallarta': {
+    "slug": "where-to-eat-in-puerto-vallarta",
+    "kicker": "Tacos, seafood and chef-driven cooking",
+    "title": "Where to eat in Puerto Vallarta: from taco stands to a special dinner",
+    "description": "Where to eat in Puerto Vallarta and the Riviera Nayarit: al pastor tacos, beachfront seafood, classic breakfasts and chef-driven dinners, every place checked.",
+    "blocks": [
+      {
+        "p": [
+          "You can eat well in Puerto Vallarta at any budget. Most restaurants are in the Zona Romántica and downtown, a few blocks from the Malecón and Playa Los Muertos, but the Riviera Nayarit has its own: seafood in Bucerías, the marina in La Cruz and chef-driven cooking in San Pancho and Punta de Mita.",
+          "This list comes from our listings: every place was checked on its own website or social media. Hours and prices change, so check the listing before you go."
+        ]
+      },
+      {
+        "h": "Tacos and cheap eats",
+        "places": [
+          {
+            "slug": "pancho-s-takos",
+            "name": "Pancho's Takos",
+            "text": "Charcoal-grilled al pastor on Basilio Badillo since 1989, with a line on the sidewalk and cash only."
+          },
+          {
+            "slug": "pepe-s-tacos",
+            "name": "Pepe's Tacos",
+            "text": "Corner taco stand in the 5 de Diciembre neighborhood, one of the few still open into the early hours."
+          },
+          {
+            "slug": "sonorita-olas-altas",
+            "name": "Sonorita Olas Altas",
+            "text": "Al pastor, alambres and huaraches in the Zona Romántica, with mushroom al pastor for non-meat eaters."
+          },
+          {
+            "slug": "mariscos-cisneros",
+            "name": "Mariscos Cisneros",
+            "text": "Neighborhood seafood spot in the upper Zona Romántica, where locals go for mariscos."
+          },
+          {
+            "slug": "marys-sayulita",
+            "name": "Mary's (Sayulita)",
+            "text": "Fonda with fish and shrimp tacos on handmade tortillas, in the middle of town."
+          }
+        ],
+        "tip": "Tacos are a night thing: most taquerías open in the late afternoon. Bring cash, since many don't take cards."
+      },
+      {
+        "h": "Seafood with your feet in the sand",
+        "places": [
+          {
+            "slug": "el-barracuda",
+            "name": "El Barracuda",
+            "text": "Market-style tacos, ceviche and aguachile right on Playa Camarones, facing the sunset."
+          },
+          {
+            "slug": "tuna-azul",
+            "name": "Tuna Azul",
+            "text": "Fresh tuna tostadas, ceviche and aguachile on a terrace above Olas Altas."
+          },
+          {
+            "slug": "joe-jacks-fish-shack",
+            "name": "Joe Jack's Fish Shack",
+            "text": "Fish and seafood with a rooftop terrace, on Basilio Badillo since 2005."
+          },
+          {
+            "slug": "mar-y-sol-bucerias",
+            "name": "Mar y Sol (Bucerías)",
+            "text": "Pescado zarandeado, lobster and grilled octopus under a beachfront palapa, run by the same family since 1993."
+          },
+          {
+            "slug": "la-peska",
+            "name": "La Peska (La Cruz)",
+            "text": "Seafood overlooking the boats, inside the yacht club at the La Cruz de Huanacaxtle marina."
+          },
+          {
+            "slug": "barracuda-san-pancho",
+            "name": "Barracuda Cocina del Mar (San Pancho)",
+            "text": "Tuna tostadas, green ceviche and fish tacos on the town's main street."
+          }
+        ]
+      },
+      {
+        "h": "Breakfast",
+        "places": [
+          {
+            "slug": "the-pancake-house",
+            "name": "The Pancake House",
+            "text": "Pancakes and waffles on Basilio Badillo since 1987; expect a line on weekends."
+          },
+          {
+            "slug": "fredy-s-tucan",
+            "name": "Fredy's Tucán",
+            "text": "Mexican and American breakfasts with house-baked bread, a Zona Romántica classic."
+          },
+          {
+            "slug": "la-palapa",
+            "name": "La Palapa",
+            "text": "Breakfast by the water on Playa Los Muertos, under the palapa that opened in 1959."
+          }
+        ]
+      },
+      {
+        "h": "For a special dinner",
+        "places": [
+          {
+            "slug": "cafe-des-artistes",
+            "name": "Café des Artistes",
+            "text": "Chef Thierry Blouet's downtown house since 1990: French technique with Mexican ingredients."
+          },
+          {
+            "slug": "tintoque",
+            "name": "Tintoque",
+            "text": "Chef Joel Ornelas's tasting menu of \"bay cooking\", in an old house in the Zona Romántica."
+          },
+          {
+            "slug": "la-leche",
+            "name": "La Leche",
+            "text": "Chef-driven cooking in an all-white dining room in the Hotel Zone, with a menu that follows local produce."
+          },
+          {
+            "slug": "le-kliff",
+            "name": "Le Kliff",
+            "text": "Dinner under a palapa on a cliff south of town, made for anniversaries and proposals."
+          },
+          {
+            "slug": "tuna-blanca",
+            "name": "Tuna Blanca (Punta de Mita)",
+            "text": "Chef-driven seafood facing El Anclote beach, also by Thierry Blouet."
+          },
+          {
+            "slug": "ikan-cocina-marina",
+            "name": "Ikan Cocina Marina (San Pancho)",
+            "text": "Hook-caught fish and vegetables from nearby farms in a small room: book ahead."
+          }
+        ]
+      },
+      {
+        "h": "For a change",
+        "places": [
+          {
+            "slug": "planeta-vegetariano",
+            "name": "Planeta Vegetariano",
+            "text": "Vegetarian, mostly vegan buffet a few blocks from the Guadalupe church."
+          },
+          {
+            "slug": "barcelona-tapas",
+            "name": "Barcelona Tapas",
+            "text": "Tapas and paella on a terrace with a bay view, with flamenco some nights."
+          },
+          {
+            "slug": "canto-modern-cantonese-bistro",
+            "name": "Canto",
+            "text": "Cantonese cooking in the Zona Romántica, for a break after a few days of Mexican food."
+          }
+        ]
+      }
+    ],
+    "relatedTitle": "More restaurants around the bay",
+    "links": [
+      "Taco trail",
+      "All restaurants",
+      "Zona Romántica"
+    ]
+  },
+  'vida-nocturna-en-puerto-vallarta': {
+    "slug": "puerto-vallarta-nightlife",
+    "kicker": "Clubs, rooftops and cabaret",
+    "title": "Puerto Vallarta nightlife: where to go out at night",
+    "description": "Where to go out in Puerto Vallarta: Malecón nightclubs, rooftop bars, cocktails, craft beer, live rock, cabaret, gay bars and Sayulita after dark.",
+    "blocks": [
+      {
+        "p": [
+          "Puerto Vallarta's nightlife splits into two areas a ten-minute walk apart: the downtown Malecón, with the big clubs facing the ocean, and the Zona Romántica, with rooftops, brewpubs, cabarets and Lázaro Cárdenas street, where most of the city's gay bars are. On the Riviera Nayarit, Sayulita is the liveliest town after dark.",
+          "Every place on this list was checked on its own website or social media. Party nights, shows and dress codes change: check the listing before you go."
+        ]
+      },
+      {
+        "h": "Dancing on the Malecón",
+        "places": [
+          {
+            "slug": "mandala-nightclub",
+            "name": "Mandala",
+            "text": "The club with its front open to the bay: DJs, bottle-service tables and smart-casual dress."
+          },
+          {
+            "slug": "la-vaquita",
+            "name": "La Vaquita",
+            "text": "A no-frills party with reggaeton, hip hop and people dancing on the tables."
+          },
+          {
+            "slug": "zoo-bar-y-nightclub",
+            "name": "Zoo",
+            "text": "Safari décor and a casual crowd, on the same block as the other two."
+          },
+          {
+            "slug": "la-santa-vallarta",
+            "name": "La Santa",
+            "text": "In the Hotel Zone and the dressiest of the group: open Friday and Saturday, busy after midnight."
+          }
+        ],
+        "tip": "Nights start late: the clubs fill up after midnight. To get back, take a taxi or Uber rather than walking down empty streets."
+      },
+      {
+        "h": "Cocktails and mezcal",
+        "places": [
+          {
+            "slug": "el-colibri-cocktail-bar",
+            "name": "El Colibrí",
+            "text": "A speakeasy-style patio with plants and candles, and signature cocktails with mezcal and raicilla."
+          },
+          {
+            "slug": "bar-morelos",
+            "name": "Bar Morelos",
+            "text": "A two-story downtown mezcal bar that stays open after the Malecón has emptied out."
+          }
+        ]
+      },
+      {
+        "h": "Rooftops with a view",
+        "places": [
+          {
+            "slug": "the-top-sky-bar",
+            "name": "The Top Sky Bar",
+            "text": "On the 13th floor of the Almar, with a bay view and drag shows."
+          },
+          {
+            "slug": "ik-mixology-bar-y-cuisine",
+            "name": "iK Mixology Bar",
+            "text": "Signature cocktails on the rooftop of the Playa Los Arcos hotel, above Playa Los Muertos."
+          },
+          {
+            "slug": "twisted-palms-lounge",
+            "name": "Twisted Palms",
+            "text": "Martinis made your way on a quiet rooftop near the Cuale River, before dinner."
+          }
+        ]
+      },
+      {
+        "h": "Craft beer and live music",
+        "places": [
+          {
+            "slug": "los-muertos-brewing",
+            "name": "Los Muertos Brewing",
+            "text": "Puerto Vallarta's first craft brewery, from 2012, with wood-fired pizza."
+          },
+          {
+            "slug": "monzon-brewing-co",
+            "name": "Monzón Brewing",
+            "text": "All its beer brewed in-house since 2017, with tasting flights."
+          },
+          {
+            "slug": "roxy-rock-house",
+            "name": "Roxy Rock House",
+            "text": "Over 20 years of rock: a live band every night."
+          },
+          {
+            "slug": "garbo-piano-bar",
+            "name": "Garbo Piano Bar",
+            "text": "Live piano, martinis and low light, more for talking than dancing."
+          }
+        ]
+      },
+      {
+        "h": "Cabaret and gay bars",
+        "places": [
+          {
+            "slug": "the-palm-cabaret-and-bar",
+            "name": "The Palm Cabaret",
+            "text": "Live-sung drag, musicals and comedy since 2000, in a room of about 150 seats."
+          },
+          {
+            "slug": "la-noche-bar",
+            "name": "La Noche",
+            "text": "Three floors on Lázaro Cárdenas, with drag and a rooftop garden: a good place to start."
+          },
+          {
+            "slug": "cc-slaughters",
+            "name": "CC Slaughters",
+            "text": "The street's big dance floor, with a show most nights; it fills up late."
+          },
+          {
+            "slug": "mantamar-beach-club",
+            "name": "Mantamar Beach Club",
+            "text": "Adults-only beach club with weekend DJs and pool parties in season."
+          },
+          {
+            "slug": "blue-chairs-beach-club",
+            "name": "Blue Chairs",
+            "text": "The community's stretch of beach since the nineties; at sunset the party moves up to the rooftop."
+          }
+        ]
+      },
+      {
+        "h": "Sayulita at night",
+        "places": [
+          {
+            "slug": "bar-don-pato",
+            "name": "Bar Don Pato",
+            "text": "Where the town's night ends: cumbia, rock and DJs steps from the plaza."
+          },
+          {
+            "slug": "latitude-20-sayulita",
+            "name": "Latitude 20",
+            "text": "Sunset sessions, karaoke and live bands a block from the beach."
+          },
+          {
+            "slug": "bar-miramar-sayulita",
+            "name": "Bar Miramar",
+            "text": "Fresh-fruit margaritas on the sand at Playa Norte for the sunset."
+          }
+        ]
+      }
+    ],
+    "relatedTitle": "More bars around the bay",
+    "links": [
+      "Gay Puerto Vallarta",
+      "All bars",
+      "Zona Romántica"
+    ]
+  },
   'ruta-del-taco': {
     slug: 'taco-trail',
     kicker: 'Food',

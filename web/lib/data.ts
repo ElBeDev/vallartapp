@@ -138,14 +138,28 @@ export type EventItem = {
   address: string | null;
   start: string;
   end: string | null;
-  isFree: boolean;
+  /** null = no se sabe (la web no dice ni gratis ni con boleto). */
+  isFree: boolean | null;
   ticketPrice: number | null;
   ticketUrl: string | null;
   photos: string[];
   organizer: string | null;
   isFeatured: boolean;
   recurrence: string | null;
+  /** Textos en inglés (columnas `*_en`, dic 2026). Si faltan, la web usa los de español.
+   *  title/description/recurrence son `*_es` o, si faltan, las columnas que lee la app. */
+  titleEn: string | null;
+  descriptionEn: string | null;
+  recurrenceEn: string | null;
+  /** Se repite (cada semana o cada temporada): la página de eventos los junta aparte. */
+  isRecurring: boolean;
 };
+
+/** Título, descripción y periodicidad del evento en el idioma de la página. */
+export function eventText(e: EventItem, lang: Lang = 'es'): { title: string; description: string; recurrence: string | null } {
+  if (lang !== 'en') return { title: e.title, description: e.description, recurrence: e.recurrence };
+  return { title: e.titleEn || e.title, description: e.descriptionEn || e.description, recurrence: e.recurrence ? e.recurrenceEn || e.recurrence : null };
+}
 
 type ListingRow = {
   id: string;
@@ -183,7 +197,14 @@ type ListingRow = {
 
 type EventRow = {
   id: string;
+  slug?: string | null;
   title: string;
+  title_es?: string | null;
+  title_en?: string | null;
+  description_es?: string | null;
+  description_en?: string | null;
+  recurrence_label_es?: string | null;
+  recurrence_label_en?: string | null;
   description: string | null;
   neighborhood: string | null;
   address: string | null;
@@ -321,26 +342,30 @@ export async function getPlacesBy(filter: { category?: CategoryKey; destination?
 export async function getEvents(limit?: number): Promise<EventItem[]> {
   const today = new Date().toISOString().slice(0, 10);
   const rows = await rest<EventRow>(`events?select=*&is_public=eq.true&or=(end_date.gte.${today},and(end_date.is.null,start_date.gte.${today}))&order=start_date.asc&limit=${limit ?? 200}`);
-  const slugged = withSlugs(rows, (r) => r.title, (r) => (r.start_date ?? '').slice(0, 10));
+  const slugged = withSlugs(rows, (r) => r.title_es || r.title, (r) => (r.start_date ?? '').slice(0, 10));
   return slugged.flatMap((r) =>
     r.start_date
       ? [
           {
             id: r.id,
             slug: r.slug,
-            title: r.title.trim(),
-            description: (r.description ?? '').trim(),
+            title: (r.title_es || r.title).trim(),
+            description: (r.description_es || r.description || '').trim(),
             destination: destinationFromNeighborhood(r.neighborhood),
             address: r.address,
             start: r.start_date,
             end: r.end_date,
-            isFree: r.is_free ?? true,
+            isFree: r.is_free,
             ticketPrice: r.ticket_price,
             ticketUrl: r.ticket_url,
             photos: (r.photos ?? []).filter((p) => /^https?:\/\//.test(p)),
             organizer: r.organizer,
             isFeatured: !!r.is_featured,
-            recurrence: r.is_recurring ? r.recurrence_label : null,
+            recurrence: r.is_recurring ? r.recurrence_label_es || r.recurrence_label : null,
+            titleEn: r.title_en?.trim() || null,
+            descriptionEn: r.description_en?.trim() || null,
+            recurrenceEn: r.is_recurring ? r.recurrence_label_en?.trim() || null : null,
+            isRecurring: !!r.is_recurring,
           },
         ]
       : [],

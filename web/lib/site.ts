@@ -30,4 +30,7 @@ export const APP_STORE_URL = 'https://apps.apple.com/mx/app/vallartapp/id6825114
 
 // El panel (web-admin/) sirve el aviso de privacidad, términos y soporte de la app.
 export const PANEL_URL = process.env.NEXT_PUBLIC_PANEL_URL ?? 'https://panel.puertovallartamagico.com';
+
+/** Sitio en Umami (panel.…/stats, docs/web/analitica.md). Es público: va en el HTML. Sin él no se carga el script. */
+export const UMAMI_WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID ?? '';
 export const CONTACT_EMAIL = 'elbedev90@gmail.com';

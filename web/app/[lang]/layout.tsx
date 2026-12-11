@@ -5,7 +5,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { SiteHeader } from '@/components/SiteHeader';
 import { LANGS, LOCALE, alternates, isLang, tr } from '@/lib/i18n';
 import { buildNav } from '@/lib/nav';
-import { SITE_NAME, SITE_URL, siteDescription } from '@/lib/site';
+import { PANEL_URL, SITE_NAME, SITE_URL, siteDescription, UMAMI_WEBSITE_ID } from '@/lib/site';
 import '../globals.css';
 
 
@@ -41,6 +41,20 @@ export default async function LangLayout({ children, params }: LayoutProps<'/[la
   const t = tr(lang);
   return (
     <html lang={LOCALE[lang]} className={`${display.variable} ${sans.variable}`}>
+      {UMAMI_WEBSITE_ID && (
+        <head>
+          {/* Analítica propia sin cookies (Umami en nuestro VPS, docs/web/analitica.md): no guarda la IP ni
+              necesita banner. data-domains: solo cuenta en el dominio del sitio (no en local). Respeta
+              "No rastrear". Los clics de salida se cuentan aparte, en /ir/ (lib/clics.ts). */}
+          <script
+            defer
+            src={`${PANEL_URL}/stats/script.js`}
+            data-website-id={UMAMI_WEBSITE_ID}
+            data-domains={new URL(SITE_URL).hostname}
+            data-do-not-track="true"
+          />
+        </head>
+      )}
       <body>
         <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">
           {t('Saltar al contenido', 'Skip to content')}

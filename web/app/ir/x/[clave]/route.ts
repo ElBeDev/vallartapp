@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { affiliateUrl, clickSid, cleanSrc } from '@/lib/afiliados';
+import { logClick } from '@/lib/clics';
 import { outLink } from '@/lib/enlaces';
 import { SITE_URL } from '@/lib/site';
 
@@ -15,6 +16,8 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/ir/x/[clave]
   const link = outLink(clave, lang);
   // Base fija: detrás de nginx, request.url es http://localhost:3010.
   if (!link) return NextResponse.redirect(new URL('/', SITE_URL), { status: 302, headers: HEADERS });
-  const sid = clickSid(clave, cleanSrc(request.nextUrl.searchParams.get('src')));
+  const src = cleanSrc(request.nextUrl.searchParams.get('src'));
+  const sid = clickSid(clave, src);
+  logClick(request, { kind: 'enlace', target: clave, channel: link.platform, src, lang });
   return NextResponse.redirect(affiliateUrl(link.platform, link.url, sid), { status: 302, headers: HEADERS });
 }

@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { MapPin, Star } from 'lucide-react';
-import { catText, placeDescription, priceLabel, type EventItem, type Place } from '@/lib/data';
+import { MapPin, Repeat, Star } from 'lucide-react';
+import { catText, eventText, placeDescription, priceLabel, type EventItem, type Place } from '@/lib/data';
 import { destinationBySlug, type Destination } from '@/lib/destinations';
 import { href, tr, type Lang } from '@/lib/i18n';
 import { photo, type PhotoKey } from '@/lib/photos';
@@ -98,16 +98,24 @@ export function PlaceGrid({ places, empty, lang = 'es' }: { places: Place[]; emp
 export function EventRow({ event, lang = 'es' }: { event: EventItem; lang?: Lang }) {
   const b = dayBadge(event.start, lang);
   const dest = event.destination ? destinationBySlug(event.destination, lang) : undefined;
+  const text = eventText(event, lang);
   return (
     <Link href={href(lang, `/eventos/${event.slug}`)} className="group flex gap-4 rounded-[var(--radius-xl2)] bg-white p-4 ring-1 ring-linea transition-shadow hover:shadow-lg">
       <span className="flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-xl bg-noche text-white">
-        <span className="font-display text-2xl font-bold leading-none">{b.day}</span>
-        <span className="eyebrow mt-1 text-mango">{b.month}</span>
+        {event.isRecurring ? (
+          // Los que se repiten no tienen "un" día: el ícono y la periodicidad lo dicen.
+          <Repeat aria-label={lang === 'en' ? 'Recurring' : 'Se repite'} className="h-7 w-7 text-mango" />
+        ) : (
+          <>
+            <span className="font-display text-2xl font-bold leading-none">{b.day}</span>
+            <span className="eyebrow mt-1 text-mango">{b.month}</span>
+          </>
+        )}
       </span>
       <span className="min-w-0">
-        <span className="block font-display text-lg font-bold leading-snug group-hover:text-mango-2">{event.title}</span>
+        <span className="block font-display text-lg font-bold leading-snug group-hover:text-mango-2">{text.title}</span>
         <span className="mt-1 block text-sm text-tinta">
-          {event.recurrence ?? formatDate(event.start, { weekday: 'long', hour: 'numeric', minute: '2-digit' }, lang)}
+          {text.recurrence ?? formatDate(event.start, { weekday: 'long', hour: 'numeric', minute: '2-digit' }, lang)}
           {dest ? ` · ${dest.name}` : ''}
           {event.isFree ? (lang === 'en' ? ' · Free' : ' · Gratis') : ''}
         </span>

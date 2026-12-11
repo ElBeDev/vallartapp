@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ArrowRight, Lightbulb } from 'lucide-react';
 import type { Article } from '@/lib/articles';
 import { climateFor } from '@/lib/articles';
-import { getPlacesBy } from '@/lib/data';
+import { getPlaces, getPlacesBy } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { LINKS_BY_ARTICLE } from '@/lib/enlaces';
 import { href, LOCALE, tr, type Lang } from '@/lib/i18n';
@@ -26,6 +26,8 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
   const section = { label: lang === 'en' ? s.en : s.label, href: s.href };
   const outLinks = LINKS_BY_ARTICLE[article.slug] ?? [];
   const rel = article.related;
+  // Fichas que nombra el texto (blocks[].places): solo se enlazan las que siguen abiertas.
+  const open = article.blocks.some((b) => b.places?.length) ? new Set((await getPlaces()).map((p) => p.slug)) : new Set<string>();
   const related = rel
     ? (await Promise.all(
         (rel.categories ?? [undefined]).map((category) => getPlacesBy({ category, destinations: rel.destinations, lgbt: rel.lgbt, tag: rel.tag })),
@@ -64,6 +66,23 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
                 <ul>
                   {b.list.map((t) => (
                     <li key={t.slice(0, 24)}>{t}</li>
+                  ))}
+                </ul>
+              )}
+              {b.places && (
+                <ul>
+                  {b.places.map((pl) => (
+                    <li key={pl.slug}>
+                      {open.has(pl.slug) ? (
+                        <Link href={href(lang, `/lugar/${pl.slug}`)} className="font-bold text-noche underline decoration-mango decoration-2 underline-offset-4 hover:text-mango-2">
+                          {pl.name}
+                        </Link>
+                      ) : (
+                        <strong>{pl.name}</strong>
+                      )}
+                      {'. '}
+                      {pl.text}
+                    </li>
                   ))}
                 </ul>
               )}

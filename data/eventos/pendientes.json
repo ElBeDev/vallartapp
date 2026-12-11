@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "soleita-festival-2027",
+    "title": "Soleita Festival 2027",
+    "title_en": "Soleita Festival 2027",
+    "description": "Festival de cuatro días que mezcla música electrónica, bienestar y arte. Abre el jueves con una fiesta en un lugar secreto de Sayulita y de viernes a domingo se muda a una colina privada en la selva de Litibú, con tres escenarios, bailarines de fuego, yoga, meditación y artesanos. Solo para mayores de 18 años, con cupo limitado y transporte desde Sayulita.",
+    "description_en": "A four-day festival blending electronic music, wellness and art. It opens Thursday with a party at a secret spot in Sayulita, then moves Friday to Sunday to a private jungle hilltop in Litibú with three stages, fire dancers, yoga, meditation and artisans. Adults 18+ only, with limited capacity and shuttles from Sayulita.",
+    "neighborhood": "sayulita",
+    "address": "Jueves: lugar secreto en Sayulita; viernes a domingo: predio privado en Litibú, Bahía de Banderas, Nay.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-04-22T00:00:00-06:00",
+    "end_date": "2027-04-25T00:00:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.tickettailor.com/events/soleitafestival/2454109",
+    "organizer": "Soleita Festival",
+    "instagram": "@soleitafestival",
+    "tags": [
+      "música",
+      "fiesta",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fechas 22-25 abr 2027, sedes, horarios vie-dom 17:30-06:00, transporte y estacionamiento en USD",
+        "url": "https://www.tickettailor.com/events/soleitafestival/2454109",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [
+      "Precio de la entrada no visible (solo transporte 10/30 USD y estacionamiento 15/45 USD).",
+      "De viernes a domingo la música va de 17:30 a 06:00 del día siguiente, así que la última sesión acaba la mañana del lunes 26.",
+      "La sede principal (Litibú) queda más cerca de Punta de Mita que de Sayulita; se puso sayulita por ser punto de salida y sede del jueves."
+    ],
+    "verified_at": null,
+    "notes": "PENDIENTE (10 dic 2026): la fecha sale solo de su página de Ticket Tailor, que el navegador no deja abrir. "
+  },
+  {
+    "nombre": "Vallarta Pride 2027",
+    "fecha_tipica": "segunda mitad de mayo",
+    "razon": "El sitio oficial (vallartapride.org, IG @vallartaprideofficial) solo muestra la edición 2026 (desfile 21 may 2026). Los listados de terceros se contradicen: misterb&b 16-23 may 2027 'por confirmar', GayOut/Gaytravel4u 23-31 may 2027.",
+    "fuentes": [
+      "https://vallartapride.org/",
+      "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/mega-events/puerto-vallarta-pride"
+    ]
+  },
+  {
+    "nombre": "Vallarta Lesbian Pride Weekend 2027 (Ladies Touch)",
+    "fecha_tipica": "mayo, dentro de Pride",
+    "razon": "Solo GayGuide Vallarta lo pone el 22-24 may 2027 y dice que la información 2027 'se publicará gradualmente'; no se encontró anuncio del organizador.",
+    "fuentes": [
+      "https://www.gayguidevallarta.com/calendar/event/11054/"
+    ]
+  },
+  {
+    "nombre": "Festival de Música de San Pancho 2027",
+    "fecha_tipica": "último fin de semana de febrero",
+    "razon": "En su Facebook los organizadores dicen que 'esperan' hacerlo el 26-28 feb 2027 (provisional); el sitio oficial no publica fechas. ZonaTurística dice 'finales de febrero 2027'.",
+    "fuentes": [
+      "https://www.facebook.com/sanpanchomusicfestival/",
+      "https://sanpanchomusicfestival.com/about-the-festival/"
+    ]
+  },
+  {
+    "nombre": "Festival Sayulita 2027",
+    "fecha_tipica": "fin de enero / principios de febrero",
+    "razon": "Solo ZonaTurística ('última semana de enero y 1a de febrero 2027'); festivalsayulita.com no tiene contenido.",
+    "fuentes": [
+      "https://www.zonaturistica.com/calendario/1169/festival-sayulita.html"
+    ]
+  },
+  {
+    "nombre": "Carnaval de Puerto Vallarta 2027",
+    "fecha_tipica": "febrero, antes del Miércoles de Ceniza",
+    "razon": "Sin anuncio de 2027; la última edición documentada en prensa es la de 2025 (20-22 feb).",
+    "fuentes": [
+      "https://www.vallartadaily.com/puerto-vallarta-news/puerto-vallarta-carnival-2025-a-celebration-of-color-music-and-tradition/"
+    ]
+  },
+  {
+    "nombre": "Semana Santa 2027 (procesiones y Viacrucis)",
+    "fecha_tipica": "marzo 2027",
+    "razon": "No se encontró programa 2027 de la parroquia ni del municipio.",
+    "fuentes": []
+  },
+  {
+    "nombre": "Aniversario de Puerto Vallarta (31 de mayo) y Fiestas de Mayo 2027",
+    "fecha_tipica": "mayo; aniversario el 31",
+    "razon": "Sin programa oficial 2027. El único listado de Fiestas de Mayo 2027 (GayGuide) tiene fechas imposibles ('15 de mayo al domingo 31 de junio').",
+    "fuentes": [
+      "https://www.gayguidevallarta.com/calendar/event/8376/"
+    ]
+  },
+  {
+    "nombre": "Restaurant Week Puerto Vallarta y Riviera Nayarit 2027",
+    "fecha_tipica": "mediados de mayo a principios de junio",
+    "razon": "La edición 2026 fue del 15 may al 10 jun; aún no hay anuncio 2027 (organiza Vallarta Lifestyles, IG @restaurantweekpv).",
+    "fuentes": [
+      "https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/"
+    ]
+  },
+  {
+    "nombre": "Festival Vallarta Azteca del Folclor Internacional 2027",
+    "fecha_tipica": "primera semana de mayo",
+    "razon": "Solo hay fechas de 2026 (3-9 may); GayGuide menciona 2-8 may 2027 sin fuente oficial.",
+    "fuentes": [
+      "https://banderasnews.com/?p=42660"
+    ]
+  },
+  {
+    "nombre": "Festival Internacional de Cine de Puerto Vallarta (FICPV) 2027",
+    "fecha_tipica": "primavera (abril en 2026, junio en 2025)",
+    "razon": "Sin anuncio 2027; la fecha ha cambiado de un año a otro.",
+    "fuentes": [
+      "https://banderasnews.com/?p=42650"
+    ]
+  },
+  {
+    "nombre": "Spring Jazz Festival (Cuates y Cuetes) 2027",
+    "fecha_tipica": "marzo",
+    "razon": "Solo hay datos de 2026 (12-22 mar, 30a edición).",
+    "fuentes": [
+      "https://visitpuertovallarta.com/events/2026-spring-jazz-festival"
+    ]
+  },
+  {
+    "nombre": "Vallarta SBK 2027 (congreso de salsa, bachata y kizomba)",
+    "fecha_tipica": "abril o mayo",
+    "razon": "Solo SalsaVida (agregador) lo pone el 22-25 abr 2027; no se encontró sitio ni redes oficiales que lo confirmen (en 2026 fue en mayo).",
+    "fuentes": [
+      "https://www.salsavida.com/guides/mexico/jalisco/puerto-vallarta/festivals/"
+    ]
+  },
+  {
+    "nombre": "MEXORC",
+    "fecha_tipica": "marzo",
+    "razon": "No hay edición 2027: el sitio oficial anuncia MEXORC 2028 en marzo de 2028 en la Bahía de Banderas.",
+    "fuentes": [
+      "https://mexorc.com.mx"
+    ]
+  },
+  {
+    "nombre": "Festival del Viento, Bucerías 2027",
+    "fecha_tipica": "mayo",
+    "razon": "Solo ZonaTurística ('mediados de mayo 2027'); en 2026 fue 22-24 may. Sin anuncio de los organizadores.",
+    "fuentes": [
+      "https://www.zonaturistica.com/calendario/1103/festival-del-viento-bucerias.html",
+      "https://banderasnews.com/?p=42492"
+    ]
+  },
+  {
+    "nombre": "Festival del Ostión, Bucerías 2027",
+    "fecha_tipica": "abril",
+    "razon": "Solo hay datos de 2026 (4-5 abr).",
+    "fuentes": [
+      "https://banderasnews.com/?p=41916"
+    ]
+  },
+  {
+    "nombre": "Fiesta de la Santa Cruz, La Cruz de Huanacaxtle 2027",
+    "fecha_tipica": "3 de mayo (fiesta patronal)",
+    "razon": "Sin programa 2027 publicado.",
+    "fuentes": []
+  },
+  {
+    "nombre": "Fiestas patronales de Nuestra Señora de la Paz, Bucerías 2027",
+    "fecha_tipica": "enero",
+    "razon": "Sin programa 2027 publicado.",
+    "fuentes": [
+      "https://www.vallartadaily.com/our-lady-of-peace-patron-saint-festival-in-bucerias"
+    ]
+  },
+  {
+    "nombre": "Mantamar Vallarta Pride 2027 / Presidents Day Weekend 2027",
+    "fecha_tipica": "mayo / febrero",
+    "razon": "Solo en agregadores (AllEvents 27-31 may; Gaytravel4u 12-14 feb); no aparecen en almarresort.com ni en Eventbrite del organizador.",
+    "fuentes": [
+      "https://allevents.in/puerto-vallarta"
+    ]
+  },
+  {
+    "nombre": "PEUALI 2027: El llamado de Xolotl",
+    "fecha_tipica": "26-28 mar 2027 (según agregador)",
+    "razon": "Un agregador lo sitúa en 'Riviera Nayarit' pero la sede no está confirmada ni hay fuente oficial.",
+    "fuentes": [
+      "https://www.technoairlines.com/festival/peuali-2027-el-llamado-de-xolotl-riviera-nayarit-mexico-2027"
+    ]
+  },
+  {
+    "nombre": "Posadas navideñas (16-24 dic)",
+    "fecha_tipica": "16-24 dic",
+    "razon": "Son tradición de barrios y casas particulares, no un evento público con sede y horario; no hay programa municipal 2026.",
+    "fuentes": [
+      "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-december/"
+    ]
+  },
+  {
+    "nombre": "Torneo Internacional de Pesca de Puerto Vallarta, Festival Gourmet Internacional y Punta Mita Gourmet & Golf",
+    "fecha_tipica": "noviembre",
+    "razon": "Quedan fuera del periodo (nov 2026 ya pasó; las ediciones 2027 serán en noviembre).",
+    "fuentes": [
+      "https://www.puntamita.com/gourmetandgolf/"
+    ]
+  }
+]

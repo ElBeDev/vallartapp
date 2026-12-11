@@ -1,0 +1,852 @@
+[
+  {
+    "slug": "fiestas-guadalupanas-2026",
+    "title": "Fiestas Guadalupanas 2026",
+    "title_en": "Guadalupe Festival 2026",
+    "description": "Durante doce días, cientos de peregrinaciones de barrios, empresas y escuelas bajan por la calle Juárez hasta la Parroquia de Nuestra Señora de Guadalupe, con danzantes, mariachi, carros alegóricos y antojitos en la Plaza de Armas. La noche del 11 al 12 de diciembre se cantan las Mañanitas a la Virgen. Es patrimonio cultural inmaterial de Jalisco y una de las tradiciones más vivas de Puerto Vallarta.",
+    "description_en": "For twelve days, hundreds of pilgrimages from neighborhoods, businesses and schools walk down Juárez Street to the Church of Our Lady of Guadalupe, with dancers, mariachi, floats and street food around the main square. On the night of December 11 to 12 the Mañanitas are sung to the Virgin. It is listed as intangible cultural heritage of Jalisco and is one of Puerto Vallarta's most heartfelt traditions.",
+    "neighborhood": "centro",
+    "address": "Parroquia de Nuestra Señora de Guadalupe, calle Hidalgo, Centro, Puerto Vallarta, Jal.",
+    "latitude": 20.6082251,
+    "longitude": -105.2347934,
+    "start_date": "2026-12-01T00:00:00-06:00",
+    "end_date": "2026-12-12T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": true,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Parroquia de Nuestra Señora de Guadalupe",
+    "instagram": null,
+    "tags": [
+      "religiosa",
+      "cultura",
+      "fiesta"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/fiestas-guadalupanas-2026",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas 1-12 dic, Mañanitas a medianoche del 11 al 12 dic, Magna Peregrinación el 12",
+        "url": "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-december/",
+        "fecha_publicacion": "2026-12-09",
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: El evento ya está en curso (empezó el 1 dic); el calendario lo mostrará desde el 10. · No hay horario oficial 2026 de peregrinaciones ni de misas publicado; calle tomada de OSM (node 10162393617)."
+  },
+  {
+    "slug": "armadillos-teatro-2026",
+    "title": "Armadillos, un viaje hacia el otro lado",
+    "title_en": "Armadillos: A Journey to the Other Side",
+    "description": "Obra en español del Colectivo Pies Hinchados que mezcla teatro físico, títeres, clown y Lengua de Señas Mexicana para contar una historia de migración, dignidad y resistencia. Se presenta en Plataforma 322, uno de los foros independientes de Puerto Vallarta. Una buena forma de conocer la escena teatral local fuera del circuito turístico.",
+    "description_en": "A Spanish-language play by Colectivo Pies Hinchados that blends physical theater, puppetry, clowning and Mexican Sign Language to tell a story of migration, dignity and resilience. It is staged at Plataforma 322, one of Puerto Vallarta's independent venues, and is a good way to discover the local theater scene beyond the tourist circuit.",
+    "neighborhood": "hotelZone",
+    "address": "Plataforma 322, Alondra 103, Los Sauces, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2026-12-11T00:00:00-06:00",
+    "end_date": "2026-12-12T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.plataforma322.com/event-details/armadillos-un-viaje-hacia-el-otro-lado",
+    "organizer": "Colectivo Pies Hinchados / Plataforma 322",
+    "instagram": null,
+    "tags": [
+      "cultura",
+      "arte"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/armadillos",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios y precio no visibles (la página de Plataforma 322 no cargó el detalle). · Plataforma 322 no está en OSM; Los Sauces no es Zona Hotelera estricta, se asignó hotelZone como zona más cercana del enum."
+  },
+  {
+    "slug": "interstellar-orquesta-en-vivo-2026",
+    "title": "Interstellar con orquesta en vivo",
+    "title_en": "Interstellar with Live Orchestra",
+    "description": "Proyección en alta definición de Interstellar, de Christopher Nolan, con una orquesta sinfónica que interpreta en vivo la partitura de Hans Zimmer. La función es en el Teatro Vallarta, a unas calles del Malecón de Puerto Vallarta. Ideal para quien disfruta el cine y la música de concierto en una misma noche; los boletos se venden en taquilla y en línea.",
+    "description_en": "A high-definition screening of Christopher Nolan's Interstellar with a symphony orchestra playing Hans Zimmer's score live. The show takes place at Teatro Vallarta, a few blocks from the Puerto Vallarta Malecón. A great night out for anyone who loves film and concert music alike; tickets are sold at the box office and online.",
+    "neighborhood": "centro",
+    "address": "Teatro Vallarta, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2026-12-11T20:00:00-06:00",
+    "end_date": null,
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://boletos.redaccess.com/artes-escenicas/interstellar-with-live-orchestra-puerto-vallarta.-1925",
+    "organizer": "Teatro Vallarta",
+    "instagram": null,
+    "tags": [
+      "música",
+      "cultura"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/interstellar-with-live-orchestra",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no publicado en la página de Red Access. · Teatro Vallarta no está en OSM; falta dirección completa."
+  },
+  {
+    "slug": "christmas-wishes-villa-tita-2026",
+    "title": "Christmas Wishes 2026 en Villa Tita",
+    "title_en": "Christmas Wishes 2026 at Villa Tita",
+    "description": "Gala navideña con causa en Villa Tita & Casitas, con vista a la Bahía de Banderas. La conduce el actor Wilson Cruz y tiene presentaciones de LaToya London, Layton Williams y The Bellas. Lo recaudado en la subasta y los donativos va a Corazón de Niña y a The Vallarta School for Girls; se pide llevar un juguete nuevo sin envolver para niños de Puerto Vallarta.",
+    "description_en": "A charity holiday gala at Villa Tita & Casitas overlooking Banderas Bay, hosted by actor Wilson Cruz with performances by LaToya London, Layton Williams and The Bellas. Auction proceeds and donations go to Corazón de Niña and The Vallarta School for Girls, and guests are asked to bring a new, unwrapped toy for local children in Puerto Vallarta.",
+    "neighborhood": "zonaRomantica",
+    "address": "Villa Tita & Casitas, C.P. 48399, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2026-12-15T18:00:00-06:00",
+    "end_date": "2026-12-15T22:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.tickettailor.com/events/villatita/2417649",
+    "organizer": "Villa Tita & Casitas",
+    "instagram": "@villatitapv",
+    "tags": [
+      "música",
+      "fiesta"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/christmas-wishes-2026-a-holiday-spectacular",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fecha, horario 18:00-22:00, instagram",
+        "url": "https://www.tickettailor.com/events/villatita/2417649",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible en Ticket Tailor. · Dirección exacta de Villa Tita no publicada (solo C.P. 48399, zona sur); zonaRomantica es aproximación. · is_lgbt_friendly=true por anfitrión y artistas y por ser villa gay-friendly conocida; confirmar."
+  },
+  {
+    "slug": "bellezas-de-cantina-2026",
+    "title": "Bellezas de cantina",
+    "title_en": "Bellezas de cantina (Spanish-language comedy)",
+    "description": "Comedia mexicana contemporánea en español del Grupo de Teatro Dionisio, compañía local de Puerto Vallarta. Sigue a María, Vero, Paulina y Yuri en una noche de diálogos ingeniosos y humor con sabor vallartense. Función única en Plataforma 322; las reservaciones se hacen por WhatsApp. Buena opción para practicar español y ver teatro hecho en la ciudad.",
+    "description_en": "A contemporary Mexican comedy in Spanish by Grupo de Teatro Dionisio, a local Puerto Vallarta company. It follows María, Vero, Paulina and Yuri through an evening of witty banter and very local humor. One night only at Plataforma 322, with reservations by WhatsApp. A fun pick for Spanish learners and anyone curious about homegrown theater.",
+    "neighborhood": "hotelZone",
+    "address": "Plataforma 322, Alondra 103, Los Sauces, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2026-12-18T20:00:00-06:00",
+    "end_date": null,
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Grupo de Teatro Dionisio",
+    "instagram": null,
+    "tags": [
+      "cultura",
+      "arte"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/bellezas-de-cantina",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no publicado; reservas por WhatsApp (322) 105-6979. · Plataforma 322 no está en OSM; zona aproximada."
+  },
+  {
+    "slug": "vrban-vallarta-10k-2026",
+    "title": "Vrban Vallarta 10K 2026",
+    "title_en": "Vrban Vallarta 10K 2026",
+    "description": "Carrera urbana de obstáculos de 10 km que sale del Malecón y recorre el Centro y la Zona Romántica de Puerto Vallarta por arena, empedrado, callejones y escalinatas. Para mayores de 15 años (menores de 18 con permiso). La inscripción incluye número y playera técnica, y hay premios en efectivo para los tres primeros de cada categoría.",
+    "description_en": "A 10 km urban obstacle race that starts on the Malecón and runs through Puerto Vallarta's Downtown and Romantic Zone over sand, cobblestones, alleys and steep staircases. Open to ages 15 and up (under 18 with parental consent). Registration includes a bib and technical shirt, with cash prizes for the top three in each category.",
+    "neighborhood": "centro",
+    "address": "Malecón de Puerto Vallarta (salida), Centro, Puerto Vallarta, Jal.",
+    "latitude": 20.608827,
+    "longitude": -105.236093,
+    "start_date": "2026-12-19T07:00:00-06:00",
+    "end_date": null,
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.facebook.com/RevistaVallartaSobreRuedas",
+    "organizer": "Vallarta Sobre Ruedas",
+    "instagram": null,
+    "tags": [
+      "deporte",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/vrban-vallarta-2026",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Costo de inscripción no publicado; inscripción por Facebook, en Xisco Bikes o al (322) 172-1154. · Coordenadas = Anfiteatro Los Arcos del Malecón (OSM way 1320442556); el punto exacto de salida no está publicado."
+  },
+  {
+    "slug": "mantamar-new-years-festival-2027",
+    "title": "Mantamar New Year's Festival 2027",
+    "title_en": "Mantamar New Year's Festival 2027",
+    "description": "Seis días de fiestas de alberca con DJ para despedir el año en Mantamar Beach Club, frente a Playa Los Muertos en la Zona Romántica de Puerto Vallarta. Es uno de los encuentros de fin de año más populares de la comunidad LGBT+ que visita la ciudad, con sesiones de día junto al mar. Boletos y pases en Eventbrite.",
+    "description_en": "Six days of DJ-driven pool parties to close out the year at Mantamar Beach Club, on Los Muertos Beach in Puerto Vallarta's Romantic Zone. It is one of the most popular year-end gatherings for the LGBTQ+ crowd visiting the city, with daytime sessions by the ocean. Tickets and passes are sold on Eventbrite.",
+    "neighborhood": "zonaRomantica",
+    "address": "Mantamar Beach Club, Malecón 169, Zona Romántica, Puerto Vallarta, Jal.",
+    "latitude": 20.5967232,
+    "longitude": -105.2395248,
+    "start_date": "2026-12-29T11:00:00-06:00",
+    "end_date": "2027-01-03T20:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+    "organizer": "Almar Group (Mantamar Beach Club)",
+    "instagram": null,
+    "tags": [
+      "fiesta",
+      "música",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "nombre, fechas 29 dic-3 ene, lugar",
+        "url": "https://www.almarresort.com/events/mantamar-new-year-festival",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas con año (29 dic 2026-3 ene 2027), horario 11:00-20:00, organizador",
+        "url": "https://www.eventbrite.com/e/mantamar-new-years-2027-festival-tickets-1979630368723",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: almarresort.com: \"From December 29 through January 3\". Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible en Eventbrite. · Instagram del organizador no publicado en las páginas consultadas."
+  },
+  {
+    "slug": "music-of-the-night-2026",
+    "title": "Music of the Night (CelloVoci)",
+    "title_en": "Music of the Night (CelloVoci)",
+    "description": "Concierto de fin de año en el Teatro Vallarta con CelloVoci, el trío de Branden & James y la cantante Effie Passero, que mezcla arreglos clásicos con éxitos pop y temas de teatro musical. Conduce Sutton Lee Seymour y acompaña una orquesta de músicos de Puerto Vallarta bajo la dirección de Mark Hartman. Boletos en taquilla y en el sitio del teatro.",
+    "description_en": "A year-end concert at Teatro Vallarta by CelloVoci, the trio of Branden & James and singer Effie Passero, mixing classical crossover arrangements with pop hits and show tunes. Sutton Lee Seymour hosts, backed by an orchestra of Puerto Vallarta musicians led by Mark Hartman. Tickets at the box office and on the theater's website.",
+    "neighborhood": "centro",
+    "address": "Teatro Vallarta, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2026-12-30T20:00:00-06:00",
+    "end_date": null,
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.teatrovallarta.com/musica/music-of-the-night-29",
+    "organizer": "CelloVoci / Teatro Vallarta",
+    "instagram": null,
+    "tags": [
+      "música",
+      "cultura"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/music-of-the-night",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "descripción del espectáculo (las fechas cargan por JS)",
+        "url": "https://www.teatrovallarta.com/musica/music-of-the-night-29",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible. · Teatro Vallarta no está en OSM; falta dirección completa. · is_lgbt_friendly por anfitriona drag (Sutton Lee Seymour); confirmar si se quiere marcar."
+  },
+  {
+    "slug": "ano-nuevo-malecon-puerto-vallarta-2027",
+    "title": "Año Nuevo 2027 en el Malecón",
+    "title_en": "New Year's Eve 2027 on the Malecón",
+    "description": "La noche del 31 de diciembre miles de personas llenan el Malecón de Puerto Vallarta para recibir 2027 con música en la calle, baile al aire libre y cuenta regresiva. A medianoche hay fuegos artificiales sobre la Bahía de Banderas. Restaurantes, hoteles y clubes de playa ofrecen cenas de gala; la fiesta en el Malecón es gratuita y al aire libre.",
+    "description_en": "On December 31, thousands of people pack the Puerto Vallarta Malecón to welcome 2027 with street concerts, open-air dancing and a countdown, followed by fireworks over Banderas Bay at midnight. Restaurants, hotels and beach clubs host gala dinners, while the Malecón party itself is free and outdoors.",
+    "neighborhood": "centro",
+    "address": "Malecón de Puerto Vallarta, Centro, Puerto Vallarta, Jal.",
+    "latitude": 20.608827,
+    "longitude": -105.236093,
+    "start_date": "2026-12-31T00:00:00-06:00",
+    "end_date": "2027-01-01T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": true,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Gobierno municipal de Puerto Vallarta / Fideicomiso de Turismo",
+    "instagram": null,
+    "tags": [
+      "fiesta",
+      "música",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/2027-nye-in-puerto-vallarta",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Programa oficial 2026 (artistas, horarios, show de drones) aún no publicado; el año pasado lo organizaron Gobierno de Jalisco y municipio. · Organizador exacto de 2026 por confirmar. · Coordenadas = Anfiteatro Los Arcos del Malecón (OSM)."
+  },
+  {
+    "slug": "creactiva-fest-2027",
+    "title": "CreActiva! Fest 2027",
+    "title_en": "CreActiva! Fest 2027",
+    "description": "Primera edición de un festival de creatividad organizado por La Central Casa Creativa en el Centro Cultural Biblioteca Los Mangos. Reúne a artistas, emprendedores y gestores culturales con talleres, mesas de diálogo y espacios para hacer contactos. Una ventana al movimiento creativo que está creciendo en Puerto Vallarta más allá de las galerías del Centro.",
+    "description_en": "The first edition of a creativity festival hosted by La Central Casa Creativa at the Biblioteca Los Mangos Cultural Center. It brings together artists, entrepreneurs and cultural managers for workshops, panel talks and networking. A window onto the creative movement growing in Puerto Vallarta beyond the downtown galleries.",
+    "neighborhood": "hotelZone",
+    "address": "Centro Cultural Biblioteca Los Mangos, Av. Francisco Villa 1001, Los Mangos, Puerto Vallarta, Jal.",
+    "latitude": 20.6382167,
+    "longitude": -105.2229358,
+    "start_date": "2027-01-16T00:00:00-06:00",
+    "end_date": "2027-01-16T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": null,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "La Central Casa Creativa",
+    "instagram": "@creactivafest",
+    "tags": [
+      "arte",
+      "cultura"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/creactiva-fest",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horario y costo no publicados (programa en Instagram). · Los Mangos no es Zona Hotelera estricta; zona del enum aproximada."
+  },
+  {
+    "slug": "beefdip-bear-week-2027",
+    "title": "BeefDip Bear Week 2027",
+    "title_en": "BeefDip Bear Week 2027",
+    "description": "Una semana de fiestas, paseos y convivencia para la comunidad bear y sus amigos, que cada enero llena bares y clubes de playa de la Zona Romántica de Puerto Vallarta. En 2027 la sede oficial de las noches es Eagle PV, con siete fiestas incluidas en la placa (dog tag) del evento. Es uno de los encuentros LGBT+ más grandes del año en la ciudad.",
+    "description_en": "A week of parties, outings and socializing for the bear community and friends that fills Romantic Zone bars and beach clubs in Puerto Vallarta every January. For 2027 the official nighttime venue is Eagle PV, with seven parties included in the event's dog tag. It is one of the city's biggest LGBTQ+ gatherings of the year.",
+    "neighborhood": "zonaRomantica",
+    "address": "Varias sedes; sede nocturna oficial: Eagle PV, Zona Romántica, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-01-24T00:00:00-06:00",
+    "end_date": "2027-01-31T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://beefdip.com",
+    "organizer": "BeefDip Events",
+    "instagram": null,
+    "tags": [
+      "lgbt+",
+      "fiesta"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "fechas 24-31 ene 2027, Eagle PV como sede oficial",
+        "url": "https://beefdip.com",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: beefdip.com: \"BeefDip Bear Week 2027 · January 24–31, 2027\". Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio de la dog tag no visible. · Ubicación de Eagle PV no está en OSM; confirmar dirección y que esté en Zona Romántica. · Instagram del organizador no publicado en el sitio."
+  },
+  {
+    "slug": "mantamar-bear-week-2027",
+    "title": "Mantamar Bear Week 2027",
+    "title_en": "Mantamar Bear Week 2027",
+    "description": "Siete fiestas de alberca seguidas en Mantamar Beach Club, frente a Playa Los Muertos, con DJs internacionales, zonas VIP y convivencias durante la semana bear de enero en Puerto Vallarta. Las sesiones son de día, de las 10:00 a las 20:00, y se complementan con la vida nocturna de la Zona Romántica. Pases y boletos en Eventbrite.",
+    "description_en": "Seven back-to-back pool parties at Mantamar Beach Club on Los Muertos Beach, with international DJs, VIP areas and mixers during Puerto Vallarta's January bear week. Sessions run in the daytime, from 10 am to 8 pm, pairing nicely with Romantic Zone nightlife. Passes and tickets are on Eventbrite.",
+    "neighborhood": "zonaRomantica",
+    "address": "Mantamar Beach Club, Malecón 169, Zona Romántica, Puerto Vallarta, Jal.",
+    "latitude": 20.5967232,
+    "longitude": -105.2395248,
+    "start_date": "2027-01-25T10:00:00-06:00",
+    "end_date": "2027-01-31T20:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.eventbrite.com/e/mantamar-bear-week-2027-tickets-1982184034807",
+    "organizer": "Almar Group (Mantamar Beach Club)",
+    "instagram": null,
+    "tags": [
+      "lgbt+",
+      "fiesta",
+      "música"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/mantamar-bear-week-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas, horario 10:00-20:00, organizador",
+        "url": "https://www.eventbrite.com/e/mantamar-bear-week-2027-tickets-1982184034807",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible en Eventbrite."
+  },
+  {
+    "slug": "campeonato-internacional-charro-vallarta-2027",
+    "title": "Campeonato Internacional Charro Vallarta 2027",
+    "title_en": "Charro Vallarta International Championship 2027",
+    "description": "Cuatro días de charrería, el deporte nacional de México, con equipos de charros de México y Estados Unidos y escaramuzas que montan a galope en coreografías sincronizadas. Se celebra en el Lienzo Charro Miguel \"Prieto\" Ibarría de Puerto Vallarta, con mariachi y trajes tradicionales. Una gran oportunidad para ver de cerca esta tradición ecuestre.",
+    "description_en": "Four days of charrería, Mexico's national sport, with charro teams from Mexico and the United States plus escaramuza teams riding at full gallop in synchronized routines. It takes place at the Lienzo Charro Miguel \"Prieto\" Ibarría in Puerto Vallarta, with mariachi music and traditional dress. A rare chance to see this equestrian tradition up close.",
+    "neighborhood": "hotelZone",
+    "address": "Lienzo Charro Miguel \"Prieto\" Ibarría, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-01-28T00:00:00-06:00",
+    "end_date": "2027-01-31T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": null,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Charro Vallarta",
+    "instagram": null,
+    "tags": [
+      "cultura",
+      "deporte",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/campeonato-internacional-charro-vallarta-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios y precios solo en Facebook del organizador (no consultable). · No se pudo identificar en OSM cuál lienzo es el Miguel 'Prieto' Ibarría; zona y coordenadas por confirmar."
+  },
+  {
+    "slug": "music-in-the-park-kim-archer-2027",
+    "title": "Music in the Park: Kim Archer",
+    "title_en": "Music in the Park: Kim Archer",
+    "description": "Concierto comunitario al aire libre en la Isla del Río Cuale, organizado por el Vallarta Garden Club. Se presenta la cantautora Kim Archer con una mezcla de blues, rock y folk. La entrada es libre; se rentan sillas por 50 pesos y hay bebidas y botanas por donativo, que apoyan proyectos de embellecimiento de Puerto Vallarta.",
+    "description_en": "An outdoor community concert on Isla del Río Cuale, organized by the Vallarta Garden Club, featuring singer-songwriter Kim Archer with a mix of blues, rock and folk. Entry is free; chairs rent for 50 pesos, and drinks and snacks are offered by donation to support Puerto Vallarta beautification projects.",
+    "neighborhood": "centro",
+    "address": "Isla del Río Cuale, Puerto Vallarta, Jal.",
+    "latitude": 20.6058542,
+    "longitude": -105.233492,
+    "start_date": "2027-01-31T00:00:00-06:00",
+    "end_date": "2027-01-31T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": true,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Vallarta Garden Club",
+    "instagram": null,
+    "tags": [
+      "música",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/music-in-the-park-kim-archer",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horario no publicado. · Coordenadas = centro de la Isla del Río Cuale (OSM way 154960993), no el punto exacto."
+  },
+  {
+    "slug": "life-fest-puerto-vallarta-2027",
+    "title": "Life Fest Puerto Vallarta 2027",
+    "title_en": "Life Fest Puerto Vallarta 2027",
+    "description": "Festival de música urbana frente al mar en la Zona Hotelera de Puerto Vallarta, en el terreno de Pensiones del Estado (IPEJAL), frente a la Unidad Deportiva Agustín Flores Contreras. El cartel anunciado por la oficina de turismo incluye a Luis R. Conriquez, Netón Vega, Víctor Mendivil y El Bogueto. Boletos en preventa en el sitio oficial.",
+    "description_en": "A beachfront urban music festival in Puerto Vallarta's Hotel Zone, held on the state pension fund (IPEJAL) grounds across from the Agustín Flores Contreras sports complex. The lineup announced by the tourism board includes Luis R. Conriquez, Netón Vega, Víctor Mendivil and El Bogueto. Presale tickets on the official website.",
+    "neighborhood": "hotelZone",
+    "address": "Terreno de Pensiones del Estado (IPEJAL), entre Playa Camarones y Playa Las Glorias, Zona Hotelera, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-01-31T00:00:00-06:00",
+    "end_date": "2027-01-31T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": 1600,
+    "ticket_url": "https://vallartalifefest.com/",
+    "organizer": "Life Fest",
+    "instagram": "@lifefestmx",
+    "tags": [
+      "música",
+      "fiesta"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/life-fest",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fecha 31 ene 2027, sede IPEJAL, precio General desde $1,600 / VIP desde $2,000 (fase 1)",
+        "url": "https://vallartalifefest.com/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio 1600 es preventa fase 1 y el sitio no dice la moneda (se asume MXN). · El sitio oficial dice que el cartel 'llega pronto'; el de la oficina de turismo podría cambiar. · Hora de puertas no publicada. · Sin coordenadas OSM del terreno."
+  },
+  {
+    "slug": "festival-ceviche-aguachile-2027",
+    "title": "Festival del Ceviche y Aguachile 2027",
+    "title_en": "Ceviche and Aguachile Festival 2027",
+    "description": "Festival gastronómico al aire libre con más de 40 ceviches y aguachiles preparados por restaurantes y cocineros de Puerto Vallarta, además de bebidas regionales, música en vivo y un concurso culinario. Se celebra en el Parque Parota de 12:00 a 21:00 y la entrada es libre. Perfecto para probar la cocina del Pacífico mexicano en una sola tarde.",
+    "description_en": "An open-air food festival with more than 40 ceviches and aguachiles from Puerto Vallarta restaurants and cooks, plus regional drinks, live music and a cooking contest. It runs at Parque Parota from noon to 9 pm, and entry is free. An easy way to taste Mexico's Pacific seafood in a single afternoon.",
+    "neighborhood": "hotelZone",
+    "address": "Parque Parota, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-01-31T12:00:00-06:00",
+    "end_date": "2027-01-31T21:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": true,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Festival del Ceviche y Aguachile PV",
+    "instagram": null,
+    "tags": [
+      "comida",
+      "música",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/festival-del-ceviche-y-aguachile-puerto-vallarta-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Parque Parota no aparece en OSM; ubicación y zona por confirmar. · Los platillos se pagan aparte; la entrada es libre."
+  },
+  {
+    "slug": "puerto-vallarta-college-challenge-2027",
+    "title": "Puerto Vallarta College Challenge 2027",
+    "title_en": "Puerto Vallarta College Challenge 2027",
+    "description": "Torneo de softbol universitario de la División I de la NCAA en dos fines de semana, con equipos como Kansas, Purdue, Duke, Connecticut y Cal State Fullerton. Se juega en el campo Nancy Almaraz de Puerto Vallarta. Hay pase por día y pase para todo el torneo, con tarifas especiales para residentes; los menores de 12 años entran gratis.",
+    "description_en": "An NCAA Division I college softball tournament over two weekends, with teams such as Kansas, Purdue, Duke, Connecticut and Cal State Fullerton. Games are played at Nancy Almaraz Field in Puerto Vallarta. Day passes and full-tournament passes are available, with special rates for residents; kids 12 and under get in free.",
+    "neighborhood": "hotelZone",
+    "address": "Campo Nancy Almaraz, Ecuador 1566, Lázaro Cárdenas, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-02-11T00:00:00-06:00",
+    "end_date": "2027-02-20T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://pvcollegechallenge.com/tickets",
+    "organizer": "Triple Crown Sports",
+    "instagram": null,
+    "tags": [
+      "deporte",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/puerto-vallarta-college-challenge-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "equipos 2027, sede Nancy Almaraz Field, tarifas",
+        "url": "https://pvcollegechallenge.com/dates",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "tarifas (pase día $40, pase torneo $100, locales 20 pesos)",
+        "url": "https://pvcollegechallenge.com/tickets",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: El sitio del torneo pone las fechas 2027 solo en una imagen; las fechas (11-20 feb) vienen de la oficina de turismo. · Precios del sitio sin moneda explícita (probablemente USD), por eso ticket_price=null. · Campo Nancy Almaraz no está en OSM; la colonia Lázaro Cárdenas no es Zona Hotelera estricta."
+  },
+  {
+    "slug": "wesmex-regata-internacional-2027",
+    "title": "WesMex International Small Boat Regatta 2027",
+    "title_en": "WesMex International Small Boat Regatta 2027",
+    "description": "La regata de embarcaciones pequeñas más importante de la Bahía de Banderas, que organiza el Vallarta Yacht Club desde 2006. Compiten sobre todo jóvenes en clases como Optimist e ILCA, y sirve de clasificatoria para campeonatos norteamericanos y mundiales. Avalada por la Federación Mexicana de Vela; desde la costa de Nuevo Vallarta se ven las velas.",
+    "description_en": "Banderas Bay's leading small-boat regatta, run by the Vallarta Yacht Club since 2006. Most sailors are young racers in classes such as Optimist and ILCA, and it serves as a qualifier for North American and world championships. Sanctioned by the Mexican Sailing Federation; the sails can be watched from the Nuevo Vallarta shore.",
+    "neighborhood": "nuevaVallarta",
+    "address": "Vallarta Yacht Club, Paseo de los Cocoteros 55, Local 1201, Nuevo Nayarit, Bahía de Banderas, Nay.",
+    "latitude": 20.691403,
+    "longitude": -105.293452,
+    "start_date": "2027-02-25T00:00:00-06:00",
+    "end_date": "2027-02-28T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": null,
+    "ticket_price": null,
+    "ticket_url": "https://wesmexregatta.org",
+    "organizer": "Vallarta Yacht Club",
+    "instagram": null,
+    "tags": [
+      "deporte",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fechas 25-28 feb 2027, sede, avales",
+        "url": "https://www.vallartayachtclub.org/on-the-water/about-the-vyc-on-the-water-program-2/2005-wesmex-international-small-boat-regatta-otw",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: vallartayachtclub.org: \"February 25 - 28, 2027\". Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Coordenadas = Paradise Village Marina (OSM node 4827986306), junto al club; el club no está en OSM. · is_free=null: es para regatistas inscritos; verla desde la costa no cuesta. · Instagram del club no verificado."
+  },
+  {
+    "slug": "puerto-vallarta-utmb-2027",
+    "title": "Puerto Vallarta México by UTMB 2027",
+    "title_en": "Puerto Vallarta Mexico by UTMB 2027",
+    "description": "Carreras de trail de la UTMB World Series que bajan de la Sierra Madre Occidental al Pacífico, pasando por bosque, campos de agave, el río Cuale y selva hasta Puerto Vallarta. Hay distancias de 5 a 81 km: Hikuri 81K, Nakawé 53K, Haramara 37K, Ereno 20K y Pata Salada 5K. La Haramara sale del Malecón a las 5:00 del sábado 6 de marzo.",
+    "description_en": "Trail races from the UTMB World Series that drop from the Sierra Madre Occidental to the Pacific through forest, agave fields, the Cuale River and jungle down to Puerto Vallarta. Distances run from 5 to 81 km: Hikuri 81K, Nakawé 53K, Haramara 37K, Ereno 20K and Pata Salada 5K. The Haramara starts on the Malecón at 5 am on Saturday, March 6.",
+    "neighborhood": "centro",
+    "address": "Malecón de Puerto Vallarta (salida/meta), Centro, Puerto Vallarta, Jal.",
+    "latitude": 20.608827,
+    "longitude": -105.236093,
+    "start_date": "2027-03-04T00:00:00-06:00",
+    "end_date": "2027-03-06T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://puerto-vallarta.utmb.world/races-runners/runners/registration",
+    "organizer": "UTMB World Series",
+    "instagram": "@puertovallartabyutmb",
+    "tags": [
+      "deporte",
+      "naturaleza"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fechas 04-06 mar 2027, distancias, instagram",
+        "url": "https://puerto-vallarta.utmb.world/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "Haramara 37K: sábado 6 mar 2027, 05:00, Malecón",
+        "url": "https://puerto-vallarta.utmb.world/races/Haramara",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/puerto-vallarta-mexico-by-utmb-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horario y salida de las demás distancias no confirmados (el sitio oficial no los muestra en texto). · Costos de inscripción no visibles. · Coordenadas = Anfiteatro Los Arcos del Malecón (OSM); el arco de meta exacto no está publicado."
+  },
+  {
+    "slug": "fairyland-music-festival-2027",
+    "title": "FairyLand Music Festival 2027",
+    "title_en": "FairyLand Music Festival 2027",
+    "description": "Festival LGBT+ de música electrónica nacido en Puerto Vallarta que durante cuatro días convierte Mantamar Beach Club, en Playa Los Muertos, en pista de baile con DJs internacionales de house, fiestas al atardecer, zonas VIP y sesiones hasta tarde. El cartel se anuncia en su Instagram y los pases se venden en Eventbrite.",
+    "description_en": "An LGBTQ+ electronic music festival born in Puerto Vallarta that turns Mantamar Beach Club on Los Muertos Beach into a dance floor for four days, with international house DJs, sunset parties, VIP areas and late sessions. The lineup is announced on Instagram, and passes are sold on Eventbrite.",
+    "neighborhood": "zonaRomantica",
+    "address": "Mantamar Beach Club, Malecón 169, Zona Romántica, Puerto Vallarta, Jal.",
+    "latitude": 20.5967232,
+    "longitude": -105.2395248,
+    "start_date": "2027-03-11T00:00:00-06:00",
+    "end_date": "2027-03-14T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": false,
+    "ticket_price": null,
+    "ticket_url": "https://www.eventbrite.com/e/fairyland-music-festival-2027-tickets-1985479873750",
+    "organizer": "Almar Group (Mantamar Beach Club)",
+    "instagram": "@fairylandfestivalpv",
+    "tags": [
+      "música",
+      "fiesta",
+      "lgbt+"
+    ],
+    "is_lgbt_friendly": true,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/fairyland-music-festival-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas 11-14 mar 2027, sede, organizador",
+        "url": "https://www.eventbrite.com/e/fairyland-music-festival-2027-tickets-1985479873750",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios y precios no visibles en Eventbrite."
+  },
+  {
+    "slug": "banderas-bay-regatta-2027",
+    "title": "Banderas Bay Regatta 2027 (XXXIV)",
+    "title_en": "Banderas Bay Regatta 2027 (XXXIV)",
+    "description": "La regata de cruceros más tradicional de la Bahía de Banderas, con más de 30 años de historia, organizada por el Vallarta Yacht Club en Nuevo Vallarta. Empieza con la junta de capitanes y la fiesta inaugural, sigue con un desfile de barcos y tres días de regatas en la bahía con fiestas después de cada jornada, y cierra con la noche de premiación.",
+    "description_en": "Banderas Bay's classic cruising-boat regatta, with more than 30 years of history, organized by the Vallarta Yacht Club in Nuevo Vallarta. It opens with the skippers' meeting and a kickoff party, continues with a boat parade and three race days on the bay with after-race parties, and closes with an awards night.",
+    "neighborhood": "nuevaVallarta",
+    "address": "Vallarta Yacht Club, Paseo de los Cocoteros 55, Local 1201, Nuevo Nayarit, Bahía de Banderas, Nay.",
+    "latitude": 20.691403,
+    "longitude": -105.293452,
+    "start_date": "2027-03-17T00:00:00-06:00",
+    "end_date": "2027-03-20T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": null,
+    "ticket_price": null,
+    "ticket_url": "https://banderasbayregatta.com/index.php/registration",
+    "organizer": "Vallarta Yacht Club",
+    "instagram": null,
+    "tags": [
+      "deporte",
+      "naturaleza",
+      "fiesta"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "programa 2027: 16 mar inauguración 18:30 en VYC; 17 mar desfile; 18-20 mar regatas 12:00-17:00; 20 mar premiación 18:00-22:00",
+        "url": "https://banderasbayregatta.com",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas 17-20 mar 2027 (página del club)",
+        "url": "https://www.vallartayachtclub.org/on-the-water/about-the-vyc-on-the-water-program-2/2006-regata-international-bahia-de-banderas",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: vallartayachtclub.org: \"17 - 20 March 2027\" (el programa de banderasbayregatta.com, que el navegador no deja abrir, pone la inauguración el 16; se usa la fecha del club). Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: El club anuncia 17-20 mar; el programa del sitio de la regata empieza el 16 con la junta e inauguración. Se usó el programa. · Coordenadas = Paradise Village Marina (OSM), junto al club. · is_free=null: inscripción para barcos; el público ve desde la costa."
+  },
+  {
+    "slug": "vallarta-fest-de-voleibol-2027",
+    "title": "Vallarta Fest de Voleibol 2027",
+    "title_en": "Vallarta Volleyball Fest 2027",
+    "description": "Primera edición de un torneo de voleibol de sala de tres días en las instalaciones de la API, junto a la terminal marítima de Puerto Vallarta. Reúne a equipos y aficionados en una competencia de buen nivel que se suma al calendario deportivo de la temporada. Las bases de inscripción de equipos se publican en la página de Facebook del torneo, en español.",
+    "description_en": "The first edition of a three-day indoor volleyball tournament at the API port facilities next to Puerto Vallarta's cruise terminal. It brings together teams and fans for a solid level of competition, adding to the season's sports calendar. Team registration rules are posted, in Spanish, on the tournament's Facebook page.",
+    "neighborhood": "marina",
+    "address": "Administración Portuaria Integral (API) Puerto Vallarta, zona del puerto, Puerto Vallarta, Jal.",
+    "latitude": null,
+    "longitude": null,
+    "start_date": "2027-03-19T00:00:00-06:00",
+    "end_date": "2027-03-21T23:59:00-06:00",
+    "hora_conocida": false,
+    "is_free": null,
+    "ticket_price": null,
+    "ticket_url": null,
+    "organizer": "Vallarta Fest Voleibol",
+    "instagram": null,
+    "tags": [
+      "deporte",
+      "familiar"
+    ],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha, lugar y descripción (ficha de la Oficina de Visitantes y Convenciones / Fideicomiso de Turismo de Puerto Vallarta)",
+        "url": "https://visitpuertovallarta.com/events/vallarta-fest-de-voleibol-2027",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-10"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-10",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios, costo para público y sede exacta dentro de la API no publicados. · Sin coordenadas OSM del recinto."
+  }
+]

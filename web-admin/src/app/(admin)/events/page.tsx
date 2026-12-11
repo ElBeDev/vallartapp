@@ -61,7 +61,7 @@ export default async function EventsPage() {
                 {events.map((event) => (
                   <tr key={event.id} className="hover:bg-slate-50 transition-colors">
                     <td className="px-4 py-3">
-                      <p className="font-medium text-slate-800">{event.title}</p>
+                      <p className="font-medium text-slate-800">{event.title_es ?? event.title}</p>
                       <p className="text-xs text-slate-400">{event.organizer}</p>
                     </td>
                     <td className="px-4 py-3 text-slate-600 text-xs">

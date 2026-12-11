@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/privacidad
 // cookies ponen las redes al salir del sitio. Texto basado en el que se revisó para Tequis Mágico
 // (tequisMagico/docs/negocio/afiliados/cj.md). Al sumar una red de afiliados, nombrarla aquí.
 // Pendiente: revisión legal, igual que en Tequis.
-const UPDATED = { es: '6 de diciembre de 2026', en: 'December 6, 2026' };
+const UPDATED = { es: '10 de diciembre de 2026', en: 'December 10, 2026' };
 
 export default async function PrivacyPage({ params }: PageProps<'/[lang]/privacidad'>) {
   const lang = langOf(await params);
@@ -58,6 +58,7 @@ function PrivacyEn() {
 
       <h2>What data we handle</h2>
       <p>You don’t need an account to read this guide, and you don’t give us any personal data. This site doesn’t use its own advertising or tracking cookies.</p>
+      <p>To know which pages are read, we count visits with Umami, an open-source tool installed on our own server: it uses no cookies, doesn’t store your IP address and doesn’t share anything with third parties. It only keeps the page, the referring site, and the approximate country, browser and device type. If your browser sends “Do Not Track”, your visit isn’t counted.</p>
       <p>
         If you write to us by email, or message a business on WhatsApp from one of its listings, we handle only what you send and only to reply. A WhatsApp message goes straight to the business you chose, not to us.
       </p>
@@ -110,6 +111,7 @@ function PrivacyEs() {
 
         <h2>Qué datos tratamos</h2>
         <p>Para leer esta guía no necesitas cuenta ni nos das datos personales. Este sitio no usa cookies de publicidad ni de seguimiento propias.</p>
+        <p>Para saber qué páginas se leen, contamos las visitas con Umami, una herramienta de código abierto instalada en nuestro propio servidor: no usa cookies, no guarda tu IP y no comparte nada con terceros. Solo registra la página, el sitio de donde llegaste y el país, el navegador y el tipo de dispositivo aproximados. Si tu navegador manda “No rastrear”, tu visita no se cuenta.</p>
         <p>
           Si nos escribes por correo o por WhatsApp desde una ficha, tratamos solo lo que tú nos mandes y solo para contestarte. El mensaje de WhatsApp lo recibe directamente el negocio que elegiste, no nosotros.
         </p>

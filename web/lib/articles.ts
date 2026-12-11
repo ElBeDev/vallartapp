@@ -16,6 +16,8 @@ export type Block = {
   list?: string[];
   /** Recuadro de consejo. */
   tip?: string;
+  /** Lugares de la base con su ficha (por slug). Si la ficha ya no está abierta, sale el nombre sin enlace. */
+  places?: { slug: string; name: string; text: string }[];
 };
 
 export type Stop = { name: string; text: string; destination?: string; time?: string };
@@ -1023,6 +1025,359 @@ export const ARTICLES: Article[] = [
     related: { title: 'Para la luna de miel', categories: ['hoteles', 'spas', 'yates'], destinations: ['punta-de-mita', 'zona-romantica', 'mismaloya', 'yelapa'] },
     booking: true,
   },
+  {
+    "slug": "donde-comer-en-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Tacos, mariscos y cocina de autor",
+    "title": "Dónde comer en Puerto Vallarta: de la taquería a la cena especial",
+    "description": "Dónde comer en Puerto Vallarta y la Riviera Nayarit: tacos al pastor, mariscos frente al mar, desayunos clásicos y cocina de autor, con cada lugar comprobado.",
+    "photo": "tacos",
+    "blocks": [
+      {
+        "p": [
+          "En Puerto Vallarta se come bien a cualquier precio. La mayor parte de los restaurantes está en la Zona Romántica y el Centro, a unas cuadras del malecón y de Playa Los Muertos, pero la Riviera Nayarit tiene lo suyo: mariscos en Bucerías, la marina de La Cruz y la cocina de autor de San Pancho y Punta de Mita.",
+          "Esta lista sale de nuestras fichas: cada lugar se comprobó en su sitio o sus redes. Los horarios y los precios cambian, así que revísalos en la ficha antes de ir."
+        ]
+      },
+      {
+        "h": "Tacos y comida barata",
+        "places": [
+          {
+            "slug": "pancho-s-takos",
+            "name": "Pancho's Takos",
+            "text": "Tacos al pastor al carbón en Basilio Badillo desde 1989, con fila en la banqueta y pago solo en efectivo."
+          },
+          {
+            "slug": "pepe-s-tacos",
+            "name": "Pepe's Tacos",
+            "text": "Taquería de esquina en la colonia 5 de Diciembre, de las pocas que siguen abiertas hasta la madrugada."
+          },
+          {
+            "slug": "sonorita-olas-altas",
+            "name": "Sonorita Olas Altas",
+            "text": "Pastor, alambres y huaraches en la Zona Romántica, con hongos al pastor para quien no come carne."
+          },
+          {
+            "slug": "mariscos-cisneros",
+            "name": "Mariscos Cisneros",
+            "text": "Marisquería de barrio en la parte alta de la Zona Romántica, donde comen mariscos los vecinos."
+          },
+          {
+            "slug": "marys-sayulita",
+            "name": "Mary's (Sayulita)",
+            "text": "Fonda con tacos de pescado y camarón en tortilla hecha a mano, en el centro del pueblo."
+          }
+        ],
+        "tip": "Los tacos se comen de noche: la mayoría de las taquerías abre en la tarde. Lleva efectivo, porque muchas no aceptan tarjeta."
+      },
+      {
+        "h": "Mariscos con los pies en la arena",
+        "places": [
+          {
+            "slug": "el-barracuda",
+            "name": "El Barracuda",
+            "text": "Tacos, ceviches y aguachiles estilo mercadito sobre Playa Camarones, de cara al atardecer."
+          },
+          {
+            "slug": "tuna-azul",
+            "name": "Tuna Azul",
+            "text": "Atún fresco en tostadas, ceviches y aguachiles en una terraza de Olas Altas."
+          },
+          {
+            "slug": "joe-jacks-fish-shack",
+            "name": "Joe Jack's Fish Shack",
+            "text": "Pescado y mariscos con terraza en la azotea, en Basilio Badillo desde 2005."
+          },
+          {
+            "slug": "mar-y-sol-bucerias",
+            "name": "Mar y Sol (Bucerías)",
+            "text": "Pescado zarandeado, langosta y pulpo a las brasas bajo palapa frente al mar, de la misma familia desde 1993."
+          },
+          {
+            "slug": "la-peska",
+            "name": "La Peska (La Cruz)",
+            "text": "Mariscos con vista a los barcos, en el club de yates de la marina de La Cruz de Huanacaxtle."
+          },
+          {
+            "slug": "barracuda-san-pancho",
+            "name": "Barracuda Cocina del Mar (San Pancho)",
+            "text": "Tostadas de atún, ceviche verde y tacos de pescado en la calle principal del pueblo."
+          }
+        ]
+      },
+      {
+        "h": "Desayunos",
+        "places": [
+          {
+            "slug": "the-pancake-house",
+            "name": "The Pancake House",
+            "text": "Hot cakes y waffles en Basilio Badillo desde 1987; los fines de semana hay fila."
+          },
+          {
+            "slug": "fredy-s-tucan",
+            "name": "Fredy's Tucán",
+            "text": "Desayunos mexicanos y americanos con pan de la casa, uno de los clásicos de la Zona Romántica."
+          },
+          {
+            "slug": "la-palapa",
+            "name": "La Palapa",
+            "text": "Desayuno frente al mar en Playa Los Muertos, bajo la palapa que abrió en 1959."
+          }
+        ]
+      },
+      {
+        "h": "Para una cena especial",
+        "places": [
+          {
+            "slug": "cafe-des-artistes",
+            "name": "Café des Artistes",
+            "text": "La casa del chef Thierry Blouet en el Centro desde 1990: técnica francesa con ingredientes mexicanos."
+          },
+          {
+            "slug": "tintoque",
+            "name": "Tintoque",
+            "text": "Menú de degustación de \"cocina de la bahía\" del chef Joel Ornelas, en una casona de la Zona Romántica."
+          },
+          {
+            "slug": "la-leche",
+            "name": "La Leche",
+            "text": "Cocina de autor en un salón todo blanco de la Zona Hotelera, con una carta que cambia con el producto local."
+          },
+          {
+            "slug": "le-kliff",
+            "name": "Le Kliff",
+            "text": "Cena bajo una palapa sobre un acantilado al sur de la ciudad, pensada para aniversarios y propuestas."
+          },
+          {
+            "slug": "tuna-blanca",
+            "name": "Tuna Blanca (Punta de Mita)",
+            "text": "Mariscos de autor frente a la playa de El Anclote, también de Thierry Blouet."
+          },
+          {
+            "slug": "ikan-cocina-marina",
+            "name": "Ikan Cocina Marina (San Pancho)",
+            "text": "Pescado de anzuelo y verduras de granjas cercanas en un local chico: conviene reservar."
+          }
+        ]
+      },
+      {
+        "h": "Para variar",
+        "places": [
+          {
+            "slug": "planeta-vegetariano",
+            "name": "Planeta Vegetariano",
+            "text": "Bufé vegetariano, casi todo vegano, a unas cuadras de la Parroquia de Guadalupe."
+          },
+          {
+            "slug": "barcelona-tapas",
+            "name": "Barcelona Tapas",
+            "text": "Tapas y paella en una terraza con vista a la bahía, con flamenco algunas noches."
+          },
+          {
+            "slug": "canto-modern-cantonese-bistro",
+            "name": "Canto",
+            "text": "Cocina cantonesa en la Zona Romántica, para descansar unos días de la comida mexicana."
+          }
+        ]
+      }
+    ],
+    "related": {
+      "title": "Más restaurantes de la bahía",
+      "categories": [
+        "restaurantes"
+      ]
+    },
+    "links": [
+      {
+        "label": "Ruta del taco",
+        "href": "/rutas/ruta-del-taco"
+      },
+      {
+        "label": "Todos los restaurantes",
+        "href": "/que-hacer/restaurantes"
+      },
+      {
+        "label": "Zona Romántica",
+        "href": "/destinos/zona-romantica"
+      }
+    ],
+    "booking": false
+  }, // booking: false: varios lugares sirven alcohol y Booking prohíbe aparecer junto a eso
+  {
+    "slug": "vida-nocturna-en-puerto-vallarta",
+    "section": "guias",
+    "kind": "articulo",
+    "kicker": "Antros, azoteas y cabaret",
+    "title": "Vida nocturna en Puerto Vallarta: dónde salir de noche",
+    "description": "Dónde salir de noche en Puerto Vallarta: los antros del malecón, bares en azoteas, coctelería, cerveza artesanal, rock en vivo, cabaret, bares LGBT+ y Sayulita.",
+    "photo": "malecon-atardecer",
+    "blocks": [
+      {
+        "p": [
+          "La noche de Puerto Vallarta se reparte en dos zonas a diez minutos caminando: el malecón del Centro, con los antros grandes frente al mar, y la Zona Romántica, con azoteas, cervecerías, cabarets y la calle Lázaro Cárdenas, donde se juntan casi todos los bares LGBT+ de la ciudad. En la Riviera Nayarit, Sayulita es la que más se mueve de noche.",
+          "Los lugares de esta lista se comprobaron en su sitio o sus redes. Los días de fiesta, los shows y los códigos de vestimenta cambian: revisa la ficha antes de ir."
+        ]
+      },
+      {
+        "h": "Bailar en el malecón",
+        "places": [
+          {
+            "slug": "mandala-nightclub",
+            "name": "Mandala",
+            "text": "El antro de la fachada abierta a la bahía: DJ, mesas con servicio de botella y ropa casual arreglada."
+          },
+          {
+            "slug": "la-vaquita",
+            "name": "La Vaquita",
+            "text": "Fiesta sin formalidades, con reguetón, hip hop y gente bailando en las mesas."
+          },
+          {
+            "slug": "zoo-bar-y-nightclub",
+            "name": "Zoo",
+            "text": "Decoración de safari y ambiente casual, en la misma cuadra que los otros dos."
+          },
+          {
+            "slug": "la-santa-vallarta",
+            "name": "La Santa",
+            "text": "En la Zona Hotelera y el más formal del grupo: abre viernes y sábado y se llena pasada la medianoche."
+          }
+        ],
+        "tip": "La noche empieza tarde: los antros se llenan después de la medianoche. Para moverte de regreso, pide taxi o Uber en lugar de caminar por calles solas."
+      },
+      {
+        "h": "Coctelería y mezcal",
+        "places": [
+          {
+            "slug": "el-colibri-cocktail-bar",
+            "name": "El Colibrí",
+            "text": "Patio con plantas y velas tipo speakeasy, cócteles de autor con mezcal y raicilla."
+          },
+          {
+            "slug": "bar-morelos",
+            "name": "Bar Morelos",
+            "text": "Mezcalería de dos pisos en el Centro que sigue abierta cuando el malecón ya se vació."
+          }
+        ]
+      },
+      {
+        "h": "Azoteas con vista",
+        "places": [
+          {
+            "slug": "the-top-sky-bar",
+            "name": "The Top Sky Bar",
+            "text": "En el piso 13 del Almar, con vista a la bahía y shows de drag."
+          },
+          {
+            "slug": "ik-mixology-bar-y-cuisine",
+            "name": "iK Mixology Bar",
+            "text": "Cócteles de autor en la azotea del hotel Playa Los Arcos, frente a Playa Los Muertos."
+          },
+          {
+            "slug": "twisted-palms-lounge",
+            "name": "Twisted Palms",
+            "text": "Martinis al gusto en una azotea tranquila cerca del río Cuale, para antes de cenar."
+          }
+        ]
+      },
+      {
+        "h": "Cerveza artesanal y música en vivo",
+        "places": [
+          {
+            "slug": "los-muertos-brewing",
+            "name": "Los Muertos Brewing",
+            "text": "La primera cervecería artesanal de Puerto Vallarta, de 2012, con pizza al horno de leña."
+          },
+          {
+            "slug": "monzon-brewing-co",
+            "name": "Monzón Brewing",
+            "text": "Toda su cerveza hecha en casa desde 2017, con vuelos para probarlas."
+          },
+          {
+            "slug": "roxy-rock-house",
+            "name": "Roxy Rock House",
+            "text": "Más de 20 años de rock: una banda en vivo cada noche."
+          },
+          {
+            "slug": "garbo-piano-bar",
+            "name": "Garbo Piano Bar",
+            "text": "Piano en vivo, martinis y luz baja, más de platicar que de bailar."
+          }
+        ]
+      },
+      {
+        "h": "Cabaret y bares LGBT+",
+        "places": [
+          {
+            "slug": "the-palm-cabaret-and-bar",
+            "name": "The Palm Cabaret",
+            "text": "Drag cantado en vivo, musicales y comedia desde el año 2000, en una sala de unas 150 butacas."
+          },
+          {
+            "slug": "la-noche-bar",
+            "name": "La Noche",
+            "text": "Tres pisos en Lázaro Cárdenas, con drag y un jardín en la azotea: buen lugar para empezar."
+          },
+          {
+            "slug": "cc-slaughters",
+            "name": "CC Slaughters",
+            "text": "La pista grande de la calle, con show casi todas las noches; se llena tarde."
+          },
+          {
+            "slug": "mantamar-beach-club",
+            "name": "Mantamar Beach Club",
+            "text": "Club de playa solo para adultos con DJ los fines de semana y fiestas de alberca en temporada."
+          },
+          {
+            "slug": "blue-chairs-beach-club",
+            "name": "Blue Chairs",
+            "text": "El tramo de playa de la comunidad desde los noventa; al atardecer, la fiesta sube a la azotea."
+          }
+        ]
+      },
+      {
+        "h": "Sayulita de noche",
+        "places": [
+          {
+            "slug": "bar-don-pato",
+            "name": "Bar Don Pato",
+            "text": "Donde termina la noche del pueblo: cumbia, rock y DJ a unos pasos de la plaza."
+          },
+          {
+            "slug": "latitude-20-sayulita",
+            "name": "Latitude 20",
+            "text": "Música al atardecer, karaoke y bandas en vivo, a una cuadra de la playa."
+          },
+          {
+            "slug": "bar-miramar-sayulita",
+            "name": "Bar Miramar",
+            "text": "Margaritas de fruta fresca en la arena de Playa Norte para ver el atardecer."
+          }
+        ]
+      }
+    ],
+    "related": {
+      "title": "Más bares de la bahía",
+      "categories": [
+        "bares"
+      ]
+    },
+    "links": [
+      {
+        "label": "Puerto Vallarta LGBT+",
+        "href": "/guias/vallarta-lgbt"
+      },
+      {
+        "label": "Todos los bares",
+        "href": "/que-hacer/bares"
+      },
+      {
+        "label": "Zona Romántica",
+        "href": "/destinos/zona-romantica"
+      }
+    ],
+    "booking": false
+  }, // booking: false: bares (Booking prohíbe contenido de alcohol)
   // ───────────────────────── Rutas ─────────────────────────
   {
     slug: 'puerto-vallarta-en-3-dias',
