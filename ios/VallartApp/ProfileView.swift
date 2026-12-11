@@ -23,7 +23,7 @@ struct ProfileView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
+                AppTheme.Colors.arena.ignoresSafeArea()
                 if auth.isLoading {
                     ProgressView()
                 } else if auth.isLoggedIn {
@@ -72,15 +72,15 @@ struct ProfileView: View {
             Spacer()
             Image(systemName: "person.circle.fill")
                 .font(.system(size: 80))
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
 
             VStack(spacing: AppTheme.Spacing.sm) {
                 Text(String(localized: "profile.welcome"))
                     .font(AppTheme.Font.headline())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
+                    .foregroundStyle(AppTheme.Colors.noche)
                 Text(String(localized: "profile.welcomeHint"))
                     .font(AppTheme.Font.body())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
+                    .foregroundStyle(AppTheme.Colors.tinta)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, AppTheme.Spacing.xl)
             }
@@ -89,10 +89,10 @@ struct ProfileView: View {
                 Button { showingLogin = true } label: {
                     Text(String(localized: "profile.signIn"))
                         .font(AppTheme.Font.headline())
-                        .foregroundStyle(.white)
+                        .foregroundStyle(AppTheme.Colors.noche)
                         .frame(maxWidth: .infinity)
                         .padding(AppTheme.Spacing.md)
-                        .background(AppTheme.Colors.coral)
+                        .background(AppTheme.Colors.mango)
                         .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
                 }
             }
@@ -108,18 +108,18 @@ struct ProfileView: View {
         VStack(spacing: AppTheme.Spacing.sm) {
             Text(String(localized: "profile.business.cta"))
                 .font(AppTheme.Font.label())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
+                .foregroundStyle(AppTheme.Colors.noche)
             Text(String(localized: "profile.business.hint"))
                 .font(AppTheme.Font.caption())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
                 .multilineTextAlignment(.center)
             Button { openURL(AppConfig.businessContactURL) } label: {
                 Label(String(localized: "profile.business.add"), systemImage: "building.2.fill")
                     .font(AppTheme.Font.label())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
+                    .foregroundStyle(AppTheme.Colors.noche)
                     .padding(.horizontal, AppTheme.Spacing.lg)
                     .padding(.vertical, AppTheme.Spacing.sm)
-                    .background(AppTheme.Colors.goldenSun.opacity(0.2))
+                    .background(AppTheme.Colors.mango.opacity(0.2))
                     .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
             }
         }
@@ -151,18 +151,18 @@ struct ProfileView: View {
                         }
                         .frame(width: 90, height: 90)
                         .clipShape(Circle())
-                        .overlay(Circle().strokeBorder(AppTheme.Colors.coral.opacity(0.3), lineWidth: 2))
+                        .overlay(Circle().strokeBorder(AppTheme.Colors.mango.opacity(0.3), lineWidth: 2))
 
                         // Upload overlay
                         PhotosPicker(selection: $selectedPhoto, matching: .images) {
                             ZStack {
-                                Circle().fill(AppTheme.Colors.coral).frame(width: 28, height: 28)
+                                Circle().fill(AppTheme.Colors.mango).frame(width: 28, height: 28)
                                 if isUploadingAvatar {
-                                    ProgressView().tint(.white).scaleEffect(0.6)
+                                    ProgressView().tint(AppTheme.Colors.noche).scaleEffect(0.6)
                                 } else {
                                     Image(systemName: "camera.fill")
                                         .font(.system(size: 12, weight: .bold))
-                                        .foregroundStyle(.white)
+                                        .foregroundStyle(AppTheme.Colors.noche)
                                 }
                             }
                         }
@@ -175,19 +175,19 @@ struct ProfileView: View {
                         showEditName = true
                     } label: {
                         HStack(spacing: 4) {
-                            Text(auth.profile?.name ?? "Traveler")
+                            Text(auth.profile?.name ?? tr("Viajero", "Traveler"))
                                 .font(AppTheme.Font.headline())
-                                .foregroundStyle(AppTheme.Colors.deepNavy)
+                                .foregroundStyle(AppTheme.Colors.noche)
                             Image(systemName: "pencil")
                                 .font(.caption)
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
+                                .foregroundStyle(AppTheme.Colors.tinta)
                         }
                     }
 
 
                     Text(auth.session?.user.email ?? "")
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                 }
                 .padding(.top, AppTheme.Spacing.lg)
 
@@ -207,12 +207,12 @@ struct ProfileView: View {
                 // Menu
                 VStack(spacing: 0) {
                     Button { showSavedSheet = true } label: {
-                        ProfileMenuItem(icon: "heart.fill", title: String(localized: "profile.menu.saved"), color: AppTheme.Colors.coral)
+                        ProfileMenuItem(icon: "heart.fill", title: String(localized: "profile.menu.saved"), color: AppTheme.Colors.mango)
                     }
                     .buttonStyle(.plain)
                     Divider().padding(.leading, 52)
                     NavigationLink(destination: MyReviewsView()) {
-                        ProfileMenuItem(icon: "star.fill", title: String(localized: "profile.menu.reviews"), color: AppTheme.Colors.goldenSun)
+                        ProfileMenuItem(icon: "star.fill", title: String(localized: "profile.menu.reviews"), color: AppTheme.Colors.mango)
                     }
                     .buttonStyle(.plain)
                     Divider().padding(.leading, 52)
@@ -223,7 +223,7 @@ struct ProfileView: View {
                         ProfileMenuItem(
                             icon: "building.2.fill",
                             title: String(localized: auth.profile?.isBusinessOwner == true ? "profile.menu.business" : "profile.business.add"),
-                            color: AppTheme.Colors.teal
+                            color: AppTheme.Colors.selva
                         )
                     }
                     .buttonStyle(.plain)
@@ -233,12 +233,12 @@ struct ProfileView: View {
                             UIApplication.shared.open(url)
                         }
                     } label: {
-                        ProfileMenuItem(icon: "bell.fill", title: String(localized: "profile.menu.notifications"), color: AppTheme.Colors.nightPurple)
+                        ProfileMenuItem(icon: "bell.fill", title: String(localized: "profile.menu.notifications"), color: AppTheme.Colors.bugambilia)
                     }
                     .buttonStyle(.plain)
                     Divider().padding(.leading, 52)
                     Button { showSettings = true } label: {
-                        ProfileMenuItem(icon: "gearshape.fill", title: String(localized: "profile.menu.settings"), color: AppTheme.Colors.mediumGray)
+                        ProfileMenuItem(icon: "gearshape.fill", title: String(localized: "profile.menu.settings"), color: AppTheme.Colors.tinta)
                     }
                     .buttonStyle(.plain)
                 }
@@ -255,14 +255,14 @@ struct ProfileView: View {
                 if let errMsg = auth.errorMessage {
                     Text(errMsg)
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.coral)
+                        .foregroundStyle(AppTheme.Colors.bugambilia)
                         .padding(.horizontal, AppTheme.Spacing.xl)
                 }
 
                 Button { Task { await auth.signOut() } } label: {
                     Text(String(localized: "profile.signOut"))
                         .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.coral)
+                        .foregroundStyle(AppTheme.Colors.bugambilia)
                 }
                 .padding(.bottom, AppTheme.Spacing.xxl)
             }
@@ -297,15 +297,15 @@ struct ProfileView: View {
                     Section {
                         Text(errMsg)
                             .font(AppTheme.Font.caption())
-                            .foregroundStyle(AppTheme.Colors.coral)
+                            .foregroundStyle(AppTheme.Colors.bugambilia)
                     }
                 }
                 Section {
                     HStack {
-                        Text("Version")
+                        Text(tr("Versión", "Version"))
                         Spacer()
                         Text(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0")
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
+                            .foregroundStyle(AppTheme.Colors.tinta)
                     }
                 }
             }
@@ -314,7 +314,7 @@ struct ProfileView: View {
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button(String(localized: "general.done")) { showSettings = false }
-                        .foregroundStyle(AppTheme.Colors.coral)
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
             .alert(String(localized: "settings.deleteAccount.title"), isPresented: $showDeleteConfirm) {
@@ -336,10 +336,10 @@ struct ProfileView: View {
 
     private var avatarPlaceholder: some View {
         ZStack {
-            Circle().fill(AppTheme.Colors.coral.opacity(0.15))
+            Circle().fill(AppTheme.Colors.mango.opacity(0.15))
             Image(systemName: "person.fill")
                 .font(.system(size: 44))
-                .foregroundStyle(AppTheme.Colors.coral)
+                .foregroundStyle(AppTheme.Colors.mango2)
         }
     }
 
@@ -347,14 +347,14 @@ struct ProfileView: View {
     private var savedPreviewSection: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
             HStack {
-                Text("Saved Places")
+                Text(tr("Lugares guardados", "Saved places"))
                     .font(AppTheme.Font.headline())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
+                    .foregroundStyle(AppTheme.Colors.noche)
                 Spacer()
                 Button { showSavedSheet = true } label: {
                     Text(String(format: String(localized: "saved.seeAll"), savedListings.count))
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.coral)
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
             .padding(.horizontal, AppTheme.Spacing.md)
@@ -373,18 +373,18 @@ struct ProfileView: View {
     private var savedSheet: some View {
         NavigationStack {
             ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
+                AppTheme.Colors.arena.ignoresSafeArea()
                 if savedListings.isEmpty {
                     VStack(spacing: AppTheme.Spacing.md) {
                         Image(systemName: "heart.slash")
                             .font(.system(size: 50))
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
+                            .foregroundStyle(AppTheme.Colors.tinta)
                         Text(String(localized: "saved.empty"))
                             .font(AppTheme.Font.headline())
-                            .foregroundStyle(AppTheme.Colors.deepNavy)
+                            .foregroundStyle(AppTheme.Colors.noche)
                         Text(String(localized: "saved.emptyHint"))
                             .font(AppTheme.Font.body())
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
+                            .foregroundStyle(AppTheme.Colors.tinta)
                             .multilineTextAlignment(.center)
                             .padding(.horizontal, AppTheme.Spacing.xl)
                     }
@@ -440,40 +440,33 @@ struct LoginView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
+                AppTheme.Colors.arena.ignoresSafeArea()
                 ScrollView {
                     VStack(spacing: AppTheme.Spacing.xl) {
                         // Logo
                         VStack(spacing: AppTheme.Spacing.sm) {
                             ZStack {
                                 Circle()
-                                    .fill(
-                                        LinearGradient(
-                                            colors: [AppTheme.Colors.coral, AppTheme.Colors.goldenSun],
-                                            startPoint: .topLeading,
-                                            endPoint: .bottomTrailing
-                                        )
-                                    )
+                                    .fill(AppTheme.Colors.noche)
                                     .frame(width: 90, height: 90)
-                                    .shadow(color: AppTheme.Colors.coral.opacity(0.4), radius: 12, y: 4)
-                                Image(systemName: "sun.max.fill")
+                                Image(systemName: "sun.horizon.fill")
                                     .font(.system(size: 38, weight: .medium))
-                                    .foregroundStyle(.white)
+                                    .foregroundStyle(AppTheme.Colors.mango)
                             }
-                            Text(AppConfig.appName)
+                            Text(Site.name)
                                 .font(AppTheme.Font.display())
-                                .foregroundStyle(AppTheme.Colors.deepNavy)
-                            Text(AppConfig.tagline)
+                                .foregroundStyle(AppTheme.Colors.noche)
+                            Text(tr("La Bahía de Banderas como la vive un local", "Banderas Bay the way locals live it"))
                                 .font(AppTheme.Font.body())
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
+                                .foregroundStyle(AppTheme.Colors.tinta)
                         }
                         .padding(.top, AppTheme.Spacing.xl)
 
                         // Mode picker
                         HStack(spacing: AppTheme.Spacing.sm) {
-                            FilterChip(title: "Sign In",    isSelected: mode == .signIn)    { withAnimation { mode = .signIn } }
-                            FilterChip(title: "Sign Up",    isSelected: mode == .signUp)    { withAnimation { mode = .signUp } }
-                            FilterChip(title: "Magic Link", icon: "wand.and.stars",
+                            FilterChip(title: tr("Entrar", "Sign in"), isSelected: mode == .signIn)    { withAnimation { mode = .signIn } }
+                            FilterChip(title: tr("Crear cuenta", "Sign up"), isSelected: mode == .signUp)    { withAnimation { mode = .signUp } }
+                            FilterChip(title: tr("Enlace", "Magic link"), icon: "wand.and.stars",
                                        isSelected: mode == .magicLink) { withAnimation { mode = .magicLink } }
                         }
                         .padding(.horizontal, AppTheme.Spacing.xl)
@@ -491,7 +484,7 @@ struct LoginView: View {
                         if let err = auth.errorMessage {
                             Text(err)
                                 .font(AppTheme.Font.caption())
-                                .foregroundStyle(AppTheme.Colors.coral)
+                                .foregroundStyle(AppTheme.Colors.bugambilia)
                                 .multilineTextAlignment(.center)
                                 .padding(.horizontal, AppTheme.Spacing.xl)
                         }
@@ -503,7 +496,8 @@ struct LoginView: View {
             .navTitleMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
-                    Button("Cancel") { dismiss() }
+                    Button(tr("Cancelar", "Cancel")) { dismiss() }
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
             .onChange(of: auth.isLoggedIn) { _, loggedIn in
@@ -516,16 +510,16 @@ struct LoginView: View {
     private var formFields: some View {
         VStack(spacing: AppTheme.Spacing.sm) {
             if mode == .signUp {
-                TextField("Full Name", text: $name)
+                TextField(tr("Nombre", "Full name"), text: $name)
                     .textFieldStyle(.roundedBorder)
                     .inputAutocap(.words)
             }
-            TextField("Email", text: $email)
+            TextField(tr("Correo", "Email"), text: $email)
                 .textFieldStyle(.roundedBorder)
                 .inputAutocap(.never)
                 .iOSKeyboard(.emailAddress)
             if mode != .magicLink {
-                SecureField("Password", text: $password)
+                SecureField(tr("Contraseña", "Password"), text: $password)
                     .textFieldStyle(.roundedBorder)
             }
         }
@@ -547,17 +541,17 @@ struct LoginView: View {
         } label: {
             Group {
                 if auth.isLoading {
-                    ProgressView().tint(.white)
+                    ProgressView().tint(AppTheme.Colors.noche)
                 } else {
-                    Text(mode == .signIn ? "Sign In" : mode == .signUp ? "Create Account" : "Send Magic Link")
+                    Text(mode == .signIn ? tr("Entrar", "Sign in") : mode == .signUp ? tr("Crear cuenta", "Create account") : tr("Enviar enlace", "Send magic link"))
                         .font(AppTheme.Font.headline())
-                        .foregroundStyle(.white)
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
             .frame(maxWidth: .infinity)
             .padding(AppTheme.Spacing.md)
-            .background(AppTheme.Colors.coral)
-            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
+            .background(AppTheme.Colors.mango)
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
         }
         .disabled(auth.isLoading)
         .padding(.horizontal, AppTheme.Spacing.xl)
@@ -565,9 +559,9 @@ struct LoginView: View {
 
     private var divider: some View {
         HStack {
-            Rectangle().fill(AppTheme.Colors.mediumGray.opacity(0.3)).frame(height: 1)
-            Text("or").font(AppTheme.Font.caption()).foregroundStyle(AppTheme.Colors.mediumGray)
-            Rectangle().fill(AppTheme.Colors.mediumGray.opacity(0.3)).frame(height: 1)
+            Rectangle().fill(AppTheme.Colors.tinta.opacity(0.3)).frame(height: 1)
+            Text(tr("o", "or")).font(AppTheme.Font.caption()).foregroundStyle(AppTheme.Colors.tinta)
+            Rectangle().fill(AppTheme.Colors.tinta.opacity(0.3)).frame(height: 1)
         }
         .padding(.horizontal, AppTheme.Spacing.xl)
     }
@@ -611,17 +605,17 @@ struct LoginView: View {
         } label: {
             HStack {
                 Image(systemName: "globe")
-                Text("Sign in with Google")
+                Text(tr("Entrar con Google", "Sign in with Google"))
                     .font(AppTheme.Font.headline())
             }
-            .foregroundStyle(AppTheme.Colors.deepNavy)
+            .foregroundStyle(AppTheme.Colors.noche)
             .frame(maxWidth: .infinity)
             .padding(AppTheme.Spacing.md)
             .background(AppTheme.Colors.white)
             .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
             .overlay {
                 RoundedRectangle(cornerRadius: AppTheme.Radius.full)
-                    .strokeBorder(AppTheme.Colors.mediumGray.opacity(0.3), lineWidth: 1.5)
+                    .strokeBorder(AppTheme.Colors.tinta.opacity(0.3), lineWidth: 1.5)
             }
         }
         .padding(.horizontal, AppTheme.Spacing.xl)
@@ -631,13 +625,13 @@ struct LoginView: View {
         VStack(spacing: AppTheme.Spacing.md) {
             Image(systemName: "envelope.badge.fill")
                 .font(.system(size: 60))
-                .foregroundStyle(AppTheme.Colors.teal)
-            Text("Check your email!")
+                .foregroundStyle(AppTheme.Colors.selva)
+            Text(tr("¡Revisa tu correo!", "Check your email!"))
                 .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text("We sent a magic link to \(email). Tap it to sign in — no password needed.")
+                .foregroundStyle(AppTheme.Colors.noche)
+            Text(tr("Te mandamos un enlace a \(email). Ábrelo para entrar, sin contraseña.", "We sent a magic link to \(email). Tap it to sign in, no password needed."))
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, AppTheme.Spacing.xl)
         }
@@ -652,9 +646,9 @@ struct StatView: View {
     var body: some View {
         VStack(spacing: 2) {
             Text(value).font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
+                .foregroundStyle(AppTheme.Colors.noche)
             Text(label).font(AppTheme.Font.caption())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, AppTheme.Spacing.sm)
@@ -674,11 +668,11 @@ struct ProfileMenuItem: View {
                 .frame(width: 28)
             Text(title)
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
+                .foregroundStyle(AppTheme.Colors.noche)
             Spacer()
             Image(systemName: "chevron.right")
                 .font(.caption)
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
         }
         .padding(.horizontal, AppTheme.Spacing.md)
         .padding(.vertical, AppTheme.Spacing.md)

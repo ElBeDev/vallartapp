@@ -1,121 +1,141 @@
 import SwiftUI
 import Supabase
 
-// MARK: - ListingCategory color
+// Componentes con el diseño de la web (web/components/Cards.tsx). Reglas de color en AppTheme.swift.
+
+// MARK: - ListingCategory color (pines del mapa e íconos; siempre con ícono blanco encima, ≥ 3:1)
 extension ListingCategory {
     var color: Color {
         switch self {
-        case .restaurants: return AppTheme.Colors.coral
-        case .bars:        return AppTheme.Colors.nightPurple
-        case .hotels:      return AppTheme.Colors.deepNavy
-        case .activities:  return AppTheme.Colors.teal
-        case .yachts:      return AppTheme.Colors.oceanBlue
-        case .rentals:     return AppTheme.Colors.goldenSun
-        case .events:      return AppTheme.Colors.coral
-        case .beaches:     return AppTheme.Colors.teal
-        case .shopping:    return AppTheme.Colors.deepNavy
-        case .spas:        return AppTheme.Colors.palmGreen
+        case .hotels:      return AppTheme.Colors.mar
+        case .restaurants: return AppTheme.Colors.bugambilia
+        case .activities:  return AppTheme.Colors.selva
+        case .yachts:      return AppTheme.Colors.mar
+        case .beaches:     return AppTheme.Colors.mango2
+        case .bars:        return AppTheme.Colors.noche2
+        case .spas:        return AppTheme.Colors.selva
+        case .shopping:    return AppTheme.Colors.bugambilia
+        case .rentals:     return AppTheme.Colors.noche
+        case .events:      return AppTheme.Colors.mango2
         }
     }
 }
 
-// MARK: - CategoryChipView
-struct CategoryChipView: View {
-    let category: ListingCategory
-    let isSelected: Bool
+// MARK: - RemoteImage (foto con respaldo: si la propia falla, la del destino)
+struct RemoteImage: View {
+    let url: String?
+    var fallback: String? = nil
 
     var body: some View {
-        VStack(spacing: AppTheme.Spacing.xs) {
-            ZStack {
-                Circle()
-                    .fill(isSelected ? AppTheme.Colors.coral : AppTheme.Colors.white)
-                    .frame(width: 56, height: 56)
-                    .shadow(color: isSelected ? AppTheme.Colors.coral.opacity(0.3) : .black.opacity(0.06), radius: 4, y: 2)
-                Image(systemName: category.icon)
-                    .font(.system(size: 22))
-                    .foregroundStyle(isSelected ? .white : AppTheme.Colors.deepNavy)
+        GeometryReader { geo in
+            AsyncImage(url: URL(string: url ?? fallback ?? "")) { phase in
+                switch phase {
+                case .success(let img):
+                    img.resizable().scaledToFill()
+                        .frame(width: geo.size.width, height: geo.size.height)
+                        .clipped()
+                case .failure:
+                    if let fallback, fallback != url {
+                        RemoteImage(url: fallback)
+                    } else {
+                        AppTheme.Colors.arena2
+                    }
+                default:
+                    AppTheme.Colors.arena2
+                }
             }
-            Text(category.rawValue)
-                .font(AppTheme.Font.caption(11))
-                .foregroundStyle(isSelected ? AppTheme.Colors.coral : AppTheme.Colors.deepNavy)
-                .lineLimit(1)
-                .frame(width: 70)
-                .multilineTextAlignment(.center)
         }
+        .clipped()
     }
 }
 
-// MARK: - CategoryGridCard
-struct CategoryGridCard: View {
-    let category: ListingCategory
-
-    var body: some View {
-        ZStack(alignment: .bottomLeading) {
-            RoundedRectangle(cornerRadius: AppTheme.Radius.lg)
-                .fill(cardGradient)
-                .frame(height: 110)
-                .shadow(color: category.color.opacity(0.25), radius: 6, y: 3)
-
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-                Image(systemName: category.icon)
-                    .font(.system(size: 24, weight: .semibold))
-                    .foregroundStyle(.white)
-                Text(category.rawValue)
-                    .font(AppTheme.Font.label(13))
-                    .foregroundStyle(.white)
-                    .lineLimit(2)
-            }
-            .padding(AppTheme.Spacing.md)
-        }
-    }
-
-    private var cardGradient: LinearGradient {
-        LinearGradient(colors: [category.color, category.color.opacity(0.7)], startPoint: .topLeading, endPoint: .bottomTrailing)
-    }
-}
-
-// MARK: - ListingImageView  (AsyncImage with gradient overlay + fallback)
+// MARK: - ListingImageView (compatibilidad: foto de tamaño fijo)
 struct ListingImageView: View {
     let urlString: String?
     let width: CGFloat
     let height: CGFloat
     var cornerRadius: CGFloat = 0
-    var fallbackColor: Color = AppTheme.Colors.deepNavy
+    var fallbackColor: Color = AppTheme.Colors.arena2
+    var fallbackURL: String? = nil
 
     var body: some View {
-        ZStack {
-            if let str = urlString, let url = URL(string: str) {
-                AsyncImage(url: url) { phase in
-                    switch phase {
-                    case .success(let img):
-                        img
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: width, height: height)
-                            .clipped()
-                    case .failure:
-                        fallbackView
-                    case .empty:
-                        ZStack {
-                            fallbackColor.opacity(0.3)
-                            ProgressView().tint(.white)
-                        }
-                        .frame(width: width, height: height)
-                    @unknown default:
-                        fallbackView
-                    }
-                }
-            } else {
-                fallbackView
-            }
-        }
-        .frame(width: width, height: height)
-        .clipShape(RoundedRectangle(cornerRadius: cornerRadius))
-    }
-
-    private var fallbackView: some View {
-        fallbackColor.opacity(0.25)
+        RemoteImage(url: urlString, fallback: fallbackURL)
             .frame(width: width, height: height)
+            .background(fallbackColor.opacity(0.25))
+            .clipShape(RoundedRectangle(cornerRadius: cornerRadius))
+    }
+}
+
+// MARK: - Degradado de la web sobre fotos (de noche al 85 % abajo a transparente arriba)
+struct PhotoScrim: View {
+    var strength: Double = 0.9
+    var body: some View {
+        LinearGradient(stops: [
+            .init(color: AppTheme.Colors.noche.opacity(strength), location: 0),
+            .init(color: AppTheme.Colors.noche.opacity(strength * 0.7), location: 0.45),
+            .init(color: AppTheme.Colors.noche.opacity(0.10), location: 0.8),
+            .init(color: .clear, location: 1),
+        ], startPoint: .bottom, endPoint: .top)
+    }
+}
+
+// MARK: - PhotoCard (PhotoCard de la web: foto, degradado, eyebrow mango y título blanco)
+struct PhotoCard: View {
+    let photo: String
+    let title: String
+    var kicker: String? = nil
+    var height: CGFloat = 200
+
+    var body: some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(url: photo)
+            PhotoScrim()
+            VStack(alignment: .leading, spacing: 4) {
+                if let kicker {
+                    EyebrowText(text: kicker, color: AppTheme.Colors.mango)
+                }
+                Text(title)
+                    .font(AppTheme.Font.headline(21))
+                    .foregroundStyle(.white)
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(2)
+            }
+            .padding(AppTheme.Spacing.md)
+        }
+        .frame(height: height)
+        .background(AppTheme.Colors.noche)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+    }
+}
+
+// MARK: - CategoryChipView (chip con ícono; filtros)
+struct CategoryChipView: View {
+    let category: ListingCategory
+    let isSelected: Bool
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Image(systemName: category.icon)
+                .font(.system(size: 13, weight: .semibold))
+            Text(category.shortName)
+                .font(AppTheme.Font.label(14))
+        }
+        .foregroundStyle(AppTheme.Colors.noche)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 9)
+        .background(isSelected ? AppTheme.Colors.mango : AppTheme.Colors.white)
+        .clipShape(Capsule())
+        .overlay(Capsule().stroke(isSelected ? AppTheme.Colors.mango : AppTheme.Colors.linea, lineWidth: 1))
+    }
+}
+
+// MARK: - CategoryGridCard (tarjeta con foto de la categoría, como /que-hacer)
+struct CategoryGridCard: View {
+    let category: ListingCategory
+    var height: CGFloat = 130
+
+    var body: some View {
+        PhotoCard(photo: Site.photo(category.photoKey), title: category.name, height: height)
     }
 }
 
@@ -123,7 +143,7 @@ struct ListingImageView: View {
 struct StarRatingView: View {
     let rating: Double
     var size: CGFloat = 12
-    var color: Color = AppTheme.Colors.goldenSun
+    var color: Color = AppTheme.Colors.mango
 
     var body: some View {
         HStack(spacing: 2) {
@@ -133,6 +153,7 @@ struct StarRatingView: View {
                     .foregroundStyle(color)
             }
         }
+        .accessibilityLabel(String(format: tr("%.1f de 5 estrellas", "%.1f out of 5 stars"), rating))
     }
 
     private func starName(for i: Int) -> String {
@@ -142,183 +163,199 @@ struct StarRatingView: View {
     }
 }
 
-// MARK: - FeaturedCardView
-struct FeaturedCardView: View {
+// MARK: - PlaceCard (PlaceCard de la web)
+struct PlaceCard: View {
     let listing: Listing
+    var width: CGFloat? = nil
 
     var body: some View {
-        ZStack(alignment: .bottomLeading) {
-            // Real photo
-            ListingImageView(
-                urlString: listing.photos.first,
-                width: 280, height: 180,
-                cornerRadius: AppTheme.Radius.xl,
-                fallbackColor: cardColor
-            )
-
-            // Dark gradient so text is always readable
-            LinearGradient(
-                colors: [.clear, .black.opacity(0.65)],
-                startPoint: .top, endPoint: .bottom
-            )
-            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
-            .frame(width: 280, height: 180)
-
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-                if listing.isFeatured {
-                    BadgeView(text: "Editor's Pick", color: AppTheme.Colors.goldenSun, textColor: AppTheme.Colors.deepNavy)
-                }
-                Text(listing.name)
-                    .font(AppTheme.Font.headline())
-                    .foregroundStyle(.white)
-                    .lineLimit(1)
-                HStack(spacing: 4) {
-                    StarRatingView(rating: listing.rating, size: 10)
-                    Text(String(format: "%.1f", listing.rating))
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(.white)
-                    Text("·")
-                        .foregroundStyle(.white.opacity(0.6))
-                    Text(listing.neighborhood.displayName)
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(.white.opacity(0.8))
+        VStack(alignment: .leading, spacing: 0) {
+            ZStack(alignment: .topLeading) {
+                RemoteImage(url: listing.heroPhoto, fallback: Site.photo(listing.neighborhood.photoKey))
+                    .aspectRatio(4 / 3, contentMode: .fit)
+                    .opacity(listing.hasOwnPhoto ? 1 : 0.85)
+                if listing.isPremium || listing.isFeatured {
+                    BadgeView(text: listing.isPremium ? tr("Recomendado", "Recommended") : tr("Destacado", "Featured"),
+                              color: AppTheme.Colors.mango, textColor: AppTheme.Colors.noche)
+                        .padding(10)
                 }
             }
-            .padding(AppTheme.Spacing.md)
-        }
-        .frame(width: 280, height: 180)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
-        .shadow(color: cardColor.opacity(0.3), radius: 8, y: 4)
-    }
+            .background(AppTheme.Colors.arena2)
+            .clipped()
 
-    private var cardColor: Color { listing.category.color }
+            VStack(alignment: .leading, spacing: 4) {
+                EyebrowText(text: listing.category.singular)
+                Text(listing.name)
+                    .font(AppTheme.Font.title(17))
+                    .foregroundStyle(AppTheme.Colors.noche)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                if !listing.description.isEmpty {
+                    Text(listing.description)
+                        .font(AppTheme.Font.body(13))
+                        .foregroundStyle(AppTheme.Colors.tinta)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.leading)
+                }
+                PlaceMetaRow(listing: listing)
+                    .padding(.top, 4)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .frame(width: width)
+        .background(AppTheme.Colors.white)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
+    }
 }
 
-// MARK: - ListingRowView
+/// Zona · estrellas (solo si hay reseñas) · precio, en tinta.
+struct PlaceMetaRow: View {
+    let listing: Listing
+    var body: some View {
+        HStack(spacing: 10) {
+            Label(listing.neighborhood.displayName, systemImage: "mappin.and.ellipse")
+                .lineLimit(1)
+            if listing.showsRating {
+                Label(String(format: "%.1f", listing.rating), systemImage: "star.fill")
+            }
+            if listing.category != .beaches {
+                Text(listing.priceRange.symbol)
+            }
+        }
+        .labelStyle(CompactLabelStyle())
+        .font(AppTheme.Font.caption(12))
+        .foregroundStyle(AppTheme.Colors.tinta)
+    }
+}
+
+struct CompactLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 3) {
+            configuration.icon.font(.system(size: 10, weight: .semibold))
+            configuration.title
+        }
+    }
+}
+
+// MARK: - FeaturedCardView (tarjeta de carrusel = PlaceCard de ancho fijo)
+struct FeaturedCardView: View {
+    let listing: Listing
+    var body: some View { PlaceCard(listing: listing, width: 260) }
+}
+
+// MARK: - ListingRowView (fila compacta: buscar, perfil, categorías en lista)
 struct ListingRowView: View {
     let listing: Listing
 
     var body: some View {
         HStack(spacing: AppTheme.Spacing.md) {
-            // Thumbnail with real photo
-            ListingImageView(
-                urlString: listing.photos.first,
-                width: 64, height: 64,
-                cornerRadius: AppTheme.Radius.md,
-                fallbackColor: iconColor
-            )
+            RemoteImage(url: listing.heroPhoto, fallback: Site.photo(listing.neighborhood.photoKey))
+                .frame(width: 76, height: 76)
+                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
 
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-                HStack {
-                    Text(listing.name)
-                        .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                        .lineLimit(1)
-                    if listing.isPremium {
-                        Image(systemName: "checkmark.seal.fill")
-                            .font(.caption)
-                            .foregroundStyle(AppTheme.Colors.goldenSun)
-                    }
-                }
-                Text("\(listing.category.rawValue) · \(listing.neighborhood.displayName)")
-                    .font(AppTheme.Font.caption())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
-                HStack(spacing: 4) {
-                    StarRatingView(rating: listing.rating, size: 10)
-                    Text(String(format: "%.1f", listing.rating))
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                    Text("(\(listing.reviewCount))")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                    Spacer()
-                    Circle()
-                        .fill(listing.isOpen ? AppTheme.Colors.palmGreen : AppTheme.Colors.coral)
-                        .frame(width: 6, height: 6)
-                    Text(listing.isOpen ? "Open" : "Closed")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(listing.isOpen ? AppTheme.Colors.palmGreen : AppTheme.Colors.coral)
-                }
+            VStack(alignment: .leading, spacing: 3) {
+                EyebrowText(text: listing.category.singular)
+                Text(listing.name)
+                    .font(AppTheme.Font.title(16))
+                    .foregroundStyle(AppTheme.Colors.noche)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                PlaceMetaRow(listing: listing)
             }
-
+            Spacer(minLength: 0)
             Image(systemName: "chevron.right")
-                .font(.caption)
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(AppTheme.Colors.tinta)
         }
-        .padding(AppTheme.Spacing.md)
+        .padding(12)
         .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-        .shadow(color: .black.opacity(0.05), radius: 4, y: 2)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.lg).stroke(AppTheme.Colors.linea, lineWidth: 1))
     }
-
-    private var iconColor: Color { listing.category.color }
 }
 
-// MARK: - EventCardView
-struct EventCardView: View {
+// MARK: - EventRowView (EventRow de la web: cuadro noche con día y mes en mango)
+struct EventRowView: View {
     let event: Event
 
     var body: some View {
-        ZStack(alignment: .bottomLeading) {
-            ListingImageView(
-                urlString: event.photos.first,
-                width: 220, height: 140,
-                cornerRadius: AppTheme.Radius.xl,
-                fallbackColor: AppTheme.Colors.coral
-            )
-
-            // Gradient overlay for text readability over photo or fallback
-            LinearGradient(
-                colors: [.clear, .black.opacity(0.65)],
-                startPoint: .top, endPoint: .bottom
-            )
-            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
-            .frame(width: 220, height: 140)
-
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-                HStack(spacing: AppTheme.Spacing.xs) {
-                    BadgeView(text: event.isPublic ? "Public" : "Private",
-                              color: .white.opacity(0.25),
-                              textColor: .white)
-                    if event.isFree { BadgeView(text: "Free", color: AppTheme.Colors.teal, textColor: .white) }
+        HStack(spacing: AppTheme.Spacing.md) {
+            VStack(spacing: 2) {
+                if event.isRecurring {
+                    Image(systemName: "repeat")
+                        .font(.system(size: 24, weight: .semibold))
+                        .foregroundStyle(AppTheme.Colors.mango)
+                        .accessibilityLabel(tr("Se repite", "Recurring"))
+                } else {
+                    Text(event.dayNumber)
+                        .font(AppTheme.Font.display(26))
+                        .foregroundStyle(.white)
+                    Text(event.monthShort)
+                        .font(AppTheme.Font.eyebrow(11))
+                        .tracking(1.2)
+                        .foregroundStyle(AppTheme.Colors.mango)
                 }
-                Text(event.title)
-                    .font(AppTheme.Font.label())
-                    .foregroundStyle(.white)
-                    .lineLimit(2)
-                Text(event.formattedDate)
-                    .font(AppTheme.Font.caption())
-                    .foregroundStyle(.white.opacity(0.8))
             }
-            .padding(AppTheme.Spacing.md)
+            .frame(width: 64, height: 64)
+            .background(AppTheme.Colors.noche)
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
+
+            VStack(alignment: .leading, spacing: 4) {
+                Text(event.title)
+                    .font(AppTheme.Font.title(16))
+                    .foregroundStyle(AppTheme.Colors.noche)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                Text(eventMeta(event))
+                    .font(AppTheme.Font.caption(13))
+                    .foregroundStyle(AppTheme.Colors.tinta)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+            }
+            Spacer(minLength: 0)
         }
-        .frame(width: 220, height: 140)
+        .padding(12)
+        .background(AppTheme.Colors.white)
         .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
-        .shadow(color: AppTheme.Colors.coral.opacity(0.25), radius: 6, y: 3)
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
     }
+}
+
+/// "Cada miércoles… · Centro · Gratis" (como la web: periodicidad o fecha, zona y si es gratis).
+func eventMeta(_ e: Event) -> String {
+    var parts = [e.formattedDate.prefix(1).uppercased() + e.formattedDate.dropFirst(), e.neighborhood.displayName]
+    if e.isFree == true { parts.append(tr("Gratis", "Free")) }
+    return parts.joined(separator: " · ")
+}
+
+// MARK: - EventCardView (compatibilidad: la fila de evento)
+struct EventCardView: View {
+    let event: Event
+    var body: some View { EventRowView(event: event).frame(width: 300) }
 }
 
 // MARK: - BadgeView
 struct BadgeView: View {
     let text: String
     let color: Color
-    /// Override text color — if nil, auto-picks white or deepNavy based on background luminance
+    /// Si no se da, blanco sobre colores oscuros y noche sobre claros.
     var textColor: Color? = nil
 
     var body: some View {
         Text(text)
-            .font(AppTheme.Font.caption(10))
+            .font(AppTheme.Font.caption(11).weight(.bold))
             .foregroundStyle(resolvedTextColor)
-            .padding(.horizontal, AppTheme.Spacing.sm)
-            .padding(.vertical, 3)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 4)
             .background(color)
             .clipShape(Capsule())
     }
 
-    /// Returns white for dark backgrounds, deepNavy for light backgrounds
     private var resolvedTextColor: Color {
         if let override = textColor { return override }
-        return color.isLight ? AppTheme.Colors.deepNavy : .white
+        return color.isLight ? AppTheme.Colors.noche : .white
     }
 }
 
@@ -334,7 +371,7 @@ struct FilterChip: View {
             Haptic.light()
             action()
         }) {
-            HStack(spacing: 4) {
+            HStack(spacing: 5) {
                 if let icon {
                     Image(systemName: icon)
                         .font(.system(size: 11, weight: .semibold))
@@ -342,13 +379,14 @@ struct FilterChip: View {
                 Text(title)
                     .font(AppTheme.Font.label(13))
             }
-            .foregroundStyle(isSelected ? .white : AppTheme.Colors.deepNavy)
-            .padding(.horizontal, AppTheme.Spacing.md)
-            .padding(.vertical, AppTheme.Spacing.sm)
-            .background(isSelected ? AppTheme.Colors.coral : AppTheme.Colors.white)
+            .foregroundStyle(AppTheme.Colors.noche)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 8)
+            .background(isSelected ? AppTheme.Colors.mango : AppTheme.Colors.white)
             .clipShape(Capsule())
-            .shadow(color: .black.opacity(0.06), radius: 3, y: 1)
+            .overlay(Capsule().stroke(isSelected ? AppTheme.Colors.mango : AppTheme.Colors.linea, lineWidth: 1))
         }
+        .buttonStyle(.plain)
     }
 }
 
@@ -360,35 +398,37 @@ struct ActiveFilterChip: View {
     var body: some View {
         HStack(spacing: 4) {
             Text(text)
-                .font(AppTheme.Font.caption())
-                .foregroundStyle(AppTheme.Colors.coral)
+                .font(AppTheme.Font.caption(12))
             Button(action: onRemove) {
                 Image(systemName: "xmark")
                     .font(.system(size: 10, weight: .bold))
-                    .foregroundStyle(AppTheme.Colors.coral)
             }
+            .accessibilityLabel(tr("Quitar filtro", "Remove filter"))
         }
-        .padding(.horizontal, AppTheme.Spacing.sm)
+        .foregroundStyle(AppTheme.Colors.noche)
+        .padding(.horizontal, 10)
         .padding(.vertical, 5)
-        .background(AppTheme.Colors.coral.opacity(0.1))
+        .background(AppTheme.Colors.mango.opacity(0.25))
         .clipShape(Capsule())
     }
 }
 
-// MARK: - SectionHeaderView
+// MARK: - SectionHeaderView (eyebrow + título grande, como SectionTitle de la web)
 struct SectionHeaderView: View {
     let title: String
     let subtitle: String
+    var onDark = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 2) {
+        VStack(alignment: .leading, spacing: 4) {
+            if !subtitle.isEmpty {
+                EyebrowText(text: subtitle, color: onDark ? AppTheme.Colors.mango : AppTheme.Colors.tinta)
+            }
             Text(title)
-                .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text(subtitle)
-                .font(AppTheme.Font.caption())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .font(AppTheme.Font.headline(24))
+                .foregroundStyle(onDark ? .white : AppTheme.Colors.noche)
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -405,10 +445,10 @@ struct FlowTagsView: View {
             ForEach(tags, id: \.self) { tag in
                 Text(tag)
                     .font(AppTheme.Font.caption())
-                    .foregroundStyle(AppTheme.Colors.teal)
+                    .foregroundStyle(AppTheme.Colors.selva)
                     .padding(.horizontal, AppTheme.Spacing.sm)
                     .padding(.vertical, 4)
-                    .background(AppTheme.Colors.teal.opacity(0.1))
+                    .background(AppTheme.Colors.selva.opacity(0.1))
                     .clipShape(Capsule())
             }
         }
@@ -422,9 +462,9 @@ struct ShimmerView: View {
     var body: some View {
         LinearGradient(
             stops: [
-                .init(color: AppTheme.Colors.lightGray,          location: phase - 0.3),
+                .init(color: AppTheme.Colors.arena2,          location: phase - 0.3),
                 .init(color: AppTheme.Colors.white.opacity(0.85), location: phase),
-                .init(color: AppTheme.Colors.lightGray,          location: phase + 0.3),
+                .init(color: AppTheme.Colors.arena2,          location: phase + 0.3),
             ],
             startPoint: .leading,
             endPoint: .trailing
@@ -441,7 +481,7 @@ struct ShimmerView: View {
 struct FeaturedCardSkeleton: View {
     var body: some View {
         ShimmerView()
-            .frame(width: 280, height: 180)
+            .frame(width: 260, height: 320)
             .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
     }
 }
@@ -460,10 +500,10 @@ struct ListingRowSkeleton: View {
             }
             Spacer()
         }
-        .padding(AppTheme.Spacing.md)
+        .padding(12)
         .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-        .shadow(color: .black.opacity(0.05), radius: 4, y: 2)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.lg).stroke(AppTheme.Colors.linea, lineWidth: 1))
     }
 }
 
@@ -481,10 +521,10 @@ struct EventRowSkeleton: View {
             }
             Spacer()
         }
-        .padding(AppTheme.Spacing.md)
+        .padding(12)
         .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-        .shadow(color: .black.opacity(0.05), radius: 4, y: 2)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.lg).stroke(AppTheme.Colors.linea, lineWidth: 1))
     }
 }
 
@@ -505,27 +545,27 @@ struct WriteReviewView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
+                AppTheme.Colors.arena.ignoresSafeArea()
                 ScrollView {
                     VStack(alignment: .leading, spacing: AppTheme.Spacing.lg) {
 
                         // Listing info
                         HStack(spacing: AppTheme.Spacing.sm) {
                             RoundedRectangle(cornerRadius: AppTheme.Radius.sm)
-                                .fill(AppTheme.Colors.coral.opacity(0.1))
+                                .fill(AppTheme.Colors.mango.opacity(0.1))
                                 .frame(width: 50, height: 50)
                                 .overlay {
                                     Image(systemName: listing.category.icon)
                                         .font(.system(size: 22))
-                                        .foregroundStyle(AppTheme.Colors.coral)
+                                        .foregroundStyle(AppTheme.Colors.mango)
                                 }
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(listing.name)
                                     .font(AppTheme.Font.headline())
-                                    .foregroundStyle(AppTheme.Colors.deepNavy)
-                                Text(listing.category.rawValue)
+                                    .foregroundStyle(AppTheme.Colors.noche)
+                                Text(listing.category.name)
                                     .font(AppTheme.Font.caption())
-                                    .foregroundStyle(AppTheme.Colors.mediumGray)
+                                    .foregroundStyle(AppTheme.Colors.tinta)
                             }
                         }
                         .padding(AppTheme.Spacing.md)
@@ -534,9 +574,9 @@ struct WriteReviewView: View {
 
                         // Star rating
                         VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-                            Text("Your rating")
+                            Text(tr("Tu calificación", "Your rating"))
                                 .font(AppTheme.Font.label())
-                                .foregroundStyle(AppTheme.Colors.deepNavy)
+                                .foregroundStyle(AppTheme.Colors.noche)
                             HStack(spacing: 8) {
                                 ForEach(1...5, id: \.self) { star in
                                     Button {
@@ -544,7 +584,7 @@ struct WriteReviewView: View {
                                     } label: {
                                         Image(systemName: star <= rating ? "star.fill" : "star")
                                             .font(.system(size: 36))
-                                            .foregroundStyle(star <= rating ? AppTheme.Colors.goldenSun : AppTheme.Colors.mediumGray.opacity(0.4))
+                                            .foregroundStyle(star <= rating ? AppTheme.Colors.mango : AppTheme.Colors.tinta.opacity(0.4))
                                     }
                                     .buttonStyle(.plain)
                                 }
@@ -556,22 +596,22 @@ struct WriteReviewView: View {
 
                         // Review text
                         VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-                            Text("Tell others about your experience")
+                            Text(tr("Cuéntale a otros cómo te fue", "Tell others about your experience"))
                                 .font(AppTheme.Font.label())
-                                .foregroundStyle(AppTheme.Colors.deepNavy)
+                                .foregroundStyle(AppTheme.Colors.noche)
                             TextEditor(text: $reviewText)
                                 .font(AppTheme.Font.body())
                                 .frame(minHeight: 140)
                                 .padding(AppTheme.Spacing.sm)
-                                .background(AppTheme.Colors.sand)
+                                .background(AppTheme.Colors.arena)
                                 .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.sm))
                                 .overlay {
                                     RoundedRectangle(cornerRadius: AppTheme.Radius.sm)
-                                        .strokeBorder(AppTheme.Colors.mediumGray.opacity(0.3), lineWidth: 1)
+                                        .strokeBorder(AppTheme.Colors.tinta.opacity(0.3), lineWidth: 1)
                                 }
                             Text("\(reviewText.count)/500")
                                 .font(AppTheme.Font.caption())
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
+                                .foregroundStyle(AppTheme.Colors.tinta)
                                 .frame(maxWidth: .infinity, alignment: .trailing)
                         }
                         .padding(AppTheme.Spacing.md)
@@ -581,7 +621,7 @@ struct WriteReviewView: View {
                         if let err = errorMessage {
                             Text(err)
                                 .font(AppTheme.Font.caption())
-                                .foregroundStyle(AppTheme.Colors.coral)
+                                .foregroundStyle(AppTheme.Colors.bugambilia)
                                 .padding(.horizontal, AppTheme.Spacing.md)
                         }
 
@@ -591,17 +631,17 @@ struct WriteReviewView: View {
                         } label: {
                             Group {
                                 if isSubmitting {
-                                    ProgressView().tint(.white)
+                                    ProgressView().tint(AppTheme.Colors.noche)
                                 } else {
-                                    Text("Submit Review")
-                                        .font(AppTheme.Font.headline())
-                                        .foregroundStyle(.white)
+                                    Text(tr("Publicar reseña", "Submit review"))
+                                        .font(AppTheme.Font.button(16))
+                                        .foregroundStyle(reviewText.count >= 10 ? AppTheme.Colors.noche : AppTheme.Colors.tinta)
                                 }
                             }
                             .frame(maxWidth: .infinity)
                             .padding(AppTheme.Spacing.md)
-                            .background(reviewText.count >= 10 ? AppTheme.Colors.coral : AppTheme.Colors.mediumGray.opacity(0.4))
-                            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
+                            .background(reviewText.count >= 10 ? AppTheme.Colors.mango : AppTheme.Colors.arena2)
+                            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
                         }
                         .disabled(reviewText.count < 10 || isSubmitting)
                         .padding(.horizontal, AppTheme.Spacing.md)
@@ -609,11 +649,12 @@ struct WriteReviewView: View {
                     .padding(AppTheme.Spacing.md)
                 }
             }
-            .navigationTitle("Write a Review")
+            .navigationTitle(tr("Escribir reseña", "Write a review"))
             .navTitleMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
-                    Button("Cancel") { dismiss() }
+                    Button(tr("Cancelar", "Cancel")) { dismiss() }
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
         }
@@ -621,7 +662,7 @@ struct WriteReviewView: View {
 
     private func submit() async {
         guard let uid = auth.currentUserID else {
-            errorMessage = "Please sign in to write a review."
+            errorMessage = tr("Inicia sesión para escribir una reseña.", "Please sign in to write a review.")
             return
         }
         isSubmitting = true
@@ -629,7 +670,7 @@ struct WriteReviewView: View {
         let input = ReviewInput(
             listingID: listing.id,
             userID: uid,
-            authorName: auth.profile?.name ?? "Traveler",
+            authorName: auth.profile?.name ?? tr("Viajero", "Traveler"),
             rating: Double(rating),
             text: reviewText.trimmingCharacters(in: .whitespacesAndNewlines)
         )
@@ -667,7 +708,7 @@ struct MyReviewsView: View {
 
     var body: some View {
         ZStack {
-            AppTheme.Colors.sand.ignoresSafeArea()
+            AppTheme.Colors.arena.ignoresSafeArea()
             if isLoading {
                 ProgressView()
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -689,13 +730,13 @@ struct MyReviewsView: View {
         VStack(spacing: AppTheme.Spacing.md) {
             Image(systemName: "star.slash")
                 .font(.system(size: 52))
-                .foregroundStyle(AppTheme.Colors.mediumGray)
-            Text("No reviews yet")
+                .foregroundStyle(AppTheme.Colors.tinta)
+            Text(tr("Aún no tienes reseñas", "No reviews yet"))
                 .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text("Visit a place and share your experience — your reviews help other travelers.")
+                .foregroundStyle(AppTheme.Colors.noche)
+            Text(tr("Visita un lugar y cuenta cómo te fue: tus reseñas ayudan a otros viajeros.", "Visit a place and share your experience: your reviews help other travelers."))
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, AppTheme.Spacing.xl)
         }
@@ -708,7 +749,7 @@ struct MyReviewsView: View {
             ForEach(reviews) { review in
                 MyReviewRowView(
                     review: review,
-                    listingName: listingNames[review.listingID] ?? "Place"
+                    listingName: listingNames[review.listingID] ?? tr("Lugar", "Place")
                 )
                 .listRowInsets(EdgeInsets(top: AppTheme.Spacing.sm, leading: AppTheme.Spacing.md, bottom: AppTheme.Spacing.sm, trailing: AppTheme.Spacing.md))
                 .listRowBackground(Color.clear)
@@ -717,7 +758,7 @@ struct MyReviewsView: View {
                     Button(role: .destructive) {
                         Task { await deleteReview(review) }
                     } label: {
-                        Label("Delete", systemImage: "trash.fill")
+                        Label(tr("Borrar", "Delete"), systemImage: "trash.fill")
                     }
                 }
             }
@@ -781,10 +822,10 @@ struct MyReviewRowView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(listingName)
                         .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
+                        .foregroundStyle(AppTheme.Colors.noche)
                     Text(review.formattedDate)
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                 }
                 Spacer()
                 StarRatingView(rating: review.rating, size: 11)
@@ -792,7 +833,7 @@ struct MyReviewRowView: View {
             // Review text
             Text(review.text)
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.deepNavy.opacity(0.8))
+                .foregroundStyle(AppTheme.Colors.noche.opacity(0.8))
                 .lineSpacing(4)
                 .lineLimit(4)
         }

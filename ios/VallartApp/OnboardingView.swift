@@ -1,32 +1,32 @@
 import SwiftUI
 
 // MARK: - OnboardingView
-// Shown on first launch only.
+// Solo la primera vez. Fotos de la bahía de la web con el degradado noche y la marca, como la portada.
 struct OnboardingView: View {
     let onSignUp: () -> Void
     let onGuest: () -> Void
     @State private var currentPage = 0
 
-    private let pages: [OnboardingPage] = [
+    private var pages: [OnboardingPage] {[
         OnboardingPage(
-            gradient: [AppTheme.Colors.coral, AppTheme.Colors.nightPurple],
-            icon: "safari.fill",
-            title: "Puerto Vallarta\n& Riviera Nayarit",
-            subtitle: "Discover Mexico's most vibrant Pacific paradise — beaches, jungles, nightlife and more."
+            photo: "vallarta-aerea",
+            eyebrow: "Puerto Vallarta · Riviera Nayarit",
+            title: Site.name,
+            subtitle: tr("La Bahía de Banderas como la vive un local: playas, pueblos, sierra y tacos.", "Banderas Bay the way locals live it: beaches, towns, mountains and tacos.")
         ),
         OnboardingPage(
-            gradient: [AppTheme.Colors.teal, AppTheme.Colors.palmGreen],
-            icon: "mappin.and.ellipse",
-            title: "258+ Curated\nSpots",
-            subtitle: "Restaurants, bars, hotels, spas, activities, yacht rentals — all hand-picked and reviewed."
+            photo: "sayulita-dron",
+            eyebrow: tr("La guía", "The guide"),
+            title: tr("Lugares que sí\nrecomendamos", "Places we\nactually recommend"),
+            subtitle: tr("Hoteles, restaurantes, tours, yates, playas y bares de toda la bahía, revisados uno por uno.", "Hotels, restaurants, tours, yachts, beaches and bars all around the bay, checked one by one.")
         ),
         OnboardingPage(
-            gradient: [AppTheme.Colors.goldenSun, AppTheme.Colors.coral],
-            icon: "star.fill",
-            title: "Ready to\nExplore?",
-            subtitle: "Create a free account to save your favorites, write reviews, and unlock exclusive deals."
+            photo: "malecon-atardecer",
+            eyebrow: tr("Tu viaje", "Your trip"),
+            title: tr("¿Qué\nesperas?", "What are you\nwaiting for?"),
+            subtitle: tr("Crea una cuenta gratis para guardar tus favoritos, escribir reseñas y recibir avisos de lo que pasa esta semana.", "Create a free account to save favorites, write reviews and get alerts about what’s on this week.")
         )
-    ]
+    ]}
 
     var body: some View {
         ZStack {
@@ -39,72 +39,55 @@ struct OnboardingView: View {
             .tabViewStyle(.page(indexDisplayMode: .never))
             .ignoresSafeArea()
 
-            VStack {
+            VStack(spacing: 0) {
                 Spacer()
-                // Page dots
                 HStack(spacing: 8) {
                     ForEach(0..<pages.count, id: \.self) { i in
                         Capsule()
-                            .fill(i == currentPage ? Color.white : Color.white.opacity(0.4))
-                            .frame(width: i == currentPage ? 20 : 8, height: 8)
+                            .fill(i == currentPage ? AppTheme.Colors.mango : Color.white.opacity(0.5))
+                            .frame(width: i == currentPage ? 22 : 8, height: 8)
                             .animation(.spring(duration: 0.3), value: currentPage)
                     }
                 }
                 .padding(.bottom, AppTheme.Spacing.lg)
 
-                // CTA buttons
                 if currentPage == pages.count - 1 {
-                    VStack(spacing: AppTheme.Spacing.sm) {
+                    VStack(spacing: 10) {
                         Button(action: onSignUp) {
-                            Text("Create Free Account")
-                                .font(AppTheme.Font.headline())
-                                .foregroundStyle(AppTheme.Colors.coral)
-                                .frame(maxWidth: .infinity)
-                                .padding(AppTheme.Spacing.md)
-                                .background(.white)
-                                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
+                            Text(tr("Crear cuenta gratis", "Create a free account")).frame(maxWidth: .infinity)
                         }
+                        .buttonStyle(PrimaryButtonStyle(fullWidth: true))
                         Button(action: onGuest) {
-                            Text("Browse as Guest")
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(.white.opacity(0.85))
-                                .frame(maxWidth: .infinity)
-                                .padding(AppTheme.Spacing.md)
-                                .background(.white.opacity(0.15))
-                                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
+                            Text(tr("Explorar sin cuenta", "Browse as a guest")).frame(maxWidth: .infinity)
                         }
+                        .buttonStyle(SecondaryButtonStyle(color: .white, fullWidth: true))
                     }
-                    .padding(.horizontal, AppTheme.Spacing.xl)
+                    .padding(.horizontal, AppTheme.Spacing.lg)
                     .padding(.bottom, AppTheme.Spacing.xxl)
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
                 } else {
                     Button {
                         withAnimation { currentPage += 1 }
                     } label: {
-                        HStack(spacing: AppTheme.Spacing.sm) {
-                            Text("Next")
-                                .font(AppTheme.Font.headline())
-                            Image(systemName: "arrow.right")
-                        }
-                        .foregroundStyle(AppTheme.Colors.coral)
-                        .frame(maxWidth: .infinity)
-                        .padding(AppTheme.Spacing.md)
-                        .background(.white)
-                        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
+                        Label(tr("Siguiente", "Next"), systemImage: "arrow.right")
+                            .labelStyle(TrailingIconLabelStyle())
+                            .frame(maxWidth: .infinity)
                     }
-                    .padding(.horizontal, AppTheme.Spacing.xl)
+                    .buttonStyle(PrimaryButtonStyle(fullWidth: true))
+                    .padding(.horizontal, AppTheme.Spacing.lg)
                     .padding(.bottom, AppTheme.Spacing.xxl)
                 }
             }
             .animation(.easeInOut(duration: 0.25), value: currentPage)
         }
+        .preferredColorScheme(.light)
     }
 }
 
 // MARK: - OnboardingPage model
 private struct OnboardingPage {
-    let gradient: [Color]
-    let icon: String
+    let photo: String
+    let eyebrow: String
     let title: String
     let subtitle: String
 }
@@ -114,46 +97,31 @@ private struct OnboardingPageView: View {
     let page: OnboardingPage
 
     var body: some View {
-        ZStack {
-            LinearGradient(
-                colors: page.gradient,
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
+        ZStack(alignment: .bottomLeading) {
+            AppTheme.Colors.noche.ignoresSafeArea()
+            RemoteImage(url: Site.photo(page.photo))
+                .ignoresSafeArea()
+            LinearGradient(stops: [
+                .init(color: AppTheme.Colors.noche.opacity(0.35), location: 0),
+                .init(color: AppTheme.Colors.noche.opacity(0.2), location: 0.3),
+                .init(color: AppTheme.Colors.noche.opacity(0.92), location: 0.75),
+                .init(color: AppTheme.Colors.noche, location: 1),
+            ], startPoint: .top, endPoint: .bottom)
             .ignoresSafeArea()
 
-            VStack(spacing: AppTheme.Spacing.lg) {
-                Spacer()
-                ZStack {
-                    Circle()
-                        .fill(.white.opacity(0.2))
-                        .frame(width: 120, height: 120)
-                    Circle()
-                        .fill(.white.opacity(0.15))
-                        .frame(width: 90, height: 90)
-                    Image(systemName: page.icon)
-                        .font(.system(size: 44, weight: .medium))
-                        .foregroundStyle(.white)
-                }
-
-                VStack(spacing: AppTheme.Spacing.sm) {
-                    Text(page.title)
-                        .font(AppTheme.Font.display(34))
-                        .foregroundStyle(.white)
-                        .multilineTextAlignment(.center)
-                        .lineSpacing(2)
-
-                    Text(page.subtitle)
-                        .font(AppTheme.Font.body(17))
-                        .foregroundStyle(.white.opacity(0.85))
-                        .multilineTextAlignment(.center)
-                        .lineSpacing(4)
-                        .padding(.horizontal, AppTheme.Spacing.xl)
-                }
-
-                Spacer()
-                Spacer()
+            VStack(alignment: .leading, spacing: 12) {
+                EyebrowText(text: page.eyebrow, color: AppTheme.Colors.mango)
+                Text(page.title)
+                    .font(AppTheme.Font.display(46))
+                    .foregroundStyle(.white)
+                    .minimumScaleFactor(0.7)
+                Text(page.subtitle)
+                    .font(AppTheme.Font.body(17))
+                    .foregroundStyle(.white.opacity(0.9))
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .padding(.horizontal, AppTheme.Spacing.lg)
+            .padding(.bottom, 200)
         }
     }
 }

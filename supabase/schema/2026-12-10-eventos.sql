@@ -26,4 +26,9 @@ ALTER TABLE public.events
 
 CREATE UNIQUE INDEX IF NOT EXISTS events_slug_key ON public.events (slug) WHERE slug IS NOT NULL;
 
+-- Los eventos ocultos (is_public = false) solo los ve el admin (la app los mostraba).
+DROP POLICY IF EXISTS "Events are public" ON public.events;
+CREATE POLICY "Events are public" ON public.events
+  FOR SELECT USING (is_public IS NOT FALSE OR public.is_admin());
+
 COMMIT;

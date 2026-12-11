@@ -2,12 +2,16 @@ import SwiftUI
 import MapKit
 
 // MARK: - ListingDetailView
+// La ficha de un lugar con el diseño de /lugar/<slug> de la web: héroe con foto, botones de reserva que
+// pasan por la web (afiliado + conteo de clics), descripción en el idioma de la app, mapa y reseñas.
 struct ListingDetailView: View {
     let listing: Listing
     @StateObject private var auth = AuthService.shared
     @State private var reviews: [Review] = []
     @State private var reviewsLoaded = false
     @AppStorage(ReviewModeration.blockedKey) private var blockedUserIDs = ""
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
 
     private var visibleReviews: [Review] {
         let blocked = ReviewModeration.blockedSet(blockedUserIDs)
@@ -16,97 +20,41 @@ struct ListingDetailView: View {
             return !blocked.contains(uid.uuidString)
         }
     }
-    @State private var showDirectionsSheet = false
     @State private var showWriteReview = false
     private let repo: ListingRepositoryProtocol = SupabaseListingRepository.shared
 
     var isSaved: Bool { auth.isSaved(listing.id) }
 
-    private var shareContent: String {
-        var lines = [listing.name, listing.neighborhood.displayName, listing.address]
-        if let website = listing.website { lines.append(website) }
-        return lines.joined(separator: "\n")
-    }
+    private var shareURL: URL { listing.slug.isEmpty ? Site.url : Site.placeURL(listing.slug) }
 
     var body: some View {
         ScrollView(showsIndicators: false) {
             VStack(alignment: .leading, spacing: 0) {
-                // Hero image
                 heroSection
 
                 VStack(alignment: .leading, spacing: AppTheme.Spacing.lg) {
-                    // Title + meta
-                    titleSection
-
-                    Divider()
-
-                    // Info grid
-                    infoGrid
-
-                    Divider()
-
-                    // Inline map + navigate
-                    locationSection
-
-                    Divider()
-
-                    // Description
-                    descriptionSection
-
-                    // Tags
-                    FlowTagsView(tags: listing.tags)
-
-                    Divider()
-
-                    // Action buttons
-                    actionButtons
-
-                    // Reviews placeholder
+                    metaSection
+                    if !listing.actions.isEmpty { actionsSection }
+                    if !listing.description.isEmpty { descriptionSection }
+                    if !listing.tags.isEmpty { FlowTagsView(tags: listing.tags) }
+                    infoSection
+                    if listing.hasLocation { locationSection }
+                    if let credit = listing.photoCredits.first, listing.hasOwnPhoto { creditView(credit) }
                     reviewsSection
-
                     Spacer(minLength: AppTheme.Spacing.xxl)
                 }
-                .padding(AppTheme.Spacing.md)
+                .padding(.horizontal, AppTheme.Spacing.md)
+                .padding(.top, AppTheme.Spacing.lg)
             }
         }
+        .background(AppTheme.Colors.arena.ignoresSafeArea())
         .ignoresSafeArea(edges: .top)
-        .navTitleMode(.inline)
+        .toolbar(.hidden, for: .navigationBar)
+        .overlay(alignment: .top) { floatingBar }
         .sheet(isPresented: $showWriteReview) {
             WriteReviewView(listing: listing) { newReview in
                 reviews.insert(newReview, at: 0)
             }
-        }
-        .confirmationDialog("Open directions in...", isPresented: $showDirectionsSheet, titleVisibility: .visible) {
-            // Apple Maps
-            Button("Apple Maps") {
-                let q = listing.address.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
-                let lat = listing.latitude, lon = listing.longitude
-                if let url = URL(string: "maps://?daddr=\(lat),\(lon)&q=\(q)") {
-                    UIApplication.shared.open(url)
-                }
-            }
-            // Google Maps
-            Button("Google Maps") {
-                let lat = listing.latitude, lon = listing.longitude
-                let name = listing.name.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
-                if let url = URL(string: "comgooglemaps://?daddr=\(lat),\(lon)&q=\(name)"),
-                   UIApplication.shared.canOpenURL(url) {
-                    UIApplication.shared.open(url)
-                } else if let web = URL(string: "https://www.google.com/maps/dir/?api=1&destination=\(lat),\(lon)") {
-                    UIApplication.shared.open(web)
-                }
-            }
-            // Waze
-            Button("Waze") {
-                let lat = listing.latitude, lon = listing.longitude
-                if let url = URL(string: "waze://?ll=\(lat),\(lon)&navigate=yes"),
-                   UIApplication.shared.canOpenURL(url) {
-                    UIApplication.shared.open(url)
-                } else if let web = URL(string: "https://waze.com/ul?ll=\(lat),\(lon)&navigate=yes") {
-                    UIApplication.shared.open(web)
-                }
-            }
-            Button("Cancel", role: .cancel) {}
         }
         .task {
             if !reviewsLoaded {
@@ -114,273 +62,233 @@ struct ListingDetailView: View {
                 reviewsLoaded = true
             }
         }
-        .toolbar {
-            ToolbarItemGroup(placement: .topBarTrailing) {
-                ShareLink(item: shareContent) {
-                    Image(systemName: "square.and.arrow.up")
-                        .foregroundStyle(.white)
-                        .shadow(color: .black.opacity(0.3), radius: 2)
-                }
-                Button {
-                    Haptic.medium()
-                    Task { await auth.toggleSaved(listingID: listing.id) }
-                } label: {
-                    Image(systemName: isSaved ? "heart.fill" : "heart")
-                        .foregroundStyle(isSaved ? AppTheme.Colors.coral : .white)
-                        .shadow(color: .black.opacity(0.3), radius: 2)
-                }
+    }
+
+    // MARK: Botones flotantes (blanco sobre círculo noche: se leen sobre la foto y sobre arena)
+    private var floatingBar: some View {
+        HStack {
+            CircleIconButton(icon: "chevron.left", label: tr("Atrás", "Back")) { dismiss() }
+            Spacer()
+            ShareLink(item: shareURL, subject: Text(listing.name), message: Text(listing.name)) {
+                CircleIcon(icon: "square.and.arrow.up")
+            }
+            .accessibilityLabel(tr("Compartir", "Share"))
+            CircleIconButton(icon: isSaved ? "heart.fill" : "heart", label: isSaved ? tr("Quitar de guardados", "Remove from saved") : tr("Guardar", "Save"),
+                             tint: isSaved ? AppTheme.Colors.mango : .white) {
+                Haptic.medium()
+                Task { await auth.toggleSaved(listingID: listing.id) }
             }
         }
+        .padding(.horizontal, AppTheme.Spacing.md)
+        .padding(.top, 4)
     }
 
     // MARK: Hero
     private var heroSection: some View {
         ZStack(alignment: .bottomLeading) {
-            let w = UIScreen.main.bounds.width
-            if listing.photos.count > 1 {
-                TabView {
-                    ForEach(listing.photos, id: \.self) { urlString in
-                        ListingImageView(
-                            urlString: urlString,
-                            width: w,
-                            height: 300,
-                            cornerRadius: 0,
-                            fallbackColor: categoryColor
-                        )
+            Group {
+                if listing.photos.count > 1 {
+                    TabView {
+                        ForEach(listing.photos, id: \.self) { url in
+                            RemoteImage(url: url, fallback: Site.photo(listing.neighborhood.photoKey))
+                        }
+                    }
+                    .tabViewStyle(.page(indexDisplayMode: .always))
+                } else {
+                    RemoteImage(url: listing.heroPhoto, fallback: Site.photo(listing.neighborhood.photoKey))
+                }
+            }
+            .frame(height: 400)
+            .frame(maxWidth: .infinity)
+
+            LinearGradient(stops: [
+                .init(color: AppTheme.Colors.noche.opacity(0.55), location: 0),
+                .init(color: .clear, location: 0.25),
+                .init(color: AppTheme.Colors.noche.opacity(0.35), location: 0.5),
+                .init(color: AppTheme.Colors.noche.opacity(0.75), location: 0.7),
+                .init(color: AppTheme.Colors.noche.opacity(0.92), location: 1),
+            ], startPoint: .top, endPoint: .bottom)
+            .allowsHitTesting(false)
+
+            VStack(alignment: .leading, spacing: 8) {
+                EyebrowText(text: "\(listing.category.singular) · \(listing.neighborhood.displayName)", color: AppTheme.Colors.mango)
+                Text(listing.name)
+                    .font(AppTheme.Font.display(32))
+                    .foregroundStyle(.white)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.8)
+                HStack(spacing: 6) {
+                    if listing.isPremium || listing.isFeatured {
+                        BadgeView(text: listing.isPremium ? tr("Recomendado", "Recommended") : tr("Destacado", "Featured"), color: AppTheme.Colors.mango, textColor: AppTheme.Colors.noche)
+                    }
+                    if listing.isVerified {
+                        BadgeView(text: tr("Verificado", "Verified"), color: AppTheme.Colors.selva, textColor: .white)
+                    }
+                    if listing.isLGBTFriendly {
+                        BadgeView(text: "LGBT+", color: AppTheme.Colors.bugambilia, textColor: .white)
                     }
                 }
-                .tabViewStyle(.page(indexDisplayMode: .always))
-                .frame(height: 300)
-            } else {
-                ListingImageView(
-                    urlString: listing.photos.first,
-                    width: w,
-                    height: 300,
-                    cornerRadius: 0,
-                    fallbackColor: categoryColor
-                )
             }
-
-            // Bottom gradient for badge readability
-            LinearGradient(
-                colors: [.clear, .black.opacity(0.55)],
-                startPoint: .center, endPoint: .bottom
-            )
-            .frame(height: 300)
-
-            HStack(spacing: AppTheme.Spacing.xs) {
-                BadgeView(text: listing.category.rawValue, color: .white.opacity(0.85), textColor: AppTheme.Colors.deepNavy)
-                if listing.isPremium {
-                    BadgeView(text: "Premium", color: AppTheme.Colors.goldenSun, textColor: AppTheme.Colors.deepNavy)
-                }
-                if listing.isFeatured {
-                    BadgeView(text: "Editor's Pick", color: AppTheme.Colors.teal, textColor: .white)
-                }
-                if listing.isLGBTFriendly {
-                    BadgeView(text: "LGBT+", color: AppTheme.Colors.nightPurple, textColor: .white)
-                }
-            }
-            .padding(AppTheme.Spacing.md)
+            .padding(.horizontal, AppTheme.Spacing.md)
+            .padding(.bottom, 28)
         }
+        .frame(height: 400)
+        .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: AppTheme.Radius.hero, bottomTrailingRadius: AppTheme.Radius.hero))
     }
 
-    private var categoryGradient: LinearGradient {
-        LinearGradient(
-            colors: [categoryColor, categoryColor.opacity(0.6)],
-            startPoint: .topLeading, endPoint: .bottomTrailing
-        )
-    }
-
-    private var categoryColor: Color { listing.category.color }
-
-    // MARK: Title
-    private var titleSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            Text(listing.name)
-                .font(AppTheme.Font.display(26))
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-
-            HStack(spacing: AppTheme.Spacing.sm) {
-                // Rating
-                HStack(spacing: 4) {
-                    StarRatingView(rating: listing.rating, size: 13)
-                    Text(String(format: "%.1f", listing.rating))
-                        .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                    Text("(\(listing.reviewCount) reviews)")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                }
-
-                Text("·")
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
-
+    // MARK: Meta (precio, calificación, operador)
+    private var metaSection: some View {
+        HStack(spacing: 12) {
+            if listing.category != .beaches {
                 Text(listing.priceRange.symbol)
-                    .font(AppTheme.Font.label())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
+                    .font(AppTheme.Font.label(15))
+                    .foregroundStyle(AppTheme.Colors.noche)
             }
-
-            // Open status
-            HStack(spacing: AppTheme.Spacing.xs) {
-                Circle()
-                    .fill(listing.isOpen ? AppTheme.Colors.palmGreen : AppTheme.Colors.coral)
-                    .frame(width: 8, height: 8)
-                Text(listing.isOpen ? "Open" : "Closed")
-                    .font(AppTheme.Font.label())
-                    .foregroundStyle(listing.isOpen ? AppTheme.Colors.palmGreen : AppTheme.Colors.coral)
-                if let hours = listing.openHours {
-                    Text("· \(hours)")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+            if listing.showsRating {
+                HStack(spacing: 4) {
+                    StarRatingView(rating: listing.rating, size: 12)
+                    Text(String(format: "%.1f · %d %@", listing.rating, listing.reviewCount, tr("reseñas", "reviews")))
+                        .font(AppTheme.Font.caption(13))
+                        .foregroundStyle(AppTheme.Colors.tinta)
                 }
             }
+            if let op = listing.operatorName, !op.isEmpty, [.activities, .yachts].contains(listing.category) {
+                Text(tr("Opera: ", "Run by: ") + op)
+                    .font(AppTheme.Font.caption(13))
+                    .foregroundStyle(AppTheme.Colors.tinta)
+                    .lineLimit(1)
+            }
+            Spacer(minLength: 0)
         }
     }
 
-    // MARK: Info Grid
-    private var infoGrid: some View {
-        VStack(spacing: AppTheme.Spacing.sm) {
-            InfoRow(icon: "mappin.circle.fill", text: listing.address, color: AppTheme.Colors.coral)
-            InfoRow(icon: "location.fill", text: listing.neighborhood.displayName, color: AppTheme.Colors.teal)
-            if let phone = listing.phone {
-                InfoRow(icon: "phone.fill", text: phone, color: AppTheme.Colors.palmGreen)
+    // MARK: Botones (como placeCtas de la web)
+    private var actionsSection: some View {
+        let actions = listing.actions
+        let main = actions.filter { $0.kind != .secondary }
+        let small = actions.filter { $0.kind == .secondary }
+        return VStack(alignment: .leading, spacing: 10) {
+            ForEach(Array(main.enumerated()), id: \.element.id) { index, action in
+                Button { openURL(action.url) } label: {
+                    Label(action.label, systemImage: action.icon)
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(ActionStyle(primary: index == 0))
             }
-            if let website = listing.website {
-                InfoRow(icon: "globe", text: website, color: AppTheme.Colors.oceanBlue)
-            }
-            if let ig = listing.instagram {
-                InfoRow(icon: "camera.fill", text: ig, color: AppTheme.Colors.nightPurple)
-            }
-        }
-    }
-
-    // MARK: Location (inline map + navigate)
-    private var locationSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            Text("Location")
-                .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-
-            // Mini map
-            let coord = CLLocationCoordinate2D(latitude: listing.latitude, longitude: listing.longitude)
-            let region = MKCoordinateRegion(center: coord,
-                                            span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01))
-            Map(initialPosition: .region(region)) {
-                Annotation(listing.name, coordinate: coord) {
-                    ZStack {
-                        Circle()
-                            .fill(categoryColor)
-                            .frame(width: 36, height: 36)
-                            .shadow(color: categoryColor.opacity(0.4), radius: 4, y: 2)
-                        Image(systemName: listing.category.icon)
-                            .font(.system(size: 14, weight: .semibold))
-                            .foregroundStyle(.white)
+            if !small.isEmpty {
+                HStack(spacing: 8) {
+                    ForEach(small) { action in
+                        Button { openURL(action.url) } label: {
+                            Label(action.label, systemImage: action.icon)
+                                .font(AppTheme.Font.label(13))
+                                .foregroundStyle(AppTheme.Colors.noche)
+                                .padding(.horizontal, 12)
+                                .padding(.vertical, 9)
+                                .background(AppTheme.Colors.white)
+                                .clipShape(Capsule())
+                                .overlay(Capsule().stroke(AppTheme.Colors.linea, lineWidth: 1))
+                        }
+                        .buttonStyle(.plain)
                     }
                 }
             }
-            .mapStyle(.standard(elevation: .realistic))
-            .frame(height: 180)
-            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
-            .disabled(true) // non-interactive — tap Navigate instead
-
-            // Address + Navigate button side by side
-            HStack(spacing: AppTheme.Spacing.sm) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(listing.address)
-                        .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                    Text(listing.neighborhood.displayName)
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                }
-                Spacer()
-                Button { showDirectionsSheet = true } label: {
-                    Label("Navigate", systemImage: "arrow.triangle.turn.up.right.circle.fill")
-                        .font(AppTheme.Font.label())
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, AppTheme.Spacing.md)
-                        .padding(.vertical, AppTheme.Spacing.sm)
-                        .background(AppTheme.Colors.coral)
-                        .clipShape(Capsule())
-                }
+            if main.contains(where: { $0.kind == .booking }) {
+                Text(tr("Si reservas desde aquí, la plataforma nos paga una comisión y a ti te cuesta lo mismo.", "If you book through these links the platform pays us a commission, at no extra cost to you."))
+                    .font(AppTheme.Font.caption(12))
+                    .foregroundStyle(AppTheme.Colors.tinta)
             }
         }
     }
 
-    // MARK: Description
+    // MARK: Descripción
     private var descriptionSection: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            Text("About")
-                .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
+            SectionHeaderView(title: tr("Sobre el lugar", "About this place"), subtitle: "")
             Text(listing.description)
-                .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.deepNavy.opacity(0.8))
+                .font(AppTheme.Font.body(17))
+                .foregroundStyle(AppTheme.Colors.noche)
                 .lineSpacing(5)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
-    // MARK: Action Buttons
-    private var actionButtons: some View {
-        HStack(spacing: AppTheme.Spacing.sm) {
-            if let phone = listing.phone, let url = URL(string: "tel:\(phone.replacingOccurrences(of: " ", with: ""))") {
-                Link(destination: url) {
-                    ActionButtonView(icon: "phone.fill", title: "Call", color: AppTheme.Colors.palmGreen)
+    // MARK: Datos
+    private var infoSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            if !listing.address.isEmpty {
+                InfoRow(icon: "mappin.circle.fill", text: listing.address)
+            }
+            if let hours = listing.openHours, !hours.isEmpty {
+                InfoRow(icon: "clock.fill", text: hours)
+            }
+            if let phone = listing.phone, !phone.isEmpty {
+                InfoRow(icon: "phone.fill", text: phone)
+            }
+            if let ig = listing.instagram, !ig.isEmpty {
+                InfoRow(icon: "camera.fill", text: ig)
+            }
+        }
+        .padding(AppTheme.Spacing.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(AppTheme.Colors.white)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
+    }
+
+    // MARK: Mapa
+    private var locationSection: some View {
+        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
+            SectionHeaderView(title: tr("Dónde está", "Where it is"), subtitle: listing.neighborhood.displayName)
+            let region = MKCoordinateRegion(center: listing.coordinate, span: MKCoordinateSpan(latitudeDelta: 0.012, longitudeDelta: 0.012))
+            Map(initialPosition: .region(region)) {
+                Annotation(listing.name, coordinate: listing.coordinate) {
+                    MapPinView(listing: listing, isSelected: true)
                 }
             }
-            if let website = listing.website, let url = URL(string: website) {
-                Link(destination: url) {
-                    ActionButtonView(icon: "globe", title: "Website", color: AppTheme.Colors.oceanBlue)
-                }
+            .frame(height: 190)
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+            .disabled(true)
+            Button { openURL(Site.go(listing.slug, "mapa")) } label: {
+                Label(tr("Cómo llegar", "Get directions"), systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+                    .frame(maxWidth: .infinity)
             }
-            if let ig = listing.instagram, let url = URL(string: "https://instagram.com/\(ig.replacingOccurrences(of: "@", with: ""))") {
-                Link(destination: url) {
-                    ActionButtonView(icon: "camera.fill", title: "Instagram", color: AppTheme.Colors.nightPurple)
-                }
-            }
+            .buttonStyle(SecondaryButtonStyle(fullWidth: true))
+            .disabled(listing.slug.isEmpty)
         }
     }
 
-    // MARK: Reviews
+    private func creditView(_ credit: PhotoCredit) -> some View {
+        Text(tr("Foto", "Photo") + ": " + [credit.author, credit.license].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · "))
+            .font(AppTheme.Font.caption(11))
+            .foregroundStyle(AppTheme.Colors.tinta)
+    }
+
+    // MARK: Reseñas
     private var reviewsSection: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            HStack {
-                Text("Reviews")
-                    .font(AppTheme.Font.headline())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
-                Spacer()
-                Button {
-                    showWriteReview = true
-                } label: {
-                    Label("Write a Review", systemImage: "square.and.pencil")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.coral)
+            HStack(alignment: .bottom) {
+                SectionHeaderView(title: tr("Reseñas", "Reviews"), subtitle: "")
+                Button { showWriteReview = true } label: {
+                    Label(tr("Escribir", "Write"), systemImage: "square.and.pencil")
+                        .font(AppTheme.Font.label(14))
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
-
-            if reviews.isEmpty {
+            if visibleReviews.isEmpty {
                 VStack(spacing: AppTheme.Spacing.sm) {
-                    Text(reviewsLoaded ? "No reviews yet. Be the first!" : "Loading reviews...")
+                    Text(reviewsLoaded ? tr("Todavía no hay reseñas. ¿Ya fuiste?", "No reviews yet. Have you been?") : tr("Cargando reseñas…", "Loading reviews…"))
                         .font(AppTheme.Font.body())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                     if reviewsLoaded {
-                        Button {
-                            showWriteReview = true
-                        } label: {
-                            Text("Write the first review")
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(.white)
-                                .padding(.horizontal, AppTheme.Spacing.lg)
-                                .padding(.vertical, AppTheme.Spacing.sm)
-                                .background(AppTheme.Colors.coral)
-                                .clipShape(Capsule())
-                        }
+                        Button(tr("Escribe la primera", "Write the first one")) { showWriteReview = true }
+                            .buttonStyle(PrimaryButtonStyle())
                     }
                 }
                 .frame(maxWidth: .infinity)
-                .padding(AppTheme.Spacing.md)
+                .padding(AppTheme.Spacing.lg)
                 .background(AppTheme.Colors.white)
-                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
+                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+                .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
             } else {
                 ForEach(visibleReviews.prefix(5)) { review in
                     ReviewRowView(review: review)
@@ -390,115 +298,237 @@ struct ListingDetailView: View {
     }
 }
 
-// MARK: - CategoryListView
+/// Botón de la ficha: el primero mango con texto noche; los demás con borde noche.
+struct ActionStyle: ButtonStyle {
+    let primary: Bool
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(AppTheme.Font.button(15))
+            .foregroundStyle(AppTheme.Colors.noche)
+            .padding(.vertical, 14)
+            .padding(.horizontal, 16)
+            .background(primary ? (configuration.isPressed ? AppTheme.Colors.mango2 : AppTheme.Colors.mango) : AppTheme.Colors.white)
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
+            .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.md).stroke(primary ? Color.clear : AppTheme.Colors.noche, lineWidth: 1.5))
+            .opacity(configuration.isPressed && !primary ? 0.7 : 1)
+    }
+}
+
+// MARK: - Botón redondo flotante (blanco sobre noche al 60 %)
+struct CircleIcon: View {
+    let icon: String
+    var tint: Color = .white
+    var body: some View {
+        Image(systemName: icon)
+            .font(.system(size: 16, weight: .semibold))
+            .foregroundStyle(tint)
+            .frame(width: 40, height: 40)
+            .background(AppTheme.Colors.noche.opacity(0.6))
+            .clipShape(Circle())
+    }
+}
+
+struct CircleIconButton: View {
+    let icon: String
+    let label: String
+    var tint: Color = .white
+    let action: () -> Void
+    var body: some View {
+        Button(action: action) { CircleIcon(icon: icon, tint: tint) }
+            .buttonStyle(.plain)
+            .accessibilityLabel(label)
+    }
+}
+
+// MARK: - PlacesListView (categoría o zona, como /que-hacer/<categoria> y /destinos/<zona>)
 struct CategoryListView: View {
     let category: ListingCategory
+    var body: some View { PlacesListView(mode: .category(category)) }
+}
+
+struct PlacesListView: View {
+    enum Mode: Hashable {
+        case category(ListingCategory)
+        case neighborhood(Neighborhood)
+    }
+    let mode: Mode
     @State private var listings: [Listing] = []
     @State private var isLoading = true
     @State private var selectedNeighborhood: Neighborhood? = nil
-    @State private var openOnly = false
+    @State private var selectedCategory: ListingCategory? = nil
+    @Environment(\.dismiss) private var dismiss
     private let repo: ListingRepositoryProtocol = SupabaseListingRepository.shared
 
-    private var filteredListings: [Listing] {
-        listings.filter { listing in
-            (selectedNeighborhood == nil || listing.neighborhood == selectedNeighborhood) &&
-            (!openOnly || listing.isOpen)
+    private var title: String {
+        switch mode {
+        case .category(let c): return c.name
+        case .neighborhood(let n): return n.displayName
+        }
+    }
+    private var lead: String {
+        switch mode {
+        case .category(let c): return c.blurb
+        case .neighborhood: return tr("Dónde dormir, comer y qué hacer en esta zona.", "Where to stay, eat and what to do around here.")
+        }
+    }
+    private var photo: String {
+        switch mode {
+        case .category(let c): return Site.photo(c.photoKey)
+        case .neighborhood(let n): return Site.photo(n.photoKey)
+        }
+    }
+    private var kicker: String {
+        switch mode {
+        case .category: return tr("Qué hacer", "Things to do")
+        case .neighborhood: return tr("Destino", "Destination")
         }
     }
 
-    // Only show neighborhoods that actually appear in the fetched listings
-    private var availableNeighborhoods: [Neighborhood] {
-        Array(Set(listings.map { $0.neighborhood })).sorted { $0.displayName < $1.displayName }
+    private var filtered: [Listing] {
+        listings.filter {
+            (selectedNeighborhood == nil || $0.neighborhood == selectedNeighborhood) &&
+            (selectedCategory == nil || $0.category == selectedCategory)
+        }
+    }
+
+    private var neighborhoods: [Neighborhood] {
+        Array(Set(listings.map(\.neighborhood))).sorted { $0.displayName < $1.displayName }
+    }
+    private var categories: [ListingCategory] {
+        ListingCategory.browsable.filter { c in listings.contains { $0.category == c } }
     }
 
     var body: some View {
-        ZStack {
-            AppTheme.Colors.sand.ignoresSafeArea()
-            VStack(spacing: 0) {
-                if !listings.isEmpty {
-                    filterBar
-                }
+        ScrollView(showsIndicators: false) {
+            VStack(alignment: .leading, spacing: AppTheme.Spacing.md) {
+                header
+                filterBar
                 if isLoading {
-                    ScrollView(showsIndicators: false) {
-                        LazyVStack(spacing: AppTheme.Spacing.sm) {
-                            ForEach(0..<5, id: \.self) { _ in
-                                ListingRowSkeleton().padding(.horizontal, AppTheme.Spacing.md)
-                            }
-                        }
-                        .padding(.vertical, AppTheme.Spacing.md)
+                    ForEach(0..<4, id: \.self) { _ in ListingRowSkeleton() }
+                        .padding(.horizontal, AppTheme.Spacing.md)
+                } else if filtered.isEmpty {
+                    EmptyStateView(icon: "mappin.slash", title: tr("No hay lugares con estos filtros", "No places match these filters"), message: "") {
+                        Button(tr("Quitar filtros", "Clear filters")) { selectedNeighborhood = nil; selectedCategory = nil }
+                            .buttonStyle(PrimaryButtonStyle())
                     }
-                } else if filteredListings.isEmpty {
-                    VStack(spacing: AppTheme.Spacing.md) {
-                        Image(systemName: "line.3.horizontal.decrease.circle")
-                            .font(.system(size: 52))
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
-                        Text("No places match your filters")
-                            .font(AppTheme.Font.headline())
-                            .foregroundStyle(AppTheme.Colors.deepNavy)
-                        Button {
-                            selectedNeighborhood = nil
-                            openOnly = false
-                        } label: {
-                            Text("Clear filters")
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(.white)
-                                .padding(.horizontal, AppTheme.Spacing.lg)
-                                .padding(.vertical, AppTheme.Spacing.sm)
-                                .background(AppTheme.Colors.coral)
-                                .clipShape(Capsule())
-                        }
-                    }
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .padding()
                 } else {
-                    ScrollView(showsIndicators: false) {
-                        LazyVStack(spacing: AppTheme.Spacing.sm) {
-                            ForEach(filteredListings) { listing in
-                                NavigationLink(destination: ListingDetailView(listing: listing)) {
-                                    ListingRowView(listing: listing)
-                                }
-                                .buttonStyle(.plain)
-                                .padding(.horizontal, AppTheme.Spacing.md)
+                    Text(String(format: tr("%d lugares", "%d places"), filtered.count))
+                        .font(AppTheme.Font.caption(13))
+                        .foregroundStyle(AppTheme.Colors.tinta)
+                        .padding(.horizontal, AppTheme.Spacing.md)
+                    LazyVStack(spacing: AppTheme.Spacing.md) {
+                        ForEach(filtered) { listing in
+                            NavigationLink(destination: ListingDetailView(listing: listing)) {
+                                PlaceCard(listing: listing)
                             }
+                            .buttonStyle(.plain)
                         }
-                        .padding(.vertical, AppTheme.Spacing.md)
-                        .padding(.bottom, AppTheme.Spacing.xxl)
                     }
+                    .padding(.horizontal, AppTheme.Spacing.md)
                 }
             }
+            .padding(.bottom, AppTheme.Spacing.xxl)
         }
-        .navigationTitle(category.rawValue)
-        .navTitleMode(.large)
+        .background(AppTheme.Colors.arena.ignoresSafeArea())
+        .ignoresSafeArea(edges: .top)
+        .toolbar(.hidden, for: .navigationBar)
+        .overlay(alignment: .topLeading) {
+            CircleIconButton(icon: "chevron.left", label: tr("Atrás", "Back")) { dismiss() }
+                .padding(.horizontal, AppTheme.Spacing.md)
+                .padding(.top, 4)
+        }
         .task {
-            do {
-                listings = try await repo.fetchByCategory(category)
-            } catch {
-                listings = []
+            switch mode {
+            case .category(let c):
+                listings = (try? await repo.fetchByCategory(c)) ?? []
+            case .neighborhood(let n):
+                listings = (try? await repo.search(query: "", category: nil, neighborhood: n, openOnly: true, lgbtOnly: false, priceRange: nil)) ?? []
             }
             isLoading = false
         }
     }
 
-    private var filterBar: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: AppTheme.Spacing.sm) {
-                FilterChip(title: "All", isSelected: selectedNeighborhood == nil && !openOnly) {
-                    selectedNeighborhood = nil
-                    openOnly = false
-                }
-                FilterChip(title: "Open Now", icon: "clock", isSelected: openOnly) {
-                    openOnly.toggle()
-                }
-                ForEach(availableNeighborhoods, id: \.self) { hood in
-                    FilterChip(title: hood.displayName, isSelected: selectedNeighborhood == hood) {
-                        selectedNeighborhood = selectedNeighborhood == hood ? nil : hood
+    private var header: some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(url: photo)
+                .frame(height: 300)
+            PhotoScrim()
+            VStack(alignment: .leading, spacing: 6) {
+                EyebrowText(text: kicker, color: AppTheme.Colors.mango)
+                Text(title)
+                    .font(AppTheme.Font.display(34))
+                    .foregroundStyle(.white)
+                Text(lead)
+                    .font(AppTheme.Font.body(15))
+                    .foregroundStyle(.white.opacity(0.9))
+            }
+            .padding(AppTheme.Spacing.md)
+            .padding(.bottom, 12)
+        }
+        .frame(height: 300)
+        .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: AppTheme.Radius.hero, bottomTrailingRadius: AppTheme.Radius.hero))
+    }
+
+    @ViewBuilder private var filterBar: some View {
+        switch mode {
+        case .category:
+            if neighborhoods.count > 1 {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        FilterChip(title: tr("Todas las zonas", "All areas"), isSelected: selectedNeighborhood == nil) { selectedNeighborhood = nil }
+                        ForEach(neighborhoods, id: \.self) { hood in
+                            FilterChip(title: hood.displayName, isSelected: selectedNeighborhood == hood) {
+                                selectedNeighborhood = selectedNeighborhood == hood ? nil : hood
+                            }
+                        }
                     }
+                    .padding(.horizontal, AppTheme.Spacing.md)
                 }
             }
-            .padding(.horizontal, AppTheme.Spacing.md)
-            .padding(.vertical, AppTheme.Spacing.sm)
+        case .neighborhood:
+            if categories.count > 1 {
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        FilterChip(title: tr("Todo", "All"), isSelected: selectedCategory == nil) { selectedCategory = nil }
+                        ForEach(categories) { c in
+                            FilterChip(title: c.shortName, icon: c.icon, isSelected: selectedCategory == c) {
+                                selectedCategory = selectedCategory == c ? nil : c
+                            }
+                        }
+                    }
+                    .padding(.horizontal, AppTheme.Spacing.md)
+                }
+            }
         }
-        .background(.ultraThinMaterial)
+    }
+}
+
+// MARK: - EmptyStateView
+struct EmptyStateView<Actions: View>: View {
+    let icon: String
+    let title: String
+    let message: String
+    @ViewBuilder var actions: Actions
+
+    var body: some View {
+        VStack(spacing: AppTheme.Spacing.md) {
+            Image(systemName: icon)
+                .font(.system(size: 44, weight: .semibold))
+                .foregroundStyle(AppTheme.Colors.mango2)
+            Text(title)
+                .font(AppTheme.Font.headline(20))
+                .foregroundStyle(AppTheme.Colors.noche)
+                .multilineTextAlignment(.center)
+            if !message.isEmpty {
+                Text(message)
+                    .font(AppTheme.Font.body(15))
+                    .foregroundStyle(AppTheme.Colors.tinta)
+                    .multilineTextAlignment(.center)
+            }
+            actions
+        }
+        .frame(maxWidth: .infinity)
+        .padding(AppTheme.Spacing.xl)
     }
 }
 
@@ -540,21 +570,21 @@ struct ReviewRowView: View {
             HStack {
                 Image(systemName: review.authorAvatar)
                     .font(.system(size: 32))
-                    .foregroundStyle(AppTheme.Colors.teal)
+                    .foregroundStyle(AppTheme.Colors.selva)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(review.authorName)
                         .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
+                        .foregroundStyle(AppTheme.Colors.noche)
                     Text(review.formattedDate)
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                 }
                 Spacer()
                 HStack(spacing: 2) {
                     StarRatingView(rating: review.rating, size: 10)
                     Text(String(format: "%.1f", review.rating))
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
                 Menu {
                     Button {
@@ -570,7 +600,7 @@ struct ReviewRowView: View {
                 } label: {
                     Image(systemName: "ellipsis")
                         .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                         .frame(width: 28, height: 28)
                         .contentShape(Rectangle())
                 }
@@ -578,13 +608,13 @@ struct ReviewRowView: View {
             }
             Text(review.text)
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.deepNavy.opacity(0.8))
+                .foregroundStyle(AppTheme.Colors.noche)
                 .lineSpacing(4)
         }
         .padding(AppTheme.Spacing.md)
         .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-        .shadow(color: .black.opacity(0.04), radius: 4, y: 2)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.lg).stroke(AppTheme.Colors.linea, lineWidth: 1))
         .confirmationDialog(String(localized: "review.block.title"), isPresented: $showBlockConfirm, titleVisibility: .visible) {
             Button(String(localized: "review.block"), role: .destructive) {
                 guard let uid = review.userID?.uuidString else { return }
@@ -603,38 +633,29 @@ struct ReviewRowView: View {
 struct InfoRow: View {
     let icon: String
     let text: String
-    let color: Color
+    var color: Color = AppTheme.Colors.mango2
 
     var body: some View {
-        HStack(spacing: AppTheme.Spacing.sm) {
+        HStack(alignment: .top, spacing: 10) {
             Image(systemName: icon)
+                .font(.system(size: 15, weight: .semibold))
                 .frame(width: 20)
                 .foregroundStyle(color)
             Text(text)
-                .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-                .lineLimit(1)
+                .font(AppTheme.Font.body(15))
+                .foregroundStyle(AppTheme.Colors.noche)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 }
 
-// MARK: - ActionButtonView
-struct ActionButtonView: View {
-    let icon: String
-    let title: String
-    let color: Color
-
-    var body: some View {
-        VStack(spacing: AppTheme.Spacing.xs) {
-            Image(systemName: icon)
-                .font(.system(size: 18))
-            Text(title)
-                .font(AppTheme.Font.caption())
-        }
-        .foregroundStyle(color)
-        .frame(maxWidth: .infinity)
-        .padding(AppTheme.Spacing.sm)
-        .background(color.opacity(0.1))
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
+// MARK: - Swipe para regresar aunque la barra de navegación esté oculta
+extension UINavigationController: @retroactive UIGestureRecognizerDelegate {
+    override open func viewDidLoad() {
+        super.viewDidLoad()
+        interactivePopGestureRecognizer?.delegate = self
+    }
+    public func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        viewControllers.count > 1
     }
 }

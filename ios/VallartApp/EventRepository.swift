@@ -15,8 +15,13 @@ protocol EventRepositoryProtocol {
 
 struct EventRow: Codable {
     let id: String
+    let slug: String?
     let title: String
+    let titleEs: String?
+    let titleEn: String?
     let description: String?
+    let descriptionEs: String?
+    let descriptionEn: String?
     let neighborhood: String?
     let address: String?
     let latitude: Double?
@@ -37,40 +42,67 @@ struct EventRow: Codable {
     let isLgbtFriendly: Bool?
     let isRecurring: Bool?
     let recurrenceLabel: String?
+    let recurrenceLabelEs: String?
+    let recurrenceLabelEn: String?
 
     enum CodingKeys: String, CodingKey {
-        case id, title, description, neighborhood, address
+        case id, slug, title, description, neighborhood, address
         case latitude, longitude, photos, tags, organizer, phone, instagram
-        case startDate       = "start_date"
-        case endDate         = "end_date"
-        case isPublic        = "is_public"
-        case isFree          = "is_free"
-        case ticketPrice     = "ticket_price"
-        case ticketUrl       = "ticket_url"
-        case isPremium       = "is_premium"
-        case isFeatured      = "is_featured"
-        case isLgbtFriendly  = "is_lgbt_friendly"
-        case isRecurring     = "is_recurring"
-        case recurrenceLabel = "recurrence_label"
+        case titleEs           = "title_es"
+        case titleEn           = "title_en"
+        case descriptionEs     = "description_es"
+        case descriptionEn     = "description_en"
+        case startDate         = "start_date"
+        case endDate           = "end_date"
+        case isPublic          = "is_public"
+        case isFree            = "is_free"
+        case ticketPrice       = "ticket_price"
+        case ticketUrl         = "ticket_url"
+        case isPremium         = "is_premium"
+        case isFeatured        = "is_featured"
+        case isLgbtFriendly    = "is_lgbt_friendly"
+        case isRecurring       = "is_recurring"
+        case recurrenceLabel   = "recurrence_label"
+        case recurrenceLabelEs = "recurrence_label_es"
+        case recurrenceLabelEn = "recurrence_label_en"
+    }
+
+    /// El texto en el idioma de la app; si falta, el otro idioma; si falta, la columna de siempre.
+    private func pick(_ es: String?, _ en: String?, _ base: String?) -> String? {
+        let clean = { (s: String?) -> String? in
+            guard let t = s?.trimmingCharacters(in: .whitespacesAndNewlines), !t.isEmpty else { return nil }
+            return t
+        }
+        return AppLang.isSpanish ? (clean(es) ?? clean(base) ?? clean(en)) : (clean(en) ?? clean(base) ?? clean(es))
+    }
+
+    /// Postgres manda "2026-12-12T00:00:00+00:00" y a veces con fracción de segundo.
+    static func date(_ s: String?) -> Date? {
+        guard let s else { return nil }
+        let f = ISO8601DateFormatter()
+        if let d = f.date(from: s) { return d }
+        f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return f.date(from: s)
     }
 
     func toEvent() -> Event {
-        let iso = ISO8601DateFormatter()
+        let start = EventRow.date(startDate) ?? Date()
         return Event(
             id: UUID(uuidString: id) ?? UUID(),
-            title: title,
-            description: description ?? "",
-            neighborhood: Neighborhood(rawValue: neighborhood ?? "") ?? .centro,
+            slug: slug,
+            title: pick(titleEs, titleEn, title) ?? title,
+            description: pick(descriptionEs, descriptionEn, description) ?? "",
+            neighborhood: Neighborhood(db: neighborhood),
             address: address ?? "",
             latitude: latitude ?? 20.6534,
             longitude: longitude ?? -105.2253,
-            startDate: iso.date(from: startDate ?? "") ?? Date(),
-            endDate: iso.date(from: endDate ?? "") ?? Date(),
+            startDate: start,
+            endDate: EventRow.date(endDate) ?? start,
             isPublic: isPublic ?? true,
-            isFree: isFree ?? true,
+            isFree: isFree,
             ticketPrice: ticketPrice,
             ticketURL: ticketUrl,
-            photos: photos ?? [],
+            photos: (photos ?? []).filter { $0.hasPrefix("http") },
             tags: tags ?? [],
             organizer: organizer ?? "",
             phone: phone,
@@ -79,7 +111,7 @@ struct EventRow: Codable {
             isFeatured: isFeatured ?? false,
             isLGBTFriendly: isLgbtFriendly ?? false,
             isRecurring: isRecurring ?? false,
-            recurrenceLabel: recurrenceLabel
+            recurrenceLabel: (isRecurring ?? false) ? pick(recurrenceLabelEs, recurrenceLabelEn, recurrenceLabel) : nil
         )
     }
 }
@@ -95,6 +127,7 @@ class SupabaseEventRepository: EventRepositoryProtocol {
         let rows: [EventRow] = try await supabase
             .from("events")
             .select()
+            .eq("is_public", value: true)
             .gte("end_date", value: ISO8601DateFormatter().string(from: Date()))
             .order("start_date", ascending: true)
             .execute()
@@ -106,8 +139,10 @@ class SupabaseEventRepository: EventRepositoryProtocol {
         let rows: [EventRow] = try await supabase
             .from("events")
             .select()
-            .eq("is_featured", value: true)
+            .eq("is_public", value: true)
+            .eq("is_recurring", value: false)   // "Esta semana" de la portada: los de fecha, no los semanales
             .gte("end_date", value: ISO8601DateFormatter().string(from: Date()))
+            .order("is_featured", ascending: false)
             .order("start_date", ascending: true)
             .limit(6)
             .execute()
@@ -119,7 +154,8 @@ class SupabaseEventRepository: EventRepositoryProtocol {
         let rows: [EventRow] = try await supabase
             .from("events")
             .select()
-            .gte("start_date", value: ISO8601DateFormatter().string(from: Date()))
+            .eq("is_public", value: true)
+            .gte("end_date", value: ISO8601DateFormatter().string(from: Date()))
             .order("start_date", ascending: true)
             .limit(limit)
             .execute()
@@ -147,6 +183,7 @@ class SupabaseEventRepository: EventRepositoryProtocol {
         var builder = supabase
             .from("events")
             .select()
+            .eq("is_public", value: true)
             .gte("end_date", value: ISO8601DateFormatter().string(from: Date()))
 
         if let free = isFree    { builder = builder.eq("is_free",         value: free) }

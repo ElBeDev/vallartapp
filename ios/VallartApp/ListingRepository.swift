@@ -21,63 +21,97 @@ protocol ListingRepositoryProtocol {
 
 struct ListingRow: Codable {
     let id: String
+    let slug: String?
+    let refCode: String?
     let name: String
     let category: String
-    let neighborhood: String
+    let neighborhood: String?
     let address: String?
     let latitude: Double?
     let longitude: Double?
     let description: String?
+    let descriptionEs: String?
+    let descriptionEn: String?
     let photos: [String]?
+    let photoCredits: [PhotoCredit]?
     let rating: Double?
     let reviewCount: Int?
     let priceRange: Int?
     let phone: String?
     let website: String?
     let instagram: String?
+    let facebook: String?
+    let operatorName: String?
     let tags: [String]?
     let isPremium: Bool?
     let isFeatured: Bool?
     let isOpen: Bool?
     let openHours: String?
     let isLgbtFriendly: Bool?
+    let contentVerified: Bool?
+    let listingLinks: [LinkRow]?
+
+    struct LinkRow: Codable { let platform: String; let url: String }
 
     enum CodingKeys: String, CodingKey {
-        case id, name, category, neighborhood, address, latitude, longitude
-        case description, photos, rating, phone, website, instagram, tags
-        case reviewCount  = "review_count"
-        case priceRange   = "price_range"
-        case isPremium    = "is_premium"
-        case isFeatured   = "is_featured"
-        case isOpen       = "is_open"
-        case openHours    = "open_hours"
-        case isLgbtFriendly = "is_lgbt_friendly"
+        case id, slug, name, category, neighborhood, address, latitude, longitude
+        case description, photos, rating, phone, website, instagram, facebook, tags
+        case refCode         = "ref_code"
+        case descriptionEs   = "description_es"
+        case descriptionEn   = "description_en"
+        case photoCredits    = "photo_credits"
+        case reviewCount     = "review_count"
+        case priceRange      = "price_range"
+        case operatorName    = "operator"
+        case isPremium       = "is_premium"
+        case isFeatured      = "is_featured"
+        case isOpen          = "is_open"
+        case openHours       = "open_hours"
+        case isLgbtFriendly  = "is_lgbt_friendly"
+        case contentVerified = "content_verified"
+        case listingLinks    = "listing_links"
     }
+
+    /// Las columnas que lee la app, con los enlaces de cada plataforma (web/lib/data.ts hace lo mismo).
+    static let select = "*,listing_links(platform,url)"
 
     // Convert DB row → app model
     func toListing() -> Listing {
-        Listing(
+        let es = descriptionEs?.trimmingCharacters(in: .whitespacesAndNewlines)
+        let en = descriptionEn?.trimmingCharacters(in: .whitespacesAndNewlines)
+        let text = (AppLang.isSpanish ? (es?.isEmpty == false ? es : en) : (en?.isEmpty == false ? en : es)) ?? description ?? ""
+        var links: [Platform: String] = [:]
+        for l in listingLinks ?? [] { if let p = Platform(rawValue: l.platform) { links[p] = l.url } }
+        return Listing(
             id: UUID(uuidString: id) ?? UUID(),
-            name: name,
+            slug: slug ?? "",
+            refCode: refCode,
+            name: name.trimmingCharacters(in: .whitespacesAndNewlines),
             category: ListingCategory(rawValue: category) ?? .restaurants,
-            neighborhood: Neighborhood(rawValue: neighborhood) ?? .centro,
+            neighborhood: Neighborhood(db: neighborhood),
             address: address ?? "",
             latitude: latitude ?? 20.6534,
             longitude: longitude ?? -105.2253,
-            description: description ?? "",
-            photos: photos ?? [],
+            hasLocation: latitude != nil && longitude != nil,
+            description: text,
+            photos: (photos ?? []).filter { $0.hasPrefix("http") },
+            photoCredits: photoCredits ?? [],
             rating: rating ?? 0,
             reviewCount: reviewCount ?? 0,
             priceRange: PriceRange(rawValue: priceRange ?? 2) ?? .moderate,
             phone: phone,
             website: website,
             instagram: instagram,
+            facebook: facebook,
+            operatorName: operatorName,
             tags: tags ?? [],
             isPremium: isPremium ?? false,
             isFeatured: isFeatured ?? false,
             isOpen: isOpen ?? true,
             openHours: openHours,
-            isLGBTFriendly: isLgbtFriendly ?? false
+            isLGBTFriendly: isLgbtFriendly ?? false,
+            isVerified: contentVerified ?? false,
+            links: links
         )
     }
 }
@@ -134,9 +168,11 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchAll() async throws -> [Listing] {
         let rows: [ListingRow] = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .order("is_featured", ascending: false)
-            .order("rating", ascending: false)
+            .order("content_verified", ascending: false)
+            .order("name", ascending: true)
             .execute()
             .value
         return rows.map { $0.toListing() }
@@ -145,9 +181,11 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchPage(offset: Int, limit: Int) async throws -> [Listing] {
         let rows: [ListingRow] = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .order("is_featured", ascending: false)
-            .order("rating", ascending: false)
+            .order("content_verified", ascending: false)
+            .order("name", ascending: true)
             .range(from: offset, to: offset + limit - 1)
             .execute()
             .value
@@ -157,11 +195,13 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchFeatured() async throws -> [Listing] {
         let rows: [ListingRow] = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .eq("is_featured", value: true)
+            .eq("content_verified", value: true)
             .order("is_premium", ascending: false)
-            .order("rating", ascending: false)
-            .limit(10)
+            .order("name", ascending: true)
+            .limit(12)
             .execute()
             .value
         return rows.map { $0.toListing() }
@@ -170,7 +210,8 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchTrending(limit: Int = 10) async throws -> [Listing] {
         let rows: [ListingRow] = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .gte("review_count", value: 1)
             .order("review_count", ascending: false)
             .order("rating", ascending: false)
@@ -183,10 +224,12 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchByCategory(_ category: ListingCategory) async throws -> [Listing] {
         let rows: [ListingRow] = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .eq("category", value: category.rawValue)
             .order("is_premium", ascending: false)
-            .order("rating", ascending: false)
+            .order("content_verified", ascending: false)
+            .order("name", ascending: true)
             .execute()
             .value
         return rows.map { $0.toListing() }
@@ -195,7 +238,8 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     func fetchByID(_ id: UUID) async throws -> Listing {
         let row: ListingRow = try await supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
             .eq("id", value: id.uuidString)
             .single()
             .execute()
@@ -213,11 +257,13 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
     ) async throws -> [Listing] {
         var builder = supabase
             .from("listings")
-            .select()
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
 
         if !query.isEmpty {
             // Case-insensitive partial match across name and description
-            builder = builder.or("name.ilike.%\(query)%,description.ilike.%\(query)%")
+            let q = query.replacingOccurrences(of: ",", with: " ").replacingOccurrences(of: "(", with: " ").replacingOccurrences(of: ")", with: " ")
+            builder = builder.or("name.ilike.%\(q)%,description_es.ilike.%\(q)%,description_en.ilike.%\(q)%")
         }
         if let cat = category {
             builder = builder.eq("category", value: cat.rawValue)
@@ -237,7 +283,8 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
 
         let rows: [ListingRow] = try await builder
             .order("is_premium", ascending: false)
-            .order("rating", ascending: false)
+            .order("content_verified", ascending: false)
+            .order("name", ascending: true)
             .execute()
             .value
         return rows.map { $0.toListing() }

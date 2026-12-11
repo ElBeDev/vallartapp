@@ -1,40 +1,41 @@
 import SwiftUI
 
 // MARK: - MainTabView
+/// Índices de las pestañas (también los usa -screenshotTab en ios/scripts/screenshots.sh).
+enum MainTab {
+    static let explore = 0, map = 1, events = 2, search = 3, profile = 4
+}
+
 struct MainTabView: View {
-    @State private var selectedTab = 0
-    /// Single source of truth for all listings — shared between Explore and Map
+    @State private var selectedTab = MainTab.explore
+    /// Una sola fuente de lugares para la portada
     @StateObject private var exploreVM = ExploreViewModel()
     @EnvironmentObject private var push: PushNotificationService
 
     var body: some View {
         TabView(selection: $selectedTab) {
-            ExploreView(vm: exploreVM)
-                .tabItem { Label(String(localized: "tab.explore"), systemImage: "safari.fill") }
-                .tag(0)
+            ExploreView(vm: exploreVM, selectedTab: $selectedTab)
+                .tabItem { Label(tr("Explorar", "Explore"), systemImage: "safari.fill") }
+                .tag(MainTab.explore)
 
             MapExploreView()
-                .tabItem { Label(String(localized: "tab.map"), systemImage: "map.fill") }
-                .tag(1)
+                .tabItem { Label(tr("Mapa", "Map"), systemImage: "map.fill") }
+                .tag(MainTab.map)
 
             EventsView()
-                .tabItem { Label(String(localized: "tab.events"), systemImage: "calendar") }
-                .tag(2)
-
-            NotificationsView()
-                .tabItem { Label(String(localized: "tab.notifications"), systemImage: "bell.fill") }
-                .badge(push.unreadCount > 0 ? push.unreadCount : 0)
-                .tag(3)
+                .tabItem { Label(tr("Eventos", "Events"), systemImage: "calendar") }
+                .tag(MainTab.events)
 
             SearchView()
-                .tabItem { Label(String(localized: "tab.search"), systemImage: "magnifyingglass") }
-                .tag(4)
+                .tabItem { Label(tr("Buscar", "Search"), systemImage: "magnifyingglass") }
+                .tag(MainTab.search)
 
             ProfileView()
-                .tabItem { Label(String(localized: "tab.profile"), systemImage: "person.fill") }
-                .tag(5)
+                .tabItem { Label(tr("Perfil", "Profile"), systemImage: "person.fill") }
+                .badge(push.unreadCount > 0 ? push.unreadCount : 0)
+                .tag(MainTab.profile)
         }
-        .tint(AppTheme.Colors.coral)
+        .tint(AppTheme.Colors.noche)
         .sheet(item: $push.pendingDeepLink) { target in
             DeepLinkDetailView(target: target)
         }
@@ -45,6 +46,9 @@ struct MainTabView: View {
             selectedTab = args.integer(forKey: "screenshotTab")
             if let id = args.string(forKey: "screenshotListing").flatMap(UUID.init(uuidString:)) {
                 push.pendingDeepLink = .listing(id)
+            }
+            if let id = args.string(forKey: "screenshotEvent").flatMap(UUID.init(uuidString:)) {
+                push.pendingDeepLink = .event(id)
             }
         }
 #endif
@@ -66,7 +70,7 @@ struct DeepLinkDetailView: View {
                 if isLoading {
                     ProgressView()
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
-                        .background(AppTheme.Colors.sand)
+                        .background(AppTheme.Colors.arena)
                 } else if let listing {
                     ListingDetailView(listing: listing)
                 } else if let event {
@@ -75,19 +79,19 @@ struct DeepLinkDetailView: View {
                     VStack(spacing: AppTheme.Spacing.md) {
                         Image(systemName: "exclamationmark.triangle")
                             .font(.system(size: 48))
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
-                        Text("Content not found")
+                            .foregroundStyle(AppTheme.Colors.tinta)
+                        Text(tr("No encontramos este contenido", "Content not found"))
                             .font(AppTheme.Font.headline())
-                            .foregroundStyle(AppTheme.Colors.deepNavy)
+                            .foregroundStyle(AppTheme.Colors.noche)
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(AppTheme.Colors.sand)
+                    .background(AppTheme.Colors.arena)
                 }
             }
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Close") { dismiss() }
-                        .foregroundStyle(AppTheme.Colors.coral)
+                    Button(tr("Cerrar", "Close")) { dismiss() }
+                        .foregroundStyle(AppTheme.Colors.noche)
                 }
             }
         }

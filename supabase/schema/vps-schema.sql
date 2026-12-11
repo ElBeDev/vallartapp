@@ -404,12 +404,13 @@ CREATE POLICY "Admin writes listings" ON public.listings
 CREATE POLICY "Owner updates own listing" ON public.listings
   FOR UPDATE TO authenticated USING (public.owns_listing(id)) WITH CHECK (public.owns_listing(id));
 
--- events: lectura pública; escribe el admin.
+-- events: lectura pública de los públicos (los ocultos, is_public = false, solo los ve el admin;
+-- desde el 10 dic 2026, cuando se ocultaron los eventos de prueba); escribe el admin.
 DROP POLICY IF EXISTS "Public read events"  ON public.events;
 DROP POLICY IF EXISTS "Events are public"   ON public.events;
 DROP POLICY IF EXISTS "Admin writes events" ON public.events;
 CREATE POLICY "Events are public" ON public.events
-  FOR SELECT USING (true);
+  FOR SELECT USING (is_public IS NOT FALSE OR public.is_admin());
 CREATE POLICY "Admin writes events" ON public.events
   FOR ALL TO authenticated USING (public.is_admin()) WITH CHECK (public.is_admin());
 

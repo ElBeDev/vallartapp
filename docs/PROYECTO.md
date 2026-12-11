@@ -280,7 +280,7 @@ Supabase hospedado dejó de responder el 6 dic 2026. **Desde el 7 dic la base, e
 
 - [x] API en `https://api.puertovallartamagico.com` con 122 lugares y 6 eventos recuperados de los scripts del repo. Lo demás que había en Supabase (cuentas, reseñas, el resto de hoteles y actividades) no tenía copia.
 - [x] Web y panel conectados a la API nueva. Respaldo diario (2:30) en `/var/backups/vallarta`.
-- [ ] **App iOS: versión nueva** con la API nueva (`SupabaseService.swift`) y la URL del panel (`AppConfig.swift`), ya cambiadas en el código. La versión publicada apunta al Supabase muerto.
+- [ ] **App iOS: versión nueva** con la API nueva (`SupabaseService.swift`) y la URL del panel (`AppConfig.swift`), ya cambiadas en el código. La versión publicada apunta al Supabase muerto. **10 dic 2026:** la app ya tiene el diseño de la web (paleta, letras, portada, fichas con botones de reserva por `/ir/`, eventos reales, textos en español e inglés, modo claro fijo): [`app-ios/rediseno-2026-12.md`](app-ios/rediseno-2026-12.md). Falta compilar y subir la versión (`ios/scripts/ios_upload.sh`) cuando el dueño lo decida.
 - [ ] **Cuenta de admin del panel:** el correo ya está en `admin_users`; falta crear la cuenta con contraseña (desde la app nueva, o con SMTP para el código por correo).
 - [ ] **SMTP para GoTrue** (enlace mágico, código y recuperar contraseña). Mientras tanto las cuentas con correo y contraseña se confirman solas.
 - [ ] **Llave `.p8` de APNs** para los avisos push (`/etc/vallarta/push.env`). Sin ella los avisos solo se guardan en la bandeja de la app.

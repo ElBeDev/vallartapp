@@ -3,6 +3,7 @@ import Combine
 import MapKit
 
 // MARK: - MapExploreView
+// Como /mapa de la web: todos los lugares con coordenadas, filtro por categoría y tarjeta de vista previa.
 struct MapExploreView: View {
     @State private var allListings: [Listing] = []
     @State private var isLoadingPins = false
@@ -10,16 +11,17 @@ struct MapExploreView: View {
     @State private var selectedListing: Listing? = nil
     @State private var cameraPosition: MapCameraPosition = .region(
         MKCoordinateRegion(
-            center: CLLocationCoordinate2D(latitude: 20.6534, longitude: -105.2253),
-            span: MKCoordinateSpan(latitudeDelta: 0.15, longitudeDelta: 0.15)
+            center: CLLocationCoordinate2D(latitude: 20.70, longitude: -105.30),
+            span: MKCoordinateSpan(latitudeDelta: 0.42, longitudeDelta: 0.42)
         )
     )
 
     private let repo: ListingRepositoryProtocol = SupabaseListingRepository.shared
 
     private var visibleListings: [Listing] {
-        guard let cat = selectedCategory else { return allListings }
-        return allListings.filter { $0.category == cat }
+        let located = allListings.filter(\.hasLocation)
+        guard let cat = selectedCategory else { return located }
+        return located.filter { $0.category == cat }
     }
 
     var body: some View {
@@ -28,94 +30,106 @@ struct MapExploreView: View {
                 Map(position: $cameraPosition) {
                     UserAnnotation()
                     ForEach(visibleListings) { listing in
-                        Annotation(listing.name, coordinate: listing.coordinate) {
-                            MapPinView(listing: listing)
+                        Annotation(listing.name, coordinate: listing.coordinate, anchor: .bottom) {
+                            MapPinView(listing: listing, isSelected: selectedListing?.id == listing.id)
                                 .onTapGesture {
                                     selectedListing = listing
-                                    // Animate camera to tapped pin
                                     withAnimation {
                                         cameraPosition = .region(MKCoordinateRegion(
                                             center: listing.coordinate,
-                                            span: MKCoordinateSpan(latitudeDelta: 0.02, longitudeDelta: 0.02)
+                                            span: MKCoordinateSpan(latitudeDelta: 0.03, longitudeDelta: 0.03)
                                         ))
                                     }
                                 }
                         }
+                        .annotationTitles(.hidden)
                     }
                 }
-                .mapStyle(.standard(elevation: .realistic))
+                .mapStyle(.standard(pointsOfInterest: .excludingAll))
                 .mapControls {
                     MapUserLocationButton()
+                    MapCompass()
                 }
-                .ignoresSafeArea(edges: .top)
-                // Dismiss card when tapping the map
                 .onTapGesture { selectedListing = nil }
 
-                VStack(spacing: 0) {
-                    // Category filter chips
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: AppTheme.Spacing.sm) {
-                            FilterChip(title: "All", isSelected: selectedCategory == nil) {
-                                selectedCategory = nil
-                            }
-                            ForEach(ListingCategory.allCases) { cat in
-                                FilterChip(title: cat.rawValue,
-                                           icon: cat.icon,
-                                           isSelected: selectedCategory == cat) {
-                                    selectedCategory = cat
-                                    selectedListing = nil
-                                }
-                            }
-                        }
-                        .padding(.horizontal, AppTheme.Spacing.md)
-                        .padding(.vertical, AppTheme.Spacing.sm)
+                if let listing = selectedListing {
+                    NavigationLink(destination: ListingDetailView(listing: listing)) {
+                        MapPreviewCard(listing: listing)
                     }
-                    .background(.ultraThinMaterial)
-
-                    // Bottom preview card
-                    if let listing = selectedListing {
-                        NavigationLink(destination: ListingDetailView(listing: listing)) {
-                            MapPreviewCard(listing: listing)
-                                .padding(AppTheme.Spacing.md)
-                        }
-                        .buttonStyle(.plain)
-                        .background(.ultraThinMaterial)
-                        .transition(.move(edge: .bottom).combined(with: .opacity))
-                    }
+                    .buttonStyle(.plain)
+                    .padding(AppTheme.Spacing.md)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
-            .navigationTitle("Map")
-            .navTitleMode(.inline)
+            .safeAreaInset(edge: .top, spacing: 0) { filterBar }
+            .toolbar(.hidden, for: .navigationBar)
             .animation(.spring(duration: 0.3), value: selectedListing?.id)
             .task { await loadAllListings() }
         }
     }
 
+    /// Barra de filtros sobre fondo arena (nunca material transparente: se leía mal sobre el mapa).
+    private var filterBar: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(tr("Mapa de la bahía", "Map of the bay"))
+                    .font(AppTheme.Font.headline(22))
+                    .foregroundStyle(AppTheme.Colors.noche)
+                Spacer()
+                if isLoadingPins {
+                    ProgressView().tint(AppTheme.Colors.noche)
+                } else {
+                    Text(String(format: tr("%d lugares", "%d places"), visibleListings.count))
+                        .font(AppTheme.Font.caption(13))
+                        .foregroundStyle(AppTheme.Colors.tinta)
+                }
+            }
+            .padding(.horizontal, AppTheme.Spacing.md)
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    FilterChip(title: tr("Todo", "All"), isSelected: selectedCategory == nil) {
+                        selectedCategory = nil
+                        selectedListing = nil
+                    }
+                    ForEach(ListingCategory.browsable) { cat in
+                        FilterChip(title: cat.shortName, icon: cat.icon, isSelected: selectedCategory == cat) {
+                            selectedCategory = selectedCategory == cat ? nil : cat
+                            selectedListing = nil
+                        }
+                    }
+                }
+                .padding(.horizontal, AppTheme.Spacing.md)
+            }
+        }
+        .padding(.vertical, 10)
+        .background(AppTheme.Colors.arena)
+        .overlay(alignment: .bottom) { Rectangle().fill(AppTheme.Colors.linea).frame(height: 1) }
+    }
+
     private func loadAllListings() async {
         guard allListings.isEmpty else { return }
         isLoadingPins = true
-        allListings = (try? await repo.fetchPage(offset: 0, limit: 500)) ?? []
+        allListings = (try? await repo.fetchPage(offset: 0, limit: 1000)) ?? []
         isLoadingPins = false
     }
 }
 
-// MARK: - MapPinView
+// MARK: - MapPinView (ícono blanco sobre el color de la categoría, con borde blanco)
 struct MapPinView: View {
     let listing: Listing
+    var isSelected = false
 
     var body: some View {
-        ZStack {
-            Circle()
-                .fill(pinColor)
-                .frame(width: 36, height: 36)
-                .shadow(color: pinColor.opacity(0.4), radius: 4, y: 2)
-            Image(systemName: listing.category.icon)
-                .font(.system(size: 14, weight: .semibold))
-                .foregroundStyle(.white)
-        }
+        Image(systemName: listing.category.icon)
+            .font(.system(size: isSelected ? 16 : 12, weight: .bold))
+            .foregroundStyle(.white)
+            .frame(width: isSelected ? 42 : 30, height: isSelected ? 42 : 30)
+            .background(isSelected ? AppTheme.Colors.noche : listing.category.color)
+            .clipShape(Circle())
+            .overlay(Circle().stroke(.white, lineWidth: 2))
+            .shadow(color: .black.opacity(0.25), radius: 3, y: 2)
+            .accessibilityLabel(listing.name)
     }
-
-    private var pinColor: Color { listing.category.color }
 }
 
 // MARK: - MapPreviewCard
@@ -124,46 +138,27 @@ struct MapPreviewCard: View {
 
     var body: some View {
         HStack(spacing: AppTheme.Spacing.md) {
-            ListingImageView(
-                urlString: listing.photos.first,
-                width: 70, height: 70,
-                cornerRadius: AppTheme.Radius.sm,
-                fallbackColor: pinColor
-            )
+            RemoteImage(url: listing.heroPhoto, fallback: Site.photo(listing.neighborhood.photoKey))
+                .frame(width: 84, height: 84)
+                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
 
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
+            VStack(alignment: .leading, spacing: 4) {
+                EyebrowText(text: listing.category.singular)
                 Text(listing.name)
-                    .font(AppTheme.Font.label())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
-                    .lineLimit(1)
-                Text(listing.neighborhood.displayName)
-                    .font(AppTheme.Font.caption())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
-                HStack(spacing: 4) {
-                    StarRatingView(rating: listing.rating, size: 10)
-                    Text(String(format: "%.1f", listing.rating))
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                    Text("(\(listing.reviewCount))")
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                    Text("·")
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                    Text(listing.priceRange.symbol)
-                        .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
-                }
+                    .font(AppTheme.Font.title(17))
+                    .foregroundStyle(AppTheme.Colors.noche)
+                    .lineLimit(2)
+                PlaceMetaRow(listing: listing)
             }
-
-            Spacer()
+            Spacer(minLength: 0)
             Image(systemName: "chevron.right")
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .font(.system(size: 14, weight: .semibold))
+                .foregroundStyle(AppTheme.Colors.noche)
         }
-        .padding(AppTheme.Spacing.md)
+        .padding(12)
         .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
-        .shadow(color: .black.opacity(0.08), radius: 8, y: 4)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
+        .shadow(color: .black.opacity(0.12), radius: 10, y: 4)
     }
-
-    private var pinColor: Color { listing.category.color }
 }

@@ -2,262 +2,203 @@ import SwiftUI
 import Combine
 
 // MARK: - EventsView
+// Como /eventos de la web: los de fecha agrupados por mes y después "Cada semana y cada temporada".
 struct EventsView: View {
     @StateObject private var vm = EventsViewModel()
 
     var body: some View {
         NavigationStack {
-            ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
-
-                VStack(spacing: 0) {
-                    // Filter chips
+            ScrollView(showsIndicators: false) {
+                VStack(alignment: .leading, spacing: 24) {
+                    header
                     filterBar
-                        .padding(.vertical, AppTheme.Spacing.sm)
-
                     if vm.isLoading {
-                        ScrollView(showsIndicators: false) {
-                            LazyVStack(spacing: AppTheme.Spacing.md) {
-                                ForEach(0..<5, id: \.self) { _ in EventRowSkeleton() }
-                            }
+                        VStack(spacing: 10) { ForEach(0..<5, id: \.self) { _ in EventRowSkeleton() } }
                             .padding(.horizontal, AppTheme.Spacing.md)
-                            .padding(.top, AppTheme.Spacing.sm)
-                        }
                     } else if vm.filteredEvents.isEmpty {
-                        emptyState
-                    } else {
-                        ScrollView(showsIndicators: false) {
-                            LazyVStack(spacing: AppTheme.Spacing.md) {
-                                ForEach(vm.filteredEvents) { event in
-                                    NavigationLink(destination: EventDetailView(event: event)) {
-                                        EventListRowView(event: event)
-                                    }
-                                    .buttonStyle(.plain)
-                                }
-                            }
-                            .padding(.horizontal, AppTheme.Spacing.md)
-                            .padding(.bottom, AppTheme.Spacing.xxl)
+                        EmptyStateView(icon: "calendar.badge.exclamationmark",
+                                       title: tr("No hay eventos con este filtro", "No events match this filter"),
+                                       message: tr("Prueba con otro o revisa más tarde: el calendario se actualiza cada semana.", "Try another one or check back later: the calendar is updated every week.")) {
+                            Button(tr("Ver todos", "See all")) { vm.filter = .all }
+                                .buttonStyle(PrimaryButtonStyle())
                         }
-                        .refreshable { await vm.applyFilter() }
+                    } else {
+                        ForEach(vm.monthGroups, id: \.title) { group in
+                            section(title: group.title, subtitle: nil, events: group.events)
+                        }
+                        if !vm.recurring.isEmpty {
+                            section(title: tr("Cada semana y cada temporada", "Every week and every season"),
+                                    subtitle: tr("Mercados, recorridos de arte y lo que se repite mientras dura la temporada.", "Markets, art walks and the things that repeat all season long."),
+                                    events: vm.recurring)
+                        }
                     }
                 }
+                .padding(.bottom, AppTheme.Spacing.xxl)
             }
-            .navigationTitle("Events")
-            .navTitleMode(.large)
+            .background(AppTheme.Colors.arena.ignoresSafeArea())
+            .refreshable { await vm.applyFilter() }
+            .toolbar(.hidden, for: .navigationBar)
         }
+    }
+
+    private var header: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            EyebrowText(text: tr("Eventos", "Events"))
+            Text(tr("Qué pasa en la bahía", "What’s on around the bay"))
+                .font(AppTheme.Font.display(34))
+                .foregroundStyle(AppTheme.Colors.noche)
+            Text(tr("Fiestas, conciertos, mercados y festivales de Puerto Vallarta y la Riviera Nayarit.", "Festivals, concerts, markets and celebrations in Puerto Vallarta and the Riviera Nayarit."))
+                .font(AppTheme.Font.body(15))
+                .foregroundStyle(AppTheme.Colors.tinta)
+        }
+        .padding(.horizontal, AppTheme.Spacing.md)
+        .padding(.top, AppTheme.Spacing.md)
     }
 
     private var filterBar: some View {
         ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: AppTheme.Spacing.sm) {
-                FilterChip(title: String(localized: "events.filter.all"),      isSelected: vm.filter == .all)      { vm.filter = .all }
-                FilterChip(title: String(localized: "events.filter.free"),     isSelected: vm.filter == .free)     { vm.filter = .free }
-                FilterChip(title: String(localized: "events.filter.thisWeek"), isSelected: vm.filter == .thisWeek) { vm.filter = .thisWeek }
-                FilterChip(title: String(localized: "events.filter.public"),   isSelected: vm.filter == .publicOnly) { vm.filter = .publicOnly }
-                FilterChip(title: String(localized: "events.filter.lgbt"),     isSelected: vm.filter == .lgbt)     { vm.filter = .lgbt }
+            HStack(spacing: 8) {
+                FilterChip(title: tr("Todos", "All"), isSelected: vm.filter == .all) { vm.filter = .all }
+                FilterChip(title: tr("Esta semana", "This week"), icon: "calendar", isSelected: vm.filter == .thisWeek) { vm.filter = .thisWeek }
+                FilterChip(title: tr("Gratis", "Free"), isSelected: vm.filter == .free) { vm.filter = .free }
+                FilterChip(title: "LGBT+", isSelected: vm.filter == .lgbt) { vm.filter = .lgbt }
             }
             .padding(.horizontal, AppTheme.Spacing.md)
         }
     }
 
-    private var emptyState: some View {
-        VStack(spacing: AppTheme.Spacing.md) {
-            Image(systemName: "calendar.badge.exclamationmark")
-                .font(.system(size: 48))
-                .foregroundStyle(AppTheme.Colors.mediumGray)
-            Text("No events found")
-                .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text("Try a different filter")
-                .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+    private func section(title: String, subtitle: String?, events: [Event]) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(title)
+                .font(AppTheme.Font.headline(24))
+                .foregroundStyle(AppTheme.Colors.noche)
+            if let subtitle {
+                Text(subtitle)
+                    .font(AppTheme.Font.body(14))
+                    .foregroundStyle(AppTheme.Colors.tinta)
+            }
+            VStack(spacing: 10) {
+                ForEach(events) { event in
+                    NavigationLink(destination: EventDetailView(event: event)) {
+                        EventRowView(event: event)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .padding(.horizontal, AppTheme.Spacing.md)
     }
 }
 
-// MARK: - EventDetailView
+// MARK: - EventDetailView (como /eventos/<slug>)
 struct EventDetailView: View {
     let event: Event
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         ScrollView(showsIndicators: false) {
             VStack(alignment: .leading, spacing: 0) {
-                // Hero
-                ZStack(alignment: .topLeading) {
-                    // Real photo or gradient fallback
-                    Group {
-                        if let photoUrl = event.photos.first, let url = URL(string: photoUrl) {
-                            AsyncImage(url: url) { phase in
-                                switch phase {
-                                case .success(let img):
-                                    img.resizable().scaledToFill()
-                                default:
-                                    heroFallback
-                                }
-                            }
-                        } else {
-                            heroFallback
+                hero
+                VStack(alignment: .leading, spacing: AppTheme.Spacing.lg) {
+                    factsCard
+                    if !event.description.isEmpty {
+                        VStack(alignment: .leading, spacing: 8) {
+                            SectionHeaderView(title: tr("De qué se trata", "What it’s about"), subtitle: "")
+                            Text(event.description)
+                                .font(AppTheme.Font.body(17))
+                                .foregroundStyle(AppTheme.Colors.noche)
+                                .lineSpacing(5)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
                     }
-                    .frame(height: 280)
-                    .clipped()
-
-                    // Dark gradient overlay so text is always readable
-                    LinearGradient(
-                        colors: [.black.opacity(0.45), .clear],
-                        startPoint: .bottom,
-                        endPoint: .top
-                    )
-                    .frame(height: 280)
-
-                    // Badges overlay
-                    HStack(spacing: AppTheme.Spacing.xs) {
-                        BadgeView(text: event.isPublic ? String(localized: "events.badge.public") : String(localized: "events.badge.private"),
-                                  color: event.isPublic ? AppTheme.Colors.palmGreen : AppTheme.Colors.nightPurple)
-                        if event.isFree {
-                            BadgeView(text: String(localized: "events.badge.free"), color: AppTheme.Colors.teal)
-                        }
-                        if event.isLGBTFriendly {
-                            BadgeView(text: "LGBT+", color: AppTheme.Colors.nightPurple)
-                        }
-                    }
-                    .padding(AppTheme.Spacing.md)
-                }
-
-                VStack(alignment: .leading, spacing: AppTheme.Spacing.md) {
-                    // Title
-                    Text(event.title)
-                        .font(AppTheme.Font.display(26))
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-
-                    // Date & Location
-                    VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-                        Label(event.formattedDate, systemImage: "calendar")
-                            .font(AppTheme.Font.label())
-                            .foregroundStyle(AppTheme.Colors.coral)
-
-                        if event.isRecurring, let label = event.recurrenceLabel {
-                            Label(label, systemImage: "repeat")
-                                .font(AppTheme.Font.caption())
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
-                        }
-
-                        Label(event.address, systemImage: "mappin.circle.fill")
-                            .font(AppTheme.Font.label())
-                            .foregroundStyle(AppTheme.Colors.deepNavy)
-
-                        Label(event.neighborhood.displayName, systemImage: "location.fill")
-                            .font(AppTheme.Font.caption())
-                            .foregroundStyle(AppTheme.Colors.mediumGray)
-                    }
-
-                    Divider()
-
-                    // Price
-                    if !event.isFree, let price = event.ticketPrice {
-                        HStack {
-                            Text(String(localized: "events.ticketsFrom"))
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
-                            Spacer()
-                            Text("MXN $\(Int(price))")
-                                .font(AppTheme.Font.headline())
-                                .foregroundStyle(AppTheme.Colors.coral)
-                        }
-                        .padding(AppTheme.Spacing.md)
-                        .background(AppTheme.Colors.lightGray)
-                        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-                    }
-
-                    // Description
-                    Text(String(localized: "events.about"))
-                        .font(AppTheme.Font.headline())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-
-                    Text(event.description)
-                        .font(AppTheme.Font.body())
-                        .foregroundStyle(AppTheme.Colors.deepNavy.opacity(0.8))
-                        .lineSpacing(4)
-
-                    // Organizer
-                    Divider()
-
-                    HStack {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(String(localized: "events.organizedBy"))
-                                .font(AppTheme.Font.caption())
-                                .foregroundStyle(AppTheme.Colors.mediumGray)
-                            Text(event.organizer)
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(AppTheme.Colors.deepNavy)
-                        }
-                        Spacer()
-                        if let ig = event.instagram {
-                            Link(destination: URL(string: "https://instagram.com/\(ig.replacingOccurrences(of: "@", with: ""))")!) {
-                                Image(systemName: "camera.fill")
-                                    .foregroundStyle(AppTheme.Colors.nightPurple)
-                            }
-                        }
-                    }
-
-                    // Tags
-                    FlowTagsView(tags: event.tags)
-
-                    // CTA
+                    if !event.tags.isEmpty { FlowTagsView(tags: event.tags) }
                     if let urlStr = event.ticketURL, let url = URL(string: urlStr) {
-                        Link(destination: url) {
-                            Text(String(localized: "events.getTickets"))
-                                .font(AppTheme.Font.headline())
-                                .foregroundStyle(.white)
+                        Button { openURL(url) } label: {
+                            Label(tr("Comprar boletos", "Buy tickets"), systemImage: "ticket.fill")
                                 .frame(maxWidth: .infinity)
-                                .padding(AppTheme.Spacing.md)
-                                .background(AppTheme.Colors.coral)
-                                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.full))
                         }
+                        .buttonStyle(PrimaryButtonStyle(fullWidth: true))
+                    }
+                    if let ig = event.instagram, let url = URL(string: "https://instagram.com/\(ig.replacingOccurrences(of: "@", with: ""))") {
+                        Button { openURL(url) } label: {
+                            Label(tr("Instagram del organizador", "Organizer’s Instagram"), systemImage: "camera.fill")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(SecondaryButtonStyle(fullWidth: true))
                     }
                 }
-                .padding(AppTheme.Spacing.md)
+                .padding(.horizontal, AppTheme.Spacing.md)
+                .padding(.top, AppTheme.Spacing.lg)
                 .padding(.bottom, AppTheme.Spacing.xxl)
             }
         }
+        .background(AppTheme.Colors.arena.ignoresSafeArea())
         .ignoresSafeArea(edges: .top)
-        .navTitleMode(.inline)
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                ShareLink(item: shareContent) {
-                    Image(systemName: "square.and.arrow.up")
-                        .foregroundStyle(.white)
-                        .shadow(color: .black.opacity(0.3), radius: 2)
+        .toolbar(.hidden, for: .navigationBar)
+        .overlay(alignment: .top) {
+            HStack {
+                CircleIconButton(icon: "chevron.left", label: tr("Atrás", "Back")) { dismiss() }
+                Spacer()
+                if let url = event.webURL {
+                    ShareLink(item: url, subject: Text(event.title), message: Text(event.title)) {
+                        CircleIcon(icon: "square.and.arrow.up")
+                    }
+                    .accessibilityLabel(tr("Compartir", "Share"))
                 }
             }
+            .padding(.horizontal, AppTheme.Spacing.md)
+            .padding(.top, 4)
         }
     }
 
-    private var shareContent: String {
-        var lines = [event.title, event.formattedDate, event.address, event.neighborhood.displayName]
-        if let url = event.ticketURL { lines.append(url) }
-        return lines.joined(separator: "\n")
+    private var hero: some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(url: event.heroPhoto, fallback: Site.photo(event.neighborhood.photoKey))
+                .frame(height: 360)
+            PhotoScrim()
+            VStack(alignment: .leading, spacing: 8) {
+                EyebrowText(text: tr("Evento", "Event") + " · " + event.neighborhood.displayName, color: AppTheme.Colors.mango)
+                Text(event.title)
+                    .font(AppTheme.Font.display(30))
+                    .foregroundStyle(.white)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.8)
+                HStack(spacing: 6) {
+                    if event.isFree == true { BadgeView(text: tr("Gratis", "Free"), color: AppTheme.Colors.selva, textColor: .white) }
+                    if event.isLGBTFriendly { BadgeView(text: "LGBT+", color: AppTheme.Colors.bugambilia, textColor: .white) }
+                }
+            }
+            .padding(.horizontal, AppTheme.Spacing.md)
+            .padding(.bottom, 26)
+        }
+        .frame(height: 360)
+        .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: AppTheme.Radius.hero, bottomTrailingRadius: AppTheme.Radius.hero))
     }
 
-    private var heroFallback: some View {
-        ZStack {
-            LinearGradient(
-                colors: [AppTheme.Colors.coral.opacity(0.8), AppTheme.Colors.nightPurple.opacity(0.6)],
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
-            Image(systemName: "calendar.badge.clock")
-                .font(.system(size: 72, weight: .light))
-                .foregroundStyle(.white.opacity(0.7))
+    /// Recuadro de la web: cuándo, dónde, quién organiza y boletos.
+    private var factsCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            InfoRow(icon: event.isRecurring ? "repeat" : "calendar", text: event.formattedDate.prefix(1).uppercased() + event.formattedDate.dropFirst())
+            let place = [event.address, event.neighborhood.displayName].filter { !$0.isEmpty }.joined(separator: " · ")
+            if !place.isEmpty { InfoRow(icon: "mappin.circle.fill", text: place) }
+            if !event.organizer.isEmpty { InfoRow(icon: "person.fill", text: event.organizer) }
+            if let free = event.isFree {
+                InfoRow(icon: "ticket.fill", text: free ? tr("Entrada libre", "Free entry")
+                        : event.ticketPrice.map { tr("Desde", "From") + " $\(Int($0)) MXN" } ?? tr("Con boleto", "Ticketed"))
+            }
         }
+        .padding(AppTheme.Spacing.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(AppTheme.Colors.white)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+        .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.xl).stroke(AppTheme.Colors.linea, lineWidth: 1))
     }
 }
 
 // MARK: - EventsViewModel
 class EventsViewModel: ObservableObject {
-    enum Filter: Equatable { case all, free, thisWeek, publicOnly, lgbt }
+    enum Filter: Equatable { case all, free, thisWeek, lgbt }
 
     @Published var filter: Filter = .all { didSet { Task { await applyFilter() } } }
     @Published var filteredEvents: [Event] = []
@@ -267,96 +208,30 @@ class EventsViewModel: ObservableObject {
 
     init() { Task { await applyFilter() } }
 
+    /// Los de fecha por mes, en orden.
+    var monthGroups: [(title: String, events: [Event])] {
+        var out: [(title: String, events: [Event])] = []
+        for e in filteredEvents where !e.isRecurring {
+            if out.last?.title == e.monthTitle { out[out.count - 1].events.append(e) } else { out.append((e.monthTitle, [e])) }
+        }
+        return out
+    }
+
+    var recurring: [Event] { filteredEvents.filter(\.isRecurring) }
+
     @MainActor
     func applyFilter() async {
-        isLoading = true
+        isLoading = filteredEvents.isEmpty
         do {
             switch filter {
-            case .all:        filteredEvents = try await repo.fetchAll()
-            case .free:       filteredEvents = try await repo.fetchFiltered(isFree: true,  isPublic: nil,  isLGBT: nil,  withinDays: nil)
-            case .thisWeek:   filteredEvents = try await repo.fetchFiltered(isFree: nil,   isPublic: nil,  isLGBT: nil,  withinDays: 7)
-            case .publicOnly: filteredEvents = try await repo.fetchFiltered(isFree: nil,   isPublic: true, isLGBT: nil,  withinDays: nil)
-            case .lgbt:       filteredEvents = try await repo.fetchFiltered(isFree: nil,   isPublic: nil,  isLGBT: true, withinDays: nil)
+            case .all:      filteredEvents = try await repo.fetchAll()
+            case .free:     filteredEvents = try await repo.fetchFiltered(isFree: true, isPublic: nil, isLGBT: nil, withinDays: nil)
+            case .thisWeek: filteredEvents = try await repo.fetchFiltered(isFree: nil, isPublic: nil, isLGBT: nil, withinDays: 7)
+            case .lgbt:     filteredEvents = try await repo.fetchFiltered(isFree: nil, isPublic: nil, isLGBT: true, withinDays: nil)
             }
         } catch {
             filteredEvents = []
         }
         isLoading = false
-    }
-}
-
-// MARK: - EventListRowView
-struct EventListRowView: View {
-    let event: Event
-
-    var body: some View {
-        HStack(spacing: AppTheme.Spacing.md) {
-            // Photo thumbnail when available, date badge as fallback
-            if event.photos.first != nil {
-                ListingImageView(
-                    urlString: event.photos.first,
-                    width: 64, height: 64,
-                    cornerRadius: AppTheme.Radius.sm,
-                    fallbackColor: AppTheme.Colors.coral
-                )
-            } else {
-                VStack(spacing: 2) {
-                    Text(dayString)
-                        .font(AppTheme.Font.caption(10))
-                        .foregroundStyle(AppTheme.Colors.coral)
-                        .textCase(.uppercase)
-                    Text(dayNumber)
-                        .font(AppTheme.Font.display(22))
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                }
-                .frame(width: 64, height: 64)
-                .background(AppTheme.Colors.coral.opacity(0.08))
-                .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.sm))
-            }
-
-            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-                Text("\(dayString) \(dayNumber)".uppercased())
-                    .font(AppTheme.Font.caption(10))
-                    .foregroundStyle(AppTheme.Colors.coral)
-
-                Text(event.title)
-                    .font(AppTheme.Font.label())
-                    .foregroundStyle(AppTheme.Colors.deepNavy)
-                    .lineLimit(2)
-
-                Text(event.neighborhood.displayName)
-                    .font(AppTheme.Font.caption())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
-
-                HStack(spacing: AppTheme.Spacing.xs) {
-                    BadgeView(text: event.isPublic ? "Public" : "Private",
-                              color: event.isPublic ? AppTheme.Colors.palmGreen : AppTheme.Colors.nightPurple)
-                    if event.isFree {
-                        BadgeView(text: "Free", color: AppTheme.Colors.teal)
-                    }
-                    if event.isRecurring, let label = event.recurrenceLabel {
-                        BadgeView(text: label, color: AppTheme.Colors.goldenSun, textColor: AppTheme.Colors.deepNavy)
-                    }
-                }
-            }
-
-            Spacer()
-            Image(systemName: "chevron.right")
-                .font(.caption)
-                .foregroundStyle(AppTheme.Colors.mediumGray)
-        }
-        .padding(AppTheme.Spacing.md)
-        .background(AppTheme.Colors.white)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-        .shadow(color: .black.opacity(0.05), radius: 4, y: 2)
-    }
-
-    private var dayString: String {
-        let f = DateFormatter(); f.dateFormat = "EEE"
-        return f.string(from: event.startDate)
-    }
-    private var dayNumber: String {
-        let f = DateFormatter(); f.dateFormat = "d"
-        return f.string(from: event.startDate)
     }
 }

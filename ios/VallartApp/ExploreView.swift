@@ -2,120 +2,127 @@ import SwiftUI
 import Combine
 
 // MARK: - ExploreView
+// La portada de la app con la estructura de la portada web (web/app/[lang]/page.tsx): héroe con la marca,
+// "Qué hacer", "Imperdibles", "Recomendados", "Esta semana en la bahía", el mapa y todos los lugares.
 struct ExploreView: View {
     @ObservedObject var vm: ExploreViewModel
-    @State private var selectedCategory: ListingCategory? = nil
+    @Binding var selectedTab: Int
+    @EnvironmentObject private var push: PushNotificationService
+    @State private var showNotifications = false
+
+    /// TOP_DESTINATIONS de web/lib/destinations.ts.
+    private let topDestinations: [Neighborhood] = [.centro, .islasMarietas, .sayulita, .yelapa, .sanSebastian, .zonaRomantica, .puntaMita, .bucerías]
 
     var body: some View {
         NavigationStack {
-            ZStack(alignment: .top) {
-                AppTheme.Colors.sand.ignoresSafeArea()
-
-                ScrollView(showsIndicators: false) {
-                    VStack(alignment: .leading, spacing: 0) {
-                        // Header
-                        headerView
-                            .padding(.horizontal, AppTheme.Spacing.md)
-                            .padding(.top, AppTheme.Spacing.lg)
-
-                        // Category Grid
-                        categoryGrid
-                            .padding(.top, AppTheme.Spacing.md)
-
-                        // Featured Banner
-                        featuredSection
-                            .padding(.top, AppTheme.Spacing.lg)
-
-                        // Trending Now
-                        if !vm.trendingListings.isEmpty || vm.isLoading {
-                            trendingSection
-                                .padding(.top, AppTheme.Spacing.lg)
-                        }
-
-                        // Upcoming Events
-                        upcomingEventsSection
-                            .padding(.top, AppTheme.Spacing.lg)
-
-                        // All Listings
-                        allListingsSection
-                            .padding(.top, AppTheme.Spacing.lg)
-                            .padding(.bottom, AppTheme.Spacing.xxl)
-                    }
+            ScrollView(showsIndicators: false) {
+                VStack(alignment: .leading, spacing: 36) {
+                    hero
+                    if let errorMsg = vm.errorMessage { errorBanner(errorMsg) }
+                    categoriesSection
+                    destinationsSection
+                    if vm.isLoading || !vm.featuredListings.isEmpty { featuredSection }
+                    if !vm.featuredEvents.isEmpty { eventsSection }
+                    mapBanner
+                    allListingsSection
                 }
-                .refreshable { await vm.load() }
-
-                if let errorMsg = vm.errorMessage {
-                    VStack {
-                        HStack(spacing: AppTheme.Spacing.sm) {
-                            Image(systemName: "exclamationmark.triangle.fill")
-                                .foregroundStyle(.white)
-                            Text(errorMsg)
-                                .font(AppTheme.Font.label())
-                                .foregroundStyle(.white)
-                                .lineLimit(2)
-                            Spacer()
-                            Button {
-                                withAnimation(.spring(duration: 0.3)) { vm.errorMessage = nil }
-                            } label: {
-                                Image(systemName: "xmark")
-                                    .foregroundStyle(.white.opacity(0.8))
-                            }
-                        }
-                        .padding(AppTheme.Spacing.md)
-                        .background(AppTheme.Colors.coral)
-                        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
-                        .padding(.horizontal, AppTheme.Spacing.md)
-                        .shadow(color: AppTheme.Colors.coral.opacity(0.4), radius: 8, y: 4)
-                        Spacer()
-                    }
-                    .padding(.top, AppTheme.Spacing.lg)
-                    .transition(.move(edge: .top).combined(with: .opacity))
-                    .zIndex(10)
+                .padding(.bottom, AppTheme.Spacing.xxl)
+            }
+            .background(AppTheme.Colors.arena.ignoresSafeArea())
+            .ignoresSafeArea(edges: .top)
+            .refreshable { await vm.load() }
+            .toolbar(.hidden, for: .navigationBar)
+#if DEBUG
+            // Capturas: `-screenshotCategory Hotels` abre esa categoría.
+            .navigationDestination(isPresented: .constant(UserDefaults.standard.string(forKey: "screenshotCategory").flatMap(ListingCategory.init(rawValue:)) != nil)) {
+                if let c = UserDefaults.standard.string(forKey: "screenshotCategory").flatMap(ListingCategory.init(rawValue:)) {
+                    CategoryListView(category: c)
                 }
             }
-            .animation(.spring(duration: 0.3), value: vm.errorMessage != nil)
-            .navBarHidden(true)
+#endif
+            .sheet(isPresented: $showNotifications) {
+                NotificationsView()
+                    .environmentObject(push)
+                    .environmentObject(AuthService.shared)
+            }
         }
     }
 
-    // MARK: Header
-    private var headerView: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-            Text(timeGreeting)
-                .font(AppTheme.Font.caption())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
-            Text(String(localized: "explore.title"))
-                .font(AppTheme.Font.display(30))
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text(String(localized: "explore.subtitle"))
-                .font(AppTheme.Font.headline(18))
-                .foregroundStyle(AppTheme.Colors.coral)
+    // MARK: Héroe (Hero.tsx de la web)
+    private var hero: some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(url: Site.photo("vallarta-aerea"))
+                .frame(height: 520)
+            LinearGradient(stops: [
+                .init(color: AppTheme.Colors.noche.opacity(0.5), location: 0),
+                .init(color: .clear, location: 0.22),
+                .init(color: AppTheme.Colors.noche.opacity(0.6), location: 0.42),
+                .init(color: AppTheme.Colors.noche.opacity(0.92), location: 1),
+            ], startPoint: .top, endPoint: .bottom)
+
+            VStack(alignment: .leading, spacing: 14) {
+                EyebrowText(text: "Puerto Vallarta · Riviera Nayarit", color: AppTheme.Colors.mango)
+                Text(Site.name)
+                    .font(AppTheme.Font.display(54))
+                    .foregroundStyle(.white)
+                    .lineSpacing(-6)
+                    .minimumScaleFactor(0.7)
+                Text(tr("La Bahía de Banderas como la vive un local. Playas, pueblos, sierra y tacos: todo a una lancha o una hora de camino.",
+                        "Banderas Bay the way locals live it. Beaches, towns, mountains and tacos, all a boat ride or an hour’s drive away."))
+                    .font(AppTheme.Font.body(16))
+                    .foregroundStyle(.white.opacity(0.9))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(tr("Foto: Miguel Naranjo · CC BY-SA 4.0", "Photo: Miguel Naranjo · CC BY-SA 4.0"))
+                    .font(AppTheme.Font.caption(10))
+                    .foregroundStyle(.white.opacity(0.7))
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, 30)
+        }
+        .frame(height: 520)
+        .clipShape(UnevenRoundedRectangle(bottomLeadingRadius: AppTheme.Radius.hero, bottomTrailingRadius: AppTheme.Radius.hero))
+        .overlay(alignment: .topTrailing) {
+            Button { showNotifications = true } label: {
+                CircleIcon(icon: push.unreadCount > 0 ? "bell.badge.fill" : "bell.fill",
+                           tint: push.unreadCount > 0 ? AppTheme.Colors.mango : .white)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(tr("Avisos", "Notifications"))
+            .padding(.trailing, AppTheme.Spacing.md)
+            .padding(.top, 58)
         }
     }
 
-    private var timeGreeting: String {
-        let hour = Calendar.current.component(.hour, from: Date())
-        switch hour {
-        case 5..<12:  return String(localized: "explore.greeting.morning")
-        case 12..<19: return String(localized: "explore.greeting.afternoon")
-        default:      return String(localized: "explore.greeting.evening")
-        }
-    }
-
-    // MARK: Category Grid
-    private var categoryGrid: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            Text(String(localized: "explore.section.explore"))
-                .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
+    // MARK: Qué hacer
+    private var categoriesSection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Escoge tu plan", "Pick your plan"), subtitle: tr("Qué hacer", "Things to do"))
                 .padding(.horizontal, AppTheme.Spacing.md)
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                ForEach(ListingCategory.browsable) { cat in
+                    NavigationLink(destination: CategoryListView(category: cat)) {
+                        CategoryGridCard(category: cat, height: 120)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(.horizontal, AppTheme.Spacing.md)
+        }
+    }
 
+    // MARK: Imperdibles (destinos)
+    private var destinationsSection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Imperdibles", "Must-sees"), subtitle: tr("Destinos", "Destinations"))
+                .padding(.horizontal, AppTheme.Spacing.md)
             ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: AppTheme.Spacing.sm) {
-                    ForEach(ListingCategory.allCases) { cat in
-                        NavigationLink(destination: CategoryListView(category: cat)) {
-                            CategoryChipView(category: cat, isSelected: selectedCategory == cat)
+                HStack(spacing: 12) {
+                    ForEach(topDestinations, id: \.self) { hood in
+                        NavigationLink(destination: PlacesListView(mode: .neighborhood(hood))) {
+                            PhotoCard(photo: Site.photo(hood.photoKey), title: hood.displayName, kicker: region(hood), height: 280)
+                                .frame(width: 220)
                         }
+                        .buttonStyle(.plain)
                     }
                 }
                 .padding(.horizontal, AppTheme.Spacing.md)
@@ -123,14 +130,24 @@ struct ExploreView: View {
         }
     }
 
-    // MARK: Featured Section
+    private func region(_ n: Neighborhood) -> String {
+        switch n {
+        case .centro, .zonaRomantica, .marina, .hotelZone, .mismaloya, .bocaDeTomatlan: return "Puerto Vallarta"
+        case .nuevaVallarta, .bucerías, .laCruz, .puntaMita: return tr("Riviera Nayarit sur", "South Riviera Nayarit")
+        case .sayulita, .sanPancho, .loDeMarcos, .guayabitos: return tr("Riviera Nayarit norte", "North Riviera Nayarit")
+        case .yelapa, .lasAnimas, .quimixto, .majahuitas: return tr("Solo en lancha", "Boat access only")
+        case .islasMarietas: return tr("Parque nacional", "National park")
+        case .sanSebastian, .mascota, .talpa, .elTuito, .sierra: return tr("Sierra", "Sierra")
+        }
+    }
+
+    // MARK: Recomendados
     private var featuredSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            SectionHeaderView(title: String(localized: "explore.section.featured"), subtitle: "Editor's picks")
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Recomendados", "Recommended"), subtitle: tr("Lo que la gente de aquí sí recomienda", "What locals actually recommend"))
                 .padding(.horizontal, AppTheme.Spacing.md)
-
             ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: AppTheme.Spacing.md) {
+                HStack(alignment: .top, spacing: 12) {
                     if vm.isLoading {
                         ForEach(0..<3, id: \.self) { _ in FeaturedCardSkeleton() }
                     } else {
@@ -147,81 +164,112 @@ struct ExploreView: View {
         }
     }
 
-    // MARK: Trending Now
-    private var trendingSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            SectionHeaderView(title: "Trending Now", subtitle: "Most reviewed this week")
-                .padding(.horizontal, AppTheme.Spacing.md)
-
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: AppTheme.Spacing.sm) {
-                    if vm.isLoading {
-                        ForEach(0..<3, id: \.self) { _ in FeaturedCardSkeleton() }
-                    } else {
-                        ForEach(vm.trendingListings) { listing in
-                            NavigationLink(destination: ListingDetailView(listing: listing)) {
-                                FeaturedCardView(listing: listing)
-                            }
-                            .buttonStyle(.plain)
-                        }
+    // MARK: Esta semana
+    private var eventsSection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Esta semana en la bahía", "This week around the bay"), subtitle: tr("Eventos", "Events"))
+            VStack(spacing: 10) {
+                ForEach(vm.featuredEvents.prefix(4)) { event in
+                    NavigationLink(destination: EventDetailView(event: event)) {
+                        EventRowView(event: event)
                     }
+                    .buttonStyle(.plain)
                 }
-                .padding(.horizontal, AppTheme.Spacing.md)
             }
+            Button {
+                selectedTab = MainTab.events
+            } label: {
+                Label(tr("Todos los eventos", "All events"), systemImage: "arrow.right")
+                    .labelStyle(TrailingIconLabelStyle())
+            }
+            .buttonStyle(SecondaryButtonStyle())
         }
+        .padding(.horizontal, AppTheme.Spacing.md)
     }
 
-    // MARK: Upcoming Events
-    private var upcomingEventsSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            SectionHeaderView(title: String(localized: "explore.section.events"), subtitle: "Don't miss out")
-                .padding(.horizontal, AppTheme.Spacing.md)
-
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: AppTheme.Spacing.md) {
-                    ForEach(vm.featuredEvents) { event in
-                        NavigationLink(destination: EventDetailView(event: event)) {
-                            EventCardView(event: event)
-                        }
-                        .buttonStyle(.plain)
-                    }
-                }
-                .padding(.horizontal, AppTheme.Spacing.md)
+    // MARK: Mapa (bloque verde de la web)
+    private var mapBanner: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            EyebrowText(text: tr("Mapa", "Map"), color: AppTheme.Colors.mango)
+            Text(tr("Explora la bahía en el mapa", "Explore the bay on the map"))
+                .font(AppTheme.Font.headline(26))
+                .foregroundStyle(.white)
+            Text(tr("Todos los lugares de la guía, de Guayabitos a El Tuito.", "Every place in the guide, from Guayabitos to El Tuito."))
+                .font(AppTheme.Font.body(15))
+                .foregroundStyle(.white.opacity(0.9))
+            Button {
+                selectedTab = MainTab.map
+            } label: {
+                Label(tr("Abrir el mapa", "Open the map"), systemImage: "map.fill")
             }
+            .buttonStyle(PrimaryButtonStyle())
+            .padding(.top, 4)
         }
+        .padding(22)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(AppTheme.Colors.selva)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.xl))
+        .padding(.horizontal, AppTheme.Spacing.md)
     }
 
-    // MARK: All Listings
+    // MARK: Todos los lugares
     private var allListingsSection: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-            SectionHeaderView(title: String(localized: "explore.section.all"), subtitle: "Top rated in PV")
-                .padding(.horizontal, AppTheme.Spacing.md)
-
-            LazyVStack(spacing: AppTheme.Spacing.sm) {
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Todos los lugares", "All places"), subtitle: tr("La guía completa", "The full guide"))
+            LazyVStack(spacing: 10) {
                 if vm.isLoading {
-                    ForEach(0..<5, id: \.self) { _ in
-                        ListingRowSkeleton()
-                            .padding(.horizontal, AppTheme.Spacing.md)
-                    }
+                    ForEach(0..<5, id: \.self) { _ in ListingRowSkeleton() }
                 } else {
                     ForEach(vm.popularListings) { listing in
                         NavigationLink(destination: ListingDetailView(listing: listing)) {
                             ListingRowView(listing: listing)
                         }
                         .buttonStyle(.plain)
-                        .padding(.horizontal, AppTheme.Spacing.md)
                     }
-                    // Infinite scroll trigger
                     if vm.canLoadMore {
-                        HStack {
-                            if vm.isLoadingMore { ProgressView() }
-                        }
-                        .frame(maxWidth: .infinity)
-                        .padding(AppTheme.Spacing.md)
-                        .onAppear { Task { await vm.loadNextPage() } }
+                        HStack { if vm.isLoadingMore { ProgressView().tint(AppTheme.Colors.noche) } }
+                            .frame(maxWidth: .infinity)
+                            .padding(AppTheme.Spacing.md)
+                            .onAppear { Task { await vm.loadNextPage() } }
                     }
                 }
             }
+        }
+        .padding(.horizontal, AppTheme.Spacing.md)
+    }
+
+    private func errorBanner(_ message: String) -> some View {
+        HStack(alignment: .top, spacing: AppTheme.Spacing.sm) {
+            Image(systemName: "wifi.exclamationmark")
+                .foregroundStyle(.white)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(tr("No pudimos cargar la guía", "We couldn’t load the guide"))
+                    .font(AppTheme.Font.label(14))
+                Text(tr("Revisa tu conexión y desliza hacia abajo para volver a intentar.", "Check your connection and pull down to try again."))
+                    .font(AppTheme.Font.caption(12))
+            }
+            .foregroundStyle(.white)
+            Spacer()
+            Button {
+                withAnimation { vm.errorMessage = nil }
+            } label: {
+                Image(systemName: "xmark").foregroundStyle(.white)
+            }
+            .accessibilityLabel(tr("Cerrar", "Close"))
+        }
+        .padding(AppTheme.Spacing.md)
+        .background(AppTheme.Colors.bugambilia)
+        .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.lg))
+        .padding(.horizontal, AppTheme.Spacing.md)
+    }
+}
+
+/// "Todos los eventos →": el ícono después del texto.
+struct TrailingIconLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(spacing: 6) {
+            configuration.title
+            configuration.icon
         }
     }
 }
@@ -231,7 +279,6 @@ class ExploreViewModel: ObservableObject {
     @Published var featuredListings: [Listing] = []
     @Published var featuredEvents: [Event] = []
     @Published var popularListings: [Listing] = []
-    @Published var trendingListings: [Listing] = []
     @Published var isLoading = false
     @Published var isLoadingMore = false
     @Published var canLoadMore = true
@@ -252,11 +299,9 @@ class ExploreViewModel: ObservableObject {
             async let featured  = listingRepo.fetchFeatured()
             async let popular   = listingRepo.fetchPage(offset: 0, limit: pageSize)
             async let events    = eventRepo.fetchFeatured()
-            async let trending  = listingRepo.fetchTrending(limit: 10)
             featuredListings  = try await featured
             popularListings   = try await popular
-            featuredEvents    = try await events
-            trendingListings  = try await trending
+            featuredEvents    = (try? await events) ?? []
             canLoadMore = popularListings.count == pageSize
         } catch {
             errorMessage = error.localizedDescription

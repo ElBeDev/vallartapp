@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # Capturas para la App Store (iPhone 6.9", 1320×2868) en es-MX y en-US.
 #   scripts/screenshots.sh            # deja los PNG en build/screenshots/<idioma>/
-# Usa el modo de capturas de Debug (-screenshotTab / -screenshotListing, ver MainTabView.swift).
+# Usa el modo de capturas de Debug (-screenshotTab / -screenshotListing / -screenshotEvent, ver MainTabView.swift;
+# -screenshotCategory Hotels en ExploreView.swift). Pestañas: 0 Explorar, 1 Mapa, 2 Eventos, 3 Buscar, 4 Perfil.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 BUNDLE="com.bener.VallartApp"
 SALIDA="build/screenshots"
 DD="build/screenshots/DerivedData"
-DETALLE="65f51cd4-15d6-436e-b3e9-b996a26d6bcd"   # Four Seasons Resort Punta Mita
+DETALLE="86c5873b-ce7e-4fa5-97fa-795b59146ab9"   # Four Seasons Resort Punta Mita (id de la base del VPS)
 UDID=$(xcrun simctl list devices available | grep -m1 "iPhone 17 Pro Max" | grep -oE "[0-9A-F-]{36}")
 
 echo "== Compilando (Debug, simulador)"
@@ -47,7 +48,7 @@ for par in "es es_MX" "en en_US"; do
   captura "$1" "$2" 2-detalle  -screenshotTab 0 -screenshotListing "$DETALLE"
   captura "$1" "$2" 3-mapa     -screenshotTab 1
   captura "$1" "$2" 4-eventos  -screenshotTab 2
-  captura "$1" "$2" 5-buscar   -screenshotTab 4
+  captura "$1" "$2" 5-buscar   -screenshotTab 3
 done
 
 xcrun simctl status_bar "$UDID" clear

@@ -6,11 +6,12 @@ import SwiftUI
 struct NotificationsView: View {
     @EnvironmentObject private var push: PushNotificationService
     @EnvironmentObject private var auth: AuthService
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         NavigationStack {
             ZStack {
-                AppTheme.Colors.sand.ignoresSafeArea()
+                AppTheme.Colors.arena.ignoresSafeArea()
 
                 if !auth.isLoggedIn {
                     guestPrompt
@@ -18,16 +19,20 @@ struct NotificationsView: View {
                     notificationList
                 }
             }
-            .navigationTitle("Notifications")
+            .navigationTitle(tr("Avisos", "Notifications"))
             .navTitleMode(.large)
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button(tr("Cerrar", "Close")) { dismiss() }
+                        .foregroundStyle(AppTheme.Colors.noche)
+                }
                 if !push.notifications.isEmpty && push.unreadCount > 0 {
                     ToolbarItem(placement: .topBarTrailing) {
-                        Button("Mark all read") {
+                        Button(tr("Marcar como leídos", "Mark all read")) {
                             Task { await push.markAllRead() }
                         }
                         .font(AppTheme.Font.caption())
-                        .foregroundStyle(AppTheme.Colors.teal)
+                        .foregroundStyle(AppTheme.Colors.selva)
                     }
                 }
             }
@@ -44,34 +49,34 @@ struct NotificationsView: View {
             HStack(spacing: AppTheme.Spacing.sm) {
                 Image(systemName: "bell.slash.fill")
                     .font(.system(size: 18))
-                    .foregroundStyle(AppTheme.Colors.coral)
+                    .foregroundStyle(AppTheme.Colors.mango2)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Enable notifications")
+                    Text(tr("Activa los avisos", "Turn on notifications"))
                         .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
-                    Text("Get alerts for new events & exclusive deals")
+                        .foregroundStyle(AppTheme.Colors.noche)
+                    Text(tr("Te avisamos de eventos nuevos y lo que pasa esta semana", "Get alerts about new events and what’s on this week"))
                         .font(AppTheme.Font.caption(12))
-                        .foregroundStyle(AppTheme.Colors.mediumGray)
+                        .foregroundStyle(AppTheme.Colors.tinta)
                 }
                 Spacer()
                 if push.permissionStatus == .notDetermined {
-                    Button("Allow") {
+                    Button(tr("Permitir", "Allow")) {
                         Task { await push.requestPermissionAndRegister() }
                     }
                     .font(AppTheme.Font.label(13))
                     .foregroundStyle(.white)
                     .padding(.horizontal, AppTheme.Spacing.sm)
                     .padding(.vertical, 6)
-                    .background(AppTheme.Colors.teal)
+                    .background(AppTheme.Colors.selva)
                     .clipShape(Capsule())
                 } else {
-                    Button("Settings") {
+                    Button(tr("Ajustes", "Settings")) {
                         if let url = URL(string: UIApplication.openSettingsURLString) {
                             UIApplication.shared.open(url)
                         }
                     }
                     .font(AppTheme.Font.label(13))
-                    .foregroundStyle(AppTheme.Colors.teal)
+                    .foregroundStyle(AppTheme.Colors.selva)
                 }
             }
             .padding(AppTheme.Spacing.md)
@@ -104,7 +109,7 @@ struct NotificationsView: View {
                 ForEach(push.notifications) { notif in
                     NotificationRow(notification: notif)
                         .listRowInsets(EdgeInsets())
-                        .listRowBackground(notif.isRead ? Color.clear : AppTheme.Colors.teal.opacity(0.04))
+                        .listRowBackground(notif.isRead ? Color.clear : AppTheme.Colors.selva.opacity(0.04))
                         .listRowSeparator(.hidden)
                         .contentShape(Rectangle())
                         .onTapGesture {
@@ -123,23 +128,23 @@ struct NotificationsView: View {
                                 Button {
                                     Task { await push.markRead(notif.id) }
                                 } label: {
-                                    Label("Read", systemImage: "checkmark")
+                                    Label(tr("Leído", "Read"), systemImage: "checkmark")
                                 }
-                                .tint(AppTheme.Colors.teal)
+                                .tint(AppTheme.Colors.selva)
                             }
                         }
                         .swipeActions(edge: .trailing, allowsFullSwipe: true) {
                             Button(role: .destructive) {
                                 push.deleteNotification(notif.id)
                             } label: {
-                                Label("Delete", systemImage: "trash")
+                                Label(tr("Borrar", "Delete"), systemImage: "trash")
                             }
                         }
                 }
             }
         }
         .listStyle(.plain)
-        .background(AppTheme.Colors.sand)
+        .background(AppTheme.Colors.arena)
         .scrollContentBackground(.hidden)
         .refreshable {
             if auth.isLoggedIn { await push.loadNotifications() }
@@ -152,18 +157,18 @@ struct NotificationsView: View {
             Spacer(minLength: 60)
             ZStack {
                 Circle()
-                    .fill(AppTheme.Colors.teal.opacity(0.1))
+                    .fill(AppTheme.Colors.selva.opacity(0.1))
                     .frame(width: 80, height: 80)
                 Image(systemName: "bell.fill")
                     .font(.system(size: 32))
-                    .foregroundStyle(AppTheme.Colors.teal.opacity(0.5))
+                    .foregroundStyle(AppTheme.Colors.selva.opacity(0.5))
             }
-            Text("No notifications yet")
+            Text(tr("Todavía no hay avisos", "No notifications yet"))
                 .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text("We'll let you know about new events,\nexclusive deals and more.")
+                .foregroundStyle(AppTheme.Colors.noche)
+            Text(tr("Te avisaremos de eventos nuevos\ny lo que pasa en la bahía.", "We’ll let you know about new events\nand what’s happening around the bay."))
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
                 .multilineTextAlignment(.center)
         }
         .padding(AppTheme.Spacing.xl)
@@ -175,18 +180,18 @@ struct NotificationsView: View {
             Spacer()
             ZStack {
                 Circle()
-                    .fill(AppTheme.Colors.teal.opacity(0.1))
+                    .fill(AppTheme.Colors.selva.opacity(0.1))
                     .frame(width: 80, height: 80)
                 Image(systemName: "bell.badge.fill")
                     .font(.system(size: 32))
-                    .foregroundStyle(AppTheme.Colors.teal)
+                    .foregroundStyle(AppTheme.Colors.selva)
             }
-            Text("Sign in for notifications")
+            Text(tr("Inicia sesión para recibir avisos", "Sign in for notifications"))
                 .font(AppTheme.Font.headline())
-                .foregroundStyle(AppTheme.Colors.deepNavy)
-            Text("Get personalized alerts for new events,\nexclusive deals and your favorite spots.")
+                .foregroundStyle(AppTheme.Colors.noche)
+            Text(tr("Avisos de eventos nuevos\ny de tus lugares favoritos.", "Alerts about new events\nand your favorite places."))
                 .font(AppTheme.Font.body())
-                .foregroundStyle(AppTheme.Colors.mediumGray)
+                .foregroundStyle(AppTheme.Colors.tinta)
                 .multilineTextAlignment(.center)
             Spacer()
         }
@@ -211,10 +216,10 @@ struct NotificationRow: View {
 
     private var iconColor: Color {
         switch notification.type {
-        case "new_event":  return AppTheme.Colors.teal
-        case "promo":      return AppTheme.Colors.goldenSun
-        case "review":     return AppTheme.Colors.coral
-        default:           return AppTheme.Colors.nightPurple
+        case "new_event":  return AppTheme.Colors.selva
+        case "promo":      return AppTheme.Colors.mango
+        case "review":     return AppTheme.Colors.mango
+        default:           return AppTheme.Colors.bugambilia
         }
     }
 
@@ -235,26 +240,26 @@ struct NotificationRow: View {
                 HStack {
                     Text(notification.title)
                         .font(AppTheme.Font.label())
-                        .foregroundStyle(AppTheme.Colors.deepNavy)
+                        .foregroundStyle(AppTheme.Colors.noche)
                         .lineLimit(1)
                     Spacer()
                     if !notification.isRead {
                         Circle()
-                            .fill(AppTheme.Colors.teal)
+                            .fill(AppTheme.Colors.selva)
                             .frame(width: 8, height: 8)
                     }
                 }
                 Text(notification.body)
                     .font(AppTheme.Font.body())
-                    .foregroundStyle(AppTheme.Colors.mediumGray)
+                    .foregroundStyle(AppTheme.Colors.tinta)
                     .lineLimit(2)
                 Text(timeAgo)
                     .font(AppTheme.Font.caption(11))
-                    .foregroundStyle(AppTheme.Colors.mediumGray.opacity(0.7))
+                    .foregroundStyle(AppTheme.Colors.tinta)
             }
         }
         .padding(.horizontal, AppTheme.Spacing.md)
         .padding(.vertical, AppTheme.Spacing.sm + 4)
-        .background(notification.isRead ? Color.clear : AppTheme.Colors.teal.opacity(0.04))
+        .background(notification.isRead ? Color.clear : AppTheme.Colors.selva.opacity(0.04))
     }
 }
