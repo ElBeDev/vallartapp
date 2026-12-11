@@ -5,7 +5,8 @@
     python3 scripts/app_store.py ficha         # nombre, subtítulo, descripción, keywords, URLs, categorías, copyright
     python3 scripts/app_store.py edad          # cuestionario de clasificación por edad
     python3 scripts/app_store.py precio        # gratis + disponible en todos los países
-    python3 scripts/app_store.py build         # asigna a la versión 1.0 el build procesado más nuevo
+    python3 scripts/app_store.py nueva 1.1     # crea la versión 1.1 (actualización) si no hay una editable
+    python3 scripts/app_store.py build         # asigna a la versión editable el build procesado más nuevo
     python3 scripts/app_store.py capturas      # sube build/screenshots/{es,en} (scripts/screenshots.sh)
     DEMO_USER=… DEMO_PASS=… python3 scripts/app_store.py revisor   # contacto, cuenta demo, notas, derechos
     python3 scripts/app_store.py enviar        # manda la versión a revisión
@@ -29,7 +30,8 @@ KID = "97D6RCK83D"
 ISS = "dd6e8007-ca28-448d-a990-397fd63ad267"
 P8 = Path.home() / f".appstoreconnect/private_keys/AuthKey_{KID}.p8"
 APP = "6825114276"
-WEB = "https://vallartapp.vercel.app"
+WEB = "https://vallartapp.vercel.app"   # privacidad y soporte: Apple ya revisó estas URLs
+SITIO = "https://puertovallartamagico.com"
 DE_VERDAD = "--de-verdad" in sys.argv
 
 # ---------------------------------------------------------------- textos de la ficha
@@ -42,48 +44,62 @@ FICHA = {
         "name": "VallartApp",
         "subtitle": "Guía de Puerto Vallarta",
         "keywords": "puerto,riviera nayarit,restaurantes,playas,bares,hoteles,tours,eventos,mapa,yates,sayulita,guia",
-        "promotionalText": "Más de 270 lugares, eventos y playas de Puerto Vallarta y la Riviera Nayarit, "
+        "promotionalText": "Casi 300 lugares, eventos y playas de Puerto Vallarta y la Riviera Nayarit, "
                            "en un mapa y en tu idioma. Gratis.",
         "description": """Descubre lo mejor de Puerto Vallarta y la Riviera Nayarit en una sola app, gratis.
 
-VallartApp reúne más de 270 lugares seleccionados: restaurantes, bares y vida nocturna, hoteles, playas, tours y actividades, renta de yates, spas, tiendas y renta de autos y motos. Desde el Centro y la Zona Romántica hasta Marina Vallarta, Nuevo Vallarta, Bucerías, Punta Mita, Sayulita, San Pancho y Yelapa.
+VallartApp reúne casi 300 lugares seleccionados: restaurantes, bares y vida nocturna, hoteles, playas, tours y actividades, renta de yates, spas, tiendas y renta de autos y motos. Desde el Centro y la Zona Romántica hasta Marina Vallarta, Nuevo Vallarta, Bucerías, Punta Mita, Sayulita, San Pancho y Yelapa.
 
-• EXPLORA: recomendaciones del editor, lo más popular y lo que es tendencia.
+• EXPLORA: planes por categoría, imperdibles de la bahía y recomendaciones del editor.
 • MAPA: todos los lugares en el mapa, con tu ubicación para ver qué tienes cerca.
 • EVENTOS: conciertos, fiestas, mercados y eventos de temporada, con fecha, lugar y boletos.
 • BUSCA Y FILTRA: por categoría, zona, precio o abiertos ahora.
-• DETALLES: fotos, horarios, teléfono, sitio web, Instagram y cómo llegar.
+• DETALLES: fotos, horarios, teléfono, WhatsApp, sitio web, cómo llegar y dónde reservar.
 • FAVORITOS: guarda los lugares que quieres visitar en tu viaje.
 • RESEÑAS: califica y comparte tu experiencia con otros viajeros.
 • AVISOS: entérate de eventos y novedades de la ciudad.
 
 Disponible en español e inglés. Úsala sin cuenta, o entra con Apple o tu correo para guardar lugares y escribir reseñas.
 
-¿Tienes un negocio en Vallarta? Escríbenos desde la app para aparecer.""",
+¿Tienes un negocio en Puerto Vallarta? Escríbenos desde la app para aparecer.""",
     },
     "en-US": {
         "name": "VallartApp",
         "subtitle": "Puerto Vallarta Travel Guide",
         "keywords": "puerto,riviera nayarit,mexico,restaurants,beaches,bars,hotels,tours,events,map,sayulita,guide",
-        "promotionalText": "270+ places, events and beaches in Puerto Vallarta and Riviera Nayarit, "
+        "promotionalText": "Nearly 300 places, events and beaches in Puerto Vallarta and Riviera Nayarit, "
                            "on a map and in your language. Free.",
         "description": """Discover the best of Puerto Vallarta and Riviera Nayarit in one free app.
 
-VallartApp brings together 270+ hand-picked places: restaurants, bars and nightlife, hotels, beaches, tours and activities, yacht rentals, spas, shopping, and car and scooter rentals. From Downtown and the Romantic Zone to Marina Vallarta, Nuevo Vallarta, Bucerías, Punta Mita, Sayulita, San Pancho and Yelapa.
+VallartApp brings together nearly 300 hand-picked places: restaurants, bars and nightlife, hotels, beaches, tours and activities, yacht rentals, spas, shopping, and car and scooter rentals. From Downtown and the Romantic Zone to Marina Vallarta, Nuevo Vallarta, Bucerías, Punta Mita, Sayulita, San Pancho and Yelapa.
 
-• EXPLORE: editor's picks, what's popular and what's trending.
+• EXPLORE: plans by category, must-see spots around the bay and editor's picks.
 • MAP: every place on the map, with your location to see what's nearby.
 • EVENTS: concerts, parties, markets and seasonal events, with dates, venues and tickets.
 • SEARCH & FILTER: by category, neighborhood, price or open now.
-• DETAILS: photos, hours, phone, website, Instagram and directions.
+• DETAILS: photos, hours, phone, WhatsApp, website, directions and where to book.
 • FAVORITES: save the places you want to visit on your trip.
 • REVIEWS: rate places and share your experience with other travelers.
 • ALERTS: hear about events and news around town.
 
 Available in English and Spanish. Use it without an account, or sign in with Apple or email to save places and write reviews.
 
-Own a business in Vallarta? Contact us from the app to get listed.""",
+Own a business in Puerto Vallarta? Contact us from the app to get listed.""",
     },
+}
+
+# "Novedades" de la versión editable (no aplica a la 1.0: Apple no lo pide en la primera)
+NOVEDADES = {
+    "es-MX": """Nuevo diseño, el mismo de puertovallartamagico.com.
+• Portada nueva: planes por categoría, imperdibles de la bahía y lo que pasa esta semana.
+• Eventos reales de la temporada y los de cada semana.
+• Cada lugar con dónde reservar, WhatsApp, cómo llegar y su descripción en tu idioma.
+• Mejor lectura: colores y letras con más contraste.""",
+    "en-US": """A new look, the same as puertovallartamagico.com.
+• New home screen: plans by category, must-see spots around the bay and what's on this week.
+• Real events for the season and every week.
+• Every place shows where to book, WhatsApp, directions and its description in your language.
+• Easier to read: higher-contrast colors and type.""",
 }
 
 # Clasificación por edad: lugares de bares/vida nocturna → alcohol "poco frecuente/leve"; las reseñas son
@@ -251,7 +267,9 @@ def cmd_ficha():
                   for x in leer(f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")["data"]}
     for loc, t in FICHA.items():
         attrs = {"description": t["description"], "keywords": t["keywords"], "promotionalText": t["promotionalText"],
-                 "supportUrl": f"{WEB}/support", "marketingUrl": WEB}
+                 "supportUrl": f"{WEB}/support", "marketingUrl": SITIO}
+        if v["attributes"]["versionString"] != "1.0":
+            attrs["whatsNew"] = NOVEDADES[loc]
         if loc in existentes:
             hacer(f"{loc}: descripción, keywords y URLs", "PATCH",
                   f"/v1/appStoreVersionLocalizations/{existentes[loc]}",
@@ -409,6 +427,22 @@ def cmd_enviar():
           {"data": {"type": "reviewSubmissions", "id": envio, "attributes": {"submitted": True}}})
 
 
+def cmd_nueva():
+    """Crea la versión nueva (una actualización); Apple copia la ficha, capturas y datos de la anterior."""
+    args = [x for x in sys.argv[1:] if x != "--de-verdad"]
+    if len(args) < 2:
+        sys.exit("Uso: app_store.py nueva 1.1")
+    d = leer(f"/v1/apps/{APP}/appStoreVersions", {"filter[platform]": "IOS"})
+    for x in d["data"]:
+        print(f"  ya existe {x['attributes']['versionString']}: {x['attributes']['appStoreState']}")
+    if any(x["attributes"]["versionString"] == args[1] for x in d["data"]):
+        sys.exit(f"La versión {args[1]} ya existe.")
+    hacer(f"crear versión {args[1]} (sale sola en cuanto Apple la apruebe)", "POST", "/v1/appStoreVersions",
+          {"data": {"type": "appStoreVersions",
+                    "attributes": {"platform": "IOS", "versionString": args[1], "releaseType": "AFTER_APPROVAL"},
+                    "relationships": {"app": rel("apps", APP)}}})
+
+
 def cmd_build():
     v = version()
     listos = [b for b in builds() if b["attributes"]["processingState"] == "VALID" and not b["attributes"]["expired"]]
@@ -426,6 +460,6 @@ if __name__ == "__main__":
         print(json.dumps(leer(args[1], ok=(200, 404)), indent=1, ensure_ascii=False)[:6000])
     else:
         {"estado": cmd_estado, "ficha": cmd_ficha, "edad": cmd_edad, "precio": cmd_precio,
-         "build": cmd_build, "capturas": cmd_capturas, "revisor": cmd_revisor, "enviar": cmd_enviar}[orden]()
+         "build": cmd_build, "nueva": cmd_nueva, "capturas": cmd_capturas, "revisor": cmd_revisor, "enviar": cmd_enviar}[orden]()
         if not DE_VERDAD and orden != "estado":
             print("\n(ensayo: no se mandó nada; con --de-verdad se aplica)")
