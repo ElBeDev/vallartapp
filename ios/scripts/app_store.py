@@ -112,7 +112,9 @@ EDAD_NIVELES = ("alcoholTobaccoOrDrugUseOrReferences", "contests", "gamblingSimu
                 "profanityOrCrudeHumor", "sexualContentGraphicAndNudity", "sexualContentOrNudity",
                 "violenceCartoonOrFantasy", "violenceRealistic", "violenceRealisticProlongedGraphicOrSadistic")
 EDAD_SINO = ("advertising", "ageAssurance", "gambling", "healthOrWellnessTopics", "lootBox", "messagingAndChat",
-             "parentalControls", "unrestrictedWebAccess", "userGeneratedContent")
+             "parentalControls", "unrestrictedWebAccess", "userGeneratedContent",
+             # nuevas de Apple (dic 2026): no es red social; la ubicación no sale del teléfono
+             "socialMedia", "sharedLocation")
 
 # ---------------------------------------------------------------- API (igual que Omeyocan)
 
