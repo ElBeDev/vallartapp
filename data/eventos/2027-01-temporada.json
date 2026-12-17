@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "peacock-gala-jardin-botanico-2027",
+    "title": "Peacock Gala 2027 en el Jardín Botánico",
+    "title_en": "Peacock Gala 2027 at the Vallarta Botanical Garden",
+    "description": "La gala anual del Jardín Botánico de Vallarta, esta vez con tema del Hollywood de los años veinte y treinta: alfombra roja, martinis con raicilla, jazz de Brenda Gaviño, cena de la Época de Oro del cine mexicano con barra libre, concurso del mejor vestido, subasta y baile con Monaco hasta tarde. Lo recaudado financia la conservación, la educación y la investigación del jardín. Hay transporte de ida y vuelta desde la Zona Romántica.",
+    "description_en": "The Vallarta Botanical Garden's yearly fundraising gala, themed this time around 1920s and 30s Hollywood: a red carpet, martinis with a splash of raicilla, a jazz set by Brenda Gaviño, a Mexican Golden Age dinner with open bar, a best-dressed contest, a live auction and dancing to Monaco until late. Proceeds fund the garden's conservation, education and research work. Round-trip shuttles leave from the Romantic Zone.",
+    "neighborhood": "sierra",
+    "address": "Jardín Botánico de Vallarta, Carretera Costera Puerto Vallarta–Barra de Navidad km 24, 48425, Jal.",
+    "latitude": 20.465737,
+    "longitude": -105.2926957,
+    "start_date": "2027-02-20T17:00:00-06:00",
+    "end_date": "2027-02-20T21:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": false,
+    "ticket_price": 3800,
+    "ticket_url": "https://www.vbgardens.org/event/peacock-gala-2027-2/",
+    "organizer": "Jardín Botánico de Vallarta (Vallarta Botanical Garden A.C.)",
+    "instagram": "@vbgardens",
+    "phone": "+52 322 223 6182",
+    "tags": ["fiesta", "música", "naturaleza"],
+    "is_lgbt_friendly": false,
+    "sources": [
+      {
+        "dato": "fecha (sáb 20 feb 2027), horario 17:00-21:00, tema, programa, precios (3,600 MXN miembros, 3,800 MXN no miembros, mesas de 10 por 45-64 mil MXN, transporte +400 MXN desde la Zona Romántica) y para qué se recauda",
+        "url": "https://www.vbgardens.org/event/peacock-gala-2027-2/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-17"
+      }
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 17 dic 2026 en la página del propio jardín (enlazada desde su portada). ticket_price es la entrada individual para no miembros. El jardín dice que la fiesta puede seguir después de las 21:00 si hay baile. Coordenadas y dirección, las de la ficha jardin-botanico-de-vallarta (OSM)."
+  }
+]

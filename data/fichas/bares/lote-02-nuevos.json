@@ -353,8 +353,8 @@
     "category": "Bars & Nightlife",
     "neighborhood": "marina",
     "address": "Quilla 112, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6662501,
+    "longitude": -105.2487247,
     "description_es": "Bar deportivo con barbacoa en el malecón de la marina, en Marina Vallarta, con mesas viendo a los barcos. El Torito existe en Puerto Vallarta desde 1982 (antes estaba en el centro) y es conocido por sus costillas BBQ; aquí la gente viene a ver partidos y peleas de UFC en las pantallas. Es para ir en plan relajado, con cerveza fría, a ver el partido o la pelea.",
     "description_en": "Sports bar and barbecue joint on the marina boardwalk in Marina Vallarta, with tables looking out at the boats. El Torito has been around Puerto Vallarta since 1982 (it used to be downtown) and is known for its BBQ ribs; people come here to watch games and UFC fights on the screens. A laid-back place for a cold beer and the game or the fight.",
     "price_range": 2,
@@ -374,14 +374,12 @@
       "https://www.facebook.com/ElToritoMV (página de la sucursal 'El Torito Sports Bar & BBQ House (Marina Vallarta)': dirección Quilla #112, CP 48335; teléfono 322 209 2244; '#1sportsbar & BBQ House since 1982')",
       "https://www.instagram.com/el_torito_sportsbar/ (perfil oficial: 'Serving our #wfbbqribs since 1982', enlaza torito.com)",
       "https://www.garzablancaresort.com/blog/?p=33417 (contexto: se mudó al malecón de la marina, Quilla #112)",
-      "https://banderasnews.com/0805/rr-eltorito.htm (contexto histórico: antes estaba en Ignacio L. Vallarta 290, centro, 2008)"
+      "https://banderasnews.com/0805/rr-eltorito.htm (contexto histórico: antes estaba en Ignacio L. Vallarta 290, centro, 2008)",
+      "https://www.torito.com (ubicación que el negocio publica en su sitio Wix: 'Quilla 112, Marina Vallarta', punto de referencia Condominios Marina del Rey, 20.6662501, -105.2487247; en OSM cae sobre la calle Quilla; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)",
-      "actividad: solo una publicación de 2026 en su Facebook (1 nov)"
-    ],
-    "verified_at": null,
-    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan); actividad: solo una publicación de 2026 en su Facebook (1 nov). — Notas de la investigación: Opera en 2026: publicación en la página verificada de Facebook del 1 nov 2026 (compartida en la página de la sucursal Marina Vallarta). Es bar deportivo con mucha comida (costillas); se incluye porque su categoría oficial es 'Bar deportivo'. No corresponde a la ficha cerrada champions-sports-bar (otro nombre y otro lugar). price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: no está en OpenStreetMap; la calle Quilla sí (way 25306298) pero no hay edificio con el número 112; null. / Evidencia de 2026 delgada: solo una publicación (imagen sin texto) del 1 nov 2026 en su Facebook verificado; confirmar que la sucursal de la marina sigue abierta. / Horario: no publicado en canales oficiales. / Precio estimado (2)."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Su Facebook o Instagram lo revisó en el navegador el agente de investigación (fechas en sources). Google no lo marca cerrado (revisado el 8 dic 2026). Queda sin verificar por: coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan); actividad: solo una publicación de 2026 en su Facebook (1 nov). — Notas de la investigación: Opera en 2026: publicación en la página verificada de Facebook del 1 nov 2026 (compartida en la página de la sucursal Marina Vallarta). Es bar deportivo con mucha comida (costillas); se incluye porque su categoría oficial es 'Bar deportivo'. No corresponde a la ficha cerrada champions-sports-bar (otro nombre y otro lugar). price_range estimado. — Lo que quedaba por comprobar al investigar: Coordenadas: no está en OpenStreetMap; la calle Quilla sí (way 25306298) pero no hay edificio con el número 112; null. / Evidencia de 2026 delgada: solo una publicación (imagen sin texto) del 1 nov 2026 en su Facebook verificado; confirmar que la sucursal de la marina sigue abierta. / Horario: no publicado en canales oficiales. / Precio estimado (2). — 17 dic 2026: coordenadas tomadas de la ubicación que el negocio publica en su sitio (cae en la calle Quilla según OSM). Instagram @el_torito_sportsbar revisado en el navegador: publicaciones del 17 oct, 30 oct y 29 nov 2026, así que sigue activo. Verificada."
   },
   {
     "slug": "vallarta-beer-garden",

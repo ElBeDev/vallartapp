@@ -443,5 +443,31 @@
     "urls": [
       "https://act2pv.com"
     ]
+  },
+  {
+    "nombre": "Maratón Puerto Vallarta 2027 (8a edición)",
+    "fecha_tipica": "abril (2026: 19 abr)",
+    "razon": "Solo agregadores: running.life lo pone el domingo 11 abr 2027 y marathons.com el 18 abr 2027. No se encontró sitio ni redes del organizador con la fecha; salida y meta sin definir. Revisado el 17 dic 2026.",
+    "fuentes": [
+      "https://running.life/es/carrera/maraton-puerto-vallarta-medio-maraton/2027-04-11",
+      "https://internetpv.com/events/"
+    ]
+  },
+  {
+    "nombre": "XI Feria Internacional de la Lectura Puerto Vallarta 2027",
+    "fecha_tipica": "finales de enero a principios de febrero, Plaza de Armas (2026: 22 ene – 2 feb)",
+    "razon": "Sin anuncio del municipio ni de los organizadores (Mecenas del Libro). Los listados de terceros se contradicen: 21-31 ene en la Plaza de Armas contra 5-14 feb en El Pitillal. Al cierre de 2026 dijeron que Colombia sería probablemente el país invitado. Revisado el 17 dic 2026.",
+    "fuentes": [
+      "https://vallartaopinaoficial.com/gran-cierre-de-la-x-feria-internacional-de-la-lectura-2026/",
+      "https://cultura.puertovallarta.gob.mx/registroAgendaCultural.php?id_evento=6"
+    ]
+  },
+  {
+    "nombre": "Banderas Bay Music Festival 2027, Bucerías",
+    "fecha_tipica": "febrero o marzo, Los Arroyos Verdes",
+    "razon": "Un calendario de terceros lo pone el 4-6 feb 2027, pero no hay anuncio del festival (su página de boletos y las notas son de 2020-2022). Revisado el 17 dic 2026.",
+    "fuentes": [
+      "https://banderas-bay-music-festival.ticketleap.com/banderas-bay-music-festival/details"
+    ]
   }
 ]

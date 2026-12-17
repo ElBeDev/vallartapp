@@ -445,8 +445,8 @@
     "category": "Restaurants",
     "neighborhood": "hotelZone",
     "address": "Av. Francisco Medina Ascencio 2468, local 6, Fluvial Vallarta, 48312 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6447277,
+    "longitude": -105.2362442,
     "description_es": "Sucursal en Puerto Vallarta de Campomar, cadena de mariscos de cocina nayarita con origen en 1979 y restaurantes en varias ciudades de México. Está sobre el bulevar Francisco Medina Ascencio, en la zona de Fluvial, fuera del circuito turístico y con clientela sobre todo local. Sirve porciones grandes para compartir: camarones, pescados, calamares y aguachiles, además de cortes de carne, en un salón amplio y animado. Buena para ir en grupo o en familia.",
     "description_en": "The Puerto Vallarta branch of Campomar, a Nayarit-style seafood chain founded in 1979 with restaurants in several Mexican cities. It sits on Francisco Medina Ascencio boulevard in the Fluvial area, away from the tourist strip and with a mostly local crowd. Portions are big and made for sharing: shrimp, fish, calamari and aguachiles, plus steaks, served in a large, lively dining room. A good pick for groups and families.",
     "price_range": 3,
@@ -476,13 +476,12 @@
       "https://www.campomar.mx (sitio de la cadena: Vallarta entre sus ciudades; Instagram y Facebook)",
       "https://joinpearl.co/restaurants/puerto-vallarta/campomar-puerto-vallarta (dirección, teléfono, reservas por OpenTable; datos a dic 2026)",
       "https://opentable.ca/r/campomar-puerto-vallarta (cocina nayarita con origen en 1979; porciones grandes; vía buscador, la página no abrió)",
-      "https://mandalagroup.menu/vallarta/campomar (menú digital de Campomar Vallarta; grupocampomar.com/menu/vallarta/campomar redirige aquí)"
+      "https://mandalagroup.menu/vallarta/campomar (menú digital de Campomar Vallarta; grupocampomar.com/menu/vallarta/campomar redirige aquí)",
+      "https://opentable.ca/r/campomar-puerto-vallarta (su página de reservaciones en OpenTable: punto 20.6447277, -105.2362442; en OSM cae sobre Av. Francisco Medina Ascencio (junto a La Santa, 2478); consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no está en OpenStreetMap; poner el punto de Medina Ascencio 2468, local 6 (Fluvial)"
-    ],
-    "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Google no lo marca cerrado (Medina Ascencio 2468, Fluvial). Sitio de la cadena abierto. Instagram y Facebook son de toda la cadena. — Notas de la investigación: La base lo marca como cerrado (is_open=false), en zona marina y en \"Marina Las Palmas I\": todo eso está mal. Está en Medina Ascencio 2468, en Fluvial (zona hotelZone según la regla de zonas) y hay señales de que opera en dic 2026. Al cargar, poner is_open=true. Teléfono de la base (322 221 0871) y @campomar_pv inventados. Solo 2 etiquetas del vocabulario le quedan (mariscos, mexicana). — Foto (8 dic 2026): tomada de su sitio oficial (https://www.campomar.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Revisado en el navegador el 8 dic 2026: Google no lo marca cerrado (Medina Ascencio 2468, Fluvial). Sitio de la cadena abierto. Instagram y Facebook son de toda la cadena. — Notas de la investigación: La base lo marca como cerrado (is_open=false), en zona marina y en \"Marina Las Palmas I\": todo eso está mal. Está en Medina Ascencio 2468, en Fluvial (zona hotelZone según la regla de zonas) y hay señales de que opera en dic 2026. Al cargar, poner is_open=true. Teléfono de la base (322 221 0871) y @campomar_pv inventados. Solo 2 etiquetas del vocabulario le quedan (mariscos, mexicana). — Foto (8 dic 2026): tomada de su sitio oficial (https://www.campomar.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en Av. Francisco Medina Ascencio (junto a La Santa, 2478) según OSM). Verificada."
   },
   {
     "slug": "juan-tiburon",
@@ -532,8 +531,8 @@
     "category": "Restaurants",
     "neighborhood": "hotelZone",
     "address": "Av. Francisco Medina Ascencio 2025, Zona Hotelera Las Glorias, 48333 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6378573,
+    "longitude": -105.2331771,
     "description_es": "Restaurante de cortes de carne con cocina mexicana e internacional sobre el bulevar Francisco Medina Ascencio, en la Zona Hotelera, cerca de los hoteles de Las Glorias. Las reseñas hablan de cortes de primera, vajilla cuidada, coctelería preparada en la mesa y un ambiente animado con música house por la noche. Para cenar en grupo o celebrar algo sin ir hasta el Centro; se puede reservar por OpenTable.",
     "description_en": "Steakhouse with Mexican and international cooking on Francisco Medina Ascencio boulevard in the Hotel Zone, near the Las Glorias hotels. Reviews mention premium cuts, careful table settings, cocktails mixed tableside and a lively room with house music at night. Good for a group dinner or a celebration without heading downtown; reservations are available on OpenTable.",
     "price_range": 3,
@@ -553,14 +552,13 @@
     "sources": [
       "https://ww1.aaa.com/tripcanvas/restaurant/la-madalena-puerto-vallarta-AA19842 (dirección Medina Ascencio 2125, Zona Hotelera Las Glorias; teléfono +52 322 135 9982; internacional, mexicana contemporánea, cortes; $$$)",
       "https://wanderlog.com/place/details/898027 (dirección Medina Ascencio 2025; Facebook LaMadalenaPv; cortes premium, cocteles en la mesa, música house; reseñas de abril a julio de 2026)",
-      "https://opentable.ca/r/la-madalena-puerto-vallarta (reservaciones por OpenTable, 4.8 con unas 1,680 reseñas; no abrió desde el script)"
+      "https://opentable.ca/r/la-madalena-puerto-vallarta (reservaciones por OpenTable, 4.8 con unas 1,680 reseñas; no abrió desde el script)",
+      "https://opentable.ca/r/la-madalena-puerto-vallarta (su página de reservaciones en OpenTable: punto 20.6378573, -105.2331771; en OSM cae sobre la lateral del Blvd. Francisco Medina Ascencio; consultado el 17 dic 2026)",
+      "https://opentable.ca/r/la-madalena-puerto-vallarta (reseñas de comensales del 2, 4, 5, 6 y 11 dic 2026: sigue abierto; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no está en OpenStreetMap; poner el punto de Medina Ascencio 2025 (Las Glorias)",
-      "fecha de la última publicación de su Facebook"
-    ],
-    "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Facebook abierto con sesión: La Madalena Puerto Vallarta, Av. Francisco Medina Ascencio 2025, Zona Hotelera, Las Glorias; tel. 322 135 9982; reservas por OpenTable. Google no lo marca cerrado. — Notas de la investigación: La base lo describía como restaurante mexicano 'colonial' en Juárez 512, Centro, con teléfono e Instagram inventados. El único La Madalena activo que se encontró es este steakhouse de la Zona Hotelera (reseñas de 2026). Fodor's menciona un bar 'La Madalena' en el Centro, pero es una reseña vieja y no hay rastro reciente. Solo dos etiquetas del vocabulario le quedan."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Revisado en el navegador el 8 dic 2026: Facebook abierto con sesión: La Madalena Puerto Vallarta, Av. Francisco Medina Ascencio 2025, Zona Hotelera, Las Glorias; tel. 322 135 9982; reservas por OpenTable. Google no lo marca cerrado. — Notas de la investigación: La base lo describía como restaurante mexicano 'colonial' en Juárez 512, Centro, con teléfono e Instagram inventados. El único La Madalena activo que se encontró es este steakhouse de la Zona Hotelera (reseñas de 2026). Fodor's menciona un bar 'La Madalena' en el Centro, pero es una reseña vieja y no hay rastro reciente. Solo dos etiquetas del vocabulario le quedan. — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en la lateral del Blvd. Francisco Medina Ascencio según OSM). Sigue sin verificar por lo demás de por_comprobar. 17 dic 2026: su Facebook no publica desde el 29 may 2020, pero OpenTable tiene reseñas de comensales de diciembre de 2026, así que sigue abierto. Verificada."
   },
   {
     "slug": "tuk-tuks-un-sabor-de-asia",

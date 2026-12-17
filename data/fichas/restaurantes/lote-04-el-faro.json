@@ -5,8 +5,8 @@
     "category": "Restaurants",
     "neighborhood": "marina",
     "address": "Av. Paseo de la Marina 245, esquina Timón, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6608907,
+    "longitude": -105.2506613,
     "description_es": "Restaurante y lounge en lo alto del faro de Marina Vallarta, que durante unos veinte años fue un bar de cócteles clásico de la marina. Lo remodelaron nuevos dueños a finales de 2022: ahora se sube a cenar cocina internacional con toques mexicanos y mediterráneos, con música en vivo, una pequeña galería de arte de camino y vista de 360 grados sobre los barcos, la bahía y la ciudad. Muchos suben solo por un coctel al atardecer. Para parejas y ocasiones especiales.",
     "description_en": "Restaurant and lounge at the top of the Marina Vallarta lighthouse, for some twenty years a classic cocktail bar in the marina. New owners remodeled it in late 2022: now people go up for dinner of international food with Mexican and Mediterranean touches, live music, a small art gallery on the way up and 360-degree views over the boats, the bay and the city. Plenty of people still go just for a sunset cocktail. For couples and special occasions.",
     "price_range": 4,
@@ -31,15 +31,15 @@
       "https://www.opentable.com/r/el-faro-36-restaurante-lounge-puerto-vallarta (según el buscador, la página no abrió: 'El Faro / 36 Restaurante-Lounge', restaurante internacional; durante 20 años fue una institución de bar; remodelado a finales de 2022 con nuevos dueños y reabierto como restaurante, bar y galería de arte; sitio fb.com/36byelfaro)",
       "https://www.frommers.com/destinations/puerto-vallarta/nightlife/el-faro-lighthouse-bar/ (contexto histórico: el bar de cócteles circular en lo alto del faro de la marina)",
       "https://www.instagram.com/elfaromarinavallarta/ (9 dic 2026: la cuenta ya no existe; tampoco @36byelfaro ni @36elfaro)",
-      "https://www.facebook.com/36byelfaro (9 dic 2026: no disponible)"
+      "https://www.facebook.com/36byelfaro (9 dic 2026: no disponible)",
+      "https://www.opentable.com/r/el-faro-36-restaurante-lounge-puerto-vallarta (su página de reservaciones en OpenTable: punto 20.6608907, -105.2506613; en OSM cae sobre Paseo de la Marina Sur; consultado el 17 dic 2026)"
     ],
     "por_comprobar": [
-      "coordenadas: el faro no está en OpenStreetMap (ni como man_made=lighthouse ni con nombre)",
       "instagram: la cuenta @elfaromarinavallarta ya no existe y no se encontró otra",
       "teléfono: 322 104 5542 es de sus publicaciones de 2025; la ficha '36 By El Faro' de TripAdvisor da 322 429 6744",
       "nombre: desde el 27 oct 2026 su Facebook usa la marca '36' (36 by El Faro); si cambia de nombre en la página, actualizar"
     ],
     "verified_at": null,
-    "notes": "9 dic 2026: entra en Restaurants por decisión del dueño de la guía (hoy es restaurante-lounge). Facebook revisado en el navegador: sigue activo (menús de temporada, desayunos con música, cambio de marca a '36' el 27 oct 2026) y la evidencia de 2026 son las reseñas fechadas en TripAdvisor (hasta nov 2026). Entra sin verificar por las coordenadas. — Antes: 9 dic 2026, a pendientes por tipo (falta decisión del dueño): 9 dic 2026, a pendientes por tipo: SÍ opera en 2026 (reseñas fechadas en dos fichas de TripAdvisor del mismo lugar: ene, feb, mar, abr, may, jul y nov 2026; nombran a los mismos meseros), pero ya no es el bar de cócteles de antes: desde la remodelación de finales de 2022, con nuevos dueños, se vende como restaurante-lounge con galería de arte ('36 by El Faro'), cocina internacional de fusión mediterránea y mexicana, maridajes y precios de cena formal. Todavía se puede subir solo a tomar algo al atardecer (reseñas de nov 2026), pero su giro principal es restaurante. Propuesta: cargarlo en restaurantes (data/fichas/restaurantes) con esta ficha, o en bares si el dueño de la guía lo prefiere por su historia. Falta además evidencia en sus redes y coordenadas."
+    "notes": "9 dic 2026: entra en Restaurants por decisión del dueño de la guía (hoy es restaurante-lounge). Facebook revisado en el navegador: sigue activo (menús de temporada, desayunos con música, cambio de marca a '36' el 27 oct 2026) y la evidencia de 2026 son las reseñas fechadas en TripAdvisor (hasta nov 2026). Entra sin verificar por las coordenadas. — Antes: 9 dic 2026, a pendientes por tipo (falta decisión del dueño): 9 dic 2026, a pendientes por tipo: SÍ opera en 2026 (reseñas fechadas en dos fichas de TripAdvisor del mismo lugar: ene, feb, mar, abr, may, jul y nov 2026; nombran a los mismos meseros), pero ya no es el bar de cócteles de antes: desde la remodelación de finales de 2022, con nuevos dueños, se vende como restaurante-lounge con galería de arte ('36 by El Faro'), cocina internacional de fusión mediterránea y mexicana, maridajes y precios de cena formal. Todavía se puede subir solo a tomar algo al atardecer (reseñas de nov 2026), pero su giro principal es restaurante. Propuesta: cargarlo en restaurantes (data/fichas/restaurantes) con esta ficha, o en bares si el dueño de la guía lo prefiere por su historia. Falta además evidencia en sus redes y coordenadas. — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en Paseo de la Marina Sur según OSM). Sigue sin verificar por lo demás de por_comprobar."
   }
 ]

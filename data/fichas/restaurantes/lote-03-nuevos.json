@@ -288,8 +288,8 @@
     "category": "Restaurants",
     "neighborhood": "marina",
     "address": "Paseo de la Marina 249, Condominio Puesta del Sol, local 2, Marina Vallarta, 48335 Puerto Vallarta, Jal.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6637793,
+    "longitude": -105.2537125,
     "description_es": "Restaurante italiano con terraza sobre el agua de la marina, en Marina Vallarta, al norte de Puerto Vallarta. Lo abrieron en 1993 un grupo de amigos italianos y mexicanos, y hoy lo lleva una familia; la carta es de trattoria, con pasta hecha en casa, mariscos y pizza de masa delgada. Se come viendo los yates y los veleros. Para una cena tranquila si te hospedas en la Marina o en la Zona Hotelera.",
     "description_en": "Italian restaurant with a deck over the water in Marina Vallarta, north of downtown Puerto Vallarta. A group of Italian and Mexican friends opened it in 1993 and a family runs it today; the menu is trattoria-style, with homemade pasta, seafood and thin-crust pizza. You dine looking out at the yachts and sailboats. Good for a relaxed dinner if you're staying in the Marina or the Hotel Zone.",
     "price_range": 3,
@@ -317,13 +317,12 @@
     "sources": [
       "https://laterrazzadiroma.com (sitio oficial, © 2024: 'Club de Tenis Puesta del Sol L-2, Marina Vallarta'; fundado en 1993 por amigos italianos y mexicanos, hoy de una familia; pasta hecha en casa, mariscos, pizza delgada, terraza sobre el agua; teléfono 322 221 0560 y WhatsApp +52 322 277 7883 (wa.me/523222777883); enlaza Facebook /laterrazzadiromapuertovallarta e Instagram /laterrazzadiroma)",
       "https://www.opentable.com/r/la-terrazza-di-roma-puerto-vallarta (página de reservas: Av Paseo de la Marina 249, 48335; reseñas del 15, 20, 23, 28 y 29 nov 2026 y cuatro de la primera semana de dic 2026)",
-      "https://www.instagram.com/laterrazzadiroma/ (con sesión, 8 dic 2026: teléfono 322 221 0560; publicación del 25 nov 2026)"
+      "https://www.instagram.com/laterrazzadiroma/ (con sesión, 8 dic 2026: teléfono 322 221 0560; publicación del 25 nov 2026)",
+      "https://www.opentable.com/r/la-terrazza-di-roma-puerto-vallarta (su página de reservaciones en OpenTable: punto 20.6637793, -105.2537125; en OSM cae sobre Paseo de la Marina; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
-    ],
-    "verified_at": null,
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @laterrazzadiroma, \"Restaurante Italiano en Marina Vallarta\", tel. (322) 221 0560 (también está en su sitio, junto al 277 7883); publicación del 25 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Marina Vallarta (hoy solo está Mesón Ibérico). El sitio es © 2024, pero las reseñas de OpenTable de nov–dic 2026 muestran que opera. Teléfono: se puso el WhatsApp de reservas del sitio; el fijo es 322 221 0560. — Foto (8 dic 2026): tomada de su sitio oficial (https://laterrazzadiroma.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @laterrazzadiroma, \"Restaurante Italiano en Marina Vallarta\", tel. (322) 221 0560 (también está en su sitio, junto al 277 7883); publicación del 25 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Marina Vallarta (hoy solo está Mesón Ibérico). El sitio es © 2024, pero las reseñas de OpenTable de nov–dic 2026 muestran que opera. Teléfono: se puso el WhatsApp de reservas del sitio; el fijo es 322 221 0560. — Foto (8 dic 2026): tomada de su sitio oficial (https://laterrazzadiroma.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en Paseo de la Marina según OSM). Verificada."
   },
   {
     "slug": "mariscos-tinos-la-laguna",
@@ -331,8 +330,8 @@
     "category": "Restaurants",
     "neighborhood": "nuevaVallarta",
     "address": "Boulevard Nayarit 393, frente al campo de golf El Tigre, Nuevo Vallarta, 63735 Bahía de Banderas, Nay.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.6938768,
+    "longitude": -105.2798044,
     "description_es": "Marisquería a la orilla de una laguna en Nuevo Vallarta, frente al campo de golf El Tigre, de la familia que abrió Mariscos Tino's en El Pitillal en 1990. Su platillo de fama es el pescado zarandeado, que se pide al centro junto con aguachiles, ceviches y camarones; desde las mesas se ven aves y tortugas en el agua. Para una comida larga en familia o con amigos, a unos minutos de los hoteles de Nuevo Vallarta.",
     "description_en": "Seafood restaurant on the edge of a lagoon in Nuevo Vallarta, across from El Tigre golf course, run by the family that opened Mariscos Tino's in El Pitillal in 1990. Its signature dish is pescado zarandeado, ordered for the table along with aguachiles, ceviches and shrimp; from the tables you can spot birds and turtles in the water. Good for a long lunch with family or friends, a few minutes from the Nuevo Vallarta hotels.",
     "price_range": 2,
@@ -356,13 +355,12 @@
       "https://www.opentable.com/r/laguna-tinos-nuevo-vallarta (Boulevard Nayarit 393, Nuevo Vallarta, NAY 63732; pescados y mariscos; reseñas viejas, la última de ene 2023)",
       "https://www.tripexpert.com/puerto-vallarta/restaurants/mariscos-tinos-la-laguna (a la orilla de una laguna; reseñas mencionan tortugas y aves; pescado zarandeado)",
       "data/fichas/auditoria/2026-12-08-restaurantes-y-bares.md (comprobación en el navegador del 8 dic 2026: Instagram '📍La laguna, Nuevo Vallarta', publicación del 5 dic 2026; Tino's La Laguna sí abre)",
-      "https://www.instagram.com/mariscostinos/ (con sesión, 8 dic 2026: publicación del 1 dic 2026)"
+      "https://www.instagram.com/mariscostinos/ (con sesión, 8 dic 2026: publicación del 1 dic 2026)",
+      "https://www.opentable.com/r/laguna-tinos-nuevo-vallarta (su página de reservaciones en OpenTable: punto 20.6938768, -105.2798044; en OSM cae sobre Boulevard de Nayarit; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
-    ],
-    "verified_at": null,
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mariscostinos, \"La laguna, Nuevo Vallarta\" en el perfil (también da el 322 307 3441), publicación del 1 dic 2026. Google no lo marca cerrado. Se deja el WhatsApp de su página de reservas. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. La de El Pitillal (mariscos-tinos-pitillal) sigue en pendientes por 'cerrado temporalmente'; esta es la sucursal que hoy pone por delante su Instagram. El teléfono del Instagram (322 307 3441) es el de Pitillal; se puso el WhatsApp de La Laguna de la página de reservas. Solo dos etiquetas aplican (como en la de Pitillal)."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mariscostinos, \"La laguna, Nuevo Vallarta\" en el perfil (también da el 322 307 3441), publicación del 1 dic 2026. Google no lo marca cerrado. Se deja el WhatsApp de su página de reservas. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. La de El Pitillal (mariscos-tinos-pitillal) sigue en pendientes por 'cerrado temporalmente'; esta es la sucursal que hoy pone por delante su Instagram. El teléfono del Instagram (322 307 3441) es el de Pitillal; se puso el WhatsApp de La Laguna de la página de reservas. Solo dos etiquetas aplican (como en la de Pitillal). — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en Boulevard de Nayarit según OSM). Verificada."
   },
   {
     "slug": "punta-mercedes",
@@ -370,8 +368,8 @@
     "category": "Restaurants",
     "neighborhood": "puntaMita",
     "address": "Avenida El Anclote 14, Punta de Mita, 63734 Bahía de Banderas, Nay.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.771764,
+    "longitude": -105.518047,
     "description_es": "Restaurante de cocina a la leña sobre la avenida El Anclote, en el pueblo de Punta de Mita, con mesas al aire libre junto al agua. Del horno salen pizzas y pan de la casa, y de la parrilla cortes, pescados y mariscos; también hay pastas y una cava de más de doscientas etiquetas. Las mesas de afuera dan al atardecer sobre la bahía. Para una cena sin formalidades fuera de los resorts de Punta Mita.",
     "description_en": "Wood-fired restaurant on Avenida El Anclote in the village of Punta de Mita, with outdoor tables by the water. The oven turns out pizzas and house-made bread, and the grill handles steaks, fish and seafood; there are pastas too, and a cellar of more than two hundred wine labels. The outdoor tables face the sunset over the bay. Good for a casual dinner outside the Punta Mita resorts.",
     "price_range": 3,
@@ -401,13 +399,12 @@
       "https://puntamercedes.mx (sitio oficial: Anclote No. 14, Punta de Mita; teléfono (329) 291 6387; reservaciones@puntamercedes.mx; cocina con horno de leña: pizzas, pan de la casa, platillos de temporada; más de 200 etiquetas de vino; reservas por OpenTable o teléfono; enlaza Instagram @puntamercedes y Facebook profile.php?id=100063542681600)",
       "https://www.opentable.com/r/punta-mercedes-nayarit (página de reservas: Anclote #14, 63734; steakhouse y cortes, cocina campestre; reseñas del 30 may, 2 jul, 11 jul, 23 jul, 31 jul, 20 oct, 14 nov y 16 nov 2026)",
       "https://travelsort.com/punta-mercedes-restaurant-review-punta-mita (Travelsort, 10 abr 2022: pizzas y pastas, carnes y mariscos a la leña, mesas afuera junto al agua con vista al atardecer)",
-      "https://www.instagram.com/puntamercedes/ (con sesión, 8 dic 2026: dirección y teléfono en el perfil; publicación del 5 oct 2026)"
+      "https://www.instagram.com/puntamercedes/ (con sesión, 8 dic 2026: dirección y teléfono en el perfil; publicación del 5 oct 2026)",
+      "https://www.opentable.com/r/punta-mercedes-nayarit (su página de reservaciones en OpenTable: punto 20.771764, -105.518047; en OSM cae sobre Avenida El Anclote; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
-    ],
-    "verified_at": null,
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @puntamercedes, \"Anclote 14, Punta De Mita\" y RSVP (329) 291 6387 en el perfil; publicación con @livepuntamita del 5 oct 2026 y propias de abril de 2026. Google no lo marca cerrado. Dirección: El Anclote 14 (perfil y sitio). Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Punta de Mita (hoy solo Tuna Blanca). No es de hotel. El sitio dice 'Desde 2020' (no se usó en la descripción). No se usaron los premios de TripAdvisor. — Foto (8 dic 2026): tomada de su sitio oficial (https://puntamercedes.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @puntamercedes, \"Anclote 14, Punta De Mita\" y RSVP (329) 291 6387 en el perfil; publicación con @livepuntamita del 5 oct 2026 y propias de abril de 2026. Google no lo marca cerrado. Dirección: El Anclote 14 (perfil y sitio). Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, para Punta de Mita (hoy solo Tuna Blanca). No es de hotel. El sitio dice 'Desde 2020' (no se usó en la descripción). No se usaron los premios de TripAdvisor. — Foto (8 dic 2026): tomada de su sitio oficial (https://puntamercedes.mx/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 17 dic 2026: coordenadas tomadas de su página de reservaciones en OpenTable (cae en Avenida El Anclote según OSM). Verificada."
   },
   {
     "slug": "la-rustica-sayulita",
@@ -502,8 +499,8 @@
     "category": "Restaurants",
     "neighborhood": "bucerías",
     "address": "Francisco I. Madero 220, 63732 Bucerías, Nay.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.7543014,
+    "longitude": -105.3355196,
     "description_es": "Restaurante de desayunos y comidas mexicanas en la calle Madero de Bucerías, a unas cuadras de la playa. Lo abrieron Karla y Alex cuando se mudaron de Guadalajara al pueblo, y lleva más de diez años sirviendo huevos rancheros, chilaquiles, sopes y tortas en un jardín. Solo abre de mañana a media tarde. Para un desayuno sin prisas antes de ir a la playa de Bucerías.",
     "description_en": "Mexican breakfast and lunch spot on Madero street in Bucerías, a few blocks from the beach. Karla and Alex opened it after moving from Guadalajara, and for more than ten years it has served huevos rancheros, chilaquiles, sopes and sandwiches in a garden setting. It's open from morning to mid-afternoon only. Good for an unhurried breakfast before heading to the beach in Bucerías.",
     "price_range": 1,
@@ -532,13 +529,12 @@
       "https://www.lunalunabucerias.com (sitio oficial, © 2020: Francisco I. Madero #220, Bucerías, 63732; tel. 322 171 1692; martes a domingo 8:30 am–2:30 pm, lunes cerrado; desayuno y comida mexicanos: huevos rancheros, tacos, sopes, tortas; Karla y Alex se mudaron de Guadalajara; más de diez años; enlaza Facebook /lunaluna.bucerias e Instagram /luna.luna.bucerias)",
       "https://www.tripadvisor.com/--d2146571.html (238 reseñas; la más reciente de ene 2026; desayuno y comida en un jardín a unas cuadras de la playa, chilaquiles)",
       "https://wanderlog.com/place/details/1682302/luna-luna (restaurante de desayunos; huevos rancheros, sopes, chorizo de la casa)",
-      "https://www.facebook.com/lunaluna.bucerias (con sesión, 8 dic 2026: dirección, teléfono; publicación del 24 nov 2026)"
+      "https://www.facebook.com/lunaluna.bucerias (con sesión, 8 dic 2026: dirección, teléfono; publicación del 24 nov 2026)",
+      "https://www.lunalunabucerias.com (ubicación que el negocio publica en su sitio Wix: 'Francisco I. Madero 220, Bucerías', 20.7543014, -105.3355196; en OSM cae sobre la calle Francisco I. Madero; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no están en OpenStreetMap ni las publica el negocio (ver el pendiente de coordenadas en el plan)"
-    ],
-    "verified_at": null,
-    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Francisco I. Madero 220, Bucerías; WhatsApp 322 171 1692; publicación del 24 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. Es el más débil del lote en evidencia: si en el navegador no hay nada de la temporada 2026–2027, pasa a pendientes. Slug con '-bucerias' porque 'luna-luna' es genérico. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.lunalunabucerias.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Corroborado en el navegador el 8 dic 2026: Facebook oficial abierto con sesión: Francisco I. Madero 220, Bucerías; WhatsApp 322 171 1692; publicación del 24 nov 2026. Google no lo marca cerrado. Queda sin verificar solo por las coordenadas. — Notas de la investigación: Restaurante nuevo, candidato que dejó la auditoría del 8 dic 2026. Es el más débil del lote en evidencia: si en el navegador no hay nada de la temporada 2026–2027, pasa a pendientes. Slug con '-bucerias' porque 'luna-luna' es genérico. — Foto (8 dic 2026): tomada de su sitio oficial (https://www.lunalunabucerias.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 17 dic 2026: coordenadas tomadas de la ubicación que el negocio publica en su sitio (cae en la calle Francisco I. Madero según OSM). Verificada."
   },
   {
     "slug": "tacos-junior-bucerias",

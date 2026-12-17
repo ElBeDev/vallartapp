@@ -41,8 +41,8 @@
     "category": "Restaurants",
     "neighborhood": "bucerías",
     "address": "Av. Las Palmas 112, Flamingos, 63732 Bucerías, Nay.",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.7627054,
+    "longitude": -105.3317007,
     "description_es": "Restaurante de cocina franco-mexicana en una casona de la colonia Flamingos, en Bucerías, que abrió en 2025 el chef Thierry Blouet, el de Café des Artistes en Puerto Vallarta, con su hija, la chef Vanessa Blouet. Aplica técnica francesa a producto local y de temporada: crudos de pesca, huachinango zarandeado, risotto con mole negro. Se come en la terraza o en salones que parecen sala y biblioteca, y tiene huerto en la azotea. Para una cena especial.",
     "description_en": "French-Mexican restaurant in a large house in the Flamingos area of Bucerías, opened in 2025 by chef Thierry Blouet, of Café des Artistes in Puerto Vallarta, together with his daughter, chef Vanessa Blouet. French technique meets local, seasonal produce: raw fish crudos, zarandeado red snapper, risotto with black mole. You can eat on the terrace or in rooms set up like a living room and a library, and there is a garden on the roof. Made for a special dinner.",
     "price_range": 4,
@@ -66,13 +66,12 @@
       "https://foodandpleasure.com/restaurante-en-bucerias-nayarit/ (12 sep 2025: cocina 100 % franco-mexicana de Thierry y Vanessa Blouet; casona con terraza, \"biblioteca\" y \"sala\"; huerto en la azotea; platos: crudo de pesca, aguachile, huachinango zarandeado; menú de cinco tiempos; Las Palmas 112, Flamingos; tel. 322 117 5570; Instagram @lacasablouet)",
       "https://www.archdaily.com/1153311/la-casa-by-thierry-blouet-restaurant-estudio-4 (7 sep 2025: proyecto de Estudio 3.14 con el chef Thierry Blouet, terminado en 2025, Bucerías)",
       "https://restaurantweekpv.com/en/participants/la-casa-by-thierry-blouet (participante de Restaurant Week PV; Av. Las Palmas 112; WhatsApp 322 117 5570, teléfono 322 688 4309; menú con risotto de hongos con mole negro)",
-      "https://www.instagram.com/lacasablouet/ (perfil del restaurante, publicaciones del 4 dic 2026 hacia atrás; enlaza lacasablouet.com)"
+      "https://www.instagram.com/lacasablouet/ (perfil del restaurante, publicaciones del 4 dic 2026 hacia atrás; enlaza lacasablouet.com)",
+      "https://www.lacasablouet.com (ubicación que el negocio publica en su sitio Wix: 'Calle las Palmas 112, Bucerías', 20.7627054, -105.3317007; en OSM cae sobre la calle Las Palmas de Bucerías; consultado el 17 dic 2026)"
     ],
-    "por_comprobar": [
-      "coordenadas: no está en OpenStreetMap; poner el punto de Las Palmas 112, Flamingos"
-    ],
-    "verified_at": null,
-    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @lacasablouet, publicación del 5 dic 2026. Sitio abierto en Chrome: 'Las Palmas 112, Flamingos, Bucerías'. — Notas de la investigación: Nuevo (E2). Restaurante distinto de Café des Artistes (VM-R001), del mismo chef. Abrió en 2025 (ArchDaily y Food & Pleasure). El teléfono de la ficha es el WhatsApp que publican el sitio y Restaurant Week PV; Restaurant Week da además 322 688 4309. Sin fotos libres en Commons. No encontré experiencias propias en Civitatis, GetYourGuide, Viator ni Expedia (búsqueda limitada: ver el .md)."
+    "por_comprobar": [],
+    "verified_at": "2026-12-17",
+    "notes": "Revisado en el navegador el 8 dic 2026: Instagram abierto con sesión: @lacasablouet, publicación del 5 dic 2026. Sitio abierto en Chrome: 'Las Palmas 112, Flamingos, Bucerías'. — Notas de la investigación: Nuevo (E2). Restaurante distinto de Café des Artistes (VM-R001), del mismo chef. Abrió en 2025 (ArchDaily y Food & Pleasure). El teléfono de la ficha es el WhatsApp que publican el sitio y Restaurant Week PV; Restaurant Week da además 322 688 4309. Sin fotos libres en Commons. No encontré experiencias propias en Civitatis, GetYourGuide, Viator ni Expedia (búsqueda limitada: ver el .md). — 17 dic 2026: coordenadas tomadas de la ubicación que el negocio publica en su sitio (cae en la calle Las Palmas según OSM). Verificada."
   },
   {
     "slug": "la-negra-bucerias",
