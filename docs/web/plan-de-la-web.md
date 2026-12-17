@@ -129,25 +129,32 @@ La competencia local es débil en contenido: Todo Vallarta está en inglés y co
 
 ## Fases
 
+Estado al 17 dic 2026. El detalle de cada punto está en [`PROYECTO.md`](../PROYECTO.md), sección 8.
+
 **Fase 1 — Lanzamiento (meses 1 a 3)**
 
-- [ ] Revisar la marca en el IMPI y decidir dominio (.mx o variante)
-- [ ] Hablar con la operadora Vallarta Mágico: socio fundador o compra del dominio
-- [ ] Darse de alta en CJ (Booking), Expedia, Civitatis, Viator, FareHarbor, Awin e Impact
-- [ ] Montar la web sobre la misma base de datos de VallartApp
-- [ ] Publicar las 12 páginas de Google con botones de afiliado
+- [x] Decidir dominio: **puertovallartamagico.com** (7 dic 2026); `vallartamagico.tech` redirige ahí. Ver [`cambio-de-dominio.md`](cambio-de-dominio.md)
+- [ ] Revisar la marca "Vallarta Mágico" en el IMPI (antes del logo definitivo)
+- [x] ~~Hablar con la operadora Vallarta Mágico: socio fundador o compra del dominio~~ Ya no hace falta: el dominio `.com` propio no choca con `vallartamagico.com`. Sigue en pie el riesgo de marca (punto anterior)
+- [x] Afiliados: Booking (CJ), Expedia, Suntransfers, Civitatis, GetYourGuide y Viator cobrando (7 dic 2026). Falta Discover Cars (pendiente en CJ). Impact (Vallarta Adventures directo) es opcional, FareHarbor de baja prioridad y Awin ya no aplica. Ver [`plan-afiliados.md`](plan-afiliados.md)
+- [x] Montar la web sobre la misma base de VallartApp (6 dic 2026; desde el 7 dic, en el VPS)
+- [x] Publicar las 12 páginas de Google con botones de afiliado (más LGBT+, presupuesto bajo, luna de miel, dónde comer, vida nocturna y súper/farmacias)
+- [x] Search Console y Bing verificados, sitemap enviado y leído (9 y 10 dic 2026)
+- [x] Fichas de la fase 1 del [plan de fichas](../datos/plan-de-fichas.md): todas las metas cumplidas (10 dic 2026). Faltan coordenadas de las no verificadas y fotos propias; se piden a los negocios cuando haya correo `@puertovallartamagico.com`
 
 **Fase 2 — Ventas a negocios (meses 3 a 6)**
 
-- [ ] Definir paquetes de fichas (básica, destacada, portada)
+- [x] Definir paquetes de fichas (Básica, Destacada, Portada) en `/para-negocios`
+- [ ] Correo `@puertovallartamagico.com` (hoy el dominio no manda ni recibe correo): lo necesitan el contacto con negocios y el SMTP del login
 - [ ] Cerrar tratos directos con 10 operadoras locales
 - [ ] Ofrecer "Reservar directo" a hoteles boutique de Sayulita, San Pancho y Zona Romántica
 - [ ] Sacar VallartApp en Android
 
 **Fase 3 — Escala (meses 6 a 12)**
 
-- [ ] Versión en inglés completa
-- [ ] Rutas y guías por perfil para cada destino
+- [x] Versión en inglés completa (se adelantó: 6 dic 2026)
+- [ ] Revisar las traducciones con alguien nativo, empezando por las guías con más visitas
+- [ ] Rutas y guías por perfil para cada destino (hoy: 4 rutas y guías por perfil generales, no por destino)
 - [ ] Replicar el modelo en otro destino de la familia "Mágico"
 
-El nombre "Vallarta Mágico" es tentativo. Decidirlo antes de diseñar el logo y comprar el dominio, junto con el nombre de la app.
+La marca quedó como **Vallarta Mágico** (7 dic 2026). Falta el logo definitivo: el actual es provisional.
