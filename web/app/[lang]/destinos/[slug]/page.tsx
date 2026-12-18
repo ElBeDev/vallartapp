@@ -12,6 +12,9 @@ import { destinationBySlug, DESTINATIONS, destinationsFor, regionsFor } from '@/
 import { EXPEDIA_BY_DESTINATION, outLink, TOURS_BY_DESTINATION } from '@/lib/enlaces';
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { TourLinks } from '@/components/TourLinks';
+import { ArticleGrid } from '@/components/ArticleIndex';
+import { articlesAbout } from '@/lib/articles';
+import { destinationSeo } from '@/lib/destination-faqs';
 import { SITE_URL } from '@/lib/site';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
@@ -28,13 +31,16 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/destinos/[
   if (!d) return {};
   return {
     title: lang === 'en' ? `${d.name}: things to do, where to stay and how to get there` : `${d.name}: qué hacer, dónde dormir y cómo llegar`,
-    description: d.tagline,
+    description: destinationSeo(d.slug, lang)?.description ?? d.tagline,
     alternates: alternates(lang, `/destinos/${d.slug}`),
     openGraph: { images: [`/fotos/${d.photo}.jpg`] },
   };
 }
 
 // Qué texto mandar a Booking según el destino (los de la costa sur sin hoteles propios buscan en Puerto Vallarta).
+// Las Marietas no tienen hoteles (es parque nacional): se busca en Punta de Mita, el muelle más cercano.
+const HOTELS_NEAR: Record<string, string> = { 'islas-marietas': 'Punta de Mita' };
+
 function hotelSearchFor(name: string): string {
   const match = HOTEL_DESTINATIONS.find((h) => name.includes(h.label) || h.label.includes(name));
   return match?.value ?? 'Puerto Vallarta';
@@ -54,6 +60,8 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
   const localEvents = events.filter((e) => e.destination === d.slug).slice(0, 4);
   const byCategory = CATEGORIES.map((c) => ({ c, items: places.filter((p) => p.category.key === c.key).slice(0, 8) })).filter((g) => g.items.length > 0);
   const nearby = destinationsFor(lang).filter((x) => x.region === d.region && x.slug !== d.slug).slice(0, 4);
+  const seo = destinationSeo(d.slug, lang);
+  const guides = articlesAbout(d.slug, lang);
   const mapPoints = places.filter((p) => p.lat && p.lng).map((p) => ({ id: p.id, name: p.name, href: h(`/lugar/${p.slug}`), subtitle: catText(p.category, lang).singular, lat: p.lat!, lng: p.lng!, image: p.photos[0] ?? null }));
 
   return (
@@ -72,6 +80,18 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
           }),
         }}
       />
+      {seo && seo.faqs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: seo.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+            }),
+          }}
+        />
+      )}
       <PageHero lang={lang} photoKey={d.photo} kicker={region.name} title={d.name} lead={d.tagline} crumbs={[{ label: t('Destinos', 'Destinations'), href: '/destinos' }, { label: d.name, href: `/destinos/${d.slug}` }]}>
         <div className="mt-6 flex flex-wrap gap-2">
           {d.idealFor.map((tag) => (
@@ -100,20 +120,39 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
               </li>
             ))}
           </ul>
+          {seo && seo.faqs.length > 0 && (
+            <section className="mt-12">
+              <h2 className="mb-5 text-3xl font-extrabold">
+                {t('Preguntas frecuentes sobre', 'FAQ about')} {d.name}
+              </h2>
+              <div className="space-y-3">
+                {seo.faqs.map((f, i) => (
+                  <details key={f.q} className="group rounded-2xl bg-white p-5 ring-1 ring-linea" open={i === 0}>
+                    <summary className="cursor-pointer list-none font-display text-lg font-bold marker:hidden">
+                      <h3 className="inline">{f.q}</h3>
+                    </summary>
+                    <p className="mt-3 leading-relaxed text-tinta">{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
         </article>
         <aside className="space-y-5">
           <div className="rounded-[var(--radius-xl2)] bg-noche p-6 text-white">
-            <p className="flex items-center gap-2 font-display text-lg font-bold">
-              <Navigation aria-hidden className="h-5 w-5 text-mango" /> {t('Cómo llegar', 'Getting there')}
-            </p>
+            <h2 className="flex items-center gap-2 font-display text-lg font-bold">
+              <Navigation aria-hidden className="h-5 w-5 text-mango" /> {t('Cómo llegar a', 'Getting to')} {d.name}
+            </h2>
             <p className="mt-3 text-[0.95rem] leading-relaxed text-white/80">{d.howToGet}</p>
             <p className="mt-4 flex items-center gap-2 text-sm text-mango">
               <Clock aria-hidden className="h-4 w-4" /> {d.distance}
             </p>
           </div>
           <div>
-            <p className="mb-3 font-display text-lg font-bold">{t('Hoteles en', 'Hotels in')} {d.name}</p>
-            <BookingWidget compact lang={lang} defaultDestination={hotelSearchFor(destinationBySlug(d.slug)!.name)} src={`destino-${d.slug}`} />
+            <p className="mb-3 font-display text-lg font-bold">
+              {HOTELS_NEAR[d.slug] ? t('Hoteles cerca de', 'Hotels near') : t('Hoteles en', 'Hotels in')} {d.name}
+            </p>
+            <BookingWidget compact lang={lang} defaultDestination={HOTELS_NEAR[d.slug] ?? hotelSearchFor(destinationBySlug(d.slug)!.name)} src={`destino-${d.slug}`} />
             {d.region !== 'sierra' && (
               <a
                 href={`/ir/x/${expediaKey}?src=destino-${d.slug}${lang === 'en' ? '&lang=en' : ''}`}
@@ -173,6 +212,13 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
               <EventRow key={e.id} event={e} lang={lang} />
             ))}
           </div>
+        </section>
+      )}
+
+      {guides.length > 0 && (
+        <section className="wrap mt-20">
+          <SectionTitle title={t('Guías para tu visita', 'Guides for your trip')} />
+          <ArticleGrid lang={lang} articles={guides} />
         </section>
       )}
 

@@ -1702,6 +1702,19 @@ export function articlesIn(section: Article['section'], lang: Lang = 'es'): Arti
   return ARTICLES.filter((a) => a.section === section).map((a) => localize(a, lang));
 }
 
+/** Guías, rutas y páginas de "Planea" que hablan de un destino (lo enlazan, lo listan en `related` o tienen una parada ahí). */
+export function articlesAbout(destination: string, lang: Lang = 'es', max = 3): Article[] {
+  const path = `/destinos/${destination}`;
+  return ARTICLES.filter(
+    (a) =>
+      a.links?.some((l) => l.href === path) ||
+      a.related?.destinations?.includes(destination) ||
+      a.stops?.some((s) => s.destination === destination),
+  )
+    .slice(0, max)
+    .map((a) => localize(a, lang));
+}
+
 export function articleBy(section: Article['section'], slug: string, lang: Lang = 'es'): Article | undefined {
   const a = ARTICLES.find((x) => x.section === section && x.slug === slug);
   return a && localize(a, lang);
