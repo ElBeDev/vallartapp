@@ -187,4 +187,177 @@ export const DESTINATION_SEO_EN: Record<string, DestinationSeo> = {
       },
     ],
   },
+  'zona-romantica': {
+    description: 'What Puerto Vallarta’s Romantic Zone is and what to do there: Los Muertos Beach and pier, galleries, restaurants, nightlife and boats down the south coast.',
+    faqs: [
+      {
+        q: 'What is the Romantic Zone in Puerto Vallarta?',
+        a: 'It’s Puerto Vallarta’s old neighborhood, south of the Cuale River: officially the Emiliano Zapata district. Its narrow streets are packed with restaurants, galleries, bars and boutique hotels, and it ends at Los Muertos Beach. It’s the center of LGBT+ life on the bay.',
+      },
+      {
+        q: 'What is there to do in the Romantic Zone?',
+        a: 'Watch the sunset from the Los Muertos pier, browse the galleries and Lázaro Cárdenas Park, have dinner and go out along Olas Altas Street, and catch a boat from the pier to Yelapa or Las Ánimas.',
+      },
+      {
+        q: 'Do you need a car if you stay in the Romantic Zone?',
+        a: 'No. It’s one of the most walkable areas on the coast: downtown and the Malecón are a short walk across the Cuale River, and buses to Mismaloya, Boca de Tomatlán and El Tuito leave from here. The airport is about 25 minutes away by taxi.',
+      },
+    ],
+  },
+  mismaloya: {
+    description: 'Where Mismaloya is and what to do: the "Night of the Iguana" beach, snorkeling at Los Arcos, nearby hotels and how to get there from Puerto Vallarta.',
+    faqs: [
+      {
+        q: 'Where is Mismaloya?',
+        a: 'It’s a cove in the municipality of Puerto Vallarta, about 12 kilometers south of downtown on Highway 200 toward Barra de Navidad. The Mismaloya River meets the sea there, with Los Arcos just offshore.',
+      },
+      {
+        q: 'How do you get to Mismaloya?',
+        a: 'On the bus signed "Mismaloya" or "Boca", which leaves from Basilio Badillo and Constitución in the Romantic Zone, or by taxi or Uber. It’s about 20 minutes from downtown.',
+      },
+      {
+        q: 'Which hotels are in Mismaloya?',
+        a: 'The all-inclusive Barceló Puerto Vallarta sits right on the beach. Along the same stretch of coast, between Punta Negra and Mismaloya, are Garza Blanca, Hotel Mousai, Grand Park Royal and the Hilton Vallarta Riviera. All of them are far from downtown: you get there by taxi or on the highway bus.',
+      },
+      {
+        q: 'What is there to do in Mismaloya?',
+        a: 'Snorkel, dive and kayak at Los Arcos, eat fish at the beach palapas, head up the river to the zip-line parks and see the spot where John Huston filmed "The Night of the Iguana" in 1963.',
+      },
+    ],
+  },
+  yelapa: {
+    description: 'How to get to Yelapa from Puerto Vallarta by water taxi, the village waterfall, where to stay in cabins and small hotels, and what to bring to this roadless town.',
+    faqs: [
+      {
+        q: 'How do you get to Yelapa?',
+        a: 'Only by sea: there’s no road. Shared water taxis leave from Boca de Tomatlán (about 30 to 45 minutes) and from the Los Muertos Beach pier in the Romantic Zone (about 45 to 60 minutes), and there are full-day tours. Water taxis are paid in cash.',
+      },
+      {
+        q: 'Can you stay overnight in Yelapa?',
+        a: 'Yes. There are small hotels, cabins and rental houses in the village and on the beach. Staying a night lets you see the town without the day-trip crowds.',
+      },
+      {
+        q: 'How do you get to the Yelapa waterfall?',
+        a: 'On foot from the village, along a cobblestone path between houses. At the bottom there’s a pool for swimming.',
+      },
+      {
+        q: 'What should you bring to Yelapa?',
+        a: 'Cash, since almost nothing takes cards, a swimsuit, walking shoes and a light layer if you head back in the afternoon. And save room for the pie sold on the beach: coconut, pecan or lime.',
+      },
+    ],
+  },
+  quimixto: {
+    description: 'How to get to Quimixto, the roadless village on the south coast: water taxis from Boca de Tomatlán, the waterfall on foot or horseback, and where to stay.',
+    faqs: [
+      {
+        q: 'Are there hotels in Quimixto?',
+        a: 'A few small ones. On the waterfront are Amaca Beach Retreat, a boutique hotel with 15 rooms and two villas, and Xinalani, a yoga and wellness retreat with rooms and casitas between the jungle and the beach. Most people come just for the day.',
+      },
+      {
+        q: 'Are there flights to Quimixto?',
+        a: 'No: Quimixto has no airport and no road. You fly into Puerto Vallarta and take a water taxi from Boca de Tomatlán (about 20 minutes) or a tour from the city.',
+      },
+      {
+        q: 'How do you get to the Quimixto waterfall?',
+        a: 'It’s a little over a kilometer and a half from the village. You walk up the cobblestone streets and along the river, or go on horseback; at the bottom there’s a restaurant and a pool for swimming.',
+      },
+    ],
+  },
+  majahuitas: {
+    description: 'What Majahuitas Beach is and how to get there: the snorkeling cove between Quimixto and Yelapa, reached only by sea, and what happened to Majahuitas Resort.',
+    faqs: [
+      {
+        q: 'Is Majahuitas Resort still open?',
+        a: 'No. The hotel on the cove closed when the Indigenous community that owns the land did not renew its lease, as the hotel itself announced. Today there’s nowhere to spend the night in Majahuitas: you visit for the day on a tour or by water taxi.',
+      },
+      {
+        q: 'How do you get to Majahuitas Beach?',
+        a: 'Only by sea: by water taxi from Boca de Tomatlán or the Los Muertos Beach pier, or on the boat tours that combine Majahuitas and Yelapa.',
+      },
+      {
+        q: 'What is there to do in Majahuitas?',
+        a: 'Snorkel and kayak among rocks, small caves and reefs full of colorful fish. There are very few services, so bring water and something to eat if you go on your own.',
+      },
+    ],
+  },
+  'lo-de-marcos': {
+    description: 'Lo de Marcos, Nayarit guide: bungalows and rental homes, its beach and nearby coves, things to do and how to get there from Puerto Vallarta.',
+    faqs: [
+      {
+        q: 'Where to stay in Lo de Marcos?',
+        a: 'The classic choice is a bungalow with a kitchen or a rental home, many of them a block or two from the beach, set up for families and groups. There are no big beachfront hotels; for a resort, Sayulita and Punta de Mita are less than an hour away.',
+      },
+      {
+        q: 'What is there to do in Lo de Marcos?',
+        a: 'Spend the day on its long, quiet beach, eat fish grilled over wood at the beach shacks and look for the Los Venados coves, tucked between hills and rocks a few minutes from town. San Pancho and Sayulita are close for dinner out.',
+      },
+      {
+        q: 'How do you get to Lo de Marcos from Puerto Vallarta?',
+        a: 'By car it’s a little over an hour on Highway 200 toward Tepic, about 20 minutes past San Pancho. By bus, lines heading north on Highway 200 pass the town entrance; ask at the ticket window whether they stop in Lo de Marcos.',
+      },
+      {
+        q: 'Is Lo de Marcos in the same time zone as Puerto Vallarta?',
+        a: 'Yes. Lo de Marcos is in the municipality of Bahía de Banderas, which keeps the same time as Puerto Vallarta. Farther north, in Rincón de Guayabitos, it’s already one hour earlier.',
+      },
+    ],
+  },
+  'san-pancho': {
+    description: 'San Pancho (San Francisco, Nayarit) guide: how to get there from Puerto Vallarta, its beach, the Tuesday crafts market and things to do.',
+    faqs: [
+      {
+        q: 'Are San Pancho and San Francisco the same place?',
+        a: 'Yes. The town’s official name is San Francisco, in the municipality of Bahía de Banderas, Nayarit; everyone calls it San Pancho. It’s about 10 minutes north of Sayulita.',
+      },
+      {
+        q: 'How do you get to San Pancho from Puerto Vallarta?',
+        a: 'By car it’s about an hour on Highway 200 toward Tepic. By bus, look for the Compostela line signed for San Pancho; catch it at the bus station or across the pedestrian bridge opposite the airport. The ride takes an hour to an hour and a half.',
+      },
+      {
+        q: 'Can you swim at San Pancho beach?',
+        a: 'Carefully: the waves break hard close to shore, so it’s better for walking, watching the sunset and experienced surfers than for swimming with kids. In season, sea turtle hatchlings are released on the sand.',
+      },
+      {
+        q: 'When is the San Pancho market?',
+        a: 'The crafts market runs on Tuesdays from November to April at Plaza del Sol, in the center of town. Check this season’s dates on the events calendar.',
+      },
+    ],
+  },
+  'el-tuito': {
+    description: 'How to get to El Tuito from Puerto Vallarta by bus or car and what to do: raicilla, local cheese and the gateway to Mayto and Tehuamixtle beaches.',
+    faqs: [
+      {
+        q: 'How do you get to El Tuito from Puerto Vallarta?',
+        a: 'By car it’s about 50 minutes south on Highway 200, past Boca de Tomatlán and the Botanical Garden. By bus, the ones signed "El Tuito" leave from Aguacate Street in the Romantic Zone roughly every half hour to an hour and take about an hour and ten minutes.',
+      },
+      {
+        q: 'What is there to do in El Tuito?',
+        a: 'Taste raicilla from local producers, buy regional cheese, panela and bread, and stroll the main square. It’s the seat of Cabo Corrientes and the gateway to the beaches of Mayto and Tehuamixtle.',
+      },
+      {
+        q: 'Can you visit El Tuito as a day trip?',
+        a: 'Yes, it’s a half-day outing, and you can combine it with the Vallarta Botanical Garden, which is on the way. To continue to Mayto or Tehuamixtle, it’s worth staying a night.',
+      },
+    ],
+  },
+  'talpa-de-allende': {
+    description: 'How to get to Talpa de Allende from Puerto Vallarta via Mascota, by car or bus, and what to do in this Pueblo Mágico of the Virgin of the Rosary.',
+    faqs: [
+      {
+        q: 'How do you get to Talpa de Allende from Puerto Vallarta?',
+        a: 'On the mountain road through Mascota, about 125 to 135 kilometers. By car it takes around three hours with stops. By bus, the ATM line leaves from a small terminal in the Versalles neighborhood, with only a few departures a day, and takes three to four hours; the last bus back leaves Talpa in the afternoon, so check the schedule before you go.',
+      },
+      {
+        q: 'What is there to do in Talpa de Allende?',
+        a: 'Visit the basilica of Our Lady of the Rosary of Talpa, one of the most visited shrines in Mexico, buy the chicle and fruit candies and climb to the Cruz de Romero lookout. You can combine it with Mascota and San Sebastián del Oeste.',
+      },
+      {
+        q: 'Is Talpa a Pueblo Mágico?',
+        a: 'Yes. It’s one of the three Pueblos Mágicos (Magic Towns) in the mountains near Puerto Vallarta, along with Mascota and San Sebastián del Oeste.',
+      },
+      {
+        q: 'When is Talpa busiest?',
+        a: 'During Holy Week and the festivals of the Virgin, when thousands of pilgrims arrive, many on foot. For a quieter visit, go on a weekday outside those dates.',
+      },
+    ],
+  },
 };

@@ -200,6 +200,179 @@ export const DESTINATION_SEO: Record<string, DestinationSeo> = {
       },
     ],
   },
+  'zona-romantica': {
+    description: 'Qué es la Zona Romántica de Puerto Vallarta y qué hacer: Playa Los Muertos y su muelle, galerías, restaurantes, vida nocturna y lanchas a la costa sur.',
+    faqs: [
+      {
+        q: '¿Qué es la Zona Romántica de Puerto Vallarta?',
+        a: 'Es el barrio viejo de Puerto Vallarta, al sur del río Cuale: la colonia Emiliano Zapata. Tiene calles angostas con restaurantes, galerías, bares y hoteles boutique, y termina en Playa Los Muertos. Es el centro de la vida LGBT+ de la bahía.',
+      },
+      {
+        q: '¿Qué hacer en la Zona Romántica?',
+        a: 'Ver el atardecer desde el muelle de Los Muertos, recorrer las galerías y el parque Lázaro Cárdenas, cenar y salir por la calle Olas Altas y tomar en el muelle la lancha a Yelapa o Las Ánimas.',
+      },
+      {
+        q: '¿Hace falta auto para quedarse en la Zona Romántica?',
+        a: 'No. Es de los lugares más caminables de la costa: al centro y al malecón se llega a pie cruzando el río Cuale, y de aquí salen los camiones a Mismaloya, Boca de Tomatlán y El Tuito. Del aeropuerto son unos 25 minutos en taxi.',
+      },
+    ],
+  },
+  mismaloya: {
+    description: 'Dónde está Mismaloya y qué hacer: la playa de "La noche de la iguana", snorkel en Los Arcos, hoteles cercanos y cómo llegar desde Puerto Vallarta.',
+    faqs: [
+      {
+        q: '¿Dónde está Mismaloya?',
+        a: 'Es una ensenada del municipio de Puerto Vallarta, unos 12 kilómetros al sur del centro por la carretera 200 a Barra de Navidad. Ahí desemboca el río Mismaloya y enfrente están Los Arcos.',
+      },
+      {
+        q: '¿Cómo llegar a Mismaloya?',
+        a: 'En el camión con letrero "Mismaloya" o "Boca", que sale de Basilio Badillo y Constitución, en la Zona Romántica, o en taxi o Uber. Son unos 20 minutos desde el centro.',
+      },
+      {
+        q: '¿Qué hoteles hay en Mismaloya?',
+        a: 'Sobre la playa está el Barceló Puerto Vallarta, todo incluido. En la misma costa, entre Punta Negra y Mismaloya, están Garza Blanca, Hotel Mousai, Grand Park Royal y el Hilton Vallarta Riviera. Todos quedan lejos del centro: se llega en taxi o en el camión de la carretera.',
+      },
+      {
+        q: '¿Qué hacer en Mismaloya?',
+        a: 'Snorkel, buceo y kayak en Los Arcos, comer pescado en las palapas de la playa, subir río arriba a los parques de tirolesa y ver el lugar donde John Huston filmó "La noche de la iguana" en 1963.',
+      },
+    ],
+  },
+  yelapa: {
+    description: 'Cómo llegar a Yelapa desde Puerto Vallarta en panga, la cascada del pueblo, dónde dormir en cabañas y hotelitos, y qué llevar a este pueblo sin carretera.',
+    faqs: [
+      {
+        q: '¿Cómo llegar a Yelapa?',
+        a: 'Solo por mar: no hay carretera. Hay pangas colectivas desde Boca de Tomatlán (unos 30 a 45 minutos) y desde el muelle de Playa Los Muertos, en la Zona Romántica (unos 45 a 60 minutos), además de tours de día completo. Las pangas se pagan en efectivo.',
+      },
+      {
+        q: '¿Se puede dormir en Yelapa?',
+        a: 'Sí. Hay hotelitos, cabañas y casas de renta en el pueblo y frente a la playa. Quedarse una noche permite ver el pueblo sin los tours del día.',
+      },
+      {
+        q: '¿Cómo se llega a la cascada de Yelapa?',
+        a: 'Caminando desde el pueblo por un camino empedrado entre casas. Al pie hay una poza para nadar.',
+      },
+      {
+        q: '¿Qué llevar a Yelapa?',
+        a: 'Efectivo, porque casi nada acepta tarjeta, traje de baño, calzado para caminar y algo de abrigo si regresas en la tarde. Y deja espacio para el pay que venden en la playa: de coco, de nuez o de limón.',
+      },
+    ],
+  },
+  quimixto: {
+    description: 'Cómo llegar a Quimixto, el pueblo sin carretera de la costa sur: pangas desde Boca de Tomatlán, la cascada a pie o a caballo y dónde hospedarse.',
+    faqs: [
+      {
+        q: '¿Hay hoteles en Quimixto?',
+        a: 'Pocos y pequeños. Frente al mar están Amaca Beach Retreat, un hotel boutique de 15 habitaciones y dos villas, y Xinalani, un retiro de yoga y bienestar con habitaciones y casitas entre la selva y la playa. La mayoría de la gente va solo por el día.',
+      },
+      {
+        q: '¿Hay vuelos a Quimixto?',
+        a: 'No: Quimixto no tiene aeropuerto ni carretera. Se vuela a Puerto Vallarta y de ahí se toma una panga desde Boca de Tomatlán (unos 20 minutos) o un tour desde la ciudad.',
+      },
+      {
+        q: '¿Cómo se llega a la cascada de Quimixto?',
+        a: 'Está a poco más de un kilómetro y medio del pueblo. Se sube caminando por las calles empedradas y la orilla del río, o a caballo; al pie hay un restaurante y una poza para nadar.',
+      },
+    ],
+  },
+  majahuitas: {
+    description: 'Qué es Playa Majahuitas y cómo llegar: la cala de snorkel entre Quimixto y Yelapa, solo por mar, y qué pasó con el hotel Majahuitas Resort.',
+    faqs: [
+      {
+        q: '¿Sigue abierto el hotel Majahuitas Resort?',
+        a: 'No. El hotel de la cala cerró cuando la comunidad indígena dueña del terreno no le renovó el arrendamiento, según anunció el propio hotel. Hoy no hay dónde pasar la noche en Majahuitas: se visita por el día en tour o en panga.',
+      },
+      {
+        q: '¿Cómo llegar a Playa Majahuitas?',
+        a: 'Solo por mar: en panga o taxi acuático desde Boca de Tomatlán o el muelle de Playa Los Muertos, o en los tours de barco que combinan Majahuitas y Yelapa.',
+      },
+      {
+        q: '¿Qué hacer en Majahuitas?',
+        a: 'Snorkel y kayak entre rocas, pequeñas cuevas y arrecifes con peces de colores. Hay muy pocos servicios, así que lleva agua y algo de comer si vas por tu cuenta.',
+      },
+    ],
+  },
+  'lo-de-marcos': {
+    description: 'Guía de Lo de Marcos, Nayarit: hospedaje en bungalows y casas, su playa y las calas cercanas, qué hacer y cómo llegar desde Puerto Vallarta.',
+    faqs: [
+      {
+        q: '¿Dónde hospedarse en Lo de Marcos?',
+        a: 'Lo típico son los bungalows con cocina y las casas de renta, muchos a una o dos cuadras de la playa, pensados para familias y grupos. No hay hoteles grandes frente al mar; para un resort, Sayulita y Punta de Mita quedan a menos de una hora.',
+      },
+      {
+        q: '¿Qué hacer en Lo de Marcos?',
+        a: 'Pasar el día en su playa larga y tranquila, comer pescado asado a la leña en las enramadas y buscar las calas de Los Venados, entre cerros y rocas, a pocos minutos del pueblo. San Pancho y Sayulita quedan cerca para salir a cenar.',
+      },
+      {
+        q: '¿Cómo llegar a Lo de Marcos desde Puerto Vallarta?',
+        a: 'En auto es poco más de una hora por la carretera 200 hacia Tepic, unos 20 minutos después de San Pancho. En camión, las líneas que van al norte por la 200 pasan por la entrada del pueblo; pregunta en taquilla si paran en Lo de Marcos.',
+      },
+      {
+        q: '¿Lo de Marcos tiene la misma hora que Puerto Vallarta?',
+        a: 'Sí. Lo de Marcos está en el municipio de Bahía de Banderas, que usa la misma hora que Puerto Vallarta. Más al norte, en Rincón de Guayabitos, ya es una hora menos.',
+      },
+    ],
+  },
+  'san-pancho': {
+    description: 'Guía de San Pancho (San Francisco, Nayarit): cómo llegar desde Puerto Vallarta, su playa, el mercado artesanal de los martes y qué hacer.',
+    faqs: [
+      {
+        q: '¿San Pancho y San Francisco son el mismo lugar?',
+        a: 'Sí. El nombre oficial del pueblo es San Francisco, en el municipio de Bahía de Banderas, Nayarit; todos le dicen San Pancho. Está a unos 10 minutos al norte de Sayulita.',
+      },
+      {
+        q: '¿Cómo llegar a San Pancho desde Puerto Vallarta?',
+        a: 'En auto es alrededor de una hora por la carretera 200 hacia Tepic. En camión, busca los de la línea Compostela con letrero a San Pancho; se toman en la central de autobuses o cruzando el puente peatonal frente al aeropuerto, y tardan de una hora a hora y media.',
+      },
+      {
+        q: '¿Se puede nadar en la playa de San Pancho?',
+        a: 'Con cuidado: el mar rompe con fuerza cerca de la orilla, así que es mejor para caminar, ver el atardecer y para surfistas con experiencia que para nadar con niños. En temporada hay liberaciones de tortugas en la arena.',
+      },
+      {
+        q: '¿Cuándo es el mercado de San Pancho?',
+        a: 'El mercado artesanal es los martes, de noviembre a abril, en la Plaza del Sol del centro del pueblo. Revisa las fechas de esta temporada en el calendario de eventos.',
+      },
+    ],
+  },
+  'el-tuito': {
+    description: 'Cómo llegar a El Tuito desde Puerto Vallarta en camión o en auto y qué hacer: raicilla, quesos y la puerta a las playas de Mayto y Tehuamixtle.',
+    faqs: [
+      {
+        q: '¿Cómo llegar a El Tuito desde Puerto Vallarta?',
+        a: 'En auto son unos 50 minutos por la carretera 200 al sur, pasando Boca de Tomatlán y el Jardín Botánico. En camión, los de letrero "El Tuito" salen de la calle Aguacate, en la Zona Romántica, más o menos cada media hora a una hora, y tardan alrededor de una hora y diez minutos.',
+      },
+      {
+        q: '¿Qué hacer en El Tuito?',
+        a: 'Probar raicilla de productores locales, comprar quesos, panela y pan de la región y caminar su plaza. Es la cabecera de Cabo Corrientes y la puerta a las playas de Mayto y Tehuamixtle.',
+      },
+      {
+        q: '¿Se puede ir a El Tuito y regresar el mismo día?',
+        a: 'Sí, es un paseo de medio día. Se puede combinar con el Jardín Botánico de Vallarta, que queda en el camino. Para seguir a Mayto o Tehuamixtle conviene quedarse una noche.',
+      },
+    ],
+  },
+  'talpa-de-allende': {
+    description: 'Cómo llegar a Talpa de Allende desde Puerto Vallarta por Mascota, en auto o en camión, y qué hacer en este Pueblo Mágico de la Virgen del Rosario.',
+    faqs: [
+      {
+        q: '¿Cómo llegar a Talpa de Allende desde Puerto Vallarta?',
+        a: 'Por la carretera de la sierra que pasa por Mascota, unos 125 a 135 kilómetros. En auto son alrededor de tres horas con paradas. En camión, la línea ATM sale de una terminal pequeña en la colonia Versalles, con pocas salidas al día, y tarda de tres a cuatro horas; el último de regreso sale de Talpa por la tarde, así que revisa el horario antes de ir.',
+      },
+      {
+        q: '¿Qué hacer en Talpa de Allende?',
+        a: 'Visitar la basílica de Nuestra Señora del Rosario de Talpa, uno de los santuarios más visitados de México, comprar los dulces de chicle y de frutas y subir al mirador de la Cruz de Romero. Se puede combinar con Mascota y San Sebastián del Oeste.',
+      },
+      {
+        q: '¿Talpa es Pueblo Mágico?',
+        a: 'Sí. Es uno de los tres Pueblos Mágicos de la sierra cercana a Puerto Vallarta, junto con Mascota y San Sebastián del Oeste.',
+      },
+      {
+        q: '¿Cuándo hay más gente en Talpa?',
+        a: 'En Semana Santa y en las fiestas de la Virgen, cuando llegan miles de peregrinos, muchos a pie. Si buscas calma, ve entre semana fuera de esas fechas.',
+      },
+    ],
+  },
 };
 
 export function destinationSeo(slug: string, lang: Lang = 'es'): DestinationSeo | undefined {
