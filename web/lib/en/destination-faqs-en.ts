@@ -360,4 +360,97 @@ export const DESTINATION_SEO_EN: Record<string, DestinationSeo> = {
       },
     ],
   },
+  centro: {
+    description: 'Downtown Puerto Vallarta guide: how to get to the Malecón from the airport and hotels, what to see, the Church of Guadalupe and the Cuale River.',
+    faqs: [
+      {
+        q: 'How do you get to the Puerto Vallarta Malecón?',
+        a: 'From the airport it’s about 20 minutes by taxi or Uber. From Marina Vallarta and the Hotel Zone, buses heading downtown run often along Francisco Medina Ascencio Avenue, and from the Romantic Zone you can walk across the Cuale River.',
+      },
+      {
+        q: 'Is downtown Puerto Vallarta the same as "Old Town"?',
+        a: 'Not quite. In English, many people call the Romantic Zone, south of the Cuale River, Old Town. The historic downtown, with the Malecón and the Church of Guadalupe, is north of the river. They sit side by side and are easy to explore together on foot.',
+      },
+      {
+        q: 'What is there to see downtown?',
+        a: 'Walk the Malecón at sunset among its open-air sculptures, climb up to the Church of Our Lady of Guadalupe and the Cerro de La Cruz lookout, shop for crafts at the Mercado Municipal on the Cuale River and stroll Isla del Río Cuale. From December 1 to 12, pilgrimages fill the streets every evening.',
+      },
+    ],
+  },
+  'zona-hotelera': {
+    description: 'What Puerto Vallarta’s Hotel Zone is: north versus south, its beaches, the beachfront hotels and how to get downtown by bus.',
+    faqs: [
+      {
+        q: 'What is the Hotel Zone in Puerto Vallarta?',
+        a: 'It’s the stretch of beach between Marina Vallarta and downtown, along Francisco Medina Ascencio Avenue. Many of the big and all-inclusive hotels are here, such as the Sheraton Buganvilias, Fiesta Americana and Krystal, with shopping centers nearby.',
+      },
+      {
+        q: 'What is the difference between the North and South Hotel Zones?',
+        a: 'The North Hotel Zone is the one on this page: between the Marina and downtown, flat and close to the airport. The South Hotel Zone is on the other side of the city, south of the Romantic Zone along the road to Barra de Navidad as far as Mismaloya: hillside hotels with ocean views, farther from the airport.',
+      },
+      {
+        q: 'Are the Hotel Zone beaches good for swimming?',
+        a: 'Generally, yes. Playa de Oro, between the cruise terminal and the Pitillal River, almost always has gentle waves, has held Blue Flag status and offers kayaks, parasailing and jet skis. The beaches are long and open, good for sunset walks.',
+      },
+      {
+        q: 'How do you get from the Hotel Zone to downtown?',
+        a: 'On the buses heading downtown along Francisco Medina Ascencio Avenue, which run often and cost a few pesos, or by taxi or Uber in 10 to 15 minutes.',
+      },
+    ],
+  },
+  'marina-vallarta': {
+    description: 'Marina Vallarta guide: its beach and hotels, the yacht-side boardwalk, Puerto Mágico and boat tours to the Marieta Islands and whale watching.',
+    faqs: [
+      {
+        q: 'Does Marina Vallarta have a beach?',
+        a: 'Yes, on the ocean side, in front of its big hotels such as the Westin, Marriott, Velas Vallarta and Meliá. The marina boardwalk, with its restaurants, faces the yachts rather than the beach.',
+      },
+      {
+        q: 'Which boat tours leave from Marina Vallarta?',
+        a: 'Lots: to the Marieta Islands (about an hour each way), to Las Caletas, whale watching from December to March, sportfishing, sunset sails and yacht charters. Check your tour’s meeting point, since some leave from Puerto Mágico, next to the cruise terminal.',
+      },
+      {
+        q: 'How far is Marina Vallarta from the airport and downtown?',
+        a: 'It’s about 5 minutes from the airport. Downtown is about 20 minutes away by taxi or on the buses along Francisco Medina Ascencio Avenue.',
+      },
+    ],
+  },
+  'san-sebastian-del-oeste': {
+    description: 'How to get to San Sebastián del Oeste from Puerto Vallarta by car or on a tour, its altitude and weather, what to do and where to stay in this Pueblo Mágico.',
+    faqs: [
+      {
+        q: 'How do you get to San Sebastián del Oeste from Puerto Vallarta?',
+        a: 'By car it’s an hour and a half to two hours on the winding mountain road toward Mascota. Without a car, the easiest option is a full-day tour from Puerto Vallarta that includes a walk through town, a coffee farm and lunch.',
+      },
+      {
+        q: 'How high is San Sebastián del Oeste, and what’s the weather like?',
+        a: 'Nearly 1,500 meters (about 4,900 feet) above sea level, among pine and oak forest. It’s cool all year and cold on winter nights: bring a sweater even if it’s hot on the coast.',
+      },
+      {
+        q: 'What is there to do in San Sebastián del Oeste?',
+        a: 'Wander its cobblestone streets and mining-era mansions, drink high-altitude coffee from local farms, visit a hacienda and an old mine, taste raicilla and climb Cerro de la Bufa, where on clear days you can see the bay.',
+      },
+      {
+        q: 'Can you stay overnight in San Sebastián del Oeste?',
+        a: 'Yes. There are small hotels and guesthouses in town, such as the eight-room Hacienda Caudillos. Staying a night lets you see it at an easy pace and continue to Mascota the next day.',
+      },
+    ],
+  },
+  mascota: {
+    description: 'Things to do in Mascota, a Pueblo Mágico in the Jalisco mountains: the Templo de la Preciosa Sangre, the Mascota River and how to get there from Puerto Vallarta.',
+    faqs: [
+      {
+        q: 'What is there to do in Mascota?',
+        a: 'Wander the ruins of the Templo de la Preciosa Sangre, a church that was never finished and is now a garden, see the Mascota River and its basalt columns, visit the nearby reservoirs and eat on the main square, surrounded by adobe houses.',
+      },
+      {
+        q: 'How do you get to Mascota from Puerto Vallarta?',
+        a: 'By car it’s about two and a half hours on the mountain road, past the turnoff to San Sebastián del Oeste. By bus, the ATM line leaves from a small terminal in the Versalles neighborhood with only a few departures a day and continues on to Talpa.',
+      },
+      {
+        q: 'Can you visit Mascota, Talpa and San Sebastián on one trip?',
+        a: 'Yes, they are the three Pueblos Mágicos of these mountains and sit on the same road. It’s most comfortable with one or two nights: Talpa is about 40 minutes from Mascota.',
+      },
+    ],
+  },
 };

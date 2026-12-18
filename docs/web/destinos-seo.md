@@ -45,7 +45,7 @@ No se ponen precios ni horarios exactos de camión porque cambian seguido; se di
 
 **17 dic 2026, segunda tanda:** Zona Romántica, Mismaloya, Yelapa, Quimixto, Majahuitas, Lo de Marcos, San Pancho, El Tuito y Talpa de Allende, por búsquedas como "hospedaje en lo de marcos", "quimixto hoteles", "vuelos a quimixto", "hoteles en mismaloya", "donde es mismaloya", "majahuitas resort" y "el tuito jalisco como llegar". Ya son 18 de 23 destinos.
 
-Faltan: Centro y Malecón, Marina Vallarta, Zona Hotelera, San Sebastián del Oeste y Mascota.
+**17 dic 2026, tercera tanda:** Centro y Malecón, Zona Hotelera, Marina Vallarta, San Sebastián del Oeste y Mascota, por búsquedas como "malecon puerto vallarta como llegar", "puerto vallarta downtown", "zona hotelera norte / sur", "marina vallarta beach", "altura de san sebastian del oeste" y "mascota river". **Ya están los 23 destinos.** Datos de las fichas verificadas (Playa de Oro, hoteles de la Marina y de la Zona Hotelera, el tour de San Sebastián, Hacienda Caudillos, Puerto Mágico) y del camión ATM por Mascota (ver Talpa arriba). Para no afirmar lo que no se confirmó, no se nombra el letrero exacto de los camiones de la avenida ni dónde empieza la Zona Hotelera Sur.
 
 Pendiente de revisar: la entrada de Lo de Marcos en `destinations.ts` nombra las calas "Los Venados y Miramar", y la ficha de la playa dice "Los Venados y Las Minitas". Las preguntas solo mencionan Los Venados.
 

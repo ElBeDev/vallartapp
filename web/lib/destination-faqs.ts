@@ -373,6 +373,99 @@ export const DESTINATION_SEO: Record<string, DestinationSeo> = {
       },
     ],
   },
+  centro: {
+    description: 'Guía del centro de Puerto Vallarta: cómo llegar al malecón desde el aeropuerto y los hoteles, qué ver, el Templo de Guadalupe y el río Cuale.',
+    faqs: [
+      {
+        q: '¿Cómo llegar al malecón de Puerto Vallarta?',
+        a: 'Desde el aeropuerto son unos 20 minutos en taxi o Uber. Desde Marina Vallarta y la Zona Hotelera pasan seguido camiones por la avenida Francisco Medina Ascencio que van al centro, y desde la Zona Romántica se llega caminando, cruzando el río Cuale.',
+      },
+      {
+        q: '¿El centro de Puerto Vallarta es lo mismo que "Old Town"?',
+        a: 'No del todo. En inglés muchos le dicen Old Town a la Zona Romántica, al sur del río Cuale. El centro histórico, con el malecón y el Templo de Guadalupe, está al norte del río. Están pegados y se recorren juntos a pie.',
+      },
+      {
+        q: '¿Qué ver en el centro de Puerto Vallarta?',
+        a: 'Caminar el malecón al atardecer entre esculturas al aire libre, subir al Templo de Nuestra Señora de Guadalupe y al mirador del Cerro de La Cruz, comprar artesanía en el Mercado Municipal del río Cuale y pasear por la Isla del Río Cuale. Del 1 al 12 de diciembre las peregrinaciones llenan las calles cada tarde.',
+      },
+    ],
+  },
+  'zona-hotelera': {
+    description: 'Qué es la Zona Hotelera de Puerto Vallarta: la diferencia entre norte y sur, sus playas, los hoteles frente al mar y cómo ir al centro en camión.',
+    faqs: [
+      {
+        q: '¿Qué es la Zona Hotelera de Puerto Vallarta?',
+        a: 'Es la franja de playa entre Marina Vallarta y el centro, a lo largo de la avenida Francisco Medina Ascencio. Ahí están muchos de los hoteles grandes y todo incluido, como el Sheraton Buganvilias, el Fiesta Americana y el Krystal, con plazas comerciales cerca.',
+      },
+      {
+        q: '¿Cuál es la diferencia entre la Zona Hotelera Norte y la Sur?',
+        a: 'La Norte es la de esta página: entre la Marina y el centro, plana y cerca del aeropuerto. La Sur está al otro lado de la ciudad, al sur de la Zona Romántica, sobre la carretera a Barra de Navidad hasta Mismaloya: hoteles en ladera con vista al mar, más lejos del aeropuerto.',
+      },
+      {
+        q: '¿Las playas de la Zona Hotelera son buenas para nadar?',
+        a: 'En general sí. Playa de Oro, entre la Terminal Marítima y el río Pitillal, tiene olas casi siempre suaves, ha tenido Bandera Azul y ofrece kayak, parasail y motos acuáticas. Las playas son abiertas y largas, buenas para caminar al atardecer.',
+      },
+      {
+        q: '¿Cómo ir de la Zona Hotelera al centro?',
+        a: 'En los camiones de la avenida Francisco Medina Ascencio que van al centro, que pasan seguido y cuestan unos cuantos pesos, o en taxi o Uber en 10 a 15 minutos.',
+      },
+    ],
+  },
+  'marina-vallarta': {
+    description: 'Guía de Marina Vallarta: su playa y sus hoteles, el malecón de los yates, Puerto Mágico y los tours en barco a las Marietas y a ver ballenas.',
+    faqs: [
+      {
+        q: '¿Marina Vallarta tiene playa?',
+        a: 'Sí, del lado del mar, frente a sus hoteles grandes, como el Westin, el Marriott, Velas Vallarta y el Meliá. El malecón de la marina, con sus restaurantes, da a los yates y no a la playa.',
+      },
+      {
+        q: '¿Qué tours en barco salen de Marina Vallarta?',
+        a: 'Muchos: a las Islas Marietas (alrededor de una hora de trayecto), a Las Caletas, de avistamiento de ballenas de diciembre a marzo, de pesca deportiva, veleros al atardecer y renta de yates. Revisa el punto de salida de tu tour, porque algunos salen de Puerto Mágico, junto a la Terminal Marítima.',
+      },
+      {
+        q: '¿Qué tan lejos está Marina Vallarta del aeropuerto y del centro?',
+        a: 'Está a unos 5 minutos del aeropuerto. Al centro son unos 20 minutos en taxi o en los camiones de la avenida Francisco Medina Ascencio.',
+      },
+    ],
+  },
+  'san-sebastian-del-oeste': {
+    description: 'Cómo llegar a San Sebastián del Oeste desde Puerto Vallarta en auto o en tour, su altura y clima, qué hacer y dónde dormir en este Pueblo Mágico.',
+    faqs: [
+      {
+        q: '¿Cómo llegar a San Sebastián del Oeste desde Puerto Vallarta?',
+        a: 'En auto son de hora y media a dos horas por la carretera a Mascota, de montaña y con curvas. Sin auto, lo más práctico es un tour de día completo desde Puerto Vallarta, que incluye el recorrido por el pueblo, una finca de café y comida.',
+      },
+      {
+        q: '¿A qué altura está San Sebastián del Oeste y qué clima hace?',
+        a: 'A casi 1,500 metros sobre el nivel del mar, entre bosque de pino y encino. Hace fresco todo el año y frío en las noches de invierno: lleva suéter aunque en la costa haga calor.',
+      },
+      {
+        q: '¿Qué hacer en San Sebastián del Oeste?',
+        a: 'Recorrer sus calles empedradas y casonas de la época minera, tomar café de altura de las fincas locales, visitar una hacienda y una mina antigua, probar raicilla y subir al Cerro de la Bufa, desde donde en días claros se ve la bahía.',
+      },
+      {
+        q: '¿Se puede dormir en San Sebastián del Oeste?',
+        a: 'Sí. Hay hoteles pequeños y casas de huéspedes en el pueblo, como Hacienda Caudillos, de ocho habitaciones. Quedarse una noche permite verlo sin prisa y combinarlo con Mascota al día siguiente.',
+      },
+    ],
+  },
+  mascota: {
+    description: 'Qué hacer en Mascota, Pueblo Mágico de la sierra de Jalisco: el Templo de la Preciosa Sangre, el río Mascota y cómo llegar desde Puerto Vallarta.',
+    faqs: [
+      {
+        q: '¿Qué hacer en Mascota?',
+        a: 'Pasear entre las ruinas del Templo de la Preciosa Sangre, que nunca se terminó y hoy es jardín, conocer el río Mascota y sus columnas de basalto, recorrer las presas de los alrededores y comer en la plaza de armas, rodeada de casas de adobe.',
+      },
+      {
+        q: '¿Cómo llegar a Mascota desde Puerto Vallarta?',
+        a: 'En auto son unas dos horas y media por la carretera de la sierra, pasando por el entronque a San Sebastián del Oeste. En camión, la línea ATM sale de una terminal pequeña en la colonia Versalles con pocas salidas al día y sigue hasta Talpa.',
+      },
+      {
+        q: '¿Se pueden visitar Mascota, Talpa y San Sebastián en un viaje?',
+        a: 'Sí, son los tres Pueblos Mágicos de esa sierra y quedan en la misma carretera. Lo cómodo es dormir una o dos noches: Talpa está a unos 40 minutos de Mascota.',
+      },
+    ],
+  },
 };
 
 export function destinationSeo(slug: string, lang: Lang = 'es'): DestinationSeo | undefined {
