@@ -132,7 +132,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Exhibition_at_Galer%C3%ADa_Omar_Alonso%2C_Puerto_Vallarta.png",
+        "author": "XaweryWolskiStudio",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exhibition_at_Galer%C3%ADa_Omar_Alonso,_Puerto_Vallarta.png"
+      }
+    ],
     "links": {},
     "sources": [
       "https://galeriaomaralonso.com/ (sitio oficial, © 2026: Leona Vicario 249, Centro, C.P. 48300; tel. +52 (322) 222 5587; fundada en 1995; arte histórico y contemporáneo de México; Instagram galeriaomaralonso)",
@@ -143,7 +150,7 @@
       "coordenadas: el nodo de OSM 'Galeria Omar ALonso' (2082829036) no cae en Leona Vicario 249; no se usa"
     ],
     "verified_at": null,
-    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo, confirma la dirección. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Etiquetas propuestas: 'galería de arte', 'fotografía', 'art walk'."
+    "notes": "Corroborado en el navegador el 9 dic 2026: Instagram oficial activo, confirma la dirección. — Notas de la investigación: 9 dic 2026: investigada, sin verificar. Etiquetas propuestas: 'galería de arte', 'fotografía', 'art walk'. — 17 dic 2026: foto de Wikimedia Commons revisada a ojo: sala de exposición de la galería, 2015 (Commons)."
   },
   {
     "slug": "galeria-de-ollas",

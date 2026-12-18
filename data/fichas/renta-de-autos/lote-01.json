@@ -223,7 +223,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mita-carts-negocio.jpg",
+        "author": "Mita Carts",
+        "license": "© Mita Carts (foto publicada en su sitio oficial)",
+        "source": "https://www.mitacarts.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.mitacarts.com/ (sitio oficial: dirección, teléfono, WhatsApp, Instagram y Facebook; renta, venta, refacciones y taller; © 2026)",
@@ -232,6 +239,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: punto de la Av. Las Redes en OSM (la dirección es s/n) / Instagram y Facebook: confirmar actividad 2025–2026 / price_range 3 estimado (tarifas solo a pedido) / Yalku Tours (la propuesta de la auditoría) no se usó: solo aparece en Expedia y Travelocity, sin sitio ni oficina, y en Yumping figura en Playa del Carmen"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas: punto de la Av. Las Redes en OSM (la dirección es s/n) / Instagram y Facebook: confirmar actividad 2025–2026 / price_range 3 estimado (tarifas solo a pedido) / Yalku Tours (la propuesta de la auditoría) no se usó: solo aparece en Expedia y Travelocity, sin sitio ni oficina, y en Yumping figura en Playa del Carmen — 17 dic 2026: foto de su sitio oficial (sus carritos de golf junto al mar), revisada a ojo; si el negocio lo pide, se quita."
   }
 ]

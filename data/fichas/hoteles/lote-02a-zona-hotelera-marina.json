@@ -22,7 +22,14 @@
       "pet friendly"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "sheraton-buganvilias-puerto-vallarta-negocio.jpg",
+        "author": "Sheraton Buganvilias Puerto Vallarta",
+        "license": "© Sheraton Buganvilias Puerto Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrsi-sheraton-buganvilias-puerto-vallarta/overview/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/sheraton-buganvillas-resort-convention-center.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Sheraton-Buganvilias-Resort-Convention-Center.h24197.Hotel-Information",
@@ -39,7 +46,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador; el slug dice 'buganvillas' con doble l) / expedia: URL armada con el id h24197 de expedia.co.uk; no se pudo abrir / hotelscom: no se pudo abrir / mascotas: un buscador citó a marriott.com (una mascota por cuarto, hasta 18 kg); confirmar en el sitio / instagram y facebook: el sitio de Marriott tiene íconos de redes, pero no se pudo ver la cuenta / spa: no se confirmó si tiene spa propio (por eso no lleva 'con spa')"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (la URL salió en el buscador; el slug dice 'buganvillas' con doble l) / expedia: URL armada con el id h24197 de expedia.co.uk; no se pudo abrir / hotelscom: no se pudo abrir / mascotas: un buscador citó a marriott.com (una mascota por cuarto, hasta 18 kg); confirmar en el sitio / instagram y facebook: el sitio de Marriott tiene íconos de redes, pero no se pudo ver la cuenta / spa: no se confirmó si tiene spa propio (por eso no lleva 'con spa') — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel, la alberca y la playa), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
   },
   {
     "slug": "fiesta-americana-puerto-vallarta",
@@ -358,7 +365,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "marriott-puerto-vallarta-negocio.jpg",
+        "author": "Marriott Playa Vallarta",
+        "license": "© Marriott Playa Vallarta (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrmi-marriott-playa-vallarta-an-all-inclusive-resort/overview/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/marriott-casamagna-puerto-vallarta-resort.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Marriott-Puerto-Vallarta-Resort-Spa.h26471.Hotel-Information",
@@ -376,7 +390,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: marriott.com ya lo vende como 'Marriott Playa Vallarta, an All-Inclusive Resort' (código PVRMI) con la dirección y el teléfono del Marriott Puerto Vallarta Resort & Spa (PVRMX); un buscador decía que el todo incluido llegaba en 2027. Confirmar el nombre vigente y que ya reabrió (por eso el slug es neutro) / coordenadas: el edificio de OSM no tiene nombre; está entre el Meliá y Velas Vallarta, que es donde queda el Marriott. Confirmar en el mapa / booking: no se pudo abrir (slug viejo con 'casamagna'); ver si muestra el nombre nuevo / expedia y hotelscom: ids de la ficha vieja; ver si hay ficha nueva del todo incluido / spa: el nombre Ohtli Spa sale de las preguntas frecuentes de marriott.com vistas en un buscador / instagram y facebook: no se encontraron"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: nombre: marriott.com ya lo vende como 'Marriott Playa Vallarta, an All-Inclusive Resort' (código PVRMI) con la dirección y el teléfono del Marriott Puerto Vallarta Resort & Spa (PVRMX); un buscador decía que el todo incluido llegaba en 2027. Confirmar el nombre vigente y que ya reabrió (por eso el slug es neutro) / coordenadas: el edificio de OSM no tiene nombre; está entre el Meliá y Velas Vallarta, que es donde queda el Marriott. Confirmar en el mapa / booking: no se pudo abrir (slug viejo con 'casamagna'); ver si muestra el nombre nuevo / expedia y hotelscom: ids de la ficha vieja; ver si hay ficha nueva del todo incluido / spa: el nombre Ohtli Spa sale de las preguntas frecuentes de marriott.com vistas en un buscador / instagram y facebook: no se encontraron — 17 dic 2026: foto de su sitio oficial (el hotel, las albercas y la playa al atardecer), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
   },
   {
     "slug": "casa-velas",
@@ -601,7 +615,14 @@
       "vista a la bahía"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hilton-vallarta-riviera-negocio.jpg",
+        "author": "Hilton Vallarta Riviera",
+        "license": "© Hilton Vallarta Riviera (foto publicada en su sitio oficial)",
+        "source": "https://www.hilton.com/en/hotels/pvrpahh-hilton-vallarta-riviera-all-inclusive-resort/gallery/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/hilton-vallarta-riviera-all-inclusive-resort.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hilton-Vallarta-Riviera-All-Inclusive-Resort-Puerto-Vallarta.h11547659.Hotel-Information",
@@ -619,7 +640,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio y teléfono: hilton.com bloquea la lectura (403); el teléfono sale de directorios de reuniones (el de la ficha vieja, 322 176 3100, no apareció en ninguna fuente) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h11547659; no se pudo abrir / hotelscom: no se pudo abrir / zona: mismaloya por la regla de LEEME; queda entre Conchas Chinas y Punta Negra (duda 5 de la auditoría) / solo adultos o familiar: cuando era Grand Fiesta Americana era solo adultos; no se confirmó si Hilton recibe niños / instagram: la ficha vieja decía @hiltonvallarta, sin confirmar"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: sitio y teléfono: hilton.com bloquea la lectura (403); el teléfono sale de directorios de reuniones (el de la ficha vieja, 322 176 3100, no apareció en ninguna fuente) / booking: no se pudo abrir (la URL salió en el buscador) / expedia: URL armada con el id h11547659; no se pudo abrir / hotelscom: no se pudo abrir / zona: mismaloya por la regla de LEEME; queda entre Conchas Chinas y Punta Negra (duda 5 de la auditoría) / solo adultos o familiar: cuando era Grand Fiesta Americana era solo adultos; no se confirmó si Hilton recibe niños / instagram: la ficha vieja decía @hiltonvallarta, sin confirmar — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel y la playa al atardecer, de su galería), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
   },
   {
     "slug": "hotel-rosita",

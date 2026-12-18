@@ -21,7 +21,14 @@
       "faciales"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "metamorfosis-day-spa-negocio.jpg",
+        "author": "Metamorfosis Day Spa",
+        "license": "© Metamorfosis Day Spa (foto publicada en su sitio oficial)",
+        "source": "https://metamorfosisdayspa.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://metamorfosisdayspa.com/ (sitio oficial: dirección 'Francisca Rodriguez # 159, a cuadra y media del muelle de Los Muertos', teléfono 322 214 8299, 'since 1996', servicios: masaje de la casa, faciales, mani y pedi para mujeres y hombres; © 2024 e imágenes subidas en 2025)",
@@ -32,7 +39,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas estimadas sobre la calle en OSM (no hay punto del negocio ni números de casa): ubicar el local / redes: el sitio no enlaza Instagram ni Facebook; buscar si tiene cuentas activas / otros directorios (Fresha, hoteles.com) dan otras direcciones (Juárez 778, Centro) y teléfonos (322 222 6162, 322 221 0176): confirmar que solo opera en Francisca Rodríguez 159"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas estimadas sobre la calle en OSM (no hay punto del negocio ni números de casa): ubicar el local / redes: el sitio no enlaza Instagram ni Facebook; buscar si tiene cuentas activas / otros directorios (Fresha, hoteles.com) dan otras direcciones (Juárez 778, Centro) y teléfonos (322 222 6162, 322 221 0176): confirmar que solo opera en Francisca Rodríguez 159 — 17 dic 2026: foto de su sitio oficial (recepción del spa), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "hamam-turkish-bath-y-spa",
@@ -56,7 +63,14 @@
       "lgbt+"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hamam-turkish-bath-y-spa-negocio.jpg",
+        "author": "Hamam Turkish Bath & Spa",
+        "license": "© Hamam Turkish Bath & Spa (foto publicada en su sitio oficial)",
+        "source": "https://www.hamampv.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.hamampv.com/ (sitio oficial: 'Calle Lázaro Cárdenas 240A, Zona Romántica', tel. y WhatsApp 322 214 4827, Instagram @hamamspapv y Facebook hamampv; terapeutas formados en Estambul, dos salas de hamam, regadera Vichy, sesiones privadas solo hombres, solo mujeres, parejas o grupos; © 2026)",
@@ -66,7 +80,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas estimadas sobre la calle en OSM (cuadra del 200 entre Pino Suárez e Ignacio L. Vallarta): ubicar el local / is_lgbt_friendly: se puso por anunciarse y salir reseñado en Out & About PV (guía LGBT+); el sitio no lo dice explícitamente / Instagram y Facebook: confirmar actividad reciente"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: coordenadas estimadas sobre la calle en OSM (cuadra del 200 entre Pino Suárez e Ignacio L. Vallarta): ubicar el local / is_lgbt_friendly: se puso por anunciarse y salir reseñado en Out & About PV (guía LGBT+); el sitio no lo dice explícitamente / Instagram y Facebook: confirmar actividad reciente — 17 dic 2026: foto de su sitio oficial (el baño de vapor con sus aceites y exfoliantes), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "terra-noble",

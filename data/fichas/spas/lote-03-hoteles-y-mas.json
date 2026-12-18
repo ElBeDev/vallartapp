@@ -21,7 +21,14 @@
       "faciales"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/c/cb/Hotel_Casa_Velas%2C_Puerto_Vallarta%2C_Jalisco_%2822887349197%29.jpg",
+        "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hotel_Casa_Velas,_Puerto_Vallarta,_Jalisco_(22887349197).jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.hotelcasavelas.com/amp/spa (sitio oficial: 'ABJA Spa', 'full-service day spa', circuito de hidroterapia, tel. 322 226 6692, spareservationscv@velasresorts.com; no dice si acepta a no huéspedes)",
@@ -31,7 +38,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: el sitio se llama 'day spa' pero no dice que reciba a no huéspedes; el pase solo está en ResortPass. Casa Velas es solo adultos. Se queda dentro de la ficha del hotel hasta confirmarlo."
+    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: el sitio se llama 'day spa' pero no dice que reciba a no huéspedes; el pase solo está en ResortPass. Casa Velas es solo adultos. Se queda dentro de la ficha del hotel hasta confirmarlo. — 17 dic 2026: foto de Wikimedia Commons revisada a ojo: alberca y playa del hotel Casa Velas, donde está el spa (Commons, Comisión Mexicana de Filmaciones)."
   },
   {
     "slug": "vitamar-spa-hyatt-ziva",
@@ -54,7 +61,14 @@
       "masajes"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/8/85/Hyatt_Ziva_Puerto_Vallarta.jpg",
+        "author": "Jozie",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyatt_Ziva_Puerto_Vallarta.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.hyatt.com/en-US/spas/vitamar-spa-and-fitness/treatments (WebFetch: 403; en el buscador no dice nada de no huéspedes)",
@@ -63,7 +77,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: solo ResortPass vende el acceso; Hyatt no dice que reciba a no huéspedes. Zona 'zonaRomantica' como la ficha del hotel. Coordenadas y Booking copiados de hoteles/."
+    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: solo ResortPass vende el acceso; Hyatt no dice que reciba a no huéspedes. Zona 'zonaRomantica' como la ficha del hotel. Coordenadas y Booking copiados de hoteles/. — 17 dic 2026: foto de Wikimedia Commons revisada a ojo: jardín y playa del Hyatt Ziva Puerto Vallarta, donde está el spa (Commons)."
   },
   {
     "slug": "ohtli-spa-marriott-puerto-vallarta",
@@ -86,7 +100,14 @@
       "masajes"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "ohtli-spa-marriott-puerto-vallarta-negocio.jpg",
+        "author": "Ohtli Spa (Marriott Puerto Vallarta Resort & Spa)",
+        "license": "© Ohtli Spa (Marriott Puerto Vallarta Resort & Spa) (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/experiences"
+      }
+    ],
     "links": {},
     "sources": [
       "https://spaandbeautytoday.com/articles/spa-profile-ohtli-spa-at-marriott-puerto-vallarta-resort-spa-blends-rich-traditions-inspired-by-huichol-culture-with-mexicos-natural-ingredients-for-luxurious-wellness-experiences (revista del ramo: dice que está abierto a huéspedes y visitantes; sin fecha visible)",
@@ -95,7 +116,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: una revista del ramo dice que recibe visitantes, pero no la página oficial de Marriott. El hotel no está en los lotes de hoteles (hay 'Marriott Playa Vallarta': comprobar si es el mismo). Dirección y teléfono sin confirmar en fuente oficial. Coordenadas: las de la ficha del hotel (marriott-puerto-vallarta, hoteles/lote-02a)."
+    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: una revista del ramo dice que recibe visitantes, pero no la página oficial de Marriott. El hotel no está en los lotes de hoteles (hay 'Marriott Playa Vallarta': comprobar si es el mismo). Dirección y teléfono sin confirmar en fuente oficial. Coordenadas: las de la ficha del hotel (marriott-puerto-vallarta, hoteles/lote-02a). — 17 dic 2026: foto de su sitio oficial (el hotel Marriott Puerto Vallarta al atardecer, donde está el spa), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "la-joya-sayulita-spa",
@@ -160,7 +181,14 @@
       "temazcal"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "st-regis-spa-punta-mita-negocio.jpg",
+        "author": "The St. Regis Spa (antes Remède Spa)",
+        "license": "© The St. Regis Spa (antes Remède Spa) (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/spa"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/spa (página oficial: 'An appointment is required', 'Online reservations are not available'; temazcal, alberca de inmersión, vapor; no dice nada de no huéspedes)",
@@ -169,7 +197,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-09",
-    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: ya no se llama Remède Spa sino 'The St. Regis Spa'. El sitio oficial no dice que acepte a no huéspedes; solo ResortPass lo vendió por temporada. Se queda dentro de la ficha del hotel."
+    "notes": "9 dic 2026: entra como ficha aparte por decisión del dueño de la guía: recibe a gente que no se hospeda, según ResortPass (comprobado en el navegador); el sitio del hotel no lo dice. Sin enlace de Booking (solo hoteles). — 9 dic 2026, fuera de la carga: ya no se llama Remède Spa sino 'The St. Regis Spa'. El sitio oficial no dice que acepte a no huéspedes; solo ResortPass lo vendió por temporada. Se queda dentro de la ficha del hotel. — 17 dic 2026: foto de su sitio oficial (vista aérea del St. Regis Punta Mita, donde está el spa), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "nayarit-wild",
@@ -192,7 +220,14 @@
       "temazcal"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "nayarit-wild-negocio.jpg",
+        "author": "Nayarit Wild",
+        "license": "© Nayarit Wild (foto publicada en su sitio oficial)",
+        "source": "https://nayaritwild.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://nayaritwild.com/contact-us (sitio oficial, © 2026: San Pancho, WhatsApp +52 55 3018 6966, nayaritwildmexico@gmail.com; temazcal, 'Plant Medicine Ceremony', retiros, bodas espirituales, tours)",
@@ -202,7 +237,7 @@
       "coordenadas: el sitio no da la dirección del temazcal en San Pancho"
     ],
     "verified_at": null,
-    "notes": "9 dic 2026: entra por decisión del dueño de la guía. La descripción habla solo del temazcal y los retiros; no menciona las ceremonias de plantas medicinales que también ofrece. Instagram activo (dic 2026). — 9 dic 2026, fuera de la carga: ofrece 'ceremonias de medicina de plantas' (sin decir cuáles) junto al temazcal; no da dirección ni detalles del temazcal ni está en plataformas. Necesita decisión del dueño antes de entrar."
+    "notes": "9 dic 2026: entra por decisión del dueño de la guía. La descripción habla solo del temazcal y los retiros; no menciona las ceremonias de plantas medicinales que también ofrece. Instagram activo (dic 2026). — 9 dic 2026, fuera de la carga: ofrece 'ceremonias de medicina de plantas' (sin decir cuáles) junto al temazcal; no da dirección ni detalles del temazcal ni está en plataformas. Necesita decisión del dueño antes de entrar. — 17 dic 2026: foto de su sitio oficial (tambor de ceremonia con las manos de los participantes), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "acqua-spa-for-men",

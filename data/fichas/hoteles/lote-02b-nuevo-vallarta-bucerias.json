@@ -419,7 +419,14 @@
       "económico"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-villa-varadero-negocio.jpg",
+        "author": "Hotel Villa Varadero",
+        "license": "© Hotel Villa Varadero (foto publicada en su sitio oficial)",
+        "source": "https://www.hotelvillavaradero.com/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/villa-varadero.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Villa-Varadero.h73268.Hotel-Information",
@@ -434,7 +441,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio también da +52 322 320 1039 (WhatsApp) y un número de reservaciones +52 461 613 0466 / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (Booking bloquea a los scripts); confirmar en el navegador que es este hotel y que se puede reservar / expedia y hoteles.com: no se pudieron abrir (responden 429); ids tomados del buscador / teléfono: el sitio también da +52 322 320 1039 (WhatsApp) y un número de reservaciones +52 461 613 0466 / redes: no se abrieron para ver si tienen publicaciones de 2025–2026 / fotos: no hay en Commons — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel y sus palapas en la playa), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "grand-decameron-complex-bucerias",

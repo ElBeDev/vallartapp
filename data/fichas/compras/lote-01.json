@@ -57,7 +57,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/March_2023_in_Puerto_Vallarta%2C_Jalisco_-_106.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:March_2023_in_Puerto_Vallarta,_Jalisco_-_106.jpg"
+      }
+    ],
     "links": {},
     "sources": [
       "https://www.vallartalifestyles.com/cuale-river-island-handicraft-market-tradition-and-creativity-surrounded-by-tropical-vegetation (7 may 2025: puestos repartidos en la isla, puentes peatonales, qué se vende, artesanos que personalizan piezas)",
@@ -67,7 +74,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Mercado público en la isla del río Cuale: existe en OpenStreetMap. Quedó sin confirmar: nombre: en OSM sale como 'Mercado de Pulgas Isla Cuale' y en la prensa como 'Cuale River Island Handicraft Market'; no tiene nombre oficial ni administración publicada / zona: la isla está entre el Centro y la Zona Romántica (OSM le pone C.P. 48380); se dejó en centro / sin sitio, teléfono ni redes oficiales / sin foto de Commons que muestre los puestos (solo hay fotos de los puentes y la isla)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Mercado público en la isla del río Cuale: existe en OpenStreetMap. Quedó sin confirmar: nombre: en OSM sale como 'Mercado de Pulgas Isla Cuale' y en la prensa como 'Cuale River Island Handicraft Market'; no tiene nombre oficial ni administración publicada / zona: la isla está entre el Centro y la Zona Romántica (OSM le pone C.P. 48380); se dejó en centro / sin sitio, teléfono ni redes oficiales / sin foto de Commons que muestre los puestos (solo hay fotos de los puentes y la isla) — 17 dic 2026: foto de Wikimedia Commons revisada a ojo: fuente de la Isla del Río Cuale con los puestos de artesanía detrás (Commons, categoría Isla Cuale)."
   },
   {
     "slug": "olas-altas-farmers-market",
@@ -355,7 +362,14 @@
     "operator": null,
     "tags": [],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "art-vallarta-negocio.jpg",
+        "author": "Art VallARTa",
+        "license": "© Art VallARTa (foto publicada en su sitio oficial)",
+        "source": "https://www.artvallarta.com"
+      }
+    ],
     "links": {},
     "sources": [
       "https://artvallarta.com/ (sitio oficial: Calle Pilitas 213, Zona Romántica; +52 322 222 1126; galería de artistas locales, estudios, clases, tienda de materiales, ARTe VallARTa Museo; eventos publicados en 2026; Instagram @artvallarta y Facebook artvallarta)",
@@ -364,6 +378,6 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: actividad reciente de Instagram y Facebook / el sitio menciona otra sede, Arte VallARTa Remance (G. Prieto 164, El Remance): no se incluyó"
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: actividad reciente de Instagram y Facebook / el sitio menciona otra sede, Arte VallARTa Remance (G. Prieto 164, El Remance): no se incluyó — 17 dic 2026: foto de su sitio oficial (sala de la galería (recortada la marca de agua)), revisada a ojo; si el negocio lo pide, se quita."
   }
 ]

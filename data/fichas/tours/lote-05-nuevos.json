@@ -382,12 +382,19 @@
       "comida"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "crucero-al-atardecer-en-yate-vallarta-yacht-rentals-negocio.jpg",
+        "author": "Crucero al atardecer en yate — Vallarta Yacht Rentals",
+        "license": "© Crucero al atardecer en yate — Vallarta Yacht Rentals (foto publicada en su sitio oficial)",
+        "source": "https://vallartayachtrentals.com/"
+      }
+    ],
     "links": {
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/LGBTQ-Luxury-Sunset-Cruise-in-Puerto-Vallarta/d630-382051P6",
       "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-paseo-en-barco-gay-al-atardecer-con-barra-libre-t1079240/"
     },
-    "notes": "Corroborado en el navegador el 9 dic 2026: Viator y GetYourGuide confirman el operador; es salida compartida (máximo 15), por eso va en Activities. Las coordenadas son de la calle Mástil (OSM), donde está su oficina. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Paseo COMPARTIDO (se paga por lugar), por eso va en Activities y no en Yacht Rentals, según la decisión del dueño del 9 dic 2026. Mismo operador que la ficha vallarta-yacht-rentals. El sitio oficial vende 'Shared LGBT+ Luxury Sunset Cruise' y 'Luxury Sunset Cruise (group)', los dos en el Escándalo. Los enlaces de plataforma encontrados son de la salida LGBT+: Viator 382051P6 ('Gay Luxury Sunset Cruise with Premium Open Bar', del mismo proveedor que el charter privado 382051P3) y GetYourGuide t1079240 ('Gay Sunset Cruise with Open Bar', slug en italiano tal como salió en el buscador). Si se prefiere la salida abierta a todos, buscar su página en las plataformas. Etiquetas: el vocabulario de tours no tiene 'lgbt+'; va en is_lgbt_friendly.",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Viator y GetYourGuide confirman el operador; es salida compartida (máximo 15), por eso va en Activities. Las coordenadas son de la calle Mástil (OSM), donde está su oficina. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Paseo COMPARTIDO (se paga por lugar), por eso va en Activities y no en Yacht Rentals, según la decisión del dueño del 9 dic 2026. Mismo operador que la ficha vallarta-yacht-rentals. El sitio oficial vende 'Shared LGBT+ Luxury Sunset Cruise' y 'Luxury Sunset Cruise (group)', los dos en el Escándalo. Los enlaces de plataforma encontrados son de la salida LGBT+: Viator 382051P6 ('Gay Luxury Sunset Cruise with Premium Open Bar', del mismo proveedor que el charter privado 382051P3) y GetYourGuide t1079240 ('Gay Sunset Cruise with Open Bar', slug en italiano tal como salió en el buscador). Si se prefiere la salida abierta a todos, buscar su página en las plataformas. Etiquetas: el vocabulario de tours no tiene 'lgbt+'; va en is_lgbt_friendly. — 17 dic 2026: foto de su sitio oficial (el yate navegando en la bahía), revisada a ojo; si el negocio lo pide, se quita.",
     "sources": [
       "https://vallartayachtrentals.com/ (sitio oficial: 'Shared LGBT+ Luxury Sunset Cruise' y 'Luxury Sunset Cruise (group)' en el Escándalo, © 2026)",
       "WebSearch (viator.com): d630-382051P6 'Puerto Vallarta: Gay Luxury Sunset Cruise with Premium Open Bar 2026'",

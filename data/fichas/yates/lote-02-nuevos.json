@@ -24,12 +24,19 @@
       "medio día"
     ],
     "is_lgbt_friendly": true,
-    "photos": [],
+    "photos": [
+      {
+        "file": "vallarta-yacht-rentals-negocio.jpg",
+        "author": "Vallarta Yacht Rentals",
+        "license": "© Vallarta Yacht Rentals (foto publicada en su sitio oficial)",
+        "source": "https://vallartayachtrentals.com/"
+      }
+    ],
     "links": {
       "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-alquiler-de-yate-privado-hasta-12-personas-t702193/",
       "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Sunset-Cruise-Aboard-a-Luxury-Yacht/d630-382051P3"
     },
-    "notes": "Corroborado en el navegador el 9 dic 2026: Facebook e Instagram oficiales activos; el teléfono y el WhatsApp salen de su Facebook. Viator (privado al atardecer) y GetYourGuide (renta privada hasta 12) confirmados. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Evidencia 2026: el sitio dice 'Copyright 2026', tiene imágenes subidas en 2026/06–2026/12 y su widget de reseñas de Google muestra reseñas de 'hace 7 días' y 'hace 2 semanas' (diciembre de 2026). Teléfono: es el número del botón de WhatsApp del sitio oficial (no aparece escrito en la página). is_lgbt_friendly: el propio sitio vende un 'Shared LGBT+ Luxury Sunset Cruise'. GetYourGuide t702193: el buscador lo da como el Sea Ray de 48' de Vallarta Yacht Rentals ('Private Yacht Charter (up to 12 guests)'). Viator 382051P3: 'Puerto Vallarta: Private Luxury Yacht Sunset Cruise with Open Bar'; el proveedor 382051 también vende el crucero LGBTQ (382051P6), que es del Escándalo. No se encontró en Viator un charter privado de día de este proveedor (solo el de atardecer); si existe, cambiar el enlace. El crucero compartido al atardecer va aparte en Activities.",
+    "notes": "Corroborado en el navegador el 9 dic 2026: Facebook e Instagram oficiales activos; el teléfono y el WhatsApp salen de su Facebook. Viator (privado al atardecer) y GetYourGuide (renta privada hasta 12) confirmados. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Evidencia 2026: el sitio dice 'Copyright 2026', tiene imágenes subidas en 2026/06–2026/12 y su widget de reseñas de Google muestra reseñas de 'hace 7 días' y 'hace 2 semanas' (diciembre de 2026). Teléfono: es el número del botón de WhatsApp del sitio oficial (no aparece escrito en la página). is_lgbt_friendly: el propio sitio vende un 'Shared LGBT+ Luxury Sunset Cruise'. GetYourGuide t702193: el buscador lo da como el Sea Ray de 48' de Vallarta Yacht Rentals ('Private Yacht Charter (up to 12 guests)'). Viator 382051P3: 'Puerto Vallarta: Private Luxury Yacht Sunset Cruise with Open Bar'; el proveedor 382051 también vende el crucero LGBTQ (382051P6), que es del Escándalo. No se encontró en Viator un charter privado de día de este proveedor (solo el de atardecer); si existe, cambiar el enlace. El crucero compartido al atardecer va aparte en Activities. — 17 dic 2026: foto de su sitio oficial (el yate navegando en la bahía), revisada a ojo; si el negocio lo pide, se quita.",
     "sources": [
       "https://vallartayachtrentals.com/ (sitio oficial: flota, experiencias privadas, crucero compartido y LGBT+, reseñas de Google recientes, © 2026, WhatsApp +52 322 199 7709 en el botón de chat; JSON-LD: Mástil 11, 48354, info@vallartayachtrentals.com, Facebook)",
       "https://vallartayachtrentals.com/contact/ (contacto)",
@@ -157,9 +164,16 @@
       "día completo"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "punta-mita-fishing-negocio.jpg",
+        "author": "Punta Mita Fishing",
+        "license": "© Punta Mita Fishing (foto publicada en su sitio oficial)",
+        "source": "https://www.puntamitafishing.com/"
+      }
+    ],
     "links": {},
-    "notes": "Corroborado en el navegador el 9 dic 2026: El sitio abre (© 2026) y confirma la base en la marina de La Cruz. No publica teléfono ni redes: la ficha solo lleva el sitio. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Sin plataforma de afiliado encontrada (GetYourGuide, Viator, Civitatis). Evidencia 2026: el sitio dice 'Copyright © 2026' y tiene imágenes subidas en 2026/09 y 2026/10 (el barco parece llamarse La Cazadora, por el video). Contacto: solo formulario y info@puntamitafishing.com; el sitio no publica teléfono, WhatsApp ni redes. Las páginas internas (/vessel/, /excursions/) bloquean a los scripts (Cloudflare). Pese al nombre, sale de La Cruz, no de Punta de Mita; no confundir con Fishing Punta Mita (capitán Jaciel, pangas desde Punta de Mita). En FishingBooker/Captain Experiences hay un 'Punta Mita Fishing 38 Sportfisher' con salida de La Cruz: puede ser otro barco.",
+    "notes": "Corroborado en el navegador el 9 dic 2026: El sitio abre (© 2026) y confirma la base en la marina de La Cruz. No publica teléfono ni redes: la ficha solo lleva el sitio. — Notas de la investigación: Investigado el 9 dic 2026 (sin navegador). Sin plataforma de afiliado encontrada (GetYourGuide, Viator, Civitatis). Evidencia 2026: el sitio dice 'Copyright © 2026' y tiene imágenes subidas en 2026/09 y 2026/10 (el barco parece llamarse La Cazadora, por el video). Contacto: solo formulario y info@puntamitafishing.com; el sitio no publica teléfono, WhatsApp ni redes. Las páginas internas (/vessel/, /excursions/) bloquean a los scripts (Cloudflare). Pese al nombre, sale de La Cruz, no de Punta de Mita; no confundir con Fishing Punta Mita (capitán Jaciel, pangas desde Punta de Mita). En FishingBooker/Captain Experiences hay un 'Punta Mita Fishing 38 Sportfisher' con salida de La Cruz: puede ser otro barco. — 17 dic 2026: foto de su sitio oficial (su lancha frente a Punta de Mita (recortado el título)), revisada a ojo; si el negocio lo pide, se quita.",
     "sources": [
       "https://www.puntamitafishing.com/ (sitio oficial: base en Marina Riviera Nayarit, La Cruz; pesca costera, de altura y submarina, ballenas, atardecer, clubes de playa; SeaKeeper, Garmin, Koden; Marlin 39-A, 63734; © 2026; info@puntamitafishing.com)",
       "https://www.openstreetmap.org/way/376743803 (coordenadas: Marina Cruz de Huanacaxtle)",

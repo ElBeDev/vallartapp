@@ -22,7 +22,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "w-punta-de-mita-negocio.jpg",
+        "author": "W Punta de Mita",
+        "license": "© W Punta de Mita (foto publicada en su sitio oficial)",
+        "source": "https://www.marriott.com/en-us/hotels/pvrwh-w-punta-de-mita/overview/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/w-punta-de-mita.html"
     },
@@ -36,7 +43,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir la página del hotel (Booking responde 202 a los scripts); la URL sale de su lista de hoteles de Punta de Mita / expedia: no se encontró su página (Expedia respondió 429); el buscador solo dio guías generales / instagram y facebook: no se pudieron sacar del sitio oficial (Marriott bloquea); buscar las cuentas oficiales del hotel / sin foto de Commons del hotel"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir la página del hotel (Booking responde 202 a los scripts); la URL sale de su lista de hoteles de Punta de Mita / expedia: no se encontró su página (Expedia respondió 429); el buscador solo dio guías generales / instagram y facebook: no se pudieron sacar del sitio oficial (Marriott bloquea); buscar las cuentas oficiales del hotel / sin foto de Commons del hotel — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel y la playa, cuadro del video de su portada), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
   },
   {
     "slug": "four-seasons-resort-punta-mita",
@@ -165,7 +172,14 @@
       "familiar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "conrad-punta-de-mita-negocio.jpg",
+        "author": "Conrad Punta de Mita",
+        "license": "© Conrad Punta de Mita (foto publicada en su sitio oficial)",
+        "source": "https://www.hilton.com/en/hotels/pvrpmci-conrad-punta-de-mita/gallery/"
+      }
+    ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/conrad-playa-mita.html"
     },
@@ -177,7 +191,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); el slug 'conrad-playa-mita' no coincide con el nombre pero es el que pone la lista de Booking: confirmar que es este hotel / expedia: no se encontró su página (Expedia respondió 429) / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel (solo hay fotos de Playa Litibú)"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); el slug 'conrad-playa-mita' no coincide con el nombre pero es el que pone la lista de Booking: confirmar que es este hotel / expedia: no se encontró su página (Expedia respondió 429) / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel (solo hay fotos de Playa Litibú) — 17 dic 2026: foto de su sitio oficial (bar junto a la alberca, de su galería), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
   },
   {
     "slug": "susurros-del-corazon",
@@ -379,7 +393,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "haramara-retreat-negocio.jpg",
+        "author": "Haramara Retreat",
+        "license": "© Haramara Retreat (foto publicada en su sitio oficial)",
+        "source": "https://haramararetreat.com/"
+      }
+    ],
     "links": {
       "expedia": "https://www.expedia.mx/Sayulita-Hotels-Haramara-Retreat.h115486702.Hotel-Information",
       "hotelscom": "https://www.hotels.com/ho3696574464/"
@@ -393,7 +414,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se encontró en Booking / expedia y hotelscom: no se pudieron abrir; un resultado de Expedia lo marca como 'Private host': confirmar que es la página del retiro / dirección: el sitio solo dice 'Sayulita, México'; la calle sale de OpenStreetMap / sin foto de Commons del lugar"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se encontró en Booking / expedia y hotelscom: no se pudieron abrir; un resultado de Expedia lo marca como 'Private host': confirmar que es la página del retiro / dirección: el sitio solo dice 'Sayulita, México'; la calle sale de OpenStreetMap / sin foto de Commons del lugar — 17 dic 2026: foto de su sitio oficial (alberca infinita con vista al mar (recortado un retrato que tenía encima)), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "hotel-playa-escondida-sayulita",
@@ -418,7 +439,14 @@
       "con spa"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "hotel-playa-escondida-sayulita-negocio.jpg",
+        "author": "Hotel Playa Escondida",
+        "license": "© Hotel Playa Escondida (foto publicada en su sitio oficial)",
+        "source": "https://playa-escondida.com/"
+      }
+    ],
     "links": {},
     "sources": [
       "https://playa-escondida.com/ (sitio oficial: playa aislada a las afueras de Sayulita, teléfonos, redes, ©2026)",
@@ -429,7 +457,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su página de Booking ya no existe (cae en una búsqueda): sin Booking. Quedó sin confirmar: sigue abierto: el sitio tiene chat 'en vivo' y ©2026, pero también avisos viejos (zika, pruebas de covid); confirmar reservas 2025–2026 / coordenadas: el hotel no está en OpenStreetMap (la playa sí: 20.866, −105.455) / booking: el buscador dio https://www.booking.com/hotel/mx/playa-escondida-boutique-resort.html pero con título genérico de búsqueda, parece dado de baja; no se puso / expedia: no se encontró / sin foto de Commons del hotel Coordenadas: la caleta de Playa Escondida en OpenStreetMap, que ocupa el hotel."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su página de Booking ya no existe (cae en una búsqueda): sin Booking. Quedó sin confirmar: sigue abierto: el sitio tiene chat 'en vivo' y ©2026, pero también avisos viejos (zika, pruebas de covid); confirmar reservas 2025–2026 / coordenadas: el hotel no está en OpenStreetMap (la playa sí: 20.866, −105.455) / booking: el buscador dio https://www.booking.com/hotel/mx/playa-escondida-boutique-resort.html pero con título genérico de búsqueda, parece dado de baja; no se puso / expedia: no se encontró / sin foto de Commons del hotel Coordenadas: la caleta de Playa Escondida en OpenStreetMap, que ocupa el hotel. — 17 dic 2026: foto de su sitio oficial (vista aérea de la caleta y las palapas del hotel), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "distrito-88-sayulita",

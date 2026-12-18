@@ -21,7 +21,14 @@
       "para bailar"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "mandala-nightclub-negocio.jpg",
+        "author": "Mandala",
+        "license": "© Mandala (foto publicada en su sitio oficial)",
+        "source": "https://mandalatickets.com/en/vallarta/disco/mandala"
+      }
+    ],
     "links": {},
     "sources": [
       "https://mandalatickets.com/en/vallarta/disco/mandala (página oficial del grupo Mandala: antro en el malecón con fachada abierta, decoración oriental, DJ con EDM, pop y Top 40, todos los días de 20:00 a 04:00, código de vestimenta, mesas con botella, Instagram instagram.com/mandalavallarta, WhatsApp de reservaciones +52 56 4980 2193)",
@@ -32,7 +39,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-08",
-    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mandalavallarta, 'Mandala Puerto Vallarta', publicación del 14 nov 2026. Su sitio de boletos (mandalatickets) da el WhatsApp +52 56 4980 2193 (se usa ese). — Notas de la investigación: Se queda esta ficha (VM-B017, slug más limpio y la única con la dirección real, 633) y se borran VM-B001 'Mandala Beach Club' (no existe un Mandala Beach en Puerto Vallarta: el grupo solo lo tiene en Cancún) y VM-B036 'Mandala Beach Club & Nightclub' (mismo antro con nombre equivocado, dirección 670 y teléfono inventados). Hoy VM-B017 está con is_open = false: el cargador la reabre al verificarla. El sitio mandalapv.com y el @mandalapv de las fichas viejas no salen en ninguna fuente. Solo una etiqueta: del vocabulario de bares únicamente 'antro' le queda (ver hallazgos)."
+    "notes": "Corroborado en el navegador el 8 dic 2026: Instagram abierto con sesión: @mandalavallarta, 'Mandala Puerto Vallarta', publicación del 14 nov 2026. Su sitio de boletos (mandalatickets) da el WhatsApp +52 56 4980 2193 (se usa ese). — Notas de la investigación: Se queda esta ficha (VM-B017, slug más limpio y la única con la dirección real, 633) y se borran VM-B001 'Mandala Beach Club' (no existe un Mandala Beach en Puerto Vallarta: el grupo solo lo tiene en Cancún) y VM-B036 'Mandala Beach Club & Nightclub' (mismo antro con nombre equivocado, dirección 670 y teléfono inventados). Hoy VM-B017 está con is_open = false: el cargador la reabre al verificarla. El sitio mandalapv.com y el @mandalapv de las fichas viejas no salen en ninguna fuente. Solo una etiqueta: del vocabulario de bares únicamente 'antro' le queda (ver hallazgos). — 17 dic 2026: foto de su sitio oficial (la escultura de la deidad que preside la pista), revisada a ojo; si el negocio lo pide, se quita."
   },
   {
     "slug": "zoo-bar-y-nightclub",

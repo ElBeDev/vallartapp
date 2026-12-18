@@ -65,9 +65,16 @@
       "día completo"
     ],
     "is_lgbt_friendly": false,
-    "photos": [],
+    "photos": [
+      {
+        "file": "master-baiters-sport-fishing-negocio.jpg",
+        "author": "Master Baiter's Sport Fishing & Tackle",
+        "license": "© Master Baiter's Sport Fishing & Tackle (foto publicada en su sitio oficial)",
+        "source": "https://masterbaiters.com.mx/"
+      }
+    ],
     "links": {},
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Teléfono: el de su sitio. Quedó sin confirmar: no se encontraron Instagram ni Facebook oficiales (el sitio no los enlaza) / teléfono: el sitio da +52 322 209 1128 y OSM +52 322 779 7571; confirmar cuál contesta o si los dos / viator / getyourguide: no se buscó su página (cupo de búsqueda agotado); operadores de pesca así suelen ir solo con WhatsApp",
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Teléfono: el de su sitio. Quedó sin confirmar: no se encontraron Instagram ni Facebook oficiales (el sitio no los enlaza) / teléfono: el sitio da +52 322 209 1128 y OSM +52 322 779 7571; confirmar cuál contesta o si los dos / viator / getyourguide: no se buscó su página (cupo de búsqueda agotado); operadores de pesca así suelen ir solo con WhatsApp — 17 dic 2026: foto de su sitio oficial (su lancha de pesca), revisada a ojo; si el negocio lo pide, se quita.",
     "sources": [
       "https://masterbaiters.com.mx/ (sitio oficial: Marina Vallarta, Las Palmas I, local 3; +52 322 209 1128; desde 2000; barcos, salidas compartidas, viajes de atún a Corbetena; reporte del 13 nov 2026)",
       "https://www.openstreetmap.org/node/11969322300 (coordenadas y dirección: Paseo de la Marina L-03, frente a los yates, 48335)"
