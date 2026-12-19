@@ -83,7 +83,7 @@ Todos los enlaces de tours, traslados y autos viven en un solo archivo: **`web/l
 - **Booking nunca junto a contenido de alcohol.** Por eso su botón va solo en hoteles. La guía LGBT+ (que habla de bares) no lleva el buscador. Los tours de tacos sí pueden ir: son Civitatis y GetYourGuide.
 - **Aviso de afiliado** en cada bloque de enlaces y en el pie, y la sección "Enlaces de reserva y afiliados" en `/privacidad`, que pide CJ. Al sumar una red nueva, nombrarla ahí.
 - **Nada de copiar** fotos, precios ni reseñas de las plataformas. Solo enlazar.
-- **Booking solo paga en la misma sesión**: por eso el buscador manda fechas. A la app se le aplica lo mismo que en Tequis (abrir `/ir/` desde una página web para no perder el referrer).
+- **Booking solo paga en la misma sesión**: por eso el buscador manda fechas. A la app se le aplica lo mismo que en Tequis (abrir `/ir/` desde una página web para no perder el referrer). **Resuelto el 19 dic 2026:** con `src=app` y afiliado, `/ir/` y `/reservar` responden una página mínima que redirige con JavaScript (`web/lib/salida.ts`).
 - **Entrar a cada plataforma al menos una vez al mes**: CJ cobra o desactiva las cuentas sin movimiento.
 - **Revisar las URLs de `lib/enlaces.ts` cada 3 meses**: los tours cambian de URL o desaparecen.
 

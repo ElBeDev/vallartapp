@@ -5,6 +5,7 @@
 // romper nada. No guarda IP, cookies ni nada de la persona: qué botón, de qué página y en qué idioma.
 import { after } from 'next/server';
 import type { Lang } from './i18n';
+import { isApp } from './salida';
 
 const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.NEXT_PUBLIC_SUPABASE_URL ?? 'https://api.puertovallartamagico.com';
 const SUPABASE_KEY = process.env.SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? '';
@@ -14,9 +15,9 @@ const BOT = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|wge
 
 // Muchos bots se disfrazan de navegador normal (del 10 al 19 dic 2026 fueron 6.096 de 6.099 salidas), así
 // que el user agent no basta: solo cuenta el clic que trae la marca h=1, que pone components/ClickMark.tsx
-// al hacer clic de verdad, o el que viene de la app (src=app, ios/VallartApp/Models.swift).
+// al hacer clic de verdad, o el que viene de la app (src=app o src=app-…, ios/VallartApp/Models.swift).
 function isPerson(request: Request, src?: string | null): boolean {
-  return src === 'app' || new URL(request.url).searchParams.get('h') === '1';
+  return isApp(src) || new URL(request.url).searchParams.get('h') === '1';
 }
 
 export type Click = {

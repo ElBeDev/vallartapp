@@ -42,7 +42,7 @@ La compilación tarda varios minutos y usa memoria: hazla con `nice` para no est
 | Quién escribe | La web, con la llave `anon`, desde `/ir/<lugar>/<canal>`, `/ir/x/<clave>` y `/reservar` (`web/lib/clics.ts`). Solo puede **insertar**; la escritura va en `after()`, cuando la redirección ya salió |
 | Quién lee | Solo admins: página **Clics** del panel (`/clics`, últimos 30 días) o SQL en el contenedor `db` |
 | Qué no se guarda | IP, cookies, navegador o cualquier dato de la persona. Los bots y los prefetch del navegador no se cuentan |
-| Filtro de bots (19 dic 2026) | Solo se cuenta el clic con la marca `h=1`, que `web/components/ClickMark.tsx` agrega al enlace o al buscador justo cuando alguien hace clic, o el que viene de la app (`src=app`). La redirección y el afiliado funcionan igual sin la marca |
+| Filtro de bots (19 dic 2026) | Solo se cuenta el clic con la marca `h=1`, que `web/components/ClickMark.tsx` agrega al enlace o al buscador justo cuando alguien hace clic, o el que viene de la app (`src=app` o `src=app-<pantalla>`). La redirección y el afiliado funcionan igual sin la marca |
 
 El `ref_code` de la ficha también va en el `sid` de cada plataforma, así que los clics del panel se pueden cruzar con las comisiones de cada programa.
 
