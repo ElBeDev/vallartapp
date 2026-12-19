@@ -1698,6 +1698,9 @@ function localize(a: Article, lang: Lang): Article {
   };
 }
 
+/** Las guías destacadas de la portada (web y app). */
+export const FEATURED_GUIDES = ['temporada-de-ballenas', 'tour-islas-marietas'];
+
 export function articlesIn(section: Article['section'], lang: Lang = 'es'): Article[] {
   return ARTICLES.filter((a) => a.section === section).map((a) => localize(a, lang));
 }

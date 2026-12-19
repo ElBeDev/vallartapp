@@ -2,10 +2,11 @@ import Link from 'next/link';
 import { ArrowRight, Lightbulb } from 'lucide-react';
 import type { Article } from '@/lib/articles';
 import { climateFor } from '@/lib/articles';
-import { getPlaces, getPlacesBy } from '@/lib/data';
+import { getPlaces } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { LINKS_BY_ARTICLE } from '@/lib/enlaces';
 import { href, LOCALE, tr, type Lang } from '@/lib/i18n';
+import { relatedPlaces } from '@/lib/relacionados';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { BookingWidget } from './BookingWidget';
 import { PlaceGrid } from './Cards';
@@ -28,14 +29,7 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
   const rel = article.related;
   // Fichas que nombra el texto (blocks[].places): solo se enlazan las que siguen abiertas.
   const open = article.blocks.some((b) => b.places?.length) ? new Set((await getPlaces()).map((p) => p.slug)) : new Set<string>();
-  const related = rel
-    ? (await Promise.all(
-        (rel.categories ?? [undefined]).map((category) => getPlacesBy({ category, destinations: rel.destinations, lgbt: rel.lgbt, tag: rel.tag })),
-      ))
-        .flat()
-        .filter((p, i, all) => all.findIndex((x) => x.id === p.id) === i)
-        .slice(0, 8)
-    : [];
+  const related = await relatedPlaces(article);
 
   return (
     <>

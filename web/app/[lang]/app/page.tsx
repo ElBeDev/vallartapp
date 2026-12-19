@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Bell, Heart, Map, Search } from 'lucide-react';
+import { CalendarDays, Heart, Map, Search } from 'lucide-react';
 import { PageHero } from '@/components/PageHero';
 import { alternates, langOf, tr } from '@/lib/i18n';
 import { APP_NAME, APP_STORE_URL } from '@/lib/site';
@@ -20,7 +20,7 @@ const FEATURES = [
   { icon: Search, title: 'Busca y filtra', text: 'Por categoría, zona, precio y lo que está abierto ahora.', en: ['Search and filter', 'By category, area, price and what’s open right now.'] },
   { icon: Map, title: 'Mapa de la bahía', text: 'Todos los lugares con tu ubicación, para ver qué tienes cerca.', en: ['Map of the bay', 'Every place plus your location, so you can see what’s nearby.'] },
   { icon: Heart, title: 'Tus favoritos', text: 'Guarda lugares y eventos para armar tu viaje.', en: ['Your favorites', 'Save places and events to plan your trip.'] },
-  { icon: Bell, title: 'Avisos', text: 'Entérate de lo que pasa esta semana en la bahía.', en: ['Alerts', 'Find out what’s happening around the bay this week.'] },
+  { icon: CalendarDays, title: 'Eventos', text: 'Fiestas, mercados y festivales de la bahía, por mes y los de cada semana.', en: ['Events', 'Festivals, markets and celebrations around the bay, by month and every week.'] },
 ];
 
 export default async function AppPage({ params }: PageProps<'/[lang]/app'>) {

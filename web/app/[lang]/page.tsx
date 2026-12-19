@@ -10,7 +10,7 @@ import { Hero } from '@/components/home/Hero';
 import { InterestTabs } from '@/components/home/InterestTabs';
 import { Reveal } from '@/components/motion/Reveal';
 import { SectionTitle } from '@/components/PageHero';
-import { articleBy } from '@/lib/articles';
+import { FEATURED_GUIDES, articleBy } from '@/lib/articles';
 import { getEvents, getPlaces } from '@/lib/data';
 import { destinationBySlug, TOP_DESTINATIONS } from '@/lib/destinations';
 import { photo } from '@/lib/photos';
@@ -27,7 +27,6 @@ const PLAN = [
   { label: 'Dónde hospedarse', en: 'Where to stay', href: '/guias/donde-hospedarse-en-puerto-vallarta', icon: BedDouble, color: 'text-mango-2' },
 ];
 
-const FEATURED_GUIDES = ['temporada-de-ballenas', 'tour-islas-marietas'];
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   const lang = langOf(await params);

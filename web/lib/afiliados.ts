@@ -159,3 +159,15 @@ export const HOTEL_DESTINATIONS: { value: string; label: string }[] = [
   { value: 'San Sebastián del Oeste', label: 'San Sebastián del Oeste' },
   { value: 'Mascota, Jalisco', label: 'Mascota' },
 ];
+
+// Las Marietas no tienen hoteles (es parque nacional): se busca en Punta de Mita, el muelle más cercano.
+const HOTELS_NEAR: Record<string, string> = { 'islas-marietas': 'Punta de Mita' };
+
+/** Qué texto mandar a Booking según el destino (los de la costa sur sin hoteles propios buscan en Puerto
+ *  Vallarta). `nearby`: los hoteles están cerca, no ahí. `name` es el nombre en español. */
+export function hotelSearchFor(slug: string, name: string): { value: string; nearby: boolean } {
+  const near = HOTELS_NEAR[slug];
+  if (near) return { value: near, nearby: true };
+  const match = HOTEL_DESTINATIONS.find((h) => name.includes(h.label) || h.label.includes(name));
+  return { value: match?.value ?? 'Puerto Vallarta', nearby: false };
+}

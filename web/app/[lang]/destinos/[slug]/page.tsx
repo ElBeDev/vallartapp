@@ -6,7 +6,7 @@ import { BookingWidget } from '@/components/BookingWidget';
 import { DestinationCard, EventRow, PlaceGrid } from '@/components/Cards';
 import { PlacesMap } from '@/components/PlacesMap';
 import { PageHero, SectionTitle } from '@/components/PageHero';
-import { HOTEL_DESTINATIONS } from '@/lib/afiliados';
+import { hotelSearchFor } from '@/lib/afiliados';
 import { CATEGORIES, catText, getEvents, getPlacesBy } from '@/lib/data';
 import { destinationBySlug, DESTINATIONS, destinationsFor, regionsFor } from '@/lib/destinations';
 import { EXPEDIA_BY_DESTINATION, outLink, TOURS_BY_DESTINATION } from '@/lib/enlaces';
@@ -37,15 +37,6 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/destinos/[
   };
 }
 
-// Qué texto mandar a Booking según el destino (los de la costa sur sin hoteles propios buscan en Puerto Vallarta).
-// Las Marietas no tienen hoteles (es parque nacional): se busca en Punta de Mita, el muelle más cercano.
-const HOTELS_NEAR: Record<string, string> = { 'islas-marietas': 'Punta de Mita' };
-
-function hotelSearchFor(name: string): string {
-  const match = HOTEL_DESTINATIONS.find((h) => name.includes(h.label) || h.label.includes(name));
-  return match?.value ?? 'Puerto Vallarta';
-}
-
 export default async function DestinationPage({ params }: PageProps<'/[lang]/destinos/[slug]'>) {
   const p = await params;
   const lang = langOf(p);
@@ -54,6 +45,7 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
   const d = destinationBySlug(p.slug, lang);
   if (!d) notFound();
   const region = regionsFor(lang).find((r) => r.key === d.region)!;
+  const hotels = hotelSearchFor(d.slug, destinationBySlug(d.slug)!.name);
   const expediaKey = EXPEDIA_BY_DESTINATION[d.slug] ?? 'expedia-pv';
   const sierraByCar = d.region === 'sierra' && d.slug !== 'san-sebastian-del-oeste';
   const [places, events] = await Promise.all([getPlacesBy({ destination: d.slug }), getEvents()]);
@@ -150,9 +142,9 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
           </div>
           <div>
             <p className="mb-3 font-display text-lg font-bold">
-              {HOTELS_NEAR[d.slug] ? t('Hoteles cerca de', 'Hotels near') : t('Hoteles en', 'Hotels in')} {d.name}
+              {hotels.nearby ? t('Hoteles cerca de', 'Hotels near') : t('Hoteles en', 'Hotels in')} {d.name}
             </p>
-            <BookingWidget compact lang={lang} defaultDestination={HOTELS_NEAR[d.slug] ?? hotelSearchFor(destinationBySlug(d.slug)!.name)} src={`destino-${d.slug}`} />
+            <BookingWidget compact lang={lang} defaultDestination={hotels.value} src={`destino-${d.slug}`} />
             {d.region !== 'sierra' && (
               <a
                 href={`/ir/x/${expediaKey}?src=destino-${d.slug}${lang === 'en' ? '&lang=en' : ''}`}

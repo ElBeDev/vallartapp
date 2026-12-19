@@ -80,6 +80,11 @@ const NEIGHBORHOOD_TO_DESTINATION: Record<string, string> = {
   eltuito: 'el-tuito',
 };
 
+/** Las zonas de la base que caen en un destino (en minúsculas, sin acentos ni espacios). */
+export function zonesOf(destination: string): string[] {
+  return Object.keys(NEIGHBORHOOD_TO_DESTINATION).filter((z) => NEIGHBORHOOD_TO_DESTINATION[z] === destination);
+}
+
 function destinationFromNeighborhood(value: string | null): string | null {
   if (!value) return null;
   const key = slugify(value).replace(/-/g, '');
