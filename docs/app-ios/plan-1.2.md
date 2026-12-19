@@ -1,6 +1,6 @@
 # App 1.2: la guía completa dentro de la app
 
-Fecha: 19 de diciembre de 2026. Estado: **paso 1 hecho (solo web); la app todavía no se toca**. Publicarla en la App Store lo decide el dueño.
+Fecha: 19 de diciembre de 2026. Estado: **programada y probada en el simulador. Falta probar en un iPhone real, capturas de tienda y enviarla**. Publicarla en la App Store lo decide el dueño.
 
 Relacionados: [`rediseno-2026-12.md`](rediseno-2026-12.md) (el diseño de la 1.1), [`../web/plan-afiliados.md`](../web/plan-afiliados.md), [`../web/analitica.md`](../web/analitica.md), [`../PROYECTO.md`](../PROYECTO.md).
 
@@ -45,7 +45,7 @@ Por qué así y no pasarlo a la base: no hay que migrar 53 textos en dos idiomas
 - Dentro de `v1` solo se agregan campos. Quitar o cambiar uno es `v2`, porque habrá teléfonos con la versión vieja.
 - La app ignora lo que no conoce: un bloque nuevo no puede tirar la pantalla.
 
-**Tamaño:** el contenido en español pesa unos 130 KB, 39 KB comprimido (medido el 19 dic 2026).
+**Tamaño:** 159 KB por idioma, sin comprimir (medido en producción el 19 dic 2026); menos que una foto.
 
 **En el teléfono:** la app abre con la última copia guardada, pide la nueva y la cambia si llegó bien. Trae además una copia incluida para la primera vez sin internet. El texto se lee sin conexión; las fotos y los lugares sí la necesitan.
 
@@ -87,12 +87,12 @@ En el mismo cambio:
 | # | Paso | Dónde | Termina cuando |
 | --- | --- | --- | --- |
 | 1 ✅ | Origen de los clics y `src=app-…` | Web | Un clic de la app a Booking sale con origen y se cuenta una vez; la 1.1 sigue funcionando |
-| 2 | JSON `v1` en los dos idiomas | Web | Trae 23 destinos, 20 guías, 4 rutas y 6 de Planea, y ninguna clave, foto o lugar apunta a algo que no existe |
-| 3 | Modelos, descarga, copia guardada y copia incluida | App | Abre con contenido en modo avión, recién instalada |
-| 4 | Pantalla de artículo y de destino | App | Se ven completos los 53 textos en español e inglés |
-| 5 | Pestaña Guía, portada, búsqueda y enlaces internos | App | Se llega a todo en tres toques o menos |
-| 6 | Tours, traslados, autos y buscador de hoteles | App | Cada botón abre la página correcta y aparece en el panel → Clics |
-| 7 | Arreglos de la sección 5 | App y web | — |
+| 2 ✅ | JSON `v1` en los dos idiomas | Web | Trae 23 destinos, 20 guías, 4 rutas y 6 de Planea, y ninguna clave, foto o lugar apunta a algo que no existe |
+| 3 ✅ | Modelos, descarga, copia guardada y copia incluida | App | Abre con contenido en modo avión, recién instalada |
+| 4 ✅ | Pantalla de artículo y de destino | App | Se ven completos los 53 textos en español e inglés |
+| 5 ✅ | Pestaña Guía, portada, búsqueda y enlaces internos | App | Se llega a todo en tres toques o menos |
+| 6 ✅ | Tours, traslados, autos y buscador de hoteles | App | Cada botón abre la página correcta y aparece en el panel → Clics |
+| 7 ✅ | Arreglos de la sección 5 | App y web | — |
 | 8 | Revisión y capturas nuevas | App | Lista de la sección 7 completa |
 | 9 | Subir a App Store Connect y enviar | App | **Con el visto bueno del dueño** |
 
@@ -102,7 +102,8 @@ El paso 2 se publica en la web sin esperar a la app.
 
 ## 7. Cómo se revisa
 
-- Un script compara el JSON con el contenido de la web: cantidades, traducciones que falten y referencias rotas.
+- `node web/scripts/revisar_contenido.mjs [url]`: cantidades, traducciones que falten y referencias rotas.
+- `ios/scripts/contenido.sh` antes de subir una versión: actualiza la copia que va dentro de la app.
 - Simulador en español y en inglés, en iPhone grande y chico, con letra grande y con el sistema en modo oscuro.
 - Sin internet: recién instalada y después de haberla usado.
 - Con un JSON dañado o un bloque desconocido: la app usa la última copia buena.
@@ -126,4 +127,5 @@ El paso 2 se publica en la web sin esperar a la app.
 | Fecha | Qué |
 | --- | --- |
 | 19 dic 2026 | Plan escrito a partir del código de la web y de la app 1.1 |
+| 19 dic 2026 | Pasos 2 a 7 hechos. Contenido en producción (`web/lib/contenido.ts`), `GuideContent.swift` y `GuideViews.swift`. Las fotos de la web se piden del tamaño que hace falta (`Site.sized`). Probado en simulador en es/en, con letra grande, sistema oscuro, sin servidor, con JSON dañado y con campos desconocidos. Pendiente: iPhone real (si la app de Booking intercepta el enlace), capturas y envío |
 | 19 dic 2026 | Decidido: la pestaña Guía reemplaza a Buscar. Paso 1 hecho: los clics de afiliado de la app llevan página de origen |

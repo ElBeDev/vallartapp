@@ -466,8 +466,10 @@ struct LoginView: View {
                         HStack(spacing: AppTheme.Spacing.sm) {
                             FilterChip(title: tr("Entrar", "Sign in"), isSelected: mode == .signIn)    { withAnimation { mode = .signIn } }
                             FilterChip(title: tr("Crear cuenta", "Sign up"), isSelected: mode == .signUp)    { withAnimation { mode = .signUp } }
-                            FilterChip(title: tr("Enlace", "Magic link"), icon: "wand.and.stars",
-                                       isSelected: mode == .magicLink) { withAnimation { mode = .magicLink } }
+                            if AppConfig.magicLinkEnabled {
+                                FilterChip(title: tr("Enlace", "Magic link"), icon: "wand.and.stars",
+                                           isSelected: mode == .magicLink) { withAnimation { mode = .magicLink } }
+                            }
                         }
                         .padding(.horizontal, AppTheme.Spacing.xl)
 

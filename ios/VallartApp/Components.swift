@@ -28,7 +28,7 @@ struct RemoteImage: View {
 
     var body: some View {
         GeometryReader { geo in
-            AsyncImage(url: URL(string: url ?? fallback ?? "")) { phase in
+            AsyncImage(url: URL(string: Site.sized(url ?? fallback ?? "", for: geo.size))) { phase in
                 switch phase {
                 case .success(let img):
                     img.resizable().scaledToFill()

@@ -2,11 +2,17 @@ import SwiftUI
 import Combine
 
 // MARK: - SearchView
+// Se abre desde la portada (NavigationStack de ExploreView). Busca lugares en la base y destinos y guías en
+// el contenido guardado, así que estos últimos salen también sin internet.
 struct SearchView: View {
+    var initialQuery = ""
     @StateObject private var vm = SearchViewModel()
+    @ObservedObject private var guide = GuideStore.shared
+    @FocusState private var typing: Bool
+
+    private var guideResults: (destinations: [GuideDestination], articles: [GuideArticle]) { guide.search(vm.query) }
 
     var body: some View {
-        NavigationStack {
             ZStack {
                 AppTheme.Colors.arena.ignoresSafeArea()
 
@@ -25,7 +31,7 @@ struct SearchView: View {
             // Results
             if vm.query.isEmpty && !vm.hasActiveFilters {
                 browseByCategory
-            } else if vm.isLoading {
+            } else if vm.isLoading && !hasGuideResults {
                 ScrollView(showsIndicators: false) {
                     LazyVStack(spacing: AppTheme.Spacing.sm) {
                         ForEach(0..<6, id: \.self) { _ in
@@ -35,7 +41,7 @@ struct SearchView: View {
                     }
                     .padding(.top, AppTheme.Spacing.sm)
                 }
-            } else if vm.results.isEmpty {
+            } else if vm.results.isEmpty && !hasGuideResults {
                         emptyState
                     } else {
                         resultsList
@@ -43,11 +49,20 @@ struct SearchView: View {
                 }
             }
             .navigationTitle(tr("Buscar", "Search"))
-            .navTitleMode(.large)
+            .navTitleMode(.inline)
+            .toolbar(.visible, for: .navigationBar)
             .sheet(isPresented: $vm.showingFilters) {
                 FilterSheetView(vm: vm)
             }
-        }
+            .onAppear {
+                if !initialQuery.isEmpty { if vm.query.isEmpty { vm.query = initialQuery } } else if vm.query.isEmpty { typing = true }
+            }
+    }
+
+    private var hasGuideResults: Bool {
+        guard !vm.hasActiveFilters else { return false }   // los filtros son de lugares
+        let r = guideResults
+        return !r.destinations.isEmpty || !r.articles.isEmpty
     }
 
     private var searchBar: some View {
@@ -58,6 +73,7 @@ struct SearchView: View {
                 TextField(tr("Tacos, playas, yates, Sayulita…", "Tacos, beaches, yachts, Sayulita…"), text: $vm.query)
                     .foregroundStyle(AppTheme.Colors.noche)
                     .submitLabel(.search)
+                    .focused($typing)
                     .font(AppTheme.Font.body())
                 if !vm.query.isEmpty {
                     Button { vm.query = "" } label: {
@@ -166,7 +182,8 @@ struct SearchView: View {
     private var resultsList: some View {
         ScrollView(showsIndicators: false) {
             VStack(alignment: .leading, spacing: AppTheme.Spacing.sm) {
-                Text(String(format: tr("%d resultados", "%d results"), vm.results.count))
+                if hasGuideResults { guideResultsList }
+                Text(String(format: tr("%d lugares", "%d places"), vm.results.count))
                     .font(AppTheme.Font.caption())
                     .foregroundStyle(AppTheme.Colors.tinta)
                     .padding(.horizontal, AppTheme.Spacing.md)
@@ -183,6 +200,20 @@ struct SearchView: View {
             }
             .padding(.bottom, AppTheme.Spacing.xxl)
         }
+    }
+
+    private var guideResultsList: some View {
+        let r = guideResults
+        return VStack(alignment: .leading, spacing: 10) {
+            if !r.destinations.isEmpty {
+                GuideCarousel {
+                    ForEach(r.destinations) { DestinationCard(destination: $0, height: 160).frame(width: 190) }
+                }
+            }
+            VStack(spacing: 10) { ForEach(r.articles.prefix(4)) { ArticleCard(article: $0) } }
+                .padding(.horizontal, AppTheme.Spacing.md)
+        }
+        .padding(.bottom, AppTheme.Spacing.sm)
     }
 
     private var emptyState: some View {

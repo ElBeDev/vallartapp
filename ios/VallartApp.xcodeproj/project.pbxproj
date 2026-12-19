@@ -26,6 +26,8 @@
 		C8F471639A7921330AF87E3D /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8935AF85AFBFD27B6ABA917C /* Supabase */; };
 		C975179C4D6737450967D6AE /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EE344EB709CC8453743B2C /* AppTheme.swift */; };
 		CB9B01F143FEFF2BCA066FC2 /* ListingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA6668483C75496DDB5BE3A /* ListingDetailView.swift */; };
+		D2C993D8B3E3F6C694E0A88D /* GuideContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A9278DEFEAB14D1BE6E559A /* GuideContent.swift */; };
+		90818EF8740A13E354D0DAD6 /* GuideViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E049E4FE8D3FB80532ECCAC /* GuideViews.swift */; };
 		EC452F21BB5B0C09C3FD2BDD /* EventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92F963B37125DC6F5B16E65C /* EventsView.swift */; };
 		F4F905BB38F666A73F65B59F /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD1CCEBA5BC1F5564078632 /* SearchView.swift */; };
 		FB6BDC3AC133EBB8CA4E0EAC /* en in Resources */ = {isa = PBXBuildFile; fileRef = AD5458537F4A1341B6211146 /* en */; };
@@ -44,6 +46,8 @@
 		8547E3867FE3180E210867E8 /* PushNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationService.swift; sourceTree = "<group>"; };
 		8D562B3E40B6C9EC53F38F07 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8DA6668483C75496DDB5BE3A /* ListingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListingDetailView.swift; sourceTree = "<group>"; };
+		8A9278DEFEAB14D1BE6E559A /* GuideContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideContent.swift; sourceTree = "<group>"; };
+		3E049E4FE8D3FB80532ECCAC /* GuideViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideViews.swift; sourceTree = "<group>"; };
 		92F963B37125DC6F5B16E65C /* EventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsView.swift; sourceTree = "<group>"; };
 		948261F8F4EEB1973180BE6C /* WORKFLOW.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = WORKFLOW.md; sourceTree = "<group>"; };
 		9DCECBD3767614ACBCE509B5 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
@@ -84,6 +88,8 @@
 				4207B2ED0551AD4F80A9EF50 /* AuthService.swift */,
 				15AB2136FEDE7CE902550F13 /* Components.swift */,
 				CC61A5B63D0AD2721E8A5724 /* EventRepository.swift */,
+				8A9278DEFEAB14D1BE6E559A /* GuideContent.swift */,
+				3E049E4FE8D3FB80532ECCAC /* GuideViews.swift */,
 				92F963B37125DC6F5B16E65C /* EventsView.swift */,
 				9DCECBD3767614ACBCE509B5 /* ExploreView.swift */,
 				8DA6668483C75496DDB5BE3A /* ListingDetailView.swift */,
@@ -209,6 +215,8 @@
 				912811458D7B993B52E9BB97 /* AuthService.swift in Sources */,
 				062F538A3A585DBC16F365AD /* Components.swift in Sources */,
 				971955DE3E1888B61B8D2701 /* EventRepository.swift in Sources */,
+				D2C993D8B3E3F6C694E0A88D /* GuideContent.swift in Sources */,
+				90818EF8740A13E354D0DAD6 /* GuideViews.swift in Sources */,
 				EC452F21BB5B0C09C3FD2BDD /* EventsView.swift in Sources */,
 				A621169230428513002F7533 /* OnboardingView.swift in Sources */,
 				769E1CE5FA39D9F088D8DF2B /* ExploreView.swift in Sources */,
@@ -252,7 +260,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				APP_DISPLAY_NAME = VallartApp;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.bener.VallartApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -310,7 +318,7 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				APP_DISPLAY_NAME = VallartApp;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.bener.VallartApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

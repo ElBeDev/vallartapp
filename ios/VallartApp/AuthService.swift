@@ -48,7 +48,7 @@ class AuthService: ObservableObject {
     func signInWithApple(credential: ASAuthorizationAppleIDCredential) async {
         guard let tokenData = credential.identityToken,
               let token = String(data: tokenData, encoding: .utf8) else {
-            errorMessage = "Apple Sign-In failed — no identity token"
+            errorMessage = tr("No se pudo entrar con Apple. Vuelve a intentar.", "Couldn’t sign in with Apple. Please try again.")
             return
         }
         isLoading = true
@@ -117,7 +117,7 @@ class AuthService: ObservableObject {
                 Haptic.success()
             } else {
                 // Email confirmation required — tell the user
-                errorMessage = "Check your email to confirm your account."
+                errorMessage = tr("Revisa tu correo para confirmar tu cuenta.", "Check your email to confirm your account.")
                 Haptic.light()
             }
         } catch {

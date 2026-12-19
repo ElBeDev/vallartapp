@@ -11,6 +11,8 @@ protocol ListingRepositoryProtocol {
     func fetchTrending(limit: Int) async throws -> [Listing]
     func fetchByCategory(_ category: ListingCategory) async throws -> [Listing]
     func fetchByID(_ id: UUID) async throws -> Listing
+    func fetchBySlugs(_ slugs: [String]) async throws -> [Listing]
+    func fetchByNeighborhoods(_ zones: [Neighborhood]) async throws -> [Listing]
     func search(query: String, category: ListingCategory?, neighborhood: Neighborhood?, openOnly: Bool, lgbtOnly: Bool, priceRange: PriceRange?) async throws -> [Listing]
     func fetchReviews(for listingID: UUID) async throws -> [Review]
     func fetchReviews(byUserID userID: UUID) async throws -> [Review]
@@ -216,6 +218,35 @@ class SupabaseListingRepository: ListingRepositoryProtocol {
             .order("review_count", ascending: false)
             .order("rating", ascending: false)
             .limit(limit)
+            .execute()
+            .value
+        return rows.map { $0.toListing() }
+    }
+
+    /// Los lugares que nombra una guía, en el orden pedido. Los cerrados no salen.
+    func fetchBySlugs(_ slugs: [String]) async throws -> [Listing] {
+        let rows: [ListingRow] = try await supabase
+            .from("listings")
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
+            .in("slug", values: slugs)
+            .execute()
+            .value
+        let found = Dictionary(rows.map { $0.toListing() }.map { ($0.slug, $0) }, uniquingKeysWith: { first, _ in first })
+        return slugs.compactMap { found[$0] }
+    }
+
+    /// Los lugares de un destino, en el mismo orden que la web (premium y destacados primero).
+    func fetchByNeighborhoods(_ zones: [Neighborhood]) async throws -> [Listing] {
+        let rows: [ListingRow] = try await supabase
+            .from("listings")
+            .select(ListingRow.select)
+            .eq("is_open", value: true)
+            .in("neighborhood", values: zones.map(\.rawValue))
+            .order("is_premium", ascending: false)
+            .order("is_featured", ascending: false)
+            .order("content_verified", ascending: false)
+            .order("name", ascending: true)
             .execute()
             .value
         return rows.map { $0.toListing() }

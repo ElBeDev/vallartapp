@@ -39,6 +39,7 @@ struct ListingDetailView: View {
                     if !listing.tags.isEmpty { FlowTagsView(tags: listing.tags) }
                     infoSection
                     if listing.hasLocation { locationSection }
+                    zoneLink
                     if let credit = listing.photoCredits.first, listing.hasOwnPhoto { creditView(credit) }
                     reviewsSection
                     Spacer(minLength: AppTheme.Spacing.xxl)
@@ -255,6 +256,25 @@ struct ListingDetailView: View {
             .buttonStyle(SecondaryButtonStyle(fullWidth: true))
             .disabled(listing.slug.isEmpty)
         }
+    }
+
+    private var zoneLink: some View {
+        NavigationLink(destination: ZoneView(zone: listing.neighborhood)) {
+            HStack {
+                VStack(alignment: .leading, spacing: 3) {
+                    EyebrowText(text: tr("Conoce la zona", "Explore the area"))
+                    Text(listing.neighborhood.displayName)
+                        .font(AppTheme.Font.title(17))
+                        .foregroundStyle(AppTheme.Colors.noche)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(AppTheme.Colors.tinta)
+            }
+            .guideCard()
+        }
+        .buttonStyle(.plain)
     }
 
     private func creditView(_ credit: PhotoCredit) -> some View {

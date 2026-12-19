@@ -2,7 +2,9 @@
 # Capturas para la App Store (iPhone 6.9", 1320×2868) en es-MX y en-US.
 #   scripts/screenshots.sh            # deja los PNG en build/screenshots/<idioma>/
 # Usa el modo de capturas de Debug (-screenshotTab / -screenshotListing / -screenshotEvent, ver MainTabView.swift;
-# -screenshotCategory Hotels en ExploreView.swift). Pestañas: 0 Explorar, 1 Mapa, 2 Eventos, 3 Buscar, 4 Perfil.
+# -screenshotCategory Hotels y -screenshotSearch <palabra> en ExploreView.swift; -screenshotDestination <slug> y
+# -screenshotArticle <sección>/<slug> en GuideViews.swift; -screenshotScroll 0.5 baja a la mitad).
+# Pestañas: 0 Explorar, 1 Guía, 2 Mapa, 3 Eventos, 4 Perfil.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -46,9 +48,11 @@ for par in "es es_MX" "en en_US"; do
   echo "== Capturas $1"
   captura "$1" "$2" 1-explorar -screenshotTab 0
   captura "$1" "$2" 2-detalle  -screenshotTab 0 -screenshotListing "$DETALLE"
-  captura "$1" "$2" 3-mapa     -screenshotTab 1
-  captura "$1" "$2" 4-eventos  -screenshotTab 2
-  captura "$1" "$2" 5-buscar   -screenshotTab 3
+  captura "$1" "$2" 3-guia     -screenshotTab 1
+  captura "$1" "$2" 4-destino  -screenshotTab 1 -screenshotDestination sayulita
+  captura "$1" "$2" 5-articulo -screenshotTab 1 -screenshotArticle guias/temporada-de-ballenas
+  captura "$1" "$2" 6-mapa     -screenshotTab 2
+  captura "$1" "$2" 7-eventos  -screenshotTab 3
 done
 
 xcrun simctl status_bar "$UDID" clear

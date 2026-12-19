@@ -10,17 +10,19 @@ struct ExploreView: View {
     @EnvironmentObject private var push: PushNotificationService
     @State private var showNotifications = false
 
-    /// TOP_DESTINATIONS de web/lib/destinations.ts.
-    private let topDestinations: [Neighborhood] = [.centro, .islasMarietas, .sayulita, .yelapa, .sanSebastian, .zonaRomantica, .puntaMita, .bucerías]
+    @ObservedObject private var guide = GuideStore.shared
 
     var body: some View {
         NavigationStack {
             ScrollView(showsIndicators: false) {
                 VStack(alignment: .leading, spacing: 36) {
                     hero
+                    searchLink
                     if let errorMsg = vm.errorMessage { errorBanner(errorMsg) }
                     categoriesSection
-                    destinationsSection
+                    if !guide.topDestinations.isEmpty { destinationsSection }
+                    hotelSection
+                    if !guide.featuredGuides.isEmpty { guidesSection }
                     if vm.isLoading || !vm.featuredListings.isEmpty { featuredSection }
                     if !vm.featuredEvents.isEmpty { eventsSection }
                     mapBanner
@@ -28,9 +30,13 @@ struct ExploreView: View {
                 }
                 .padding(.bottom, AppTheme.Spacing.xxl)
             }
+            .debugScroll()
             .background(AppTheme.Colors.arena.ignoresSafeArea())
             .ignoresSafeArea(edges: .top)
-            .refreshable { await vm.load() }
+            .refreshable {
+                await vm.load()
+                await guide.refresh()
+            }
             .toolbar(.hidden, for: .navigationBar)
 #if DEBUG
             // Capturas: `-screenshotCategory Hotels` abre esa categoría.
@@ -38,6 +44,10 @@ struct ExploreView: View {
                 if let c = UserDefaults.standard.string(forKey: "screenshotCategory").flatMap(ListingCategory.init(rawValue:)) {
                     CategoryListView(category: c)
                 }
+            }
+            // `-screenshotSearch ballenas` abre el buscador con esa palabra.
+            .navigationDestination(isPresented: .constant(UserDefaults.standard.string(forKey: "screenshotSearch") != nil)) {
+                SearchView(initialQuery: UserDefaults.standard.string(forKey: "screenshotSearch") ?? "")
             }
 #endif
             .sheet(isPresented: $showNotifications) {
@@ -117,28 +127,68 @@ struct ExploreView: View {
                 .padding(.horizontal, AppTheme.Spacing.md)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 12) {
-                    ForEach(topDestinations, id: \.self) { hood in
-                        NavigationLink(destination: PlacesListView(mode: .neighborhood(hood))) {
-                            PhotoCard(photo: Site.photo(hood.photoKey), title: hood.displayName, kicker: region(hood), height: 280)
-                                .frame(width: 220)
-                        }
-                        .buttonStyle(.plain)
+                    ForEach(guide.topDestinations) { d in
+                        DestinationCard(destination: d, kicker: guide.regionName(d.region), height: 280)
+                            .frame(width: 220)
                     }
                 }
                 .padding(.horizontal, AppTheme.Spacing.md)
             }
+            Button { selectedTab = MainTab.guide } label: {
+                Label(tr("Todos los destinos", "All destinations"), systemImage: "arrow.right")
+                    .labelStyle(TrailingIconLabelStyle())
+            }
+            .buttonStyle(SecondaryButtonStyle())
+            .padding(.horizontal, AppTheme.Spacing.md)
         }
     }
 
-    private func region(_ n: Neighborhood) -> String {
-        switch n {
-        case .centro, .zonaRomantica, .marina, .hotelZone, .mismaloya, .bocaDeTomatlan: return "Puerto Vallarta"
-        case .nuevaVallarta, .bucerías, .laCruz, .puntaMita: return tr("Riviera Nayarit sur", "South Riviera Nayarit")
-        case .sayulita, .sanPancho, .loDeMarcos, .guayabitos: return tr("Riviera Nayarit norte", "North Riviera Nayarit")
-        case .yelapa, .lasAnimas, .quimixto, .majahuitas: return tr("Solo en lancha", "Boat access only")
-        case .islasMarietas: return tr("Parque nacional", "National park")
-        case .sanSebastian, .mascota, .talpa, .elTuito, .sierra: return tr("Sierra", "Sierra")
+    // MARK: Buscar (antes era una pestaña)
+    private var searchLink: some View {
+        NavigationLink(destination: SearchView()) {
+            HStack(spacing: AppTheme.Spacing.sm) {
+                Image(systemName: "magnifyingglass")
+                Text(tr("Tacos, playas, yates, Sayulita…", "Tacos, beaches, yachts, Sayulita…"))
+                    .font(AppTheme.Font.body())
+                    .lineLimit(1)
+                Spacer(minLength: 0)
+            }
+            .foregroundStyle(AppTheme.Colors.tinta)
+            .padding(16)
+            .background(AppTheme.Colors.white)
+            .clipShape(RoundedRectangle(cornerRadius: AppTheme.Radius.md))
+            .overlay(RoundedRectangle(cornerRadius: AppTheme.Radius.md).stroke(AppTheme.Colors.linea, lineWidth: 1))
         }
+        .buttonStyle(.plain)
+        .accessibilityLabel(tr("Buscar", "Search"))
+        .padding(.horizontal, AppTheme.Spacing.md)
+        .padding(.top, -12)
+        .padding(.bottom, -8)
+    }
+
+    // MARK: Buscador de hoteles
+    private var hotelSection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            SectionHeaderView(title: tr("Busca tu hotel", "Find your hotel"), subtitle: tr("¿Qué esperas?", "What are you waiting for?"))
+            HotelSearchCard(screen: "portada")
+        }
+        .padding(.horizontal, AppTheme.Spacing.md)
+    }
+
+    // MARK: Guías y "Planea tu viaje"
+    private var guidesSection: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SectionHeaderView(title: tr("Antes de venir", "Before you come"), subtitle: tr("Guías", "Guides"))
+                .padding(.bottom, 4)
+            ForEach(guide.featuredGuides + guide.articles("planea").prefix(3)) { ArticleCard(article: $0) }
+            Button { selectedTab = MainTab.guide } label: {
+                Label(tr("Todas las guías", "All guides"), systemImage: "arrow.right")
+                    .labelStyle(TrailingIconLabelStyle())
+            }
+            .buttonStyle(SecondaryButtonStyle())
+            .padding(.top, 4)
+        }
+        .padding(.horizontal, AppTheme.Spacing.md)
     }
 
     // MARK: Recomendados

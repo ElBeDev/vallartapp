@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - MainTabView
 /// Índices de las pestañas (también los usa -screenshotTab en ios/scripts/screenshots.sh).
 enum MainTab {
-    static let explore = 0, map = 1, events = 2, search = 3, profile = 4
+    static let explore = 0, guide = 1, map = 2, events = 3, profile = 4
 }
 
 struct MainTabView: View {
@@ -18,6 +18,10 @@ struct MainTabView: View {
                 .tabItem { Label(tr("Explorar", "Explore"), systemImage: "safari.fill") }
                 .tag(MainTab.explore)
 
+            GuideHomeView()
+                .tabItem { Label(tr("Guía", "Guide"), systemImage: "book.fill") }
+                .tag(MainTab.guide)
+
             MapExploreView()
                 .tabItem { Label(tr("Mapa", "Map"), systemImage: "map.fill") }
                 .tag(MainTab.map)
@@ -26,16 +30,13 @@ struct MainTabView: View {
                 .tabItem { Label(tr("Eventos", "Events"), systemImage: "calendar") }
                 .tag(MainTab.events)
 
-            SearchView()
-                .tabItem { Label(tr("Buscar", "Search"), systemImage: "magnifyingglass") }
-                .tag(MainTab.search)
-
             ProfileView()
                 .tabItem { Label(tr("Perfil", "Profile"), systemImage: "person.fill") }
                 .badge(push.unreadCount > 0 ? push.unreadCount : 0)
                 .tag(MainTab.profile)
         }
         .tint(AppTheme.Colors.noche)
+        .task { await GuideStore.shared.refresh() }
         .sheet(item: $push.pendingDeepLink) { target in
             DeepLinkDetailView(target: target)
         }

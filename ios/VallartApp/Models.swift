@@ -11,6 +11,16 @@ enum Site {
     /// Foto editorial de la web (Wikimedia Commons, con crédito en /creditos).
     static func photo(_ key: String) -> String { "\(url.absoluteString)/fotos/\(key).jpg" }
 
+    /// Las fotos de la web, del tamaño que hace falta (las reduce el propio sitio, como en sus páginas). Las
+    /// originales miden 1600 px y tardan en las tarjetas chicas. Las demás fotos quedan igual.
+    static func sized(_ photo: String, for size: CGSize) -> String {
+        let prefix = "\(url.absoluteString)/fotos/"
+        guard photo.hasPrefix(prefix), size.width > 0 else { return photo }
+        let pixels = max(size.width, size.height * 4 / 3) * 3 * 0.8
+        let width = [384, 640, 828, 1080, 1200].first { CGFloat($0) >= pixels } ?? 1920
+        return "\(url.absoluteString)/_next/image?url=%2Ffotos%2F\(photo.dropFirst(prefix.count))&w=\(width)&q=75"
+    }
+
     /// Botón de una ficha: pasa por /ir/<slug>/<canal> de la web, que pone el enlace de afiliado con el
     /// ref_code en el sid y cuenta el clic (web/lib/clics.ts). `src=app` distingue los clics de la app.
     static func go(_ slug: String, _ channel: String) -> URL {

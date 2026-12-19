@@ -11,6 +11,9 @@ enum AppConfig {
     // Flip on once the Google provider has OAuth credentials in Supabase Auth.
     static let googleSignInEnabled = false
 
+    // El enlace por correo necesita SMTP en GoTrue (docs/PROYECTO.md, sección 8). Sin él no llega nada.
+    static let magicLinkEnabled = false
+
     // Public site served by the admin panel (Next.js). Must be live before App Review.
     static let webBaseURL   = URL(string: "https://panel.puertovallartamagico.com")!
 
