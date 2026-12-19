@@ -12,6 +12,13 @@ const SUPABASE_KEY = process.env.SUPABASE_PUBLISHABLE_KEY ?? process.env.NEXT_PU
 // Los buscadores no deberían entrar a /ir/ (robots.txt lo prohíbe), pero algunos lo hacen.
 const BOT = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|wget|python|headless/i;
 
+// Muchos bots se disfrazan de navegador normal (del 10 al 19 dic 2026 fueron 6.096 de 6.099 salidas), así
+// que el user agent no basta: solo cuenta el clic que trae la marca h=1, que pone components/ClickMark.tsx
+// al hacer clic de verdad, o el que viene de la app (src=app, ios/VallartApp/Models.swift).
+function isPerson(request: Request, src?: string | null): boolean {
+  return src === 'app' || new URL(request.url).searchParams.get('h') === '1';
+}
+
 export type Click = {
   kind: 'lugar' | 'enlace' | 'buscador';
   target: string;
@@ -23,6 +30,7 @@ export type Click = {
 
 export function logClick(request: Request, click: Click): void {
   if (!SUPABASE_KEY || BOT.test(request.headers.get('user-agent') ?? '')) return;
+  if (!isPerson(request, click.src)) return;
   // Un prefetch del navegador no es un clic.
   if (request.headers.get('purpose') === 'prefetch' || request.headers.get('sec-purpose')?.includes('prefetch')) return;
   after(async () => {

@@ -42,8 +42,15 @@ La compilación tarda varios minutos y usa memoria: hazla con `nice` para no est
 | Quién escribe | La web, con la llave `anon`, desde `/ir/<lugar>/<canal>`, `/ir/x/<clave>` y `/reservar` (`web/lib/clics.ts`). Solo puede **insertar**; la escritura va en `after()`, cuando la redirección ya salió |
 | Quién lee | Solo admins: página **Clics** del panel (`/clics`, últimos 30 días) o SQL en el contenedor `db` |
 | Qué no se guarda | IP, cookies, navegador o cualquier dato de la persona. Los bots y los prefetch del navegador no se cuentan |
+| Filtro de bots (19 dic 2026) | Solo se cuenta el clic con la marca `h=1`, que `web/components/ClickMark.tsx` agrega al enlace o al buscador justo cuando alguien hace clic, o el que viene de la app (`src=app`). La redirección y el afiliado funcionan igual sin la marca |
 
 El `ref_code` de la ficha también va en el `sid` de cada plataforma, así que los clics del panel se pueden cruzar con las comisiones de cada programa.
+
+### Por qué el filtro
+
+Del 10 al 19 dic 2026 hubo 6.099 salidas sin *user agent* de bot, desde 6.056 IP distintas, y solo 3 eran de una IP que cargó la página (una, la prueba de instalación). Son bots que sacan los enlaces del HTML y los piden con un navegador disfrazado. Los renglones viejos siguen en la tabla; el panel muestra solo desde `COUNT_FROM` (`web-admin/src/app/(admin)/clics/page.tsx`). Para consultas en SQL usa la misma fecha.
+
+No se cuentan los clics sin JavaScript ni "Abrir en pestaña nueva" desde el menú del botón derecho. Las visitas de Umami tienen su propio filtro y también pueden incluir algún bot que sí ejecuta la página.
 
 ## Respaldo
 

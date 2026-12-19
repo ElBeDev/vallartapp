@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { notFound } from 'next/navigation';
 import { display, sans } from '../fonts';
+import { ClickMark } from '@/components/ClickMark';
 import { SiteFooter } from '@/components/SiteFooter';
 import { SiteHeader } from '@/components/SiteHeader';
 import { LANGS, LOCALE, alternates, isLang, tr } from '@/lib/i18n';
@@ -58,6 +59,7 @@ export default async function LangLayout({ children, params }: LayoutProps<'/[la
         </head>
       )}
       <body>
+        <ClickMark />
         <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">
           {t('Saltar al contenido', 'Skip to content')}
         </a>

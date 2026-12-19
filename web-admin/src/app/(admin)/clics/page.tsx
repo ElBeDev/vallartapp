@@ -8,6 +8,9 @@ export const dynamic = 'force-dynamic'
 type Click = { created_at: string; kind: 'lugar' | 'enlace' | 'buscador'; target: string; channel: string | null; ref_code: string | null; src: string | null; lang: string | null }
 
 const DAYS = 30
+// Desde aquí la web solo cuenta clics de personas (web/lib/clics.ts). Los renglones anteriores siguen en la
+// tabla, pero casi todos son de bots: no se muestran.
+const COUNT_FROM = '2026-12-19T17:22:00Z'
 const KIND_LABEL: Record<Click['kind'], string> = { lugar: 'Botones de fichas', enlace: 'Enlaces de tours, traslados y autos', buscador: 'Buscador de hoteles' }
 // Salidas que pagan comisión (el resto son WhatsApp, sitio, redes y mapa del negocio).
 const AFFILIATE = new Set(['booking', 'expedia', 'hotelscom', 'vrbo', 'civitatis', 'getyourguide', 'viator', 'discovercars', 'suntransfers'])
@@ -42,7 +45,7 @@ function Table({ title, rows, empty = 'Sin clics todavía.' }: { title: string; 
 
 export default async function ClicsPage() {
   const supabase = await createClient()
-  const since = new Date(Date.now() - DAYS * 86_400_000).toISOString()
+  const since = new Date(Math.max(Date.now() - DAYS * 86_400_000, Date.parse(COUNT_FROM))).toISOString()
   const { data, error } = await supabase
     .from('clicks')
     .select('created_at, kind, target, channel, ref_code, src, lang')
@@ -59,7 +62,7 @@ export default async function ClicsPage() {
         <h1 className="text-3xl font-bold text-slate-800 flex items-center gap-3"><MousePointerClick className="h-7 w-7 text-teal-500" /> Clics</h1>
         <p className="text-slate-500 mt-1">
           Salidas de puertovallartamagico.com en los últimos {DAYS} días (botones de las fichas, enlaces de tours y el buscador de hoteles).
-          Las visitas a las páginas están en Umami.
+          Las visitas a las páginas están en Umami. Cuenta desde el 19 de diciembre de 2026: lo anterior era casi todo de bots.
         </p>
       </div>
 
