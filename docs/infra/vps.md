@@ -115,6 +115,7 @@ Regresar a la versión anterior: `ssh vps 'ln -sfn /var/www/vallarta/releases/<a
 | 7 dic 2026 | Revisión del VPS (solo lectura) y este plan |
 | 7 dic 2026 | **Mudanza hecha.** Swap de 4 GB; ufw con 22/80/443 (el 3000 de Suki ya no se ve desde fuera: todo su tráfico entraba por nginx); `/etc/vallarta/{web,panel}.env`; sitio en PM2 `vallarta-web` (compiló en ~2 min) y panel en `vallarta-panel`; nginx `sites-available/vallarta`; DNS a `72.61.127.60`; certificados de certbot para los 5 nombres. Suki respondió 200 en cada paso |
 | 7 dic 2026 | Vercel: `vallarta-web` desconectado de GitHub; `vallartapp` desconectado y reemplazado por una redirección 308 a `panel.puertovallartamagico.com` (comprobado: `/privacy`, `/terms`, `/support`, `/business/login`). **Pendiente del dueño:** quitar `puertovallartamagico.com` y `vallartamagico.tech` de la cuenta de Vercel (el CLI pide aprobación humana); no afecta el tráfico |
+| 22 dic 2026 | Vercel: `vallartamagico.tech` y `www.vallartamagico.tech` quitados del proyecto `vallarta-web` desde el panel (llegó un aviso de "misconfigured domains"). `puertovallartamagico.com` ya no estaba en Vercel. Comprobado: el `.tech` sigue redirigiendo con 301 desde el VPS y `vallartapp.vercel.app/privacy` sigue con su 308 al panel |
 
 ### Lo que se aprendió (para no repetirlo)
 
