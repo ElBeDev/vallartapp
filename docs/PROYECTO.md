@@ -17,7 +17,7 @@ Una guía en español (y en inglés en la web) de toda la Bahía de Banderas (Pu
 | **Sitio público** | **Vallarta Mágico** (la marca, como Tequis Mágico): la guía web de Puerto Vallarta para Google, con botones de reserva de afiliado | `web/` | En línea en **https://puertovallartamagico.com**, en el VPS (desde el 7 dic 2026; antes en Vercel y en `vallartamagico.tech`) |
 | **Base de datos** | Backend propio en el VPS, compatible con Supabase: Postgres + GoTrue (login) + PostgREST + Storage, en Docker. **Ya no se usa Supabase hospedado** | `supabase/schema/vps-schema.sql`, `scripts/vps/backend/` | En línea: **https://api.puertovallartamagico.com** (desde el 7 dic 2026). Ver [`infra/backend-vps.md`](infra/backend-vps.md) |
 
-El modelo copia a Tequis Mágico (`/Volumes/work/tequisMagico`): app + panel + sitio público en un solo repo, y el sitio lee los mismos datos que la app para no capturar nada dos veces.
+El modelo copia a Tequis Mágico (`/Volumes/work/Turismo/tequisMagico`): app + panel + sitio público en un solo repo, y el sitio lee los mismos datos que la app para no capturar nada dos veces.
 
 El plan de negocio de la web está en [`web/plan-de-la-web.md`](web/plan-de-la-web.md) (el brief original del 6 dic 2026).
 
