@@ -42,7 +42,7 @@ Se abrieron en el navegador las páginas de todo lo que se ofrece, y se comprob�
 
 | Plataforma | Páginas | Resultado |
 |---|---|---|
-| Civitatis | 52 (30 en español, 22 en inglés) | Todas abren, con precio |
+| Civitatis | 52 (30 en español, 22 en inglés) | Todas abren, con precio. Seis tours no tenían fechas a la venta ([detalle](plan-temporada-alta.md#civitatis-tours-sin-fechas)) |
 | GetYourGuide | 12 | Todas abren, con precio |
 | Viator | 24 | 23 bien. **Barcos privados de Chica Locca (Y016)**: producto no disponible, quitado; queda el botón a su sitio |
 | Hoteles (Booking, Expedia, Hoteles.com) | 139 | Ver [`booking-inventario.md`](booking-inventario.md#4-revisión-del-23-dic-2026) |

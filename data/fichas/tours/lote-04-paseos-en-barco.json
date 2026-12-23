@@ -155,15 +155,15 @@
     ],
     "is_lgbt_friendly": false,
     "photos": [],
-    "links": {
-      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/paseo-velero-bahia-banderas/"
-    },
+    "links": {},
     "sources": [
       "https://www.civitatis.com/es/puerto-vallarta/paseo-velero-bahia-banderas/ (Civitatis: velero, salida en H. Escuela Naval Militar, opción de mañana de 6 h con snorkel y comida y de atardecer de 3 h, lecciones básicas de navegación, barra libre, no menores de 10 años)",
       "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal marítima)"
     ],
-    "por_comprobar": [],
-    "verified_at": "2026-12-07",
+    "por_comprobar": [
+      "civitatis: la página existe pero sin fechas a la venta (23 dic 2026). Si vuelve a venderse, poner de nuevo https://www.civitatis.com/es/puerto-vallarta/paseo-velero-bahia-banderas/ y verificar"
+    ],
+    "verified_at": null,
     "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador: Civitatis no lo nombra; no coincide con el velero de Vallarta Adventures (ese pide 16 años y sale de Marina Vallarta) / punto de encuentro exacto (Civitatis solo dice H. Escuela Naval Militar) / la página tiene muy pocas opiniones: confirmar en el navegador que se puede reservar / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code."
   },
   {
@@ -198,15 +198,15 @@
         "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_de_Mismaloya.jpg"
       }
     ],
-    "links": {
-      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/"
-    },
+    "links": {},
     "sources": [
       "https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/ (Civitatis: encuentro en Puerto Mágico, catamarán desde el muelle de Puerto Vallarta, Los Arcos, Las Ánimas, Quimixto con caminata de 25 min a la cascada, unas 8 h, desayuno, comida, snorkel y kayak)",
       "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal marítima, de donde sale)"
     ],
-    "por_comprobar": [],
-    "verified_at": "2026-12-07",
+    "por_comprobar": [
+      "civitatis: la página existe pero sin fechas a la venta (23 dic 2026). Si vuelve a venderse, poner de nuevo https://www.civitatis.com/es/puerto-vallarta/excursion-los-arcos-catamaran/ y verificar"
+    ],
+    "verified_at": null,
     "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Página de Civitatis abierta en el navegador; Civitatis no nombra al operador. Quedó sin confirmar: operador y nombre del catamarán: Civitatis no los nombra / zona: puse quimixto por el destino principal; sale de la Terminal Marítima (marina). Si se prefiere la zona de salida, va en marina / categoría: es un tour compartido; podría ir en Activities (como el de Yelapa y Majahuitas) / getyourguide / viator: no se buscó (cupo de búsqueda agotado) — 9 dic 2026: pasa de Yacht Rentals a Activities por decisión del dueño de la guía: es un paseo compartido (se paga por persona), no una renta del barco completo; así lo agrupan también Viator, GetYourGuide y Civitatis (paseos en barco). Conserva su slug y su ref_code. — Foto (9 dic 2026): de Wikimedia Commons (Los Arcos de Mismaloya)."
   }
 ]

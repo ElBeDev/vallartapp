@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "autobus-turistico-de-puerto-vallarta",
+    "name": "Autobús turístico de Puerto Vallarta",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Se aborda en cualquiera de sus paradas: El Caballito, en el Malecón (Centro); Starbucks de Marina Vallarta; Puerto Mágico",
+    "latitude": 20.6093565,
+    "longitude": -105.2355669,
+    "description_es": "Autobús descapotable de dos pisos que recorre Puerto Vallarta desde Marina Vallarta hasta Mismaloya, pasando por la terminal de cruceros, el Malecón y Conchas Chinas. Son unas veinte paradas y con el mismo boleto se puede bajar, pasear un rato y subir al siguiente, con comentarios grabados en español e inglés. La vuelta completa toma cerca de tres horas y media. Sirve para ubicarse el primer día, para familias y para quien llega en crucero y tiene pocas horas.",
+    "description_en": "Open-top double-decker bus that runs across Puerto Vallarta from Marina Vallarta to Mismaloya, passing the cruise terminal, the Malecón and Conchas Chinas. There are about twenty stops, and one ticket lets you hop off, look around and catch the next bus, with recorded commentary in Spanish and English. The full loop takes around three and a half hours. A handy way to get your bearings on day one, and a good fit for families and cruise passengers with only a few hours in town.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Vallartour",
+    "tags": [
+      "cultura",
+      "para niños",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Los_Arcos_%2816238576044%29.jpg",
+        "author": "David Stanley",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Los_Arcos_(16238576044).jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/autobus-turistico-puerto-vallarta/",
+      "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-tour-en-autobus-turistico-por-la-ciudad-t400039/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Tour-with-Free-Stops-in-Puerto-Vallarta/d630-297310P1"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/autobus-turistico-puerto-vallarta/ (21 paradas, 3.5 h, salidas de Marina, Puerto Mágico y Malecón; con fechas a la venta)",
+      "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/puerto-vallarta-tour-en-autobus-turistico-por-la-ciudad-t400039/ (proveedor: Vallartour; 20 paradas; accesible en silla de ruedas; reseña de noviembre de 2026)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Tour-with-Free-Stops-in-Puerto-Vallarta/d630-297310P1 (lo ofrece Vallartour Bus; ruta Marina Vallarta–Malecón–Mismaloya; abordaje en El Caballito)",
+      "https://www.openstreetmap.org/node/3217453099 (coordenadas: El Caballito, Malecón)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-23",
+    "notes": "Abierto en el navegador el 23 dic 2026 en las tres plataformas, a la venta. El número de paradas cambia según la página (20 o 21; Viator enlista 16): la ficha dice \"unas veinte\". Su dominio vallartourbus.mx no responde: sin sitio, teléfono ni redes. Foto: Los Arcos del Malecón, en su ruta; no hay foto libre del autobús."
+  },
+  {
+    "slug": "tour-panoramico-por-puerto-vallarta",
+    "name": "Tour panorámico por Puerto Vallarta",
+    "category": "Activities",
+    "neighborhood": "centro",
+    "address": "Recoge en algunos hoteles de Puerto Vallarta; los demás se reúnen en el restaurante El Callejón Mexicano",
+    "latitude": null,
+    "longitude": null,
+    "description_es": "Recorrido de unas seis horas en minibús con guía que junta en un solo día la ciudad y la selva. Empieza en la marina y sigue por un mural de mosaico, el estero con sus cocodrilos, el Malecón, la isla del río Cuale, un taller de joyería y un mirador sobre Conchas Chinas. Después sube a Los Veranos para ver cómo se destila el tequila, probarlo y caminar hasta el río. Para mayores de 12 años que quieren ver mucho sin manejar; la comida se paga aparte.",
+    "description_en": "A guided minibus tour of about six hours that fits the city and the jungle into one day. It starts at the marina and takes in a mosaic mural, the estuary and its crocodiles, the Malecón, the Cuale River island, a jewelry workshop and a lookout above Conchas Chinas. Then it heads up to Los Veranos to see how tequila is distilled, taste it and walk down to the river. For ages 12 and up, and for anyone who wants to see a lot without driving. Lunch is extra.",
+    "price_range": 1,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "cultura",
+      "naturaleza",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Puerto_Vallarta_looking_south.jpg",
+        "author": "Feedmepaperr",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_looking_south.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Puerto_Vallarta%2C_Jalisco_%28February_2023%29_-_300.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Jalisco_(February_2023)_-_300.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/tour-puerto-vallarta-alternativo/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/tour-puerto-vallarta-alternativo/ (itinerario, 6 h, desde 12 años, recogida en cuatro hoteles o en El Callejón Mexicano, comida no incluida; reseñas de 2026; con fechas a la venta)",
+      "https://www.civitatis.com/en/puerto-vallarta/culture-tour/ (el mismo tour en inglés)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-23",
+    "notes": "Abierto en el navegador el 23 dic 2026, a la venta en español e inglés. Civitatis no nombra al operador. Sin coordenadas porque recoge en hoteles: Meliá, Westin, Club Regina y Villa Vera. Cancelar devuelve el 76 %."
+  },
+  {
+    "slug": "crucero-en-catamaran-por-la-bahia-de-banderas",
+    "name": "Crucero en catamarán por la Bahía de Banderas",
+    "category": "Activities",
+    "neighborhood": "marina",
+    "address": "Terminal Marítima, Av. Heroica Escuela Naval Militar, Puerto Vallarta, Jal.",
+    "latitude": 20.6541864,
+    "longitude": -105.240749,
+    "description_es": "Paseo de unas cinco horas en catamarán por la Bahía de Banderas, que sale por la mañana de la zona de la Terminal Marítima de Puerto Vallarta. El barco se detiene en varios puntos para hacer snorkel entre peces ángel, globo y loro, y navega frente a la selva de la Sierra Madre y las casas de la costa. Incluye equipo de snorkel, toallas, comida y barra libre. Es para parejas y grupos de amigos que quieren un día tranquilo en el mar; se admite desde los 10 años.",
+    "description_en": "A catamaran trip of about five hours around Banderas Bay, leaving in the morning from the Puerto Vallarta cruise terminal area. The boat anchors at several spots so you can snorkel among angelfish, pufferfish and parrotfish, and sails past the Sierra Madre jungle and the homes along the coast. Snorkel gear, towels, lunch and an open bar are included. Best for couples and groups of friends who want an easy day on the water; the minimum age is 10.",
+    "price_range": 3,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": null,
+    "tags": [
+      "en barco",
+      "snorkel",
+      "comida",
+      "medio día"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/View_of_the_coast_of_Puerto_Vallarta1.jpg",
+        "author": "TerryDOtt",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_the_coast_of_Puerto_Vallarta1.jpg"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/puerto-vallarta/crucero-playa-privada/"
+    },
+    "sources": [
+      "https://www.civitatis.com/es/puerto-vallarta/crucero-playa-privada/ (5 a 5.5 h, snorkel en varios puntos, comida, barra libre, toallas, desde 10 años; encuentro en H. Escuela Naval Militar; con fechas a la venta)",
+      "https://www.civitatis.com/en/puerto-vallarta/snorkelling-cruise-beach-barbeque/ (el mismo tour en inglés)",
+      "https://www.openstreetmap.org/node/280310653 (coordenadas: Terminal Marítima)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-23",
+    "notes": "Abierto en el navegador el 23 dic 2026, a la venta en español e inglés. La dirección de la página dice \"playa privada\", pero hoy el recorrido no baja a ninguna playa. Civitatis no nombra al operador y solo da la calle del encuentro: las coordenadas son las de la Terminal Marítima. El derecho de muelle se paga aparte. Una sola reseña, de 2019 (68 viajeros). Foto: la costa vista desde el mar, no el catamarán."
+  },
+  {
+    "slug": "cirque-du-soleil-ludo",
+    "name": "Cirque du Soleil LUDÕ",
+    "category": "Activities",
+    "neighborhood": "nuevaVallarta",
+    "address": "BON Luxury Theme Park, VidantaWorld, Paseo de las Moras s/n, 63735 Nuevo Vallarta, Nay.",
+    "latitude": 20.6931749,
+    "longitude": -105.2680676,
+    "description_es": "Espectáculo fijo de Cirque du Soleil en Nuevo Vallarta, en un teatro hecho para la obra dentro de VidantaWorld. Cuenta el sueño de Ludovico, un director de teatro que entra a un cenote en la selva, con acróbatas, música y artistas bajo el agua alrededor del público. Se puede ver con cena de tres tiempos, con canapés o solo el show desde el balcón, según el boleto. Para una noche especial en pareja o en familia. Los boletos no son reembolsables, así que conviene tener la fecha segura.",
+    "description_en": "Cirque du Soleil's resident show in Nuevo Vallarta, in a theater built for it inside VidantaWorld. It follows the dream of Ludovico, a stage director who slips into a cenote in the jungle, with acrobats, music and underwater performers all around the audience. Depending on the ticket, you can see it with a three-course dinner, with canapés, or just the show from the balcony. Great for a special night out as a couple or a family. Tickets are non-refundable, so be sure of your date.",
+    "price_range": 4,
+    "phone": null,
+    "website": "https://www.cirquedusoleil.com/ludo",
+    "instagram": null,
+    "facebook": null,
+    "open_hours": null,
+    "operator": "Cirque du Soleil y Grupo Vidanta",
+    "tags": [
+      "cultura",
+      "comida",
+      "para niños"
+    ],
+    "is_lgbt_friendly": false,
+    "photos": [
+      {
+        "file": "cirque-du-soleil-ludo-negocio.jpg",
+        "author": "Cirque du Soleil",
+        "license": "© Cirque du Soleil (foto publicada en su sitio oficial)",
+        "source": "https://www.cirquedusoleil.com/ludo"
+      }
+    ],
+    "links": {
+      "civitatis": "https://www.civitatis.com/es/riviera-nayarit/entradas-ludo-circo-sol/",
+      "getyourguide": "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/cirque-du-soleil-ludo-nuevo-vallarta-t1001282/",
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Cirque-du-Soleil-LUDO-In-Puerto-Vallarta/d630-5570121P7"
+    },
+    "sources": [
+      "https://www.cirquedusoleil.com/ludo (sitio oficial: en cartelera, teatro hecho a la medida, historia de Ludovico)",
+      "https://www.civitatis.com/es/riviera-nayarit/entradas-ludo-circo-sol/ (cinco tipos de boleto, 2.5 h, niños desde 3 años pagan, no reembolsable; con fechas a la venta)",
+      "https://www.getyourguide.com/es-mx/puerto-vallarta-l265/cirque-du-soleil-ludo-nuevo-vallarta-t1001282/ (los mismos boletos)",
+      "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Cirque-du-Soleil-LUDO-In-Puerto-Vallarta/d630-5570121P7 (dirección del teatro: Paseo de las Moras)",
+      "https://www.openstreetmap.org/way/1294602982 (coordenadas: Cirque du Soleil - LUDO)"
+    ],
+    "por_comprobar": [],
+    "verified_at": "2026-12-23",
+    "notes": "Abierto en el navegador el 23 dic 2026: sitio oficial y las tres plataformas, a la venta. Foto (23 dic 2026): el escenario visto desde arriba, de su sitio oficial, sin permiso expreso, por decisión del dueño de la guía (8 dic 2026); se quita si lo piden."
+  }
+]

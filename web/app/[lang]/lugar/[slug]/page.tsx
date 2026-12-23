@@ -79,7 +79,7 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
     .slice(0, 4);
   const cover = place.photos[0];
   // Tours, comida o autos de la zona (lib/enlaces.ts).
-  const outKeys = linksForPlace({ slug: place.slug, name: place.name, category: place.category.key, destination: place.destination });
+  const outKeys = linksForPlace({ slug: place.slug, name: place.name, category: place.category.key, destination: place.destination, links: place.links });
   const zone = dest?.name ?? 'Puerto Vallarta';
   const outText =
     place.category.key === 'renta-de-autos'

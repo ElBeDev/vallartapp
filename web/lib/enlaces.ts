@@ -7,7 +7,8 @@
 // enlace cae en una página de error de ellos: revisar estas URLs cada 3 meses, en el navegador (Viator
 // y Civitatis bloquean a los scripts). 7 dic 2026: los 6 de Viator se abrieron en el navegador; el de
 // Marietas daba 404 porque Viator le cambió el código (2736SEA → 2736SEA_WILD). 23 dic 2026: todas las
-// URLs en español, y las de Civitatis y Suntransfers en inglés, se abrieron en el navegador y siguen bien.
+// URLs en español, y las de Civitatis y Suntransfers en inglés, se abrieron en el navegador. Ojo: una página de
+// Civitatis puede existir, con precio, y decir "Actualmente no tenemos fechas previstas": mirar el calendario.
 //
 // Orden de preferencia en cada lista: Civitatis (cuenta ya activa, en español, 8 %; 12 % en traslados
 // hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (cuenta activa, 8 %; es donde vende
@@ -43,7 +44,7 @@ export const LINKS: Record<string, OutLink> = {
   'civ-marietas-lancha': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/excursion-islas-marietas-lancha/`, label: 'Islas Marietas en lancha', note: 'Desde la Riviera Nayarit: el trayecto más corto.' },
   'civ-yelapa-majahuitas': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-majahuitas-yelapa/`, label: 'Yelapa y Majahuitas', note: 'Día en barco por la costa sur.' },
   'civ-ballenas': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/avistamiento-ballenas-puerto-vallarta/`, label: 'Avistamiento de ballenas', note: 'Temporada de diciembre a marzo.' },
-  'civ-san-sebastian': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-san-sebastian-oeste/`, label: 'Excursión a San Sebastián del Oeste', note: 'Pueblo Mágico de la sierra, día completo.' },
+  'civ-san-sebastian': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/excursion-san-sebastian-oeste/`, label: 'Excursión a San Sebastián del Oeste', note: 'Pueblo Mágico de la sierra, desde Nuevo Vallarta.' },
   'civ-sayulita': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-sayulita-san-pancho/`, label: 'Sayulita y San Pancho', note: 'Excursión de un día por la Riviera Nayarit.' },
   'civ-canopy-veranos': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-aventura-selva-vallarta/`, label: 'Tirolesas en la selva', note: 'Canopy Los Veranos, en la sierra del sur.' },
   'civ-canopy-river': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-aventura-canopy-river/`, label: 'Canopy River', note: 'Tirolesas y aventura en el río.' },
@@ -58,30 +59,32 @@ export const LINKS: Record<string, OutLink> = {
   'civ-jardin-botanico': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/tour-jardin-botanico-vallarta/", label: "Tour al Jardín Botánico", note: "Con recogida en el hotel y entrada incluida." },
   'civ-degustacion-tequila': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/degustacion-tequila-puerto-vallarta/", label: "Degustación de tequila", note: "Cata guiada de 4 tequilas en el centro, solo mayores de 18." },
   'civ-tour-tequila-mismaloya': { platform: 'civitatis', url: "https://www.civitatis.com/es/puerto-vallarta/tour-puerto-vallarta-mismaloya/", label: "Puerto Vallarta y Mismaloya + destilería de tequila", note: "Tour de día completo con visita a una destilería." },
-  // Agregados el 23 dic 2026 (abiertos en el navegador, con precio). esOnly = Civitatis no los tiene en inglés.
+  // Agregados el 23 dic 2026 (abiertos en el navegador, con precio).
   'civ-autobus': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/autobus-turistico-puerto-vallarta/`, label: 'Autobús turístico', note: 'Recorre la ciudad a tu ritmo, con paradas.' },
-  'civ-panoramico': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-puerto-vallarta-alternativo/`, label: 'Tour panorámico por la ciudad', note: 'Cultura, costumbres y vistas de Puerto Vallarta.', esOnly: true },
+  'civ-panoramico': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-puerto-vallarta-alternativo/`, label: 'Tour panorámico por la ciudad', note: 'Cultura, costumbres y vistas de Puerto Vallarta.' },
   'civ-bicicleta': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-bicicleta-puerto-vallarta/`, label: 'Tour en bicicleta', note: 'Los rincones más conocidos de la ciudad, sobre ruedas.' },
   'civ-bici-electrica': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/bicicleta-electrica-puerto-vallarta-sierra-madre/`, label: 'Bicicleta eléctrica por la ciudad y la sierra', note: 'Puerto Vallarta y la Sierra Madre con poco esfuerzo.' },
   'civ-palo-maria': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/senderismo-cascada-palo-maria/`, label: 'Caminata a la cascada Palo María', note: 'Selva, río y una poza natural al final.' },
-  'civ-crucero-bahia': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/crucero-playa-privada/`, label: 'Crucero en catamarán por la bahía', note: 'Navegación por la Bahía de Banderas con snorkel.', esOnly: true },
+  'civ-crucero-bahia': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/crucero-playa-privada/`, label: 'Crucero en catamarán por la bahía', note: 'Navegación por la Bahía de Banderas con snorkel.' },
   'civ-aguas-termales': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-aguas-termales-nuevo-ixtlan/`, label: 'Aguas termales de Nuevo Ixtlán', note: 'Excursión con masaje y barbacoa.' },
   'civ-jorullo': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/quad-puente-jorullo-tirolina-mula/`, label: 'Cuatrimoto al Puente Jorullo y tirolesa', note: 'Con paseo en mula por la Sierra Madre.' },
-  'civ-guacamayas': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-santuario-guacamayas/`, label: 'Santuario de las Guacamayas', note: 'Para conocer de cerca a estas aves.', esOnly: true },
   'civ-caballo-quimixto': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/paseo-caballo-rio-puerta-kayak/`, label: 'A caballo por Quimixto, con kayak', note: 'Visita a la cascada y snorkel.' },
-  'civ-pitillal': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-gastronomico-barrio-pitillal/`, label: 'Tour gastronómico por El Pitillal', note: 'Cocina tradicional en un barrio local.', esOnly: true },
-  'civ-bici-comida': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-gastronomico-bicicleta/`, label: 'Tour gastronómico en bicicleta', note: 'Los sabores de la región, de parada en parada.', esOnly: true },
-  'civ-mascota-talpa': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-mascota-talpa-allende/`, label: 'Excursión a Mascota y Talpa de Allende', note: 'Dos pueblos de la sierra en un mismo día.', esOnly: true },
-  'civ-tequila-cuervo': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-tequila-destileria-jose-cuervo/`, label: 'Excursión a Tequila y José Cuervo', note: 'El pueblo de Tequila con visita a la destilería.', esOnly: true },
+  'civ-pitillal': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-gastronomico-barrio-pitillal/`, label: 'Tour gastronómico por El Pitillal', note: 'Cocina tradicional en un barrio local.' },
+  'civ-bici-comida': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-gastronomico-bicicleta/`, label: 'Tour gastronómico en bicicleta', note: 'Los sabores de la región, de parada en parada.' },
+  'civ-mascota-talpa': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-mascota-talpa-allende/`, label: 'Excursión a Mascota y Talpa de Allende', note: 'Dos pueblos de la sierra en un mismo día.' },
   'civ-surf-sayulita': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/curso-surf-nayarit-sayulita/`, label: 'Clase de surf y visita a Sayulita', note: 'Clase en la costa de Nayarit y paseo por el pueblo.' },
   'civ-ludo': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/entradas-ludo-circo-sol/`, label: 'Cirque du Soleil LUDÕ', note: 'Entradas para el espectáculo con cena en la Riviera Nayarit.' },
   'civ-cerro-mono': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/senderismo-cerro-mono/`, label: 'Caminata al cerro del Mono', note: 'La Bahía de Banderas vista desde arriba.' },
   'civ-caballo-nayarit': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/paseo-caballo-riviera-nayarit/`, label: 'Paseo a caballo por la Riviera Nayarit', note: 'Cabalgata por los paisajes de la zona.' },
   'civ-quad-nayarit': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/tour-quad-riviera-nayarit/`, label: 'Cuatrimoto por la Riviera Nayarit', note: 'Aventura entre caminos y monte.' },
   // Para bares y vida nocturna (23 dic 2026).
-  'civ-cata-vinos': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/cata-vinos-puerto-vallarta/`, label: 'Cata de vinos', note: 'Cinco vinos locales con un enólogo.', esOnly: true },
+  'civ-cata-vinos': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/cata-vinos-puerto-vallarta/`, label: 'Cata de vinos', note: 'Cinco vinos locales con un enólogo.' },
+  'civ-bioluminiscencia': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/paseo-lancha-bioluminiscencia-arcos-mismaloya/`, label: 'Bioluminiscencia en Los Arcos', note: 'Paseo en lancha de noche.' },
+  // Sin fechas a la venta en Civitatis (23 dic 2026): fuera de todas las listas. La clave se queda por si alguien
+  // la abre desde una página guardada. Volver a revisarlos en marzo de 2027.
+  'civ-guacamayas': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/tour-santuario-guacamayas/`, label: 'Santuario de las Guacamayas', note: 'Para conocer de cerca a estas aves.', esOnly: true },
+  'civ-tequila-cuervo': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/excursion-tequila-destileria-jose-cuervo/`, label: 'Excursión a Tequila y José Cuervo', note: 'El pueblo de Tequila con visita a la destilería.', esOnly: true },
   'civ-cena-espectaculo': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/crucero-cena-espectaculo/`, label: 'Cena con espectáculo en Las Caletas', note: 'En catamarán al atardecer, con cena y show en la playa.', esOnly: true },
-  'civ-bioluminiscencia': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/paseo-lancha-bioluminiscencia-arcos-mismaloya/`, label: 'Bioluminiscencia en Los Arcos', note: 'Paseo en lancha de noche.', esOnly: true },
   // ── GetYourGuide ──
   'gyg-pv': { platform: 'getyourguide', url: `${GYG}/`, label: 'Tours en Puerto Vallarta', note: 'Catálogo completo con cancelación flexible.', cta: 'Ver en GetYourGuide' },
   'gyg-marietas': { platform: 'getyourguide', url: `${GYG}/desde-puerto-vallarta-viaje-de-esnorquel-a-las-islas-marietas-t415673/`, label: 'Snorkel en las Islas Marietas', note: 'Desde Puerto Vallarta.' },
@@ -145,7 +148,7 @@ export const TOURS_BY_DESTINATION: Record<string, string[]> = {
 const FOOD_TOURS = ['civ-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida', 'gyg-tacos'];
 // Bares y vida nocturna: solo Civitatis. Sus condiciones (versión de enero de 2024, leídas el 23 dic 2026) no
 // hablan de alcohol ni de bares. Booking lo prohíbe, y de Viator y GetYourGuide no se pudo leer el contrato.
-const NIGHT_TOURS = ['civ-degustacion-tequila', 'civ-tacos', 'civ-cena-espectaculo', 'civ-bioluminiscencia', 'civ-cata-vinos', 'civ-tour-tequila-mismaloya'];
+const NIGHT_TOURS = ['civ-degustacion-tequila', 'civ-tacos', 'civ-ludo', 'civ-bioluminiscencia', 'civ-cata-vinos', 'civ-tour-tequila-mismaloya'];
 const CITY = ['centro', 'zona-romantica', 'marina-vallarta', 'zona-hotelera', 'mismaloya', 'boca-de-tomatlan'];
 const FISHING = /pesca|fishing|baiter/i;
 
@@ -153,9 +156,10 @@ const FISHING = /pesca|fishing|baiter/i;
  * Enlaces de abajo de una ficha, según su categoría. En bares, solo Civitatis (ver NIGHT_TOURS). Hoteles, spas y compras ya llevan sus botones o
  * "Dónde dormir cerca".
  */
-export function linksForPlace(p: { slug: string; name: string; category: string; destination: string | null }): string[] {
+export function linksForPlace(p: { slug: string; name: string; category: string; destination: string | null; links?: Partial<Record<Platform, string>> }): string[] {
   const local = (p.destination && TOURS_BY_DESTINATION[p.destination]) || [];
-  const tours = local.filter((k) => !k.startsWith('dc-') && !k.startsWith('expedia-'));
+  const own = Object.values(p.links ?? {}); // el mismo tour que ya vende la ficha no se repite abajo
+  const tours = local.filter((k) => !k.startsWith('dc-') && !k.startsWith('expedia-') && !own.includes(LINKS[k]?.url));
   switch (p.category) {
     case 'renta-de-autos':
       return ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados'];
@@ -209,7 +213,7 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'como-llegar-a-yelapa': ['civ-yelapa-majahuitas', 'gyg-yelapa', 'via-yelapa-va'],
   'temporada-de-ballenas': ['civ-ballenas', 'gyg-ballenas'],
   'mejores-playas-riviera-nayarit': ['civ-sayulita', 'civ-surf-sayulita', 'civ-marietas-lancha', 'civ-riviera-nayarit'],
-  'vallarta-con-ninos': ['civ-canopy-veranos', 'civ-ballenas', 'civ-marietas-catamaran', 'civ-autobus', 'civ-guacamayas'],
+  'vallarta-con-ninos': ['civ-canopy-veranos', 'civ-ballenas', 'civ-marietas-catamaran', 'civ-autobus', 'civ-ludo'],
   'vallarta-en-pareja': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'civ-aguas-termales'],
   'luna-de-miel': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'via-yate-privado'],
   'vallarta-con-poco-presupuesto': ['civ-autobus', 'civ-tacos', 'civ-visita-guiada', 'civ-panoramico', 'civ-palo-maria', 'civ-bicicleta'],
@@ -232,6 +236,7 @@ export const TOUR_CATALOGS = LINKS_BY_CATEGORY.tours;
 
 // Civitatis en inglés de páginas que solo usan las fichas (hreflang de cada una, 23 dic 2026).
 const CIVITATIS_EN: Record<string, string> = {
+  'puerto-vallarta/barco-privado-puerto-vallarta/': 'https://www.civitatis.com/en/puerto-vallarta/private-boat-tour/',
   'puerto-vallarta/tour-quad-sierra-madre/': 'https://www.civitatis.com/en/puerto-vallarta/sierra-madre-quad-tour/',
   'puerto-vallarta/visita-guiada-mariposario-jardin-magico/': 'https://www.civitatis.com/en/puerto-vallarta/butterly-farm-guided-tour/',
   'riviera-nayarit/bautismo-buceo-caletas/': 'https://www.civitatis.com/en/riviera-nayarit/caletas-scuba-diving-introduction/',

@@ -18,7 +18,9 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 - [x] 25 enlaces nuevos en `web/lib/enlaces.ts`: 19 de Civitatis y 6 de Viator.
 - [x] Viator en 5 fichas que no tenían nada: velero de Vallarta Adventures, Marea Surf School, Mike's Fishing, barco pirata y Canopy El Edén.
 - [x] Enlaces que pagan en restaurantes, renta de autos, yates, eventos, categorías y guías.
-- [x] En inglés, cada botón va a la página en inglés de la plataforma, si existe.
+- [x] En inglés, cada botón va a la página en inglés de la plataforma. Los diez tours de Civitatis marcados "solo en español" sí tenían página en inglés: siete ya salen en `/en` y los otros tres no tienen fechas.
+- [x] Fichas propias (`tours/lote-08`): autobús turístico, tour panorámico, crucero por la bahía y Cirque du Soleil LUDÕ.
+- [x] Fuera los tours de Civitatis [sin fechas](#civitatis-tours-sin-fechas).
 - [x] Primero salen las plataformas que ya pagan.
 
 ### Qué lleva cada tipo de página
@@ -32,7 +34,7 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 | Renta de autos | Autos en Expedia, Discover Cars y traslados |
 | Spa y compras | "Dónde dormir cerca" |
 | Evento | Tours de la zona del evento |
-| Bar y vida nocturna | Solo Civitatis: tequila, tacos, cena con show, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
+| Bar y vida nocturna | Solo Civitatis: tequila, tacos, LUDÕ, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
 
 Las reglas están en `linksForPlace`, `linksForEvent` y `LINKS_BY_CATEGORY`, en `web/lib/enlaces.ts`.
 
@@ -48,6 +50,19 @@ Decidido el 23 dic 2026. Antes los bares no llevaban ningún enlace.
 
 La lista es `NIGHT_TOURS`, en `web/lib/enlaces.ts`. Los bares de fuera de la ciudad (Sayulita, San Pancho, Bucerías…) llevan los tours de Civitatis de su zona.
 
+## Civitatis: tours sin fechas
+
+Una página de Civitatis puede abrir y mostrar precio, pero decir "Actualmente no tenemos fechas previstas" donde va el calendario. La revisión de la mañana del 23 dic 2026 no miró eso; la segunda, sí. Estos seis no se podían reservar:
+
+| Tour | Qué se hizo |
+|---|---|
+| San Sebastián del Oeste, desde Puerto Vallarta | Cambiado por la salida desde Nuevo Vallarta, que sí tiene fechas |
+| Crucero nocturno con cena (Ritmos de la Noche) | Quitado. Su ficha sigue con GetYourGuide y Viator; en bares lo reemplaza LUDÕ |
+| Paseo en velero y Los Arcos en catamarán | Eran su único enlace: las fichas VM-Y013 y VM-Y014 quedaron sin verificar (con aviso y fuera de Google) |
+| Santuario de las Guacamayas; Tequila y José Cuervo | Fuera de las listas |
+
+Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fechas_civitatis.js`.
+
 ## Falta
 
 ### Lo que decide o hace el dueño
@@ -58,7 +73,6 @@ La lista es `NIGHT_TOURS`, en `web/lib/enlaces.ts`. Los bares de fuera de la ciu
 
 ### Lo que sigue en el sitio
 
-- [ ] Hacer ficha propia de lo que más se vende en Civitatis y no tenemos: autobús turístico, tour panorámico, crucero por la bahía y Cirque du Soleil LUDÕ. Cada una con operador, fotos y datos de su sitio oficial, según [`plan-de-fichas.md`](../datos/plan-de-fichas.md).
 - [ ] Buscador de hoteles en los eventos que atraen viajeros (UTMB, regatas, torneos), menos en los de fiesta.
 - [ ] La app trae la copia vieja de los enlaces para cuando no hay internet; se renueva con `ios/scripts/contenido.sh` en la próxima versión.
 
@@ -66,6 +80,7 @@ La lista es `NIGHT_TOURS`, en `web/lib/enlaces.ts`. Los bares de fuera de la ciu
 
 | Cuándo | Qué |
 |---|---|
+| Enero de 2027 | Ver si los seis tours sin fechas de Civitatis volvieron |
 | 31 ene 2027 | Civitatis deja de pagar 12 % en traslados |
 | Marzo de 2027 | Volver a abrir todos los enlaces; revisar Casa Kimberly en Booking |
 | Fin de marzo de 2027 | Termina la temporada de ballenas: bajar esos enlaces |
@@ -82,8 +97,10 @@ node web/scripts/revisar_contenido.mjs           # si la app recibe enlaces que 
 
 Para cambiar los enlaces de las fichas: se editan en `data/fichas/` y se cargan con `web-admin/scripts/cargar_fichas.mjs --solo-enlaces` (uso al inicio del archivo). No prueban que la página de la plataforma siga ahí: eso se abre en el navegador, por partes, porque Expedia y Hoteles.com bloquean si se va rápido.
 
-Avisos normales de `revisar_botones.py`: Discover Cars sin código, y cinco fichas que Civitatis no tiene en inglés (bioluminiscencia, ALMA, velero, Los Arcos en catamarán y yate privado).
+Aviso normal de `revisar_botones.py`: Discover Cars sin código.
 
 ## Cómo saber si funciona
+
+Reservas y comisiones de Civitatis: https://www.civitatis.com/es/afiliados/v2/ (la cuenta del dueño, la misma de Tequis; todos los botones de Vallarta salen con ella, comprobado el 23 dic 2026).
 
 En el panel, **Clics** dice qué botón se usó y desde qué página. En cada plataforma, la etiqueta (`sid`, `cmp`, `pubref` o `campaign`) dice qué ficha dejó la venta.
