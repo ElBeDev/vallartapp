@@ -32,16 +32,28 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 | Renta de autos | Autos en Expedia, Discover Cars y traslados |
 | Spa y compras | "Dónde dormir cerca" |
 | Evento | Tours de la zona del evento |
-| Bar y vida nocturna | Nada, a propósito (ver abajo) |
+| Bar y vida nocturna | Solo Civitatis: tequila, tacos, cena con show, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
 
 Las reglas están en `linksForPlace`, `linksForEvent` y `LINKS_BY_CATEGORY`, en `web/lib/enlaces.ts`.
+
+## Bares: solo Civitatis
+
+Decidido el 23 dic 2026. Antes los bares no llevaban ningún enlace.
+
+| Plataforma | En bares | Por qué |
+|---|---|---|
+| Civitatis | Sí | Sus [condiciones](https://www.civitatis.com/es/afiliados/condiciones_generales_afiliados/) (versión de enero de 2024) no mencionan alcohol ni bares. Prohíben lo pornográfico, violento, racista o ilegal, y se reservan rechazar lo "inadecuado" |
+| Booking, Expedia, Hoteles.com | No | Booking prohíbe el alcohol; a las otras dos se les aplica la misma regla |
+| Viator y GetYourGuide | No | No se pudo leer su contrato de afiliado. Si se lee y lo permite, se agregan en `NIGHT_TOURS` |
+
+La lista es `NIGHT_TOURS`, en `web/lib/enlaces.ts`. Los bares de fuera de la ciudad (Sayulita, San Pancho, Bucerías…) llevan los tours de Civitatis de su zona.
 
 ## Falta
 
 ### Lo que decide o hace el dueño
 
 - [ ] **Discover Cars:** su botón sale, pero no paga. Darse de alta directo en https://www.discovercars.com/es/affiliate o esperar a CJ. Con el código, se pone `AFFILIATE_DISCOVERCARS`.
-- [ ] **Bares (43 fichas) y la guía de vida nocturna:** no llevan enlaces. Booking no permite su anuncio junto a alcohol y se decidió lo mismo para los tours. Se podrían poner tours de Civitatis, que también vende catas; primero habría que leer sus condiciones.
+- [ ] **Transporte propio:** habrá una empresa propia para traslados. Para ponerla en el sitio faltan nombre, WhatsApp o página de reserva, zonas, precios y horario. Donde más sirve: `/planea/traslados`, "Cómo llegar", renta de autos, hoteles y el regreso de noche en bares. Mientras tanto siguen los traslados de Civitatis, Suntransfers y Booking. Las condiciones de Civitatis no prohíben anunciar un servicio propio, pero sí tratar por fuera con los clientes que llegan por ellos.
 - [ ] **Tratos directos** con quien no está en ninguna plataforma: pesca, Diana Boat Tours, Rancho El Charro, Act2PV. Con un código o un WhatsApp que diga que el cliente llegó por nosotros.
 
 ### Lo que sigue en el sitio
@@ -59,6 +71,20 @@ Las reglas están en `linksForPlace`, `linksForEvent` y `LINKS_BY_CATEGORY`, en 
 | 31 ene 2027 | Civitatis deja de pagar 12 % en traslados |
 | Marzo de 2027 | Volver a abrir todos los enlaces; revisar Casa Kimberly en Booking |
 | Fin de marzo de 2027 | Termina la temporada de ballenas: bajar esos enlaces |
+
+## Cómo revisarlo
+
+Desde la raíz del repo. Ninguno genera clics en las plataformas:
+
+```bash
+python3 scripts/afiliados/auditar_paginas.py     # qué páginas no tienen nada que pague
+python3 scripts/afiliados/revisar_botones.py     # si cada botón lleva nuestro código y va al idioma correcto
+node web/scripts/revisar_contenido.mjs           # si la app recibe enlaces que existen
+```
+
+Para cambiar los enlaces de las fichas: se editan en `data/fichas/` y se cargan con `web-admin/scripts/cargar_fichas.mjs --solo-enlaces` (uso al inicio del archivo). No prueban que la página de la plataforma siga ahí: eso se abre en el navegador, por partes, porque Expedia y Hoteles.com bloquean si se va rápido.
+
+Avisos normales de `revisar_botones.py`: Discover Cars sin código, y cinco fichas que Civitatis no tiene en inglés (bioluminiscencia, ALMA, velero, Los Arcos en catamarán y yate privado).
 
 ## Cómo saber si funciona
 

@@ -105,6 +105,7 @@ Todos los enlaces de tours, traslados y autos viven en un solo archivo: **`web/l
 ## 5. Reglas (vienen de Tequis y de los contratos)
 
 - **Enlaces de afiliado solo en el sitio** (y en la app más adelante, siempre por `/ir/`). En Instagram, Facebook y correos se enlaza a nuestra página, nunca directo a la plataforma.
+- **En bares, solo Civitatis** ([por qué](plan-temporada-alta.md#bares-solo-civitatis)).
 - **Booking nunca junto a contenido de alcohol.** Por eso su botón va solo en hoteles. La guía LGBT+ (que habla de bares) no lleva el buscador. Los tours de tacos sí pueden ir: son Civitatis y GetYourGuide.
 - **Aviso de afiliado** en cada bloque de enlaces y en el pie, y la sección "Enlaces de reserva y afiliados" en `/privacidad`, que pide CJ. Al sumar una red nueva, nombrarla ahí.
 - **Nada de copiar** fotos, precios ni reseñas de las plataformas. Solo enlazar.

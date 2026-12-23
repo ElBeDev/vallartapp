@@ -21,6 +21,9 @@ export async function appContent(lang: Lang) {
   // Si la API no respondió no se sabe cuáles siguen abiertos: se dejan todos con enlace.
   const isOpen = (slug: string) => openSlugs.size === 0 || openSlugs.has(slug);
 
+  // Solo las claves que existen en este idioma (hay tours sin página en inglés).
+  const inLang = (keys: string[] = []) => keys.filter((k) => outLink(k, lang));
+
   const article = async (a: Article) => ({
     slug: a.slug,
     section: a.section,
@@ -36,7 +39,7 @@ export async function appContent(lang: Lang) {
     links: (a.links ?? []).map((l) => ({ label: l.label, path: l.href, url: url(l.href) })),
     booking: a.booking ?? false,
     climate: a.slug === 'cuando-ir',
-    outLinks: LINKS_BY_ARTICLE[a.slug] ?? [],
+    outLinks: inLang(LINKS_BY_ARTICLE[a.slug]),
     relatedTitle: a.related?.title ?? null,
     relatedPlaces: (await relatedPlaces(ARTICLES.find((x) => x.slug === a.slug) ?? a)).map((p) => p.slug),
   });
@@ -55,7 +58,7 @@ export async function appContent(lang: Lang) {
         /** Valores de `neighborhood` de la base, en minúsculas y sin acentos. */
         zones: zonesOf(d.slug),
         faqs: destinationSeo(d.slug, lang)?.faqs ?? [],
-        outLinks: TOURS_BY_DESTINATION[d.slug] ?? [],
+        outLinks: inLang(TOURS_BY_DESTINATION[d.slug]),
         /** Comparador de hoteles en Expedia; la sierra no lleva. */
         expedia: d.region === 'sierra' ? null : (EXPEDIA_BY_DESTINATION[d.slug] ?? 'expedia-pv'),
         hotelSearch: hotels.value,

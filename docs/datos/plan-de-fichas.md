@@ -103,7 +103,7 @@ Booking, Expedia y Viator bloquean a los scripts (responden 403, 429 o una pági
 | Tours y actividades | **Civitatis** (`/es/puerto-vallarta/<actividad>/`), **GetYourGuide** (`…-t<id>/`), **Viator** (`/tours/Puerto-Vallarta/…/d630-<código>`) | Catálogos: `civitatis.com/es/puerto-vallarta/`, `getyourguide.com/puerto-vallarta-l265/`, `viator.com/Puerto-Vallarta/d630-ttd` | Civitatis primero (en español, 8 %). Las de **Vallarta Adventures** (Las Caletas, Ritmos de la Noche, Marietas, San Sebastián) están en **Viator** |
 | Yates y lanchas | GetYourGuide, Viator, Civitatis | Mismo catálogo, filtro "barcos" o "yates privados" | Los operadores sin plataforma van con su WhatsApp |
 | Playas | — | — | La ficha lleva sus tours con `TOURS_BY_DESTINATION` y los hoteles de su zona. **Nunca Booking** si la playa tiene bares de playa como atractivo principal |
-| Restaurantes y bares | — | — | Sin afiliado. WhatsApp con el `ref_code` en el mensaje ("los encontré en Vallarta Mágico, VM-R012"), para cobrarles después la ficha destacada. **Nunca Booking** |
+| Restaurantes y bares | — | — | Sin plataforma propia; abajo de la ficha salen tours de comida o, en bares, de Civitatis ([detalle](../web/plan-temporada-alta.md)). WhatsApp con el `ref_code` en el mensaje ("los encontré en Vallarta Mágico, VM-R012"), para cobrarles después la ficha destacada. **Nunca Booking** |
 | Spas | GetYourGuide, Viator | Buscar "temazcal Puerto Vallarta" o "spa Puerto Vallarta" | Los spas de hotel pueden llevar el Booking **del hotel** |
 | Renta de autos | Discover Cars (al aprobarse), Expedia autos | Página del aeropuerto PVR | Las arrendadoras sueltas van sin afiliado. El botón general de autos ya está en `/planea/traslados` |
 

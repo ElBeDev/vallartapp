@@ -78,6 +78,10 @@ export const LINKS: Record<string, OutLink> = {
   'civ-cerro-mono': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/senderismo-cerro-mono/`, label: 'Caminata al cerro del Mono', note: 'La Bahía de Banderas vista desde arriba.' },
   'civ-caballo-nayarit': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/paseo-caballo-riviera-nayarit/`, label: 'Paseo a caballo por la Riviera Nayarit', note: 'Cabalgata por los paisajes de la zona.' },
   'civ-quad-nayarit': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/tour-quad-riviera-nayarit/`, label: 'Cuatrimoto por la Riviera Nayarit', note: 'Aventura entre caminos y monte.' },
+  // Para bares y vida nocturna (23 dic 2026).
+  'civ-cata-vinos': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/cata-vinos-puerto-vallarta/`, label: 'Cata de vinos', note: 'Cinco vinos locales con un enólogo.', esOnly: true },
+  'civ-cena-espectaculo': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/crucero-cena-espectaculo/`, label: 'Cena con espectáculo en Las Caletas', note: 'En catamarán al atardecer, con cena y show en la playa.', esOnly: true },
+  'civ-bioluminiscencia': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/paseo-lancha-bioluminiscencia-arcos-mismaloya/`, label: 'Bioluminiscencia en Los Arcos', note: 'Paseo en lancha de noche.', esOnly: true },
   // ── GetYourGuide ──
   'gyg-pv': { platform: 'getyourguide', url: `${GYG}/`, label: 'Tours en Puerto Vallarta', note: 'Catálogo completo con cancelación flexible.', cta: 'Ver en GetYourGuide' },
   'gyg-marietas': { platform: 'getyourguide', url: `${GYG}/desde-puerto-vallarta-viaje-de-esnorquel-a-las-islas-marietas-t415673/`, label: 'Snorkel en las Islas Marietas', note: 'Desde Puerto Vallarta.' },
@@ -139,12 +143,14 @@ export const TOURS_BY_DESTINATION: Record<string, string[]> = {
 
 // Fuera de la ciudad los tours de comida quedan lejos: ahí van los tours de la zona.
 const FOOD_TOURS = ['civ-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida', 'gyg-tacos'];
+// Bares y vida nocturna: solo Civitatis. Sus condiciones (versión de enero de 2024, leídas el 23 dic 2026) no
+// hablan de alcohol ni de bares. Booking lo prohíbe, y de Viator y GetYourGuide no se pudo leer el contrato.
+const NIGHT_TOURS = ['civ-degustacion-tequila', 'civ-tacos', 'civ-cena-espectaculo', 'civ-bioluminiscencia', 'civ-cata-vinos', 'civ-tour-tequila-mismaloya'];
 const CITY = ['centro', 'zona-romantica', 'marina-vallarta', 'zona-hotelera', 'mismaloya', 'boca-de-tomatlan'];
 const FISHING = /pesca|fishing|baiter/i;
 
 /**
- * Enlaces de abajo de una ficha, según su categoría. Los bares no llevan ninguno: Booking prohíbe su anuncio
- * junto a alcohol y se decidió lo mismo para los tours. Hoteles, spas y compras ya llevan sus botones o
+ * Enlaces de abajo de una ficha, según su categoría. En bares, solo Civitatis (ver NIGHT_TOURS). Hoteles, spas y compras ya llevan sus botones o
  * "Dónde dormir cerca".
  */
 export function linksForPlace(p: { slug: string; name: string; category: string; destination: string | null }): string[] {
@@ -155,6 +161,8 @@ export function linksForPlace(p: { slug: string; name: string; category: string;
       return ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados'];
     case 'restaurantes':
       return !p.destination || CITY.includes(p.destination) ? FOOD_TOURS : tours;
+    case 'bares':
+      return !p.destination || CITY.includes(p.destination) ? NIGHT_TOURS : tours.filter((k) => LINKS[k]?.platform === 'civitatis');
     case 'yates':
       if (FISHING.test(`${p.slug} ${p.name}`)) return ['via-pesca-mikes', 'via-pesca', 'via-yate-privado'].filter((k) => !(p.slug.startsWith('mikes-') && k === 'via-pesca-mikes'));
       return ['via-yate-privado', 'via-yate-va', ...tours].slice(0, 6);
@@ -171,12 +179,13 @@ export function linksForEvent(destination: string | null): string[] {
   return ((destination && TOURS_BY_DESTINATION[destination]) || TOURS_BY_DESTINATION.centro).slice(0, 6);
 }
 
-/** Arriba de la lista de cada categoría. Bares, nunca. */
+/** Arriba de la lista de cada categoría. */
 export const LINKS_BY_CATEGORY: Record<string, string[]> = {
   tours: ['civ-pv', 'civ-riviera-nayarit', 'gyg-pv', 'via-pv'],
   yates: ['via-yate-privado', 'via-yate-va', 'via-velero-va', 'civ-crucero-bahia', 'via-pesca-mikes', 'civ-marietas-catamaran'],
   playas: ['civ-yelapa-majahuitas', 'civ-senderismo-colomitos', 'civ-snorkel-arcos', 'civ-caletas', 'civ-playa-amor', 'gyg-yelapa'],
   restaurantes: ['civ-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida', 'gyg-tacos'],
+  bares: NIGHT_TOURS,
   spas: ['civ-aguas-termales'],
   compras: ['civ-visita-guiada', 'civ-autobus', 'civ-panoramico'],
   'renta-de-autos': ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'sun-pvr'],
@@ -204,7 +213,9 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'vallarta-en-pareja': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'civ-aguas-termales'],
   'luna-de-miel': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'via-yate-privado'],
   'vallarta-con-poco-presupuesto': ['civ-autobus', 'civ-tacos', 'civ-visita-guiada', 'civ-panoramico', 'civ-palo-maria', 'civ-bicicleta'],
-  'vallarta-lgbt': ['via-velero-va', 'civ-yelapa-majahuitas', 'civ-visita-guiada'],
+  // Hablan de bares: solo Civitatis.
+  'vallarta-lgbt': ['civ-yelapa-majahuitas', 'civ-visita-guiada', 'civ-degustacion-tequila', 'civ-ludo'],
+  'vida-nocturna-en-puerto-vallarta': NIGHT_TOURS,
   'donde-comer-en-puerto-vallarta': FOOD_TOURS,
   consejos: ['civ-traslados', 'sun-pvr', 'expedia-autos-pvr'],
   'puerto-vallarta-en-3-dias': ['civ-visita-guiada', 'civ-yelapa-majahuitas', 'civ-sayulita', 'civ-autobus'],
