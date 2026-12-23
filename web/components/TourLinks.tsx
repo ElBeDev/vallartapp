@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
-import { PLATFORM_LABELS } from '@/lib/afiliados';
+import { hasAffiliate, PLATFORM_LABELS } from '@/lib/afiliados';
 import { outLink, type OutLink } from '@/lib/enlaces';
 import { href, tr, type Lang } from '@/lib/i18n';
 
@@ -10,10 +10,12 @@ import { href, tr, type Lang } from '@/lib/i18n';
  */
 export function TourLinks({ keys, src, title, lead, dark = false, lang }: { keys: string[]; src: string; title?: string; lead?: string; dark?: boolean; lang: Lang }) {
   const t = tr(lang);
-  const links = keys.flatMap((k) => {
+  const found = keys.flatMap((k) => {
     const l = outLink(k, lang);
     return l ? [{ key: k, ...l } as OutLink & { key: string }] : [];
   });
+  // Primero lo que paga comisión (Discover Cars todavía no tiene plantilla).
+  const links = [...found.filter((l) => hasAffiliate(l.platform)), ...found.filter((l) => !hasAffiliate(l.platform))];
   if (links.length === 0) return null;
   return (
     <section>

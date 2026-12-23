@@ -114,7 +114,9 @@
     ],
     "is_lgbt_friendly": false,
     "photos": [],
-    "links": {},
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Puerto-Vallarta-Zipline-at-El-Eden-with-Tequila/d630-5620002P13"
+    },
     "sources": [
       "https://canopyeleden.mx/home/ (Canopy El Edén, lugar donde se filmó Predator; © 2025 GEO business group; WhatsApp +52 322 128 9346; Facebook /CanopyElEdenVallarta)",
       "https://canopyeleden.mx/zipline/ (10 tirolesas, dos cascadas, pozas, tobogán de piedra, senderos, restaurante bar; transporte desde puntos de salida; edad mínima 6)",
@@ -123,7 +125,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio tiene © 2025; confirmar publicaciones de 2025–2026 en Facebook y que el restaurante sigue abierto / getyourguide/viator/civitatis: no encontré esta experiencia en las tres (solo \"Predator Zipline & Jungle Adventure\" en Expedia y Trip.com, sin operador confirmado) / instagram: no encontré una cuenta oficial"
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: actividad reciente: el sitio tiene © 2025; confirmar publicaciones de 2025–2026 en Facebook y que el restaurante sigue abierto / getyourguide/viator/civitatis: no encontré esta experiencia en las tres (solo \"Predator Zipline & Jungle Adventure\" en Expedia y Trip.com, sin operador confirmado) / instagram: no encontré una cuenta oficial — 23 dic 2026: agregado Viator, disponible y con precio. Lo vende un revendedor (Jehú Manzo); el punto de encuentro es Canopy El Edén."
   },
   {
     "slug": "tour-en-cuatrimoto-por-la-sierra-madre",
@@ -691,7 +693,9 @@
         "source": "https://www.mareasayulita.com/"
       }
     ],
-    "links": {},
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Sayulita/Sayulita-Surf-Lessons-with-Marea-Surf-School/d24342-135268P3"
+    },
     "sources": [
       "https://www.mareasayulita.com/ (Calle Pelícanos 5, Sayulita; WhatsApp +52 322 354 0303; clases de 90 min, máximo 4 por instructor, en Sayulita o La Lancha; niños desde 5 que sepan nadar; renta de tablas y SUP; coaching 1:1; \"10+ años\"; nota en The Boston Globe del 17 ene 2025; Instagram y Facebook)",
       "https://www.openstreetmap.org/way/1057735955 (coordenadas aproximadas: Calle Pelícanos, Sayulita, por Nominatim)",
@@ -699,7 +703,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Pelícanos (OSM), no del local / civitatis: la \"clase de surf en Sayulita\" de Civitatis sale de Sayulita Surf Center (calle Manuel N. Navarrete), no de Marea; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles) — Foto (8 dic 2026): tomada de su sitio oficial (https://www.mareasayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: las páginas de Civitatis y Viator existen y siguen a la venta (en Viator, su supplier confirma el operador); el sitio oficial abre y publica el teléfono, y enlaza su Instagram y Facebook. Quedó sin confirmar: latitude/longitude: son de la calle Pelícanos (OSM), no del local / civitatis: la \"clase de surf en Sayulita\" de Civitatis sale de Sayulita Surf Center (calle Manuel N. Navarrete), no de Marea; no se puso / getyourguide/viator: no busqué (sin búsquedas disponibles) — Foto (8 dic 2026): tomada de su sitio oficial (https://www.mareasayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregado Viator, disponible y con precio. Lo vende Marea Surf School."
   },
   {
     "slug": "tranquilo-surf-adventures",

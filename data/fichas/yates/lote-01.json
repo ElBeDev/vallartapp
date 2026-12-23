@@ -115,8 +115,10 @@
         "source": "https://mikes-charters.com/"
       }
     ],
-    "links": {},
-    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: instagram @mikes_fishingtours: sale de Visit Puerto Vallarta, el sitio solo enlaza Facebook; confirmar que es suyo y tiene actividad / coordenadas: centro de la calle Mástil en OSM, no el número 2 / que el ferry a Yelapa siga operando en la temporada 2026–2027 / viator / getyourguide: no se buscó su página (cupo de búsqueda agotado) — Foto (8 dic 2026): tomada de su sitio oficial (https://mikes-charters.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide.",
+    "links": {
+      "viator": "https://www.viator.com/es-MX/tours/Puerto-Vallarta/Private-Fishing-Charter-38-42-boats/d630-8187P10"
+    },
+    "notes": "Corroborado en el navegador el 7 dic 2026: el sitio oficial abre y publica el teléfono, y su Instagram existe y es del negocio (o su página de la plataforma sigue a la venta). Quedó sin confirmar: instagram @mikes_fishingtours: sale de Visit Puerto Vallarta, el sitio solo enlaza Facebook; confirmar que es suyo y tiene actividad / coordenadas: centro de la calle Mástil en OSM, no el número 2 / que el ferry a Yelapa siga operando en la temporada 2026–2027 / viator / getyourguide: no se buscó su página (cupo de búsqueda agotado) — Foto (8 dic 2026): tomada de su sitio oficial (https://mikes-charters.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregado Viator, disponible y con precio. Lo vende Mike's Fishing & Tours. Otro suyo: 8187P13 (yate de lujo).",
     "sources": [
       "https://mikes-charters.com/ (sitio oficial: desde 2007, flota, salidas de Marina Los Peines y Marina Vallarta, ferry, ballenas y atardecer; temporada dic 2026 – mar 2027)",
       "https://mikes-charters.com/contact-us/ (dirección Mástil 2 int. 1, 48335, y teléfono)",

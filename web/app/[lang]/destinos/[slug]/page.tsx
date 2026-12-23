@@ -166,7 +166,7 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
             keys={TOURS_BY_DESTINATION[d.slug]}
             src={`destino-${d.slug}`}
             title={sierraByCar ? t('Llega a tu ritmo', 'Go at your own pace') : `${t('Tours a', 'Tours to')} ${d.name}`}
-            lead={sierraByCar ? t('A la sierra se llega mejor en auto: compara rentas desde el aeropuerto.', 'The mountains are best reached by car: compare rentals from the airport.') : t('Reserva en línea, en español, con operadores de la bahía.', 'Book online with operators who work the bay.')}
+            lead={sierraByCar ? t('A la sierra se llega mejor en auto: compara rentas desde el aeropuerto, o ve en excursión.', 'The mountains are best reached by car: compare rentals from the airport.') : t('Reserva en línea, en español, con operadores de la bahía.', 'Book online with operators who work the bay.')}
           />
         </div>
       )}

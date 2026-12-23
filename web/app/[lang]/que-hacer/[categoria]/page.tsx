@@ -6,7 +6,7 @@ import { PageHero } from '@/components/PageHero';
 import { CATEGORIES, catText, categoryByKey, getPlacesBy, type CategoryKey } from '@/lib/data';
 import { destinationsFor } from '@/lib/destinations';
 import { alternates, langOf, tr } from '@/lib/i18n';
-import { TOUR_CATALOGS } from '@/lib/enlaces';
+import { LINKS_BY_CATEGORY } from '@/lib/enlaces';
 import { TourLinks } from '@/components/TourLinks';
 import type { PhotoKey } from '@/lib/photos';
 
@@ -64,9 +64,21 @@ export default async function CategoryPage({ params }: PageProps<'/[lang]/que-ha
             <BookingWidget compact lang={lang} src="que-hacer-hoteles" />
           </div>
         )}
-        {c.key === 'tours' && (
+        {LINKS_BY_CATEGORY[c.key] && (
           <div className="mb-14">
-            <TourLinks lang={lang} keys={TOUR_CATALOGS} src="que-hacer-tours" title={t('Reserva en línea', 'Book online')} lead={t('Los catálogos completos de tours en Puerto Vallarta y la Riviera Nayarit, con pago y cancelación en línea.', 'Full tour catalogs for Puerto Vallarta and the Riviera Nayarit, with online payment and cancellation.')} />
+            <TourLinks
+              lang={lang}
+              keys={LINKS_BY_CATEGORY[c.key]}
+              src={`que-hacer-${c.key}`}
+              title={t('Reserva en línea', 'Book online')}
+              lead={
+                c.key === 'tours'
+                  ? t('Los catálogos completos de tours en Puerto Vallarta y la Riviera Nayarit, con pago y cancelación en línea.', 'The full tour catalogs for Puerto Vallarta and the Riviera Nayarit, with online payment and cancellation.')
+                  : c.key === 'renta-de-autos'
+                    ? t('Compara autos en el aeropuerto o deja listo tu traslado.', 'Compare cars at the airport or sort out your transfer.')
+                    : t('Actividades de la bahía que puedes reservar en línea.', 'Activities around the bay you can book online.')
+              }
+            />
           </div>
         )}
         <FilteredPlaces

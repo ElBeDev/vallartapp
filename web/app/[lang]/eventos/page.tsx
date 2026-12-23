@@ -5,6 +5,8 @@ import { PageHero } from '@/components/PageHero';
 import { getEvents } from '@/lib/data';
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { formatDate } from '@/lib/text';
+import { TourLinks } from '@/components/TourLinks';
+import { linksForEvent } from '@/lib/enlaces';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -77,6 +79,9 @@ export default async function EventsPage({ params }: PageProps<'/[lang]/eventos'
             )}
           </div>
         )}
+        <div className="mt-16">
+          <TourLinks lang={lang} keys={linksForEvent(null)} src="eventos" title={t('Completa tu viaje', 'Round out your trip')} lead={t('Tours para los días que no hay evento.', 'Tours for the days without an event.')} />
+        </div>
       </div>
     </>
   );

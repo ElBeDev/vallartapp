@@ -65,10 +65,11 @@ export async function appContent(lang: Lang) {
     }),
     articles: await Promise.all((['guias', 'rutas', 'planea'] as const).flatMap((s) => articlesIn(s, lang)).map(article)),
     links: Object.fromEntries(
-      Object.keys(LINKS).map((key) => {
-        const l = outLink(key, lang)!;
+      Object.keys(LINKS).flatMap((key) => {
+        const l = outLink(key, lang);
+        if (!l) return []; // sin versión en inglés: la app ignora las claves que no están
         const platform = PLATFORM_LABELS[l.platform];
-        return [key, { platform: l.platform, kicker: l.kicker ?? platform, label: l.label, note: l.note ?? null, cta: l.cta ?? `${t('Ver en', 'See on')} ${platform}` }];
+        return [[key, { platform: l.platform, kicker: l.kicker ?? platform, label: l.label, note: l.note ?? null, cta: l.cta ?? `${t('Ver en', 'See on')} ${platform}` }]];
       }),
     ),
     tourCatalogs: TOUR_CATALOGS,

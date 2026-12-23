@@ -55,7 +55,7 @@ No se abrieron las versiones en inglés de Viator, GetYourGuide, Expedia, Discov
 - **Hoteles.com** (41 hoteles): faltaba `AFFILIATE_HOTELSCOM` en `/etc/vallarta/web.env`. Se usa la plantilla de Tequis, que es de la misma cuenta de Expedia Group.
 - **Discover Cars**: sigue sin afiliado hasta que CJ apruebe la solicitud, o hasta hacer el alta directa.
 
-**Se venden en Civitatis y no los ofrecemos** (candidatos a ficha): autobús turístico, tour panorámico, crucero por la bahía, Cirque du Soleil LUDÕ, aguas termales de Nuevo Ixtlán, tour en bicicleta, clases de surf en Sayulita, cascada Palo María, Mascota y Talpa, y puente Jorullo.
+Lo que se agregó después de la revisión y lo que falta está en [`plan-temporada-alta.md`](plan-temporada-alta.md).
 
 **Próxima revisión:** marzo de 2027.
 

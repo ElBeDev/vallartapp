@@ -7,6 +7,8 @@ import { destinationBySlug } from '@/lib/destinations';
 import { alternates, href, langOf, LOCALE, tr } from '@/lib/i18n';
 import { SITE_URL } from '@/lib/site';
 import { excerpt, formatDate } from '@/lib/text';
+import { TourLinks } from '@/components/TourLinks';
+import { linksForEvent } from '@/lib/enlaces';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -97,6 +99,9 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             </a>
           )}
         </aside>
+      </div>
+      <div className="wrap mb-16">
+        <TourLinks lang={lang} keys={linksForEvent(e.destination)} src={`evento-${e.slug}`} title={t('Qué más hacer esos días', 'What else to do while you’re here')} lead={t('Tours de la zona con reserva en línea.', 'Local tours you can book online.')} />
       </div>
     </>
   );

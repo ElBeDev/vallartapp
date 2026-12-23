@@ -15,6 +15,7 @@
 import { affiliateUrl, bookingSearchUrl, clickSid, expediaSearchUrl, PLATFORM_LABELS, withStay, type Platform, type Stay } from './afiliados';
 import type { Place } from './data';
 import { destinationBySlug } from './destinations';
+import { englishUrl } from './enlaces';
 import type { Lang } from './i18n';
 import { SITE_NAME } from './site';
 
@@ -100,7 +101,8 @@ export function channelTarget(place: Place, channel: string, src: string, lang: 
     const platform = channel as Platform;
     if (!hasPlatform(place, platform)) return null;
     const page = place.links[platform];
-    if (page) return affiliateUrl(platform, withStay(platform, page, stay, lang), sid);
+    // En inglés, la página en inglés de la plataforma (si la hay).
+    if (page) return affiliateUrl(platform, withStay(platform, lang === 'en' ? englishUrl(platform, page) : page, stay, lang), sid);
     const dates = stay ? { checkin: stay.checkin, checkout: stay.checkout, adults: stay.adults } : {};
     if (platform === 'booking') return affiliateUrl('booking', bookingSearchUrl({ ss: search, lang, ...dates }), sid);
     if (platform === 'expedia') return affiliateUrl('expedia', expediaSearchUrl({ ss: search, lang, ...dates }), sid);

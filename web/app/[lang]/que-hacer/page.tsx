@@ -6,6 +6,8 @@ import { CATEGORIES, catText, getPlaces, type CategoryKey } from '@/lib/data';
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import type { PhotoKey } from '@/lib/photos';
 import { PhotoCard } from '@/components/Cards';
+import { TourLinks } from '@/components/TourLinks';
+import { TOUR_CATALOGS } from '@/lib/enlaces';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -54,6 +56,9 @@ export default async function ThingsToDoPage({ params }: PageProps<'/[lang]/que-
             </div>
           </div>
         ))}
+      </div>
+      <div className="wrap mb-16">
+        <TourLinks lang={lang} keys={TOUR_CATALOGS} src="que-hacer" title={t('Reserva en línea', 'Book online')} lead={t('Los catálogos completos de tours, con pago y cancelación en línea.', 'The full tour catalogs, with online payment and cancellation.')} />
       </div>
     </>
   );

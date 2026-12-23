@@ -157,7 +157,7 @@ Mismo esquema que Tequis Mágico. Desde el 6 dic 2026 todo el sitio está en los
 
 ### Monetización ya conectada
 
-Plan completo, estado de cada programa y enlaces para darse de alta: **[`web/plan-afiliados.md`](web/plan-afiliados.md)**.
+Plan completo, estado de cada programa y enlaces para darse de alta: **[`web/plan-afiliados.md`](web/plan-afiliados.md)**. Lo que falta para la temporada alta: **[`web/plan-temporada-alta.md`](web/plan-temporada-alta.md)**.
 
 - **Hoteles:** buscador de Booking (portada, destinos, guías, categoría hoteles) y en cada ficha de hotel "Ver precios en Booking.com" + "Comparar en Expedia". En cada destino, "compara hoteles en Expedia".
 - **Tours:** 38 enlaces verificados de Civitatis, GetYourGuide y Viator, por destino, guía, ruta y en las fichas de tours, lanchas y playas.

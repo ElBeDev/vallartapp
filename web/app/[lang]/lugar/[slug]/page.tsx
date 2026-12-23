@@ -11,7 +11,7 @@ import { catText, getPlace, getPlaces, getPlacesBy, placeDescription, priceLabel
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { destinationBySlug } from '@/lib/destinations';
 import { photo } from '@/lib/photos';
-import { TOURS_BY_DESTINATION } from '@/lib/enlaces';
+import { linksForPlace } from '@/lib/enlaces';
 import { TourLinks } from '@/components/TourLinks';
 import { StayDates } from '@/components/StayDates';
 import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
@@ -78,9 +78,15 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
     .sort((a, b) => Number(b.category.key === place.category.key) - Number(a.category.key === place.category.key))
     .slice(0, 4);
   const cover = place.photos[0];
-  // Tours en línea de la zona en fichas de tours, lanchas y playas (nunca en bares: regla de Booking y
-  // de las plataformas de tours con alcohol).
-  const tourKeys = ['tours', 'yates', 'playas'].includes(place.category.key) && place.destination ? (TOURS_BY_DESTINATION[place.destination] ?? []).filter((k) => !k.startsWith('dc-') && !k.startsWith('expedia-')) : [];
+  // Tours, comida o autos de la zona (lib/enlaces.ts). En bares, nunca.
+  const outKeys = linksForPlace({ slug: place.slug, name: place.name, category: place.category.key, destination: place.destination });
+  const zone = dest?.name ?? 'Puerto Vallarta';
+  const outText =
+    place.category.key === 'renta-de-autos'
+      ? { title: t('Compara precios de renta', 'Compare rental prices'), lead: t('Autos en el aeropuerto de Puerto Vallarta y traslados, con reserva en línea.', 'Cars at the Puerto Vallarta airport and transfers you can book online.') }
+      : place.category.key === 'restaurantes'
+        ? { title: t('También puedes reservar', 'You can also book'), lead: t(`Recorridos con guía en ${zone} y sus alrededores, con reserva en línea.`, `Guided tours in and around ${zone} you can book online.`) }
+        : { title: t('Más tours para reservar en línea', 'More tours to book online'), lead: t(`Otras opciones en ${zone}, con pago y cancelación en línea.`, `Other options in ${zone}, with online payment and cancellation.`) };
   const fallback = photo(dest?.photo ?? 'bahia-de-banderas', lang);
   const description = placeDescription(place, lang);
   const credits = place.photoCredits.filter((c) => place.photos.includes(c.url));
@@ -276,9 +282,9 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
         </aside>
       </div>
 
-      {tourKeys.length > 0 && (
+      {outKeys.length > 0 && (
         <div className="wrap mb-16">
-          <TourLinks lang={lang} keys={tourKeys} src={`ficha-${place.slug}`} title={t('Más tours para reservar en línea', 'More tours to book online')} lead={lang === 'en' ? `Other options in ${dest?.name ?? 'the area'}, with online payment and cancellation.` : `Otras opciones en ${dest?.name ?? 'la zona'}, con pago y cancelación en línea.`} />
+          <TourLinks lang={lang} keys={outKeys} src={`ficha-${place.slug}`} title={outText.title} lead={outText.lead} />
         </div>
       )}
 
