@@ -333,7 +333,8 @@
     ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/villa-del-palmar-flamingos-beach-resort.html",
-      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Villa-Del-Palmar-Flamingos-Beach-Resort-And-Spa.h1071939.Hotel-Information"
+      "expedia": "https://www.expedia.mx/Nuevo-Vallarta-Hotels-Villa-Del-Palmar-Flamingos-Beach-Resort-And-Spa.h1071939.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho220645/"
     },
     "sources": [
       "https://flamingos.villadelpalmar.com/ (sitio oficial: nombre, frente al mar en Nuevo Vallarta, suites de hasta tres recámaras, todo incluido opcional, spa, Instagram y Facebook, © 2026)",

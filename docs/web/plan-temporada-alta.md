@@ -13,7 +13,7 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 
 - [x] Abrir en el navegador todo lo que se ofrece ([resultado](plan-afiliados.md#revisión-de-enlaces-del-23-dic-2026)).
 - [x] Hoteles.com con nuestro código.
-- [x] Expedia y Hoteles.com en 13 hoteles más.
+- [x] Expedia y Hoteles.com en 13 hoteles más, todas abiertas en el navegador.
 - [x] Casa Kimberly sin Booking y Chica Locca sin Viator.
 - [x] 25 enlaces nuevos en `web/lib/enlaces.ts`: 19 de Civitatis y 6 de Viator.
 - [x] Viator en 5 fichas que no tenían nada: velero de Vallarta Adventures, Marea Surf School, Mike's Fishing, barco pirata y Canopy El Edén.
@@ -58,8 +58,6 @@ La lista es `NIGHT_TOURS`, en `web/lib/enlaces.ts`. Los bares de fuera de la ciu
 
 ### Lo que sigue en el sitio
 
-- [ ] Abrir en el navegador 7 hoteles en Hoteles.com y Expedia (lista en el inventario).
-- [ ] Buscar en Expedia Distrito 88 y La Bohème, y en Hoteles.com Villa del Palmar Flamingos.
 - [ ] Hacer ficha propia de lo que más se vende en Civitatis y no tenemos: autobús turístico, tour panorámico, crucero por la bahía y Cirque du Soleil LUDÕ. Cada una con operador, fotos y datos de su sitio oficial, según [`plan-de-fichas.md`](../datos/plan-de-fichas.md).
 - [ ] Buscador de hoteles en los eventos que atraen viajeros (UTMB, regatas, torneos), menos en los de fiesta.
 - [ ] La app trae la copia vieja de los enlaces para cuando no hay internet; se renueva con `ios/scripts/contenido.sh` en la próxima versión.

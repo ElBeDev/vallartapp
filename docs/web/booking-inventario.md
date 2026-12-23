@@ -61,7 +61,7 @@ Comprobados el 7 dic 2026 en el navegador: nombre y dirección de los datos estr
 | H034 | Hard Rock Hotel Vallarta | `nuevaVallarta` | `vallarta-palace` | h5216008 | ho412636 |
 | H035 | Paradise Village Beach Resort & Spa | `nuevaVallarta` | `paradise-village` | h1729 | ho140620 |
 | H036 | Marival Distinct All-Suites & World Spa | `nuevaVallarta` | `marival-distinct-luxury-residence-all-inclusive1` | h3030483 | ho332735 |
-| H037 | Villa del Palmar Flamingos Beach Resort & Spa | `nuevaVallarta` | `villa-del-palmar-flamingos-beach-resort` | h1071939 | — |
+| H037 | Villa del Palmar Flamingos Beach Resort & Spa | `nuevaVallarta` | `villa-del-palmar-flamingos-beach-resort` | h1071939 | ho220645 |
 | H038 | Villa La Estancia Beach Resort & Spa Riviera Nayarit | `nuevaVallarta` | `villa-la-estancia-beach-resort` | h1737201 | ho257866 |
 | H039 | Hotel Villa Varadero | `nuevaVallarta` | `villa-varadero` | h73268 | ho259981 |
 | H040 | Grand Decameron Complex Bucerías | `bucerías` | `grand-decameron-complex-bucerias-a-trademark-all-inclusive-resort` | h485427 | ho213983 |
@@ -74,8 +74,8 @@ Comprobados el 7 dic 2026 en el navegador: nombre y dirección de los datos estr
 | H047 | Susurros del Corazón, Auberge Collection | `puntaMita` | `susurros-del-corazon-auberge-resorts-collection-punta-de-mita` | h76431352 | ho2446803264 |
 | H048 | Iberostar Selection Playa Mita | `puntaMita` | `iberostar-playa-mita` | h6735547 | ho442659 |
 | H050 | Armony Marival Resort & Spa Punta de Mita, MGallery | `puntaMita` | `marival-armony-resort-and-suites-punta-de-mita` | h35660692 | ho1142142144 |
-| H053 | Hotel Boutique Distrito 88 | `sayulita` | `distrito-88-boutique-solo-adultos` | — | ho1115365760 |
-| H054 | La Bohème Sayulita | `sayulita` | `la-boheme-sayulita` | — | ho3331496256 |
+| H053 | Hotel Boutique Distrito 88 | `sayulita` | `distrito-88-boutique-solo-adultos` | h34823930 | ho1115365760 |
+| H054 | La Bohème Sayulita | `sayulita` | `la-boheme-sayulita` | h104078008 | ho3331496256 |
 | H055 | Hotel Cielo Rojo | `sanPancho` | `cielo-rojo` | h19423375 | ho622548000 |
 | H056 | Hotel Casa San Pancho | `sanPancho` | `hotel-casa-san-pancho` | h12808472 | ho559375 |
 | H057 | Amaca Beach Retreat | `quimixto` | `el-grullo-natutista-vegan-wellness-centre-spa` | h40282704 | ho1290046528 |
@@ -122,7 +122,7 @@ Se abrieron las páginas directas, sin código de afiliado, para no ensuciar los
 
 - Abiertas en Hoteles.com con precio: W Punta de Mita, Four Seasons, St. Regis, Conrad.
 - Abiertas sin fechas, con el nombre correcto: Armony, Amaca.
-- **Por abrir en el navegador:** Susurros, Iberostar, Distrito 88, La Bohème, Cielo Rojo, Casa San Pancho y Xinalani; y la página de Expedia de W Punta de Mita. Salieron del buscador con el nombre del hotel, pero Expedia y Hoteles.com pidieron comprobar que no era un robot antes de poder abrirlas.
-- Falta la página de Expedia de Distrito 88 y La Bohème, y la de Hoteles.com de Villa del Palmar Flamingos.
+- Abiertas en una segunda vuelta el mismo día, en Expedia y Hoteles.com, con nombre, dirección y precio correctos para el 19 al 21 ene 2027: Susurros del Corazón, Iberostar Playa Mita, Cielo Rojo, Casa San Pancho, Xinalani, Distrito 88 y La Bohème; y W Punta de Mita en Expedia.
+- Encontradas en esa vuelta y agregadas: Distrito 88 y La Bohème en Expedia, y Villa del Palmar Flamingos en Hoteles.com. No queda ninguna por abrir.
 
 **Para la próxima:** Expedia y Hoteles.com bloquean después de unas 60 páginas seguidas. Conviene revisar por partes. En los hoteles nuevos, el número de Hoteles.com suele ser el de Expedia × 32 + 1,000,000.
