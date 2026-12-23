@@ -5,7 +5,7 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 ## Convenciones
 - Cada app tiene su propio `package.json` y `node_modules`: corre los comandos dentro de `web/` o `web-admin/`, nunca en la raíz.
 - La documentación va en `docs/`, en español.
-- **El sitio y el panel corren en el VPS de Hostinger** (`ssh vps`, el mismo de Suki App: no tocar lo de Suki). Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
+- **Todo corre en el VPS de turismo** (`ssh root@72.60.173.175`, compartido con Tequis Mágico: no tocar lo de Tequis). Caddy hace la entrada y el HTTPS (`scripts/vps/vallarta.caddy`). El alias `ssh vps` es el servidor viejo, el de Suki: ahí ya no vive nada de Vallarta. Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
 
 ## Puntos no obvios
 - `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí con `vallartapp.vercel.app`: Apple revisa esas URLs. Ese proyecto de Vercel ahora solo redirige (308, misma ruta) a `panel.puertovallartamagico.com`; no lo borres.

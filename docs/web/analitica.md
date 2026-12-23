@@ -11,7 +11,7 @@ Por qué así y no Google Analytics: no hace falta banner de cookies, no se guar
 
 | Qué | Dónde |
 | --- | --- |
-| Tablero | **https://panel.puertovallartamagico.com/stats** (usuario `admin`; la contraseña la generó el servidor y está en `/etc/vallarta/umami-admin`, `chmod 600`: léela con `ssh vps cat /etc/vallarta/umami-admin` y cámbiala en Umami → Configuración → Perfil) |
+| Tablero | **https://panel.puertovallartamagico.com/stats** (usuario `admin`; la contraseña la generó el servidor y está en `/etc/vallarta/umami-admin`, `chmod 600`: léela con `ssh root@72.60.173.175 cat /etc/vallarta/umami-admin` y cámbiala en Umami → Configuración → Perfil) |
 | Código | `/opt/vallarta-umami/src` en el VPS (tag `v3.5.1` de github.com/umami-software/umami) |
 | Imagen | `vallarta-umami:v3.5.1`, construida en el VPS con `--build-arg BASE_PATH=/stats` (la imagen oficial no acepta otra ruta y un subdominio nuevo pedía tocar el DNS) |
 | Contenedor | `vallarta-umami` (Docker, `--restart unless-stopped`), en la red `vallarta-backend_default` y publicado solo en `127.0.0.1:3020` |
@@ -24,7 +24,7 @@ Por qué así y no Google Analytics: no hace falta banner de cookies, no se guar
 ### Actualizar Umami
 
 ```bash
-ssh vps
+ssh root@72.60.173.175
 cd /opt/vallarta-umami/src && git fetch --depth 1 origin tag vX.Y.Z && git checkout vX.Y.Z
 nice -n 19 docker build --build-arg BASE_PATH=/stats -t vallarta-umami:vX.Y.Z .
 docker rm -f vallarta-umami
@@ -32,7 +32,7 @@ docker run -d --name vallarta-umami --restart unless-stopped --network vallarta-
   -p 127.0.0.1:3020:3000 --env-file /etc/vallarta/umami.env vallarta-umami:vX.Y.Z
 ```
 
-La compilación tarda varios minutos y usa memoria: hazla con `nice` para no estorbar a Suki. Las migraciones de la base corren solas al arrancar el contenedor.
+La compilación tarda varios minutos y usa memoria: hazla con `nice` para no estorbar a Tequis Mágico. Las migraciones de la base corren solas al arrancar el contenedor.
 
 ## Clics de salida
 

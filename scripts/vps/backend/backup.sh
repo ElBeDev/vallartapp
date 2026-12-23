@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Respaldo diario del backend de Vallarta (docs/infra/backend-vps.md). Copia de /opt/vallarta-backend/backup.sh.
-# Lo corre /etc/cron.d/vallarta-backup a las 2:30 (el de Suki va a las 2:00). Guarda 14 días.
+# Lo corre /etc/cron.d/vallarta-backup a las 2:30 UTC. Guarda 14 días.
 set -euo pipefail
 DEST=/var/backups/vallarta
 STAMP=$(date +%Y%m%d-%H%M)

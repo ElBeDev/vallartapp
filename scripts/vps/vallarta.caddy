@@ -1,0 +1,79 @@
+# Vallarta Mágico en el VPS de turismo (docs/infra/vps.md). Copia de /etc/caddy/sites/vallarta.caddy.
+# Lo incluye /etc/caddy/Caddyfile, que es de Tequis Mágico (tequisMagico/deploy/Caddyfile).
+# Los certificados los saca y renueva Caddy solo. Antes de recargar, siempre:
+#   caddy validate --config /etc/caddy/Caddyfile && systemctl reload caddy
+
+(vallarta_log) {
+	encode zstd gzip
+	log {
+		output file /var/log/caddy/vallarta.log {
+			roll_size 50MiB
+			roll_keep 5
+			roll_keep_for 720h
+		}
+	}
+}
+
+# Next.js sin X-Forwarded-Proto ni X-Forwarded-Host: con ellos cree que el rewrite interno de proxy.ts
+# (/ → /es) va a otro servidor por https y falla con 500. Las canónicas salen de NEXT_PUBLIC_SITE_URL.
+(vallarta_next) {
+	reverse_proxy 127.0.0.1:{args[0]} {
+		header_up -X-Forwarded-Proto
+		header_up -X-Forwarded-Host
+		header_up X-Real-IP {remote_host}
+	}
+}
+
+puertovallartamagico.com {
+	import vallarta_log
+	import vallarta_next 3010
+}
+
+www.puertovallartamagico.com, vallartamagico.tech, www.vallartamagico.tech {
+	redir https://puertovallartamagico.com{uri} permanent
+}
+
+panel.puertovallartamagico.com {
+	import vallarta_log
+	request_body {
+		max_size 20MB
+	}
+	# Analítica (Umami, docs/web/analitica.md): contenedor vallarta-umami, compilado con BASE_PATH=/stats.
+	handle /stats* {
+		reverse_proxy 127.0.0.1:3020 {
+			header_up X-Real-IP {remote_host}
+		}
+	}
+	handle {
+		import vallarta_next 3011
+	}
+}
+
+# Backend propio (docs/infra/backend-vps.md): las mismas rutas que Supabase, para que la app, el panel
+# y la web no cambien de librería.
+api.puertovallartamagico.com {
+	import vallarta_log
+	request_body {
+		max_size 20MB
+	}
+	handle_path /rest/v1/* {
+		reverse_proxy 127.0.0.1:54300
+	}
+	handle_path /auth/v1/* {
+		reverse_proxy 127.0.0.1:54399
+	}
+	handle_path /storage/v1/* {
+		reverse_proxy 127.0.0.1:54350 {
+			header_up X-Forwarded-Prefix /storage/v1
+		}
+	}
+	handle_path /functions/v1/* {
+		reverse_proxy 127.0.0.1:54360
+	}
+	handle / {
+		respond "Vallarta Mágico API" 200
+	}
+	handle {
+		respond 404
+	}
+}

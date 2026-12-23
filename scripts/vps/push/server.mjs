@@ -1,6 +1,6 @@
 // Avisos push de VallartApp en el VPS: reemplaza la Edge Function `send-push-notification` de Supabase
 // (supabase/functions/send-push-notification). Sin dependencias: Node 22 (http2 y crypto).
-// Escucha en 127.0.0.1:54360; nginx la publica en https://api.puertovallartamagico.com/functions/v1/.
+// Escucha en 127.0.0.1:54360; Caddy la publica en https://api.puertovallartamagico.com/functions/v1/.
 // PM2: `vallarta-push`. Variables: /opt/vallarta-backend/.env (JWT_SECRET, SERVICE_ROLE_KEY) y
 // /etc/vallarta/push.env (APNS_KEY_ID, APNS_TEAM_ID, APNS_KEY_FILE, APNS_BUNDLE_ID). Ver docs/infra/backend-vps.md.
 //

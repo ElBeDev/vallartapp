@@ -30,7 +30,7 @@
 | FareHarbor (FHDN) | 15 % | ⬜ Baja prioridad | Ninguna de las operadoras grandes de Puerto Vallarta usa FareHarbor; solo Vallarta Food Tours. No vale la pena por ahora | — |
 | Klook, Tiqets | Varía | ⬜ No por ahora | Catálogo chico en Puerto Vallarta (ballenas, delfines, Aquaventuras) | — |
 
-**Dónde viven las plantillas (desde el 7 dic 2026):** en el VPS, `/etc/vallarta/web.env`. Para cambiar una: editar ese archivo (`ssh vps`) y publicar con `scripts/deploy-vps.sh web`. Las que se pusieron en Vercel el 7 dic ya no se usan.
+**Dónde viven las plantillas (desde el 7 dic 2026):** en el VPS, `/etc/vallarta/web.env`. Para cambiar una: editar ese archivo (`ssh root@72.60.173.175`) y publicar con `scripts/deploy-vps.sh web`. Las que se pusieron en Vercel el 7 dic ya no se usan.
 
 **Los ids de afiliado nunca van en el repo.** Van como variables de entorno del sitio en el servidor (`/etc/vallarta/web.env` en el VPS). Los ids de Tequis están en `/etc/tequis/panel.env` en el VPS. Los de arriba (aid y partner) son públicos porque salen en cada enlace, pero los PID de CJ salen del portal.
 

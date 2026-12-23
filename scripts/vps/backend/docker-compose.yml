@@ -1,6 +1,6 @@
 # Backend de Vallarta Mágico en el VPS (docs/infra/backend-vps.md). Copia de /opt/vallarta-backend/docker-compose.yml.
 # Las mismas piezas de código abierto que usa Supabase: Postgres, GoTrue (Auth), PostgREST y Storage.
-# Todos los puertos SOLO en 127.0.0.1 (Docker se salta ufw): desde fuera se entra por nginx
+# Todos los puertos SOLO en 127.0.0.1 (Docker se salta ufw): desde fuera se entra por Caddy
 # (https://api.puertovallartamagico.com). Secretos en /opt/vallarta-backend/.env (chmod 600).
 name: vallarta-backend
 
@@ -28,7 +28,7 @@ services:
       PGDATABASE: postgres
       POSTGRES_DB: postgres
       JWT_EXP: ${JWT_EXPIRY}
-    # Memoria chica: el VPS es compartido con Suki.
+    # Memoria chica: el VPS es compartido con Tequis Mágico.
     command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "shared_buffers=128MB",
               "-c", "effective_cache_size=512MB", "-c", "max_connections=60", "-c", "log_min_messages=fatal"]
 

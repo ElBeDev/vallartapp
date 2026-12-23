@@ -15,7 +15,7 @@ case "$APP" in
   *) echo "Uso: $0 web|panel" >&2; exit 1 ;;
 esac
 
-HOST="${VPS_HOST:-vps}"
+HOST="${VPS_HOST:-root@72.60.173.175}"
 BASE=/var/www/vallarta
 STAMP=$(date +%Y%m%d-%H%M%S)
 REL="$BASE/releases/$APP-$STAMP"
@@ -27,7 +27,7 @@ rsync -az --delete \
   --exclude 'public/maplibre-gl-worker.mjs' --exclude '*.tsbuildinfo' \
   "./$SRC/" "$HOST:$BASE/src/$APP/"
 
-echo "→ Compilando en $REL (con prioridad baja, para no estorbar a Suki)"
+echo "→ Compilando en $REL (con prioridad baja, para no estorbar a Tequis Mágico)"
 ssh "$HOST" bash -s -- "$APP" "$REL" "$PORT" "$BASE" <<'REMOTE'
 set -euo pipefail
 APP=$1; REL=$2; PORT=$3; BASE=$4

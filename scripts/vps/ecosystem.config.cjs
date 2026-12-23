@@ -1,6 +1,6 @@
 // PM2 en el VPS: copia de /var/www/vallarta/ecosystem.config.cjs (docs/infra/vps.md).
 // Las variables las lee Next.js de .env.production.local, que en cada versión es un enlace a
-// /etc/vallarta/<app>.env. Las dos apps escuchan solo en 127.0.0.1: desde fuera se entra por nginx.
+// /etc/vallarta/<app>.env. Las dos apps escuchan solo en 127.0.0.1: desde fuera se entra por Caddy.
 module.exports = {
   apps: [
     {

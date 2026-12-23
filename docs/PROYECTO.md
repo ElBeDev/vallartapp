@@ -1,6 +1,6 @@
 # VallartApp / Vallarta Mágico — Registro del proyecto
 
-Última actualización: 19 de diciembre de 2026.
+Última actualización: 23 de diciembre de 2026.
 
 Este archivo es el registro de todo lo que hay en el proyecto: qué piezas lo forman, dónde vive cada una, cómo se conectan, qué está hecho, qué falta y las decisiones tomadas. Si algo cambia, se actualiza aquí.
 
@@ -39,7 +39,7 @@ VallartApp/
 │   ├── src/app/(legal)/    # privacy, terms, support  ← la app enlaza aquí, NO MOVER
 │   └── scripts/            # Seeds y utilidades de datos (.mjs, usan el node_modules del panel)
 ├── web/                    # Sitio público Next.js 16.3 (ver sección 4)
-├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (nginx y PM2 del VPS)
+├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (Caddy, PM2 y backend del VPS)
 ├── supabase/               # schema/vps-schema.sql (esquema completo, el que se usa) y sus migraciones sueltas (2026-12-07-fichas.sql); migrations/ y seed.sql (historia), functions/ (la original de push)
 ├── data/fichas/            # Lugares de la carga inicial, por categoría y lote (JSON): la base se llena desde aquí (LEEME.md)
 └── docs/
@@ -213,17 +213,17 @@ Verificado el 6 dic 2026 después de reorganizar: `web-admin` compila (`next bui
 
 ## 6. Despliegue
 
-**Desde el 7 dic 2026 el sitio y el panel corren en el VPS de Hostinger** (el mismo de Suki App), ya no en Vercel. Plan, riesgos, carpetas y registro: **[`infra/vps.md`](infra/vps.md)**.
+**Desde el 23 dic 2026 todo corre en el VPS de turismo** (`72.60.173.175`, compartido con Tequis Mágico). Del 7 al 23 de diciembre estuvo en el de Suki App, y antes en Vercel. Mudanza, pruebas y cómo regresar: **[`infra/mudanza-vps-turismo.md`](infra/mudanza-vps-turismo.md)**. Carpetas y uso diario: [`infra/vps.md`](infra/vps.md).
 
 | Pieza | Dónde | Cómo se publica |
 | --- | --- | --- |
-| Sitio público | VPS `72.61.127.60`, PM2 `vallarta-web` (127.0.0.1:3010) detrás de nginx. Dominio `puertovallartamagico.com` (+ `www` y `vallartamagico.tech`, que redirigen con 301) | `scripts/deploy-vps.sh web` desde la raíz del repo |
+| Sitio público | VPS `72.60.173.175`, PM2 `vallarta-web` (127.0.0.1:3010) detrás de Caddy. Dominio `puertovallartamagico.com` (+ `www` y `vallartamagico.tech`, que redirigen con 301) | `scripts/deploy-vps.sh web` desde la raíz del repo |
 | Panel | VPS, PM2 `vallarta-panel` (127.0.0.1:3011). Dominio `panel.puertovallartamagico.com` | `scripts/deploy-vps.sh panel` |
 | App | App Store Connect | Scripts de `ios/scripts/` |
 
 - **Un push a `main` ya no publica nada.** Los proyectos de Vercel se desconectaron de GitHub.
 - **Variables:** en el VPS, `/etc/vallarta/web.env` y `/etc/vallarta/panel.env` (`chmod 600`). Cada versión las lee como `.env.production.local`. Para cambiar una, editar el archivo y volver a publicar.
-- **El script** compila en una carpeta nueva con prioridad baja (para no estorbar a Suki), cambia el enlace, recarga PM2 y, si la versión nueva no responde, regresa sola a la anterior. Se guardan las últimas 3.
+- **El script** compila en una carpeta nueva con prioridad baja (para no estorbar a Tequis Mágico), cambia el enlace, recarga PM2 y, si la versión nueva no responde, regresa sola a la anterior. Se guardan las últimas 3.
 - **Vercel** queda solo con `vallartapp.vercel.app` como redirección al panel (por las URLs que revisa Apple).
 
 ### Sitio público: dominio y DNS
@@ -232,16 +232,16 @@ Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 
 - **Dominio:** `puertovallartamagico.com`, registrado en Hostinger el 8 dic 2026 (UTC), vence el 8 dic 2027. Los DNS están en Hostinger (nameservers `dns-parking.com`).
 - **Registros en Hostinger** (desde el 7 dic 2026):
-  - `A @`, `A www` y `A panel` de `puertovallartamagico.com` → `72.61.127.60`.
-  - `A @` y `A www` de `vallartamagico.tech` → `72.61.127.60`.
+  - `A @`, `A www`, `A panel` y `A api` de `puertovallartamagico.com` → `72.60.173.175` (desde el 23 dic 2026).
+  - `A @` y `A www` de `vallartamagico.tech` → `72.60.173.175`.
   - Se dejaron los de correo que pone Hostinger (`MX 0 .`, SPF `-all`, DMARC `reject`): el dominio **no manda ni recibe correo**. Para tener correo `@puertovallartamagico.com` hay que cambiar esos tres.
-- **HTTPS:** certificados de Let's Encrypt con certbot en el VPS (`puertovallartamagico.com` + `www`, `panel.…` y `vallartamagico.tech` + `www`). Se renuevan solos con el temporizador de certbot.
-- **Redirecciones** (en nginx): `www.puertovallartamagico.com`, `vallartamagico.tech` y `www.vallartamagico.tech` → `https://puertovallartamagico.com` con la misma ruta. Mantener el `.tech` hasta que venza (7 dic 2027).
+- **HTTPS:** los certificados los saca y renueva Caddy solo.
+- **Redirecciones** (en Caddy): `www.puertovallartamagico.com`, `vallartamagico.tech` y `www.vallartamagico.tech` → `https://puertovallartamagico.com` con la misma ruta. Mantener el `.tech` hasta que venza (7 dic 2027).
 
 **Si algún día cambia otra vez el dominio:**
-1. Apuntar el dominio nuevo (y su `www`) a `72.61.127.60`, agregarlo en `/etc/nginx/sites-available/vallarta` (copia en `scripts/vps/nginx-vallarta.conf`) y pedir su certificado con certbot.
+1. Apuntar el dominio nuevo (y su `www`) a `72.60.173.175` y agregarlo en `/etc/caddy/sites/vallarta.caddy` (copia en `scripts/vps/vallarta.caddy`). Caddy saca el certificado solo.
 2. Cambiar `NEXT_PUBLIC_SITE_URL` en `/etc/vallarta/web.env` (y `NEXT_PUBLIC_SITE_NAME` si cambia la marca) y publicar con `scripts/deploy-vps.sh web`. El valor por defecto está en `web/lib/site.ts`.
-3. Dejar el dominio anterior en nginx con redirección 301 al nuevo.
+3. Dejar el dominio anterior en Caddy con redirección 301 al nuevo.
 4. Actualizar la URL del sitio en cada programa de afiliados. Los enlaces siguen pagando: el id va en el enlace, no en el dominio.
 5. Search Console: agregar el dominio nuevo y usar *Cambio de dirección* desde el anterior.
 
@@ -267,6 +267,7 @@ Detalle del cambio de dominio: [`web/cambio-de-dominio.md`](web/cambio-de-domini
 | 7 dic 2026 | **Dominio definitivo: puertovallartamagico.com** (Hostinger); `vallartamagico.tech` redirige ahí | `.com`, con el nombre completo de la ciudad, como `tequismagico.com`, y sin chocar con `vallartamagico.com` (de la operadora). Comparación de opciones y plan en `web/cambio-de-dominio.md` |
 | 7 dic 2026 | **Las fichas viven en el repo** (`data/fichas/`) y se cargan con `cargar_fichas.mjs`; cada una se **corrobora en el navegador** (sitio, redes, páginas de reserva, fotos) antes de marcarla verificada, y solo las verificadas van a Google y a "Recomendados" | Lo capturado directo en Supabase se perdió sin copia. Booking, Expedia y Viator bloquean a los scripts, así que la comprobación que cuenta es la del navegador. Plan: `datos/plan-de-fichas.md` |
 | 7 dic 2026 | Cada ficha tiene `slug` y `ref_code` (`VM-H001`) en la base, y sus páginas en las plataformas en `listing_links` | La URL ya no depende del nombre; el `ref_code` va en el sid de cada clic y en el WhatsApp para saber qué ficha vendió. Igual que Tequis |
+| 23 dic 2026 | **Todo Vallarta pasa al VPS de Tequis Mágico** (`72.60.173.175`), fuera del de Suki | Decisión del dueño: un solo servidor ampliable para los sitios de turismo. Mismos dominios, datos y versiones; nginx y certbot se cambian por Caddy |
 | 6 dic 2026 | Modelo de caché clásico (`revalidate = 300`), sin Cache Components | Igual que Tequis; `revalidate` tiene que ser un número literal |
 | 6 dic 2026 | En los textos la ciudad se llama siempre **Puerto Vallarta**, nunca "Vallarta" a secas (la palabra gigante del pie también) | Es su nombre oficial: fundada en 1851 como Las Peñas de Santa María de Guadalupe, municipio y nombre actual desde 1918 en honor a Ignacio L. Vallarta. La ruta pasó a `/rutas/puerto-vallarta-en-3-dias` |
 

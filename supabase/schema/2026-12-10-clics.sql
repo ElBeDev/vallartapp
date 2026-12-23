@@ -4,7 +4,7 @@
 -- páginas y plataformas mandan gente a reservar. La web solo puede INSERTAR (llave anon);
 -- leer es solo de admins (panel, Clics) y del service role.
 -- Es la sección 9 de vps-schema.sql, copiada para aplicarla sola. Idempotente:
---   ssh vps 'cd /opt/vallarta-backend && docker compose exec -T db \
+--   ssh root@72.60.173.175 'cd /opt/vallarta-backend && docker compose exec -T db \
 --     psql -U supabase_admin -d postgres -v ON_ERROR_STOP=1' < supabase/schema/2026-12-10-clics.sql
 -- ============================================================================
 

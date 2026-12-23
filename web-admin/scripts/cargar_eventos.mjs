@@ -2,7 +2,7 @@
 //
 // Uso, desde web-admin/ (la llave service_role solo vive en el VPS; se lee sin mostrarla):
 //   export SUPABASE_URL=https://api.puertovallartamagico.com
-//   export SUPABASE_SERVICE_KEY="$(ssh vps "grep ^SERVICE_ROLE_KEY= /opt/vallarta-backend/.env | cut -d= -f2-")"
+//   export SUPABASE_SERVICE_KEY="$(ssh root@72.60.173.175 "grep ^SERVICE_ROLE_KEY= /opt/vallarta-backend/.env | cut -d= -f2-")"
 //   node scripts/cargar_eventos.mjs ../data/eventos/2026-12.json             ← revisa y muestra lo que haría
 //   node scripts/cargar_eventos.mjs ../data/eventos/2026-12.json --aplicar   ← lo hace
 // Sin las variables solo revisa (no compara con la base ni escribe).

@@ -1,5 +1,7 @@
 # Mudanza a VPS: sitio y panel fuera de Vercel
 
+> **Desde el 23 dic 2026 esto corre en el VPS de turismo** (`root@72.60.173.175`, compartido con Tequis Mágico), con las mismas carpetas, puertos, PM2 y contenedores. Lo que cambió: la entrada es **Caddy** (`/etc/caddy/sites/vallarta.caddy`), sin nginx ni certbot, y Node es el 24. Donde abajo diga nginx, certbot, Suki o `72.61.127.60`, es historia. Mudanza: [`mudanza-vps-turismo.md`](mudanza-vps-turismo.md).
+
 Fecha: 7 de diciembre de 2026. Plan y registro de la mudanza del sitio público (`web/`) y del panel (`web-admin/`) de Vercel al VPS de Hostinger donde ya corre **Suki App**.
 
 **Regla número uno: no tirar Suki.** Todo lo de Vallarta va aparte (carpetas, puertos, procesos, archivos de nginx) y cada cambio que toque algo compartido (nginx, firewall, memoria) se prueba antes de aplicarlo.

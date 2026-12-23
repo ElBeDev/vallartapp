@@ -5,7 +5,7 @@
 -- copiada aquí para aplicarla sola sobre la base que ya está en el VPS.
 --
 -- Idempotente y en una sola transacción. Correr como supabase_admin:
---   ssh vps 'cd /opt/vallarta-backend && docker compose exec -T db \
+--   ssh root@72.60.173.175 'cd /opt/vallarta-backend && docker compose exec -T db \
 --     psql -U supabase_admin -d postgres -v ON_ERROR_STOP=1' < supabase/schema/2026-12-07-fichas.sql
 -- ============================================================================
 
