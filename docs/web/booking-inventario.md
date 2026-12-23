@@ -2,17 +2,17 @@
 
 Qué hotel está ligado a qué página de Booking (y de Expedia y Hoteles.com), cómo se comprobó y qué falta. **Es la fuente de verdad para Booking**, igual que `docs/negocio/afiliados/booking-inventario.md` de Tequis. Se actualiza cada vez que se carga un lote de hoteles o se revisa. Programas y plantillas: [`plan-afiliados.md`](plan-afiliados.md). Cómo se hacen las fichas: [`../datos/plan-de-fichas.md`](../datos/plan-de-fichas.md).
 
-**Última revisión:** 7 dic 2026, en el navegador (Chrome). **Siguiente:** marzo de 2027 (cada tres meses).
+**Última revisión:** 23 dic 2026, en el navegador (Chrome); ver [Revisión del 23 dic 2026](#4-revisión-del-23-dic-2026). **Siguiente:** marzo de 2027 (cada tres meses).
 
 ## Estado en una línea
 
-**58 hoteles verificados**, **54 con su página de Booking** ligada y comprobada en el navegador (7 dic 2026), casi todos también con Expedia y Hoteles.com. Lotes 1, 2a, 2b y 3: de Mismaloya a San Pancho, más Quimixto y San Sebastián del Oeste.
+**58 hoteles verificados**, **53 con su página de Booking** ligada y comprobada en el navegador, casi todos también con Expedia y Hoteles.com (23 dic 2026). Lotes 1, 2a, 2b y 3: de Mismaloya a San Pancho, más Quimixto y San Sebastián del Oeste.
 
 ## Dónde sale Booking en el sitio
 
 | Lugar | Cómo | Nota |
 |---|---|---|
-| Ficha de hotel | Bloque "Reserva tu estancia" con fechas (`StayDates`): Booking primero, luego Expedia, Hoteles.com y Vrbo (`web/lib/cta.ts`) | Si la ficha tiene su página en `listing_links`, el botón va directo a ella con las fechas; si no, Booking busca el nombre del hotel |
+| Ficha de hotel | Bloque "Reserva tu estancia" con fechas (`StayDates`): Booking primero, luego Expedia, Hoteles.com y Vrbo (`web/lib/cta.ts`) | Si la ficha tiene su página en `listing_links`, el botón va directo a ella con las fechas; si no, Booking busca el nombre del hotel (solo si no tiene página en ninguna otra plataforma, desde el 23 dic 2026) |
 | "Dónde dormir cerca" (`StayNearby`) | Fichas de tours, yates, playas, spas y compras: hasta 4 hoteles verificados con plataforma, a menos de 25 km | Nunca en bares ni restaurantes (Booking prohíbe su anuncio junto a alcohol) |
 | Buscador de hoteles (`/reservar`) y destinos | Búsqueda de Booking por destino, con fechas | Ver `plan-afiliados.md` |
 
@@ -28,8 +28,7 @@ Comprobados el 7 dic 2026 en el navegador: nombre y dirección de los datos estr
 
 | Ref | Hotel | Zona | Booking `/hotel/mx/…` | Expedia | Hoteles.com |
 |---|---|---|---|---|---|
-| H001 | W Punta de Mita | `puntaMita` | `w-punta-de-mita` | — | — |
-| H002 | Casa Kimberly | `centro` | `casa-kimberly` | h14919137 | ho582215 |
+| H001 | W Punta de Mita | `puntaMita` | `w-punta-de-mita` | h15281436 | ho596278 |
 | H003 | Garza Blanca Preserve Resort & Spa | `mismaloya` | `garza-blanca-preserve-resort-spa` | h2614708 | ho313626 |
 | H004 | Hilton Vallarta Riviera | `mismaloya` | `hilton-vallarta-riviera-all-inclusive-resort` | h11547659 | ho532173 |
 | H006 | Hacienda San Angel | `centro` | `hacienda-san-angel` | h9780009 | ho488422 |
@@ -42,7 +41,7 @@ Comprobados el 7 dic 2026 en el navegador: nombre y dirección de los datos estr
 | H013 | Grand Miramar All Luxury Suites & Residences | `zonaRomantica` | `grand-miramar-club` | h3438648 | ho340842 |
 | H014 | Hyatt Ziva Puerto Vallarta | `zonaRomantica` | `hyatt-ziva-puerto-vallarta` | h8822832 | ho470986 |
 | H015 | Barceló Puerto Vallarta | `mismaloya` | `barcelo-la-jolla-de-mismaloya` | h16535 | ho198977 |
-| H016 | Dreams Vallarta Bay Resort & Spa | `hotelZone` | `now-amber-resort` | h4943508 | ho403481 |
+| H016 | Dreams Vallarta Bay Resort & Spa | `hotelZone` | `dreams-vallarta-bay-resorts-spa` | h4943508 | ho403481 |
 | H017 | Hotel Mio Vallarta | `hotelZone` | `mio-vallarta` | h39488040 | ho1264617280 |
 | H018 | Sheraton Buganvilias Puerto Vallarta | `hotelZone` | `sheraton-buganvillas-resort-convention-center` | h24197 | ho193782 |
 | H019 | Fiesta Americana Puerto Vallarta All Inclusive & Spa | `hotelZone` | `fiesta-americana-puerto-vallarta` | h19131 | ho203386 |
@@ -65,36 +64,37 @@ Comprobados el 7 dic 2026 en el navegador: nombre y dirección de los datos estr
 | H037 | Villa del Palmar Flamingos Beach Resort & Spa | `nuevaVallarta` | `villa-del-palmar-flamingos-beach-resort` | h1071939 | — |
 | H038 | Villa La Estancia Beach Resort & Spa Riviera Nayarit | `nuevaVallarta` | `villa-la-estancia-beach-resort` | h1737201 | ho257866 |
 | H039 | Hotel Villa Varadero | `nuevaVallarta` | `villa-varadero` | h73268 | ho259981 |
-| H040 | Grand Decameron Complex Bucerías | `bucerías` | `royal-decameron-puerto-vallarta` | h485427 | ho213983 |
+| H040 | Grand Decameron Complex Bucerías | `bucerías` | `grand-decameron-complex-bucerias-a-trademark-all-inclusive-resort` | h485427 | ho213983 |
 | H041 | Hotel Palmeras Bucerías | `bucerías` | `palmeras` | h53714404 | ho1719860928 |
 | H042 | Delta Hotels Riviera Nayarit | `laCruz` | `delta-by-marriott-riviera-nayarit-an-all-inclusive-resort` | h70035775 | ho2242144800 |
 | H043 | Villa Bella B&B Suites | `laCruz` | `villa-bella-bed-amp-breakfast-inn` | h968223 | ho476135 |
-| H044 | Four Seasons Resort Punta Mita | `puntaMita` | `four-seasons-resort-punta-mita` | h519048 | — |
-| H045 | The St. Regis Punta Mita Resort | `puntaMita` | `the-st-regis-punta-mita-resort` | h1929211 | — |
-| H046 | Conrad Punta de Mita | `puntaMita` | `conrad-playa-mita` | — | — |
-| H047 | Susurros del Corazón, Auberge Collection | `puntaMita` | `susurros-del-corazon-auberge-resorts-collection-punta-de-mita` | — | — |
-| H048 | Iberostar Selection Playa Mita | `puntaMita` | `iberostar-playa-mita` | — | — |
-| H050 | Armony Marival Resort & Spa Punta de Mita, MGallery | `puntaMita` | `marival-armony-resort-and-suites-punta-de-mita` | — | — |
-| H053 | Hotel Boutique Distrito 88 | `sayulita` | `distrito-88-boutique-solo-adultos` | — | — |
-| H054 | La Bohème Sayulita | `sayulita` | `la-boheme-sayulita` | — | — |
-| H055 | Hotel Cielo Rojo | `sanPancho` | `cielo-rojo` | — | — |
-| H056 | Hotel Casa San Pancho | `sanPancho` | `hotel-casa-san-pancho` | — | — |
-| H057 | Amaca Beach Retreat | `quimixto` | `el-grullo-natutista-vegan-wellness-centre-spa` | — | — |
+| H044 | Four Seasons Resort Punta Mita | `puntaMita` | `four-seasons-resort-punta-mita` | h519048 | ho327568 |
+| H045 | The St. Regis Punta Mita Resort | `puntaMita` | `the-st-regis-punta-mita-resort` | h1929211 | ho267783 |
+| H046 | Conrad Punta de Mita | `puntaMita` | `conrad-playa-mita` | h40733092 | ho1304458944 |
+| H047 | Susurros del Corazón, Auberge Collection | `puntaMita` | `susurros-del-corazon-auberge-resorts-collection-punta-de-mita` | h76431352 | ho2446803264 |
+| H048 | Iberostar Selection Playa Mita | `puntaMita` | `iberostar-playa-mita` | h6735547 | ho442659 |
+| H050 | Armony Marival Resort & Spa Punta de Mita, MGallery | `puntaMita` | `marival-armony-resort-and-suites-punta-de-mita` | h35660692 | ho1142142144 |
+| H053 | Hotel Boutique Distrito 88 | `sayulita` | `distrito-88-boutique-solo-adultos` | — | ho1115365760 |
+| H054 | La Bohème Sayulita | `sayulita` | `la-boheme-sayulita` | — | ho3331496256 |
+| H055 | Hotel Cielo Rojo | `sanPancho` | `cielo-rojo` | h19423375 | ho622548000 |
+| H056 | Hotel Casa San Pancho | `sanPancho` | `hotel-casa-san-pancho` | h12808472 | ho559375 |
+| H057 | Amaca Beach Retreat | `quimixto` | `el-grullo-natutista-vegan-wellness-centre-spa` | h40282704 | ho1290046528 |
 | H058 | Hotel Hacienda Caudillos | `sanSebastian` | `hacienda-matel-san-sebastian-del-oeste` | — | — |
-| S002 | Xinalani Retreat | `quimixto` | `xinalani-retreat-puerto-vallarta` | — | — |
+| S002 | Xinalani Retreat | `quimixto` | `xinalani-retreat-puerto-vallarta` | h20164705 | ho646270560 |
 
-## 2. Hoteles sin Booking (4)
+## 2. Hoteles sin Booking (5)
 
-Llevan Expedia u Hoteles.com si los tienen; el botón de Booking busca su nombre.
+Llevan Expedia u Hoteles.com si los tienen, y entonces el botón de Booking no sale. Si no están en ninguna (Vidanta, Playa Escondida), Booking busca su nombre.
 
 | Ref | Hotel | Zona | Booking | Expedia | Hoteles.com |
 |---|---|---|---|---|---|
+| H002 | Casa Kimberly | `centro` | — (no admite reservas ahí) | h14919137 | ho582215 |
 | H032 | Vidanta Nuevo Vallarta | `nuevaVallarta` | — | — | — |
 | H049 | Imanta Resorts Punta de Mita | `puntaMita` | — | h4507132 | ho385731 |
 | H051 | Haramara Retreat | `sayulita` | — | h115486702 | ho3696574464 |
 | H052 | Hotel Playa Escondida | `sayulita` | — | — | — |
 
-Por qué: Vidanta vende solo en su sitio; Imanta y Haramara no están en Booking; la página de Booking de Playa Escondida ya no existe.
+Por qué: la página de Casa Kimberly en Booking (`casa-kimberly`) existe, pero dice que no admite reservas (23 dic 2026); Vidanta vende solo en su sitio; Imanta y Haramara no están en Booking; la página de Booking de Playa Escondida ya no existe.
 
 ## 3. Fuera, con motivo
 
@@ -105,3 +105,24 @@ Por qué: Vidanta vende solo en su sitio; Imanta y Haramara no están en Booking
 | Verana (Yelapa), Hacienda Jalisco, Hotel Lagunita, Casa Pericos | Dominio caído o vendido, o no aceptan reservas: no se pudo confirmar que operen |
 | Krystal Grand Puerto Vallarta, Villa del Palmar Puerto Vallarta | Varias páginas que se confunden entre sí o sitio que no responde: pendientes para otro lote |
 | Hotel Catedral Vallarta | Sigue en Booking (`catedral-vallarta`), Expedia y Hoteles.com, pero su dominio redirige a un sitio ajeno, no tiene redes ni teléfono oficial: no se pudo confirmar que opere |
+
+## 4. Revisión del 23 dic 2026
+
+Se abrieron las páginas directas, sin código de afiliado, para no ensuciar los reportes con clics falsos.
+
+| Plataforma | Resultado |
+|---|---|
+| Booking | 54 de 54 páginas existen. Con fechas (19 al 21 ene 2027, 2 adultos), 52 dan cuartos y precio. **Casa Kimberly** no admite reservas: quitada. **Amaca** estaba llena esas noches; en otras cinco fechas sí vende |
+| Expedia | 44 de 44 existen con su nombre. Con las mismas fechas, 43 muestran precios; Haramara no cargó, pero en Hoteles.com sí muestra precio |
+| Hoteles.com | 41 de 41 existen con su nombre |
+
+**Cambiaron de dirección en Booking** (redirigía bien; puesta la nueva): Dreams Vallarta Bay y Grand Decameron.
+
+**Páginas agregadas** a 13 hoteles que solo tenían Booking, o Booking y Expedia:
+
+- Abiertas en Hoteles.com con precio: W Punta de Mita, Four Seasons, St. Regis, Conrad.
+- Abiertas sin fechas, con el nombre correcto: Armony, Amaca.
+- **Por abrir en el navegador:** Susurros, Iberostar, Distrito 88, La Bohème, Cielo Rojo, Casa San Pancho y Xinalani; y la página de Expedia de W Punta de Mita. Salieron del buscador con el nombre del hotel, pero Expedia y Hoteles.com pidieron comprobar que no era un robot antes de poder abrirlas.
+- Falta la página de Expedia de Distrito 88 y La Bohème, y la de Hoteles.com de Villa del Palmar Flamingos.
+
+**Para la próxima:** Expedia y Hoteles.com bloquean después de unas 60 páginas seguidas. Conviene revisar por partes. En los hoteles nuevos, el número de Hoteles.com suele ser el de Expedia × 32 + 1,000,000.

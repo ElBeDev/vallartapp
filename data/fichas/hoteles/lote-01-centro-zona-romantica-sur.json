@@ -39,7 +39,6 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/casa-kimberly.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Casa-Kimberly.h14919137.Hotel-Information",
       "hotelscom": "https://www.hotels.com/ho582215/"
     },
@@ -54,7 +53,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / zona: el sitio dice 'Zona Romántica', pero la dirección (Zaragoza 445, CP 48300) y OSM lo ponen en Gringo Gulch, al norte del río: se dejó en centro / fotos: la 1 es la calle Zaragoza con el puente del hotel; confirmar en Commons autor y licencia"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / instagram y facebook: tomados del sitio oficial; falta confirmar que tienen publicaciones de 2025–2026 / zona: el sitio dice 'Zona Romántica', pero la dirección (Zaragoza 445, CP 48300) y OSM lo ponen en Gringo Gulch, al norte del río: se dejó en centro / fotos: la 1 es la calle Zaragoza con el puente del hotel; confirmar en Commons autor y licencia — 23 dic 2026: quitado Booking (casa-kimberly): la página existe pero dice que el alojamiento no admite reservas ahí; se vende en Expedia y Hoteles.com. Volver a ver en marzo de 2027."
   },
   {
     "slug": "hacienda-san-angel",
@@ -623,7 +622,7 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/now-amber-resort.html",
+      "booking": "https://www.booking.com/hotel/mx/dreams-vallarta-bay-resorts-spa.html",
       "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Dreams-Vallarta-Bay-Resort-Spa-All-Inclusive.h4943508.Hotel-Information",
       "hotelscom": "https://www.hotels.com/ho403481/"
     },
@@ -640,7 +639,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Quedó sin confirmar: zona: no está en el sur; está en la Zona Hotelera (Las Glorias). Se dejó en hotelZone. Puede pasar al lote 2 / sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de directorios (Travel Weekly), no del sitio. Confirmarlos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug es el del nombre anterior ('now-amber-resort'); confirmar que muestra Dreams Vallarta Bay / frente al mar: Hyatt lo describe sobre la playa; un listado dice que Playa Las Glorias está a 5 minutos a pie. Confirmar / pase al hotel vecino solo para adultos (Secrets): sale de la descripción de una plataforma; confirmar que sigue / redes: no se encontraron cuentas propias; buscarlas / fotos: en Commons solo hay una vista desde una suite (Now Amber Suite View.png), no del hotel; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y coordenadas de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El sitio de Hyatt (en el navegador) confirma dirección y teléfono. Quedó sin confirmar: zona: no está en el sur; está en la Zona Hotelera (Las Glorias). Se dejó en hotelZone. Puede pasar al lote 2 / sitio oficial: hyatt.com responde 403 a scripts; dirección y teléfono salen de directorios (Travel Weekly), no del sitio. Confirmarlos / booking, expedia y hotelscom: no se pudieron abrir (bloquean scripts: 202/429); la URL sale de resultados del buscador, falta confirmar en el navegador que es el mismo hotel y que se puede reservar / booking: el slug es el del nombre anterior ('now-amber-resort'); confirmar que muestra Dreams Vallarta Bay / frente al mar: Hyatt lo describe sobre la playa; un listado dice que Playa Las Glorias está a 5 minutos a pie. Confirmar / pase al hotel vecino solo para adultos (Secrets): sale de la descripción de una plataforma; confirmar que sigue / redes: no se encontraron cuentas propias; buscarlas / fotos: en Commons solo hay una vista desde una suite (Now Amber Suite View.png), no del hotel; queda la del destino — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hyatt.com/dreams/en-US/drvpv-vallarta-bay-resort-spa) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: booking: la página cambió de dirección, puesta la nueva."
   },
   {
     "slug": "hotel-mio-vallarta",

@@ -31,7 +31,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/w-punta-de-mita.html"
+      "booking": "https://www.booking.com/hotel/mx/w-punta-de-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-W-Punta-De-Mita.h15281436.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho596278/"
     },
     "sources": [
       "https://www.marriott.com/en-us/hotels/pvrwh-w-punta-de-mita/overview/ (sitio oficial: dirección km 8.5 Desarrollo Costa Banderas y teléfono +52 329 226 8333, vía buscador; Marriott bloquea scripts con 403)",
@@ -43,7 +45,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir la página del hotel (Booking responde 202 a los scripts); la URL sale de su lista de hoteles de Punta de Mita / expedia: no se encontró su página (Expedia respondió 429); el buscador solo dio guías generales / instagram y facebook: no se pudieron sacar del sitio oficial (Marriott bloquea); buscar las cuentas oficiales del hotel / sin foto de Commons del hotel — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel y la playa, cuadro del video de su portada), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir la página del hotel (Booking responde 202 a los scripts); la URL sale de su lista de hoteles de Punta de Mita / expedia: no se encontró su página (Expedia respondió 429); el buscador solo dio guías generales / instagram y facebook: no se pudieron sacar del sitio oficial (Marriott bloquea); buscar las cuentas oficiales del hotel / sin foto de Commons del hotel — 17 dic 2026: foto de su sitio oficial (vista aérea del hotel y la playa, cuadro del video de su portada), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita. — 23 dic 2026: agregadas Expedia h15281436 y Hoteles.com ho596278."
   },
   {
     "slug": "four-seasons-resort-punta-mita",
@@ -79,7 +81,8 @@
     ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/four-seasons-resort-punta-mita.html",
-      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Four-Seasons-Resort-Punta-Mita.h519048.Hotel-Information"
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Four-Seasons-Resort-Punta-Mita.h519048.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho327568/"
     },
     "sources": [
       "https://www.fourseasons.com/puntamita/contact-us/ (sitio oficial: dirección y teléfono +52 329 291 6000, vía buscador; el sitio responde 403 a los scripts)",
@@ -91,7 +94,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. fourseasons.com no se pudo abrir (la extensión del navegador no lo permite y el sitio rechaza a los scripts): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (Booking responde 202 a los scripts); la URL sale de su lista de Punta de Mita y del buscador / expedia: no se pudo abrir (429); id h519048 del buscador. Ojo: Naviva (h105615868) es otro hotel de Four Seasons al lado / dirección: el sitio solo da 'Punta Mita, Bahía de Banderas, Nayarit, 63734'; Booking dice 'Ramal Carretera Federal 200 Km 19' / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.fourseasons.com/puntamita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. fourseasons.com no se pudo abrir (la extensión del navegador no lo permite y el sitio rechaza a los scripts): se quitó el teléfono. Quedó sin confirmar: booking: no se pudo abrir (Booking responde 202 a los scripts); la URL sale de su lista de Punta de Mita y del buscador / expedia: no se pudo abrir (429); id h519048 del buscador. Ojo: Naviva (h105615868) es otro hotel de Four Seasons al lado / dirección: el sitio solo da 'Punta Mita, Bahía de Banderas, Nayarit, 63734'; Booking dice 'Ramal Carretera Federal 200 Km 19' / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.fourseasons.com/puntamita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Hoteles.com ho327568."
   },
   {
     "slug": "st-regis-punta-mita",
@@ -133,7 +136,8 @@
     ],
     "links": {
       "booking": "https://www.booking.com/hotel/mx/the-st-regis-punta-mita-resort.html",
-      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-The-St-Regis-Punta-Mita-Resort.h1929211.Hotel-Information"
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-The-St-Regis-Punta-Mita-Resort.h1929211.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho267783/"
     },
     "sources": [
       "https://www.marriott.com/en-us/hotels/pvrxr-the-st-regis-punta-mita-resort/overview/ (sitio oficial: dirección Lote H-4, Carretera Federal 200 km 19.5, y teléfono +52 329 291 5800, vía buscador; Marriott bloquea scripts)",
@@ -146,7 +150,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202 a los scripts); la URL sale de la lista de resorts de Booking en Punta de Mita / expedia: no se pudo abrir (429); id h1929211 del buscador / mayordomo: es el servicio de la marca St. Regis; confirmar que el hotel lo sigue ofreciendo / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / fotos: son de 2012 (Panoramio); confirmar que el hotel se sigue viendo así"
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202 a los scripts); la URL sale de la lista de resorts de Booking en Punta de Mita / expedia: no se pudo abrir (429); id h1929211 del buscador / mayordomo: es el servicio de la marca St. Regis; confirmar que el hotel lo sigue ofreciendo / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / fotos: son de 2012 (Panoramio); confirmar que el hotel se sigue viendo así — 23 dic 2026: agregadas Hoteles.com ho267783."
   },
   {
     "slug": "conrad-punta-de-mita",
@@ -181,7 +185,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/conrad-playa-mita.html"
+      "booking": "https://www.booking.com/hotel/mx/conrad-playa-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Conrad-Punta-De-Mita.h40733092.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho1304458944/"
     },
     "sources": [
       "https://www.hilton.com/en/hotels/pvrpmci-conrad-punta-de-mita/hotel-location/ (sitio oficial: dirección Carretera Punta de Mita Sayulita Km 2, Litibu, 63734, y teléfono MX 329 298 4300, vía buscador; Hilton responde 403 a los scripts)",
@@ -191,7 +197,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); el slug 'conrad-playa-mita' no coincide con el nombre pero es el que pone la lista de Booking: confirmar que es este hotel / expedia: no se encontró su página (Expedia respondió 429) / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel (solo hay fotos de Playa Litibú) — 17 dic 2026: foto de su sitio oficial (bar junto a la alberca, de su galería), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); el slug 'conrad-playa-mita' no coincide con el nombre pero es el que pone la lista de Booking: confirmar que es este hotel / expedia: no se encontró su página (Expedia respondió 429) / instagram y facebook: no se pudieron sacar del sitio oficial (bloquea) / sin foto de Commons del hotel (solo hay fotos de Playa Litibú) — 17 dic 2026: foto de su sitio oficial (bar junto a la alberca, de su galería), tomada como captura en el navegador porque el sitio bloquea las descargas; si el hotel lo pide, se quita. — 23 dic 2026: agregadas Expedia h40733092 y Hoteles.com ho1304458944."
   },
   {
     "slug": "susurros-del-corazon",
@@ -225,7 +231,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/susurros-del-corazon-auberge-resorts-collection-punta-de-mita.html"
+      "booking": "https://www.booking.com/hotel/mx/susurros-del-corazon-auberge-resorts-collection-punta-de-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Susurros-Del-Corazon-Auberge-Resorts.h76431352.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho2446803264/"
     },
     "sources": [
       "https://auberge.com/susurros/ (sitio oficial: dirección, teléfono +52 329 689 0900, redes, spa ONDA, dos Llaves Michelin 2025, playa entre acantilados, surf y ballenas; aubergeresorts.com/susurros redirige aquí)",
@@ -233,7 +241,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: no está en OpenStreetMap; el sitio oficial solo trae un enlace de Google Maps, que no se puede usar / booking: no se pudo abrir (202); la URL sale del buscador / expedia: no se encontró su página / nombre: el sitio dice 'Auberge Collection'; Booking y Michelin aún dicen 'Auberge Resorts Collection' / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://auberge.com/susurros/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: no está en OpenStreetMap; el sitio oficial solo trae un enlace de Google Maps, que no se puede usar / booking: no se pudo abrir (202); la URL sale del buscador / expedia: no se encontró su página / nombre: el sitio dice 'Auberge Collection'; Booking y Michelin aún dicen 'Auberge Resorts Collection' / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://auberge.com/susurros/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h76431352 y Hoteles.com ho2446803264."
   },
   {
     "slug": "iberostar-selection-playa-mita",
@@ -267,7 +275,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/iberostar-playa-mita.html"
+      "booking": "https://www.booking.com/hotel/mx/iberostar-playa-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Iberostar-Selection-Playa-Mita-All-Inclusive.h6735547.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho442659/"
     },
     "sources": [
       "https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-playa-mita/ (sitio oficial: dirección y teléfono +52 329 298 4280, vía buscador; responde 403 a los scripts)",
@@ -277,7 +287,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El punto del mapa de Booking está 3 km al poniente; OpenStreetMap lo pone junto al Conrad, en Litibú, y la dirección de Booking también: se dejaron las coordenadas de OSM. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de resorts de Booking / expedia: no se encontró su página / familiar: confirmar en el sitio que tiene club de niños (el sitio bloquea scripts) / instagram y facebook: no se pudieron sacar del sitio oficial / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. El punto del mapa de Booking está 3 km al poniente; OpenStreetMap lo pone junto al Conrad, en Litibú, y la dirección de Booking también: se dejaron las coordenadas de OSM. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de resorts de Booking / expedia: no se encontró su página / familiar: confirmar en el sitio que tiene club de niños (el sitio bloquea scripts) / instagram y facebook: no se pudieron sacar del sitio oficial / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.iberostar.com/en/hotels/riviera-nayarit/iberostar-selection-playa-mita/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h6735547 y Hoteles.com ho442659."
   },
   {
     "slug": "imanta-resorts-punta-de-mita",
@@ -359,7 +369,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/marival-armony-resort-and-suites-punta-de-mita.html"
+      "booking": "https://www.booking.com/hotel/mx/marival-armony-resort-and-suites-punta-de-mita.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Armony-Resort-All-Inclusive.h35660692.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho1142142144/"
     },
     "sources": [
       "https://marivalarmony.com/ (sitio oficial: nombre actual 'Armony Marival Resort & Spa Punta de Mita – MGallery Collection', dirección km 8.3 Playa Destiladeras, teléfono del resort 329 291 7000, todo incluido para todas las edades, suites, restaurantes ParrotFish, Divum, Essence y La Brise, spa, redes)",
@@ -368,7 +380,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (la playa de Destiladeras sí: 20.742, −105.423) / booking: no se pudo abrir (202); el slug aún dice 'marival-armony-resort-and-suites' (nombre anterior) / expedia: no se encontró su página / zona: el plan lo ponía en Bucerías/La Cruz o Litibú; está en Destiladeras, por eso va en puntaMita / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://marivalarmony.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking. Quedó sin confirmar: coordenadas: el hotel no está en OpenStreetMap (la playa de Destiladeras sí: 20.742, −105.423) / booking: no se pudo abrir (202); el slug aún dice 'marival-armony-resort-and-suites' (nombre anterior) / expedia: no se encontró su página / zona: el plan lo ponía en Bucerías/La Cruz o Litibú; está en Destiladeras, por eso va en puntaMita / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://marivalarmony.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h35660692 y Hoteles.com ho1142142144."
   },
   {
     "slug": "haramara-retreat",
@@ -492,7 +504,8 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/distrito-88-boutique-solo-adultos.html"
+      "booking": "https://www.booking.com/hotel/mx/distrito-88-boutique-solo-adultos.html",
+      "hotelscom": "https://www.hotels.com/ho1115365760/"
     },
     "sources": [
       "https://www.distrito88.com/ (sitio oficial: solo adultos, ocho suites, seis con vista al mar, dos albercas templadas, restaurante, spa, a cuatro minutos de la playa y la plaza; dirección Calle Primavera 35, teléfono y WhatsApp +52 33 1417 3535, redes)",
@@ -501,7 +514,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de Sayulita en Booking / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.distrito88.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: booking: no se pudo abrir (202); la URL sale de la lista de Sayulita en Booking / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.distrito88.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Hoteles.com ho1115365760."
   },
   {
     "slug": "la-boheme-sayulita",
@@ -534,7 +547,8 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/la-boheme-sayulita.html"
+      "booking": "https://www.booking.com/hotel/mx/la-boheme-sayulita.html",
+      "hotelscom": "https://www.hotels.com/ho3331496256/"
     },
     "sources": [
       "https://www.labohemesayulita.com/ (sitio oficial: dirección Calle Niños Héroes 124, teléfono +52 322 372 4974, a cinco minutos del centro y la playa, diez minutos a Los Muertos y Carricitos, cuartos con aire acondicionado, Instagram; coordenadas del mapa del sitio)",
@@ -543,7 +557,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: solo adultos: lo dice Booking, no el sitio oficial / coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / dirección: el sitio pone C.P. 63437, que parece errata (Sayulita es 63734); se dejó sin C.P. / booking: no se pudo abrir (202) / facebook: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.labohemesayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: solo adultos: lo dice Booking, no el sitio oficial / coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / dirección: el sitio pone C.P. 63437, que parece errata (Sayulita es 63734); se dejó sin C.P. / booking: no se pudo abrir (202) / facebook: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.labohemesayulita.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Hoteles.com ho3331496256."
   },
   {
     "slug": "hotel-cielo-rojo",
@@ -575,7 +589,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/cielo-rojo.html"
+      "booking": "https://www.booking.com/hotel/mx/cielo-rojo.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Cielo-Rojo.h19423375.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho622548000/"
     },
     "sources": [
       "https://www.hotelcielorojo.com/ (sitio oficial: dirección Asia 6, 63734 San Francisco, Nay., teléfono +52 311 258 4155, redes con publicaciones recientes enlazadas)",
@@ -585,7 +601,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / solo una etiqueta del vocabulario aplica con seguridad (boutique) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hotelcielorojo.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: coordenadas: salen del mapa del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / solo una etiqueta del vocabulario aplica con seguridad (boutique) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.hotelcielorojo.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h19423375 y Hoteles.com ho622548000."
   },
   {
     "slug": "hotel-casa-san-pancho",
@@ -617,7 +633,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/hotel-casa-san-pancho.html"
+      "booking": "https://www.booking.com/hotel/mx/hotel-casa-san-pancho.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Hotel-Casa-San-Pancho.h12808472.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho559375/"
     },
     "sources": [
       "https://www.casasanpancho.com/ (sitio oficial: diez habitaciones, cinco cuadras de la playa, terrazas con vista a la sierra, alberca de sal, desayuno con pan casero, suite con dos terrazas; dirección Pakistan 156 y teléfonos +52 311 258 5022 / +52 1 322 243 5566; redes)",
@@ -626,7 +644,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: actividad 2025–2026: el blog del sitio es de 2017–2019; confirmar que sigue recibiendo reservas / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.casasanpancho.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Quedó sin confirmar: actividad 2025–2026: el blog del sitio es de 2017–2019; confirmar que sigue recibiendo reservas / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://www.casasanpancho.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h12808472 y Hoteles.com ho559375."
   },
   {
     "slug": "spa-xinalani",
@@ -660,7 +678,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/xinalani-retreat-puerto-vallarta.html"
+      "booking": "https://www.booking.com/hotel/mx/xinalani-retreat-puerto-vallarta.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Xinalani-Retreat-Mexico.h20164705.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho646270560/"
     },
     "sources": [
       "https://xinalaniretreat.com/ (sitio oficial: solo se llega en lancha, retiros, pase de día, redes)",
@@ -673,7 +693,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio no publica teléfono (y la extensión no deja abrirlo): se quitó el teléfono. Quedó sin confirmar: categoría: era 'Spas & Wellness' (VM-S002); el dueño decidió que pasa a Hotels con el mismo slug / coordenadas: salen del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del lugar — Foto (8 dic 2026): tomada de su sitio oficial (https://xinalaniretreat.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Su sitio no publica teléfono (y la extensión no deja abrirlo): se quitó el teléfono. Quedó sin confirmar: categoría: era 'Spas & Wellness' (VM-S002); el dueño decidió que pasa a Hotels con el mismo slug / coordenadas: salen del sitio oficial (no está en OpenStreetMap); confirmar el punto / booking: no se pudo abrir (202) / expedia: no se encontró / sin foto de Commons del lugar — Foto (8 dic 2026): tomada de su sitio oficial (https://xinalaniretreat.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h20164705 y Hoteles.com ho646270560."
   },
   {
     "slug": "amaca-beach-retreat",
@@ -707,7 +727,9 @@
       }
     ],
     "links": {
-      "booking": "https://www.booking.com/hotel/mx/el-grullo-natutista-vegan-wellness-centre-spa.html"
+      "booking": "https://www.booking.com/hotel/mx/el-grullo-natutista-vegan-wellness-centre-spa.html",
+      "expedia": "https://www.expedia.mx/Puerto-Vallarta-Hotels-Amaca-Beach-Retreat.h40282704.Hotel-Information",
+      "hotelscom": "https://www.hotels.com/ho1290046528/"
     },
     "sources": [
       "https://amacabeach.com/ (sitio oficial: hotel frente al mar en Quimixto, solo por mar, 15 min en lancha, 15 cuartos y 2 villas, alberca, club de playa, xala de yoga, masajes, cascada; teléfono +52 322 178 7674 y WhatsApp +52 322 236 3410; redes; reseñas de 2026 en la portada)",
@@ -716,7 +738,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-07",
-    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (su slug viejo, el-grullo-…, es el que enlaza el propio hotel). Quedó sin confirmar: coordenadas: no está en OpenStreetMap ni en el sitio / dirección: el sitio solo dice 'Quimixto, Jalisco' / booking: no se pudo abrir (202); el slug es del nombre anterior (El Grullo naturista) pero lo enlaza el propio hotel / expedia: el sitio enlaza una URL de Expedia sin id de hotel; buscar la página .h<id> / lancha: el sitio no dice desde qué muelle son los 15 minutos (¿Boca de Tomatlán?) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://amacabeach.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide."
+    "notes": "Corroborado en el navegador el 7 dic 2026: Booking (nombre, dirección y punto del mapa de sus datos estructurados), Expedia y Hoteles.com son de este hotel; el sitio oficial abre y publica el teléfono; Instagram existe y es del hotel; el sitio oficial enlaza su Facebook. Coordenadas de su página de Booking (su slug viejo, el-grullo-…, es el que enlaza el propio hotel). Quedó sin confirmar: coordenadas: no está en OpenStreetMap ni en el sitio / dirección: el sitio solo dice 'Quimixto, Jalisco' / booking: no se pudo abrir (202); el slug es del nombre anterior (El Grullo naturista) pero lo enlaza el propio hotel / expedia: el sitio enlaza una URL de Expedia sin id de hotel; buscar la página .h<id> / lancha: el sitio no dice desde qué muelle son los 15 minutos (¿Boca de Tomatlán?) / sin foto de Commons del hotel — Foto (8 dic 2026): tomada de su sitio oficial (https://amacabeach.com/) sin permiso expreso, por decisión del dueño de la guía; se quita si el negocio lo pide. — 23 dic 2026: agregadas Expedia h40282704 y Hoteles.com ho1290046528."
   },
   {
     "slug": "hotel-hacienda-caudillos",

@@ -6,10 +6,11 @@
 // plataforma); detalle y fuentes en docs/web/plan-afiliados.md. Si una plataforma quita un tour, su
 // enlace cae en una página de error de ellos: revisar estas URLs cada 3 meses, en el navegador (Viator
 // y Civitatis bloquean a los scripts). 7 dic 2026: los 6 de Viator se abrieron en el navegador; el de
-// Marietas daba 404 porque Viator le cambió el código (2736SEA → 2736SEA_WILD).
+// Marietas daba 404 porque Viator le cambió el código (2736SEA → 2736SEA_WILD). 23 dic 2026: todas las
+// URLs en español, y las de Civitatis y Suntransfers en inglés, se abrieron en el navegador y siguen bien.
 //
 // Orden de preferencia en cada lista: Civitatis (cuenta ya activa, en español, 8 %; 12 % en traslados
-// hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (falta darse de alta; es donde vende
+// hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (cuenta activa, 8 %; es donde vende
 // Vallarta Adventures). Nunca Booking junto a contenido de bares o alcohol (regla de Booking).
 import type { Platform } from './afiliados';
 import { LINKS_EN } from './en/enlaces-en';

@@ -25,7 +25,7 @@
 | **Expedia Group** (Travel Creator: Expedia, Hoteles.com, Vrbo) | 4 % hoteles, ~1.5 % autos; cuenta cualquier reserva de la marca hasta 7 días | ✅ La de Tequis | ✅ **Hecho el 7 dic 2026:** `camref` 1101l6zosF y `creativeref` 1101l87520 sacados del Link builder con "Shorten links" apagado. Plantilla puesta y comprobada. El Creator Hub no tiene lista de sitios: no hubo que registrar nada | `AFFILIATE_EXPEDIA="https://expedia.com/affiliate?siteid=1&landingPage={url}&camref=1101l6zosF&creativeref=1101l87520&pubref={sid}"` |
 | **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | ✅ **Hecho el 7 dic 2026:** `https://puertovallartamagico.com` agregado como "Web 2" en Civitatis Pro → Mi cuenta → Mis datos, y plantilla puesta. Comprobado: los botones salen con `aid=117003&cmp=<clave>_<página>`. Opcional: marcar "Inglés" en "Idioma servicios", ahora que el sitio tiene versión en inglés | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
 | **GetYourGuide** | 8 % | ✅ La de Tequis (partner MWFKQ4L) | ✅ **Hecho el 7 dic 2026:** plantilla puesta y comprobada. El panel solo admite **una** página web y ahí está tequismagico.com: no se cambió. El `partner_id` paga igual desde cualquier sitio, y el `cmp` (`gyg-…_<página>`) separa las ventas de Vallarta en los reportes | `AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"` |
-| **Viator** | 8 %, cookie de 30 días | 🟡 **Cuenta creada (7 dic 2026)**, alta a medias | Cuestionario de alta en el paso 3 de 4: falta el **código postal** (lo pone el dueño). Ya tiene canal "Blog", nombre "Vallarta Mágico" y URL `https://puertovallartamagico.com`. Al terminar: sacar el formato del enlace y poner la plantilla | `AFFILIATE_VIATOR` (formato a confirmar) |
+| **Viator** | 8 %, cookie de 30 días | ✅ Activa | ✅ Plantilla puesta: los botones salen con `pid`, `mcid`, `medium` y `campaign` (comprobado el 23 dic 2026) | `AFFILIATE_VIATOR` |
 | Vallarta Adventures directo (por Impact) | No es pública | ⬜ Opcional | Darse de alta en Impact y buscar "Adventures Vallarta (GLOBAL)" en su marketplace. Su programa de Awin se dio de baja en enero de 2026 | — |
 | FareHarbor (FHDN) | 15 % | ⬜ Baja prioridad | Ninguna de las operadoras grandes de Puerto Vallarta usa FareHarbor; solo Vallarta Food Tours. No vale la pena por ahora | — |
 | Klook, Tiqets | Varía | ⬜ No por ahora | Catálogo chico en Puerto Vallarta (ballenas, delfines, Aquaventuras) | — |
@@ -33,6 +33,31 @@
 **Dónde viven las plantillas (desde el 7 dic 2026):** en el VPS, `/etc/vallarta/web.env`. Para cambiar una: editar ese archivo (`ssh root@72.60.173.175`) y publicar con `scripts/deploy-vps.sh web`. Las que se pusieron en Vercel el 7 dic ya no se usan.
 
 **Los ids de afiliado nunca van en el repo.** Van como variables de entorno del sitio en el servidor (`/etc/vallarta/web.env` en el VPS). Los ids de Tequis están en `/etc/tequis/panel.env` en el VPS. Los de arriba (aid y partner) son públicos porque salen en cada enlace, pero los PID de CJ salen del portal.
+
+---
+
+## Revisión de enlaces del 23 dic 2026
+
+Se abrieron en el navegador las páginas de todo lo que se ofrece, y se comprobó a dónde redirigen los botones del sitio (`/ir/…`, 474 en español e inglés).
+
+| Plataforma | Páginas | Resultado |
+|---|---|---|
+| Civitatis | 52 (30 en español, 22 en inglés) | Todas abren, con precio |
+| GetYourGuide | 12 | Todas abren, con precio |
+| Viator | 24 | 23 bien. **Barcos privados de Chica Locca (Y016)**: producto no disponible, quitado; queda el botón a su sitio |
+| Hoteles (Booking, Expedia, Hoteles.com) | 139 | Ver [`booking-inventario.md`](booking-inventario.md#4-revisión-del-23-dic-2026) |
+| Suntransfers, traslados de Booking, Discover Cars, autos y búsquedas de Expedia | 9 | Todas abren |
+
+No se abrieron las versiones en inglés de Viator, GetYourGuide, Expedia, Discover Cars y traslados de Booking.
+
+**Botones que salían sin comisión:**
+
+- **Hoteles.com** (41 hoteles): faltaba `AFFILIATE_HOTELSCOM` en `/etc/vallarta/web.env`. Se usa la plantilla de Tequis, que es de la misma cuenta de Expedia Group.
+- **Discover Cars**: sigue sin afiliado hasta que CJ apruebe la solicitud, o hasta hacer el alta directa.
+
+**Se venden en Civitatis y no los ofrecemos** (candidatos a ficha): autobús turístico, tour panorámico, crucero por la bahía, Cirque du Soleil LUDÕ, aguas termales de Nuevo Ixtlán, tour en bicicleta, clases de surf en Sayulita, cascada Palo María, Mascota y Talpa, y puente Jorullo.
+
+**Próxima revisión:** marzo de 2027.
 
 ---
 

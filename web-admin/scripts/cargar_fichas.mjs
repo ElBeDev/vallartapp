@@ -15,6 +15,10 @@
 //     bucket listings en fichas/<ref_code>/. Las de nuestro sitio se quedan como están. Sin fotos en la
 //     ficha, la deja sin fotos y la web usa la de su destino;
 //   - listing_links: agrega o actualiza las plataformas de la ficha (no borra las que se pusieron en el panel).
+// Solo los enlaces (después de revisar las páginas de las plataformas, sin tocar textos ni fotos):
+//   node scripts/cargar_fichas.mjs ../data/fichas/hoteles --solo-enlaces                                 ← muestra los cambios
+//   node scripts/cargar_fichas.mjs ../data/fichas/hoteles --solo-enlaces --quitar-sobrantes --aplicar    ← los hace
+//   --quitar-sobrantes borra los enlaces que están en la base y ya no en la ficha (sin él, solo los avisa).
 // No carga nada si alguna ficha tiene errores (los mismos de revisar_fichas.mjs, sin abrir URLs).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,6 +28,8 @@ import { checkAgainstBase, checkDuplicates, checkFicha, readBase, readFichas, SI
 
 const args = process.argv.slice(2);
 const apply = args.includes('--aplicar');
+const linksOnly = args.includes('--solo-enlaces');
+const dropExtra = args.includes('--quitar-sobrantes');
 const targets = args.filter((a) => !a.startsWith('--'));
 const { SUPABASE_URL, SUPABASE_SERVICE_KEY } = process.env;
 if (!targets.length) {
@@ -114,6 +120,47 @@ async function storePhotos(ficha, file, listing) {
 function cleanLink(url) {
   const u = new URL(url);
   return `${u.origin}${u.pathname}`;
+}
+
+/** --solo-enlaces: deja listing_links como dicen las fichas. checked_at = hoy en los que cambian. */
+async function syncLinks() {
+  const ids = new Map(base.map((r) => [r.slug, r]));
+  const { data: rows, error } = await sb.from('listing_links').select('listing_id, platform, url');
+  if (error) throw new Error(`leer listing_links: ${error.message}`);
+  const now = new Map(rows.map((r) => [`${r.listing_id} ${r.platform}`, r.url]));
+  const today = new Date().toLocaleDateString('en-CA');
+  const count = { nuevos: 0, cambiados: 0, quitados: 0 };
+  for (const { ficha: f, file } of entries) {
+    const listing = ids.get(f.slug);
+    if (!listing) {
+      console.log(`? ${f.slug} no está en la base: cárgala completa`);
+      continue;
+    }
+    const links = Object.fromEntries(Object.entries(f.links ?? {}).map(([p, u]) => [p, cleanLink(u)]));
+    for (const [platform, url] of Object.entries(links)) {
+      const old = now.get(`${listing.id} ${platform}`);
+      if (old === url) continue;
+      count[old ? 'cambiados' : 'nuevos']++;
+      console.log(`${old ? '~' : '+'} ${listing.ref_code} ${platform} ${url}`);
+      if (!apply) continue;
+      const row = { listing_id: listing.id, platform, url, checked_at: today, notes: `data/fichas/${path.basename(path.dirname(file))}/${path.basename(file)}` };
+      const { error: e } = await sb.from('listing_links').upsert(row, { onConflict: 'listing_id,platform' });
+      if (e) throw new Error(`${f.slug} ${platform}: ${e.message}`);
+    }
+    for (const r of rows.filter((x) => x.listing_id === listing.id && !links[x.platform])) {
+      count.quitados += dropExtra ? 1 : 0;
+      console.log(`${dropExtra ? '-' : '!'} ${listing.ref_code} ${r.platform} ${r.url}${dropExtra ? '' : ' (sobra: no está en la ficha)'}`);
+      if (!apply || !dropExtra) continue;
+      const { error: e } = await sb.from('listing_links').delete().eq('listing_id', listing.id).eq('platform', r.platform);
+      if (e) throw new Error(`${f.slug} ${r.platform}: ${e.message}`);
+    }
+  }
+  console.log(`\n${count.nuevos} nuevos, ${count.cambiados} cambiados, ${count.quitados} quitados. ${apply ? 'Hecho.' : 'Nada se escribió: vuelve a correrlo con --aplicar.'}`);
+}
+
+if (linksOnly) {
+  await syncLinks();
+  process.exit(0);
 }
 
 const summary = [];
