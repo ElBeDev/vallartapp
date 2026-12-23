@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/privacidad
 // cookies ponen las redes al salir del sitio. Texto basado en el que se revisó para Tequis Mágico
 // (tequisMagico/docs/negocio/afiliados/cj.md). Al sumar una red de afiliados, nombrarla aquí.
 // Pendiente: revisión legal, igual que en Tequis.
-const UPDATED = { es: '10 de diciembre de 2026', en: 'December 10, 2026' };
+const UPDATED = { es: '23 de diciembre de 2026', en: 'December 23, 2026' };
 
 export default async function PrivacyPage({ params }: PageProps<'/[lang]/privacidad'>) {
   const lang = langOf(await params);
@@ -81,6 +81,9 @@ function PrivacyEn() {
         </a>
         .
       </p>
+      <p>
+        VC Escudo Vallarta is our own transportation service. Its buttons open a Messenger chat: what you write there is received by VC Escudo Vallarta and handled by Meta under its own privacy policy.
+      </p>
       <p>On our side, at most we record which button was clicked and from which page, with no cookies, no IP address and no personal data.</p>
 
       <h2>Maps and photos</h2>
@@ -133,6 +136,9 @@ function PrivacyEs() {
             cj.com/dsr
           </a>
           .
+        </p>
+        <p>
+          VC Escudo Vallarta es nuestro propio servicio de transporte. Sus botones abren un chat de Messenger: lo que escribas ahí lo recibe VC Escudo Vallarta y lo trata Meta según su propia política de privacidad.
         </p>
         <p>Por nuestra parte, a lo mucho registramos en qué botón se hizo clic y desde qué página, sin cookies, sin IP y sin datos personales.</p>
 

@@ -13,13 +13,19 @@
 // Orden de preferencia en cada lista: Civitatis (cuenta ya activa, en español, 8 %; 12 % en traslados
 // hasta el 31 ene 2027) → GetYourGuide (cuenta activa, 8 %) → Viator (cuenta activa, 8 %; es donde vende
 // Vallarta Adventures). Nunca Booking junto a contenido de bares o alcohol (regla de Booking).
-import type { Platform } from './afiliados';
+import { PLATFORM_LABELS, type Platform } from './afiliados';
 import { LINKS_EN } from './en/enlaces-en';
 import type { Lang } from './i18n';
 
+/** Las plataformas de reserva, más Messenger: el transporte propio (VC Escudo Vallarta), que no es de afiliado. */
+export type OutPlatform = Platform | 'messenger';
+export const OUT_LABELS: Record<OutPlatform, string> = { ...PLATFORM_LABELS, messenger: 'Messenger' };
+
 export type OutLink = {
-  platform: Platform;
+  platform: OutPlatform;
   url: string;
+  /** Destino en computadora, si es otro que en el celular. */
+  desktopUrl?: string;
   label: string;
   /** Línea chica arriba del título (por defecto, la plataforma). */
   kicker?: string;
@@ -34,7 +40,16 @@ const CIV = 'https://www.civitatis.com/es';
 const GYG = 'https://www.getyourguide.com/es-mx/puerto-vallarta-l265';
 const VIA = 'https://www.viator.com/es-MX/tours/Puerto-Vallarta';
 
+// Transporte propio: VC Escudo Vallarta, la empresa del dueño. Todo se acuerda por Messenger; los botones abren el
+// chat, no la página de Facebook. En el celular, m.me abre la app de Messenger; en computadora, m.me pide otra
+// sesión en messenger.com, y por facebook.com/messages el chat abre con la de Facebook (visto el 23 dic 2026).
+// Sin precios, horarios ni recogida en el aeropuerto hasta que el dueño los confirme.
+const VC = { platform: 'messenger', url: 'https://m.me/61581006451963', desktopUrl: 'https://www.facebook.com/messages/t/61581006451963', kicker: 'VC Escudo Vallarta', cta: 'Escribir por Messenger' } as const;
+
 export const LINKS: Record<string, OutLink> = {
+  // ── Transporte propio ──
+  'vc-transporte': { ...VC, label: 'Transporte en Puerto Vallarta', note: 'Dinos a dónde vas y cuándo, y te damos precio y disponibilidad en el chat.' },
+  'vc-regreso': { ...VC, label: 'Tu transporte de regreso', note: 'Escríbenos antes de salir y pregunta precio y disponibilidad para tu hora.' },
   // ── Civitatis ──
   'civ-pv': { platform: 'civitatis', url: `${CIV}/puerto-vallarta/`, label: 'Todos los tours en Puerto Vallarta', note: 'Más de 50 actividades en español.', cta: 'Ver tours en Civitatis' },
   'civ-riviera-nayarit': { platform: 'civitatis', url: `${CIV}/riviera-nayarit/`, label: 'Tours desde la Riviera Nayarit', note: 'Salidas desde Nuevo Vallarta, Bucerías y Punta de Mita.', cta: 'Ver tours en Civitatis' },
@@ -150,23 +165,28 @@ const FOOD_TOURS = ['civ-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-c
 // hablan de alcohol ni de bares. Booking lo prohíbe, y de Viator y GetYourGuide no se pudo leer el contrato.
 const NIGHT_TOURS = ['civ-degustacion-tequila', 'civ-tacos', 'civ-ludo', 'civ-bioluminiscencia', 'civ-cata-vinos', 'civ-tour-tequila-mismaloya'];
 const CITY = ['centro', 'zona-romantica', 'marina-vallarta', 'zona-hotelera', 'mismaloya', 'boca-de-tomatlan'];
+// Hasta dónde se ofrece el transporte propio: la bahía por carretera. Ni la sierra ni los pueblos a los que se llega en lancha.
+const VC_ZONES = [...CITY, 'nuevo-vallarta', 'bucerias', 'la-cruz-de-huanacaxtle', 'punta-de-mita', 'sayulita', 'san-pancho'];
 const FISHING = /pesca|fishing|baiter/i;
 
 /**
- * Enlaces de abajo de una ficha, según su categoría. En bares, solo Civitatis (ver NIGHT_TOURS). Hoteles, spas y compras ya llevan sus botones o
- * "Dónde dormir cerca".
+ * Enlaces de abajo de una ficha, según su categoría. En bares, el transporte propio y solo Civitatis (ver NIGHT_TOURS). En hoteles,
+ * el transporte propio. Spas y compras ya llevan sus botones o "Dónde dormir cerca".
  */
 export function linksForPlace(p: { slug: string; name: string; category: string; destination: string | null; links?: Partial<Record<Platform, string>> }): string[] {
   const local = (p.destination && TOURS_BY_DESTINATION[p.destination]) || [];
   const own = Object.values(p.links ?? {}); // el mismo tour que ya vende la ficha no se repite abajo
   const tours = local.filter((k) => !k.startsWith('dc-') && !k.startsWith('expedia-') && !own.includes(LINKS[k]?.url));
+  const vc = !p.destination || VC_ZONES.includes(p.destination);
   switch (p.category) {
+    case 'hoteles':
+      return vc ? ['vc-transporte'] : [];
     case 'renta-de-autos':
-      return ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados'];
+      return ['vc-transporte', 'expedia-autos-pvr', 'dc-pvr', 'civ-traslados'];
     case 'restaurantes':
       return !p.destination || CITY.includes(p.destination) ? FOOD_TOURS : tours;
     case 'bares':
-      return !p.destination || CITY.includes(p.destination) ? NIGHT_TOURS : tours.filter((k) => LINKS[k]?.platform === 'civitatis');
+      return [...(vc ? ['vc-regreso'] : []), ...(!p.destination || CITY.includes(p.destination) ? NIGHT_TOURS : tours.filter((k) => LINKS[k]?.platform === 'civitatis'))];
     case 'yates':
       if (FISHING.test(`${p.slug} ${p.name}`)) return ['via-pesca-mikes', 'via-pesca', 'via-yate-privado'].filter((k) => !(p.slug.startsWith('mikes-') && k === 'via-pesca-mikes'));
       return ['via-yate-privado', 'via-yate-va', ...tours].slice(0, 6);
@@ -189,10 +209,10 @@ export const LINKS_BY_CATEGORY: Record<string, string[]> = {
   yates: ['via-yate-privado', 'via-yate-va', 'via-velero-va', 'civ-crucero-bahia', 'via-pesca-mikes', 'civ-marietas-catamaran'],
   playas: ['civ-yelapa-majahuitas', 'civ-senderismo-colomitos', 'civ-snorkel-arcos', 'civ-caletas', 'civ-playa-amor', 'gyg-yelapa'],
   restaurantes: ['civ-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida', 'gyg-tacos'],
-  bares: NIGHT_TOURS,
+  bares: ['vc-regreso', ...NIGHT_TOURS],
   spas: ['civ-aguas-termales'],
   compras: ['civ-visita-guiada', 'civ-autobus', 'civ-panoramico'],
-  'renta-de-autos': ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'sun-pvr'],
+  'renta-de-autos': ['vc-transporte', 'expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'sun-pvr'],
 };
 
 /** Hoteles en Expedia por destino (abajo del buscador de Booking). */
@@ -204,7 +224,7 @@ export const EXPEDIA_BY_DESTINATION: Record<string, string> = {
 
 /** Tours, traslados o autos que van al final de cada guía, ruta o página de "Planea tu viaje". */
 export const LINKS_BY_ARTICLE: Record<string, string[]> = {
-  'raicilla-y-tequila': ["civ-degustacion-tequila", "civ-tour-tequila-mismaloya", "civ-tequila-cuervo", "civ-san-sebastian", "gyg-san-sebastian"],
+  'raicilla-y-tequila': ["civ-degustacion-tequila", "civ-tour-tequila-mismaloya", "civ-san-sebastian", "gyg-san-sebastian"],
   'fiestas-y-eventos-de-puerto-vallarta': ["civ-ballenas", "gyg-ballenas", "civ-visita-guiada"],
   'jardin-botanico-de-vallarta': ["civ-jardin-botanico", "civ-canopy-veranos", "dc-pvr"],
   'snorkel-y-buceo-en-puerto-vallarta': ["civ-snorkel-arcos", "civ-paddle-arcos", "civ-playa-amor", "civ-yelapa-majahuitas", "civ-buceo-caletas"],
@@ -217,18 +237,18 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'vallarta-en-pareja': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'civ-aguas-termales'],
   'luna-de-miel': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'via-yate-privado'],
   'vallarta-con-poco-presupuesto': ['civ-autobus', 'civ-tacos', 'civ-visita-guiada', 'civ-panoramico', 'civ-palo-maria', 'civ-bicicleta'],
-  // Hablan de bares: solo Civitatis.
+  // Hablan de bares: solo Civitatis y el transporte propio.
   'vallarta-lgbt': ['civ-yelapa-majahuitas', 'civ-visita-guiada', 'civ-degustacion-tequila', 'civ-ludo'],
-  'vida-nocturna-en-puerto-vallarta': NIGHT_TOURS,
+  'vida-nocturna-en-puerto-vallarta': ['vc-regreso', ...NIGHT_TOURS],
   'donde-comer-en-puerto-vallarta': FOOD_TOURS,
-  consejos: ['civ-traslados', 'sun-pvr', 'expedia-autos-pvr'],
+  consejos: ['vc-transporte', 'civ-traslados', 'sun-pvr', 'expedia-autos-pvr'],
   'puerto-vallarta-en-3-dias': ['civ-visita-guiada', 'civ-yelapa-majahuitas', 'civ-sayulita', 'civ-autobus'],
   'playas-escondidas': ['civ-yelapa-majahuitas', 'civ-caletas', 'gyg-yelapa'],
   'pueblos-magicos-de-la-sierra': ['civ-san-sebastian', 'civ-mascota-talpa', 'gyg-san-sebastian', 'expedia-autos-pvr', 'dc-pvr'],
   'ruta-del-taco': ['civ-tacos', 'gyg-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida'],
-  'como-llegar': ['civ-traslados', 'sun-pvr', 'dc-pvr'],
-  traslados: ['civ-traslados', 'sun-pvr', 'booking-traslados', 'dc-pvr', 'expedia-autos-pvr'],
-  moverse: ['expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'civ-autobus'],
+  'como-llegar': ['vc-transporte', 'civ-traslados', 'sun-pvr', 'dc-pvr'],
+  traslados: ['vc-transporte', 'civ-traslados', 'sun-pvr', 'booking-traslados', 'dc-pvr', 'expedia-autos-pvr'],
+  moverse: ['vc-transporte', 'expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'civ-autobus'],
 };
 
 /** Los catálogos completos ("Tours y actividades", "Qué hacer" y la app). */
@@ -245,7 +265,7 @@ const CIVITATIS_EN: Record<string, string> = {
 
 /** La misma página de la plataforma en inglés: Civitatis con su URL propia (las conocidas), las demás cambiando
  *  el idioma. La usan los enlaces de aquí y los botones de las fichas (lib/cta.ts). */
-export function englishUrl(platform: Platform, url: string): string {
+export function englishUrl(platform: OutPlatform, url: string): string {
   switch (platform) {
     case 'civitatis': {
       const key = Object.keys(LINKS).find((k) => LINKS[k].url === url);

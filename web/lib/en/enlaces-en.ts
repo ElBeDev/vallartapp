@@ -8,6 +8,9 @@ export type OutLinkEn = { label: string; note?: string; kicker?: string; cta?: s
 const CIV = 'https://www.civitatis.com/en';
 
 export const LINKS_EN: Record<string, OutLinkEn> = {
+  // ── Transporte propio ──
+  'vc-transporte': { label: 'Rides in Puerto Vallarta', note: 'Tell us where you’re going and when, and we’ll give you a price and availability in the chat.', cta: 'Message on Messenger' },
+  'vc-regreso': { label: 'Your ride back', note: 'Message us before you head out and ask for the price and availability at your time.', cta: 'Message on Messenger' },
   // ── Civitatis ──
   'civ-pv': { url: `${CIV}/puerto-vallarta/`, label: 'All tours in Puerto Vallarta', note: 'More than 50 activities, easy to book.', cta: 'See tours on Civitatis' },
   'civ-riviera-nayarit': { url: `${CIV}/riviera-nayarit/`, label: 'Tours from the Riviera Nayarit', note: 'Departures from Nuevo Vallarta, Bucerías and Punta de Mita.', cta: 'See tours on Civitatis' },

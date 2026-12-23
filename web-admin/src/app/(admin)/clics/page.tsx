@@ -53,7 +53,7 @@ export default async function ClicsPage() {
     .order('created_at', { ascending: false })
     .limit(50_000)
   const clicks = (data ?? []) as Click[]
-  const affiliate = clicks.filter((c) => c.kind !== 'lugar' || AFFILIATE.has(c.channel ?? ''))
+  const affiliate = clicks.filter((c) => (c.kind !== 'lugar' && c.channel !== 'messenger') || AFFILIATE.has(c.channel ?? ''))
   const today = new Date().toISOString().slice(0, 10)
 
   return (
@@ -68,10 +68,11 @@ export default async function ClicsPage() {
 
       {error && <div className="bg-red-50 border border-red-200 rounded-lg p-4 text-red-700 text-sm">⚠️ {error.message}</div>}
 
-      <div className="grid gap-4 sm:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-5">
         {[
           ['Clics', clicks.length],
           ['A plataformas con comisión', affiliate.length],
+          ['Transporte propio (Messenger)', clicks.filter((c) => c.channel === 'messenger').length],
           ['Hoy', clicks.filter((c) => c.created_at.slice(0, 10) === today).length],
           ['Desde la versión en inglés', clicks.filter((c) => c.lang === 'en').length],
         ].map(([label, n]) => (

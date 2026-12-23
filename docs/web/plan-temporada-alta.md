@@ -27,16 +27,27 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 
 | Página | Qué lleva |
 |---|---|
-| Hotel | Booking, Expedia y Hoteles.com |
+| Hotel | Booking, Expedia y Hoteles.com; abajo, VC Escudo Vallarta (transporte propio) |
 | Tour y playa | Su plataforma, si tiene, y tours de la zona |
 | Yate y pesca | Su plataforma, si tiene, y barcos privados o pesca |
 | Restaurante | En la ciudad, tours de comida; fuera, tours de la zona |
-| Renta de autos | Autos en Expedia, Discover Cars y traslados |
+| Renta de autos | VC Escudo Vallarta (transporte propio), autos en Expedia, Discover Cars y traslados |
 | Spa y compras | "Dónde dormir cerca" |
 | Evento | Tours de la zona del evento |
-| Bar y vida nocturna | Solo Civitatis: tequila, tacos, LUDÕ, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
+| Bar y vida nocturna | VC Escudo Vallarta para el regreso y, de afiliado, solo Civitatis: tequila, tacos, LUDÕ, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
 
 Las reglas están en `linksForPlace`, `linksForEvent` y `LINKS_BY_CATEGORY`, en `web/lib/enlaces.ts`.
+
+## Transporte propio: VC Escudo Vallarta
+
+Es la empresa del dueño. Desde el 23 dic 2026 el sitio la ofrece y todo se acuerda **por Messenger**: el dueño no quiere mandar a la gente a la página de Facebook.
+
+- Claves en `web/lib/enlaces.ts`: `vc-transporte` (hoteles, renta de autos, traslados, cómo llegar, cómo moverse y consejos) y `vc-regreso` (bares y vida nocturna). Va primero, antes de los afiliados.
+- En el celular abre `m.me` (la app de Messenger). En computadora abre `facebook.com/messages`, porque `m.me` pide otra sesión en messenger.com. En los dos casos hace falta tener cuenta de Facebook o Messenger.
+- Fichas: solo las de la bahía por carretera (`VC_ZONES`), no la sierra ni los pueblos a los que se llega en lancha.
+- El sitio dice que es un servicio propio, no un enlace de afiliado. No promete precio, horario ni recogida en el aeropuerto hasta tener los datos.
+- Los clics se ven en el panel, en Clics: "Transporte propio (Messenger)".
+- Civitatis no prohíbe anunciar un servicio propio, pero sí tratar por fuera con clientes que llegaron por ellos.
 
 ## Bares: solo Civitatis
 
@@ -68,7 +79,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 ### Lo que decide o hace el dueño
 
 - [ ] **Discover Cars:** su botón sale, pero no paga. Darse de alta directo en https://www.discovercars.com/es/affiliate o esperar a CJ. Con el código, se pone `AFFILIATE_DISCOVERCARS`.
-- [ ] **Transporte propio:** habrá una empresa propia para traslados. Para ponerla en el sitio faltan nombre, WhatsApp o página de reserva, zonas, precios y horario. Donde más sirve: `/planea/traslados`, "Cómo llegar", renta de autos, hoteles y el regreso de noche en bares. Mientras tanto siguen los traslados de Civitatis, Suntransfers y Booking. Las condiciones de Civitatis no prohíben anunciar un servicio propio, pero sí tratar por fuera con los clientes que llegan por ellos.
+- [ ] **Transporte propio (VC Escudo Vallarta):** ya está en el sitio, por Messenger (ver [Transporte propio](#transporte-propio-vc-escudo-vallarta)). Falta que el dueño confirme zonas, precios, horario y si puede recoger en el aeropuerto, para poder decirlo en los botones.
 - [ ] **Tratos directos** con quien no está en ninguna plataforma: pesca, Diana Boat Tours, Rancho El Charro, Act2PV. Con un código o un WhatsApp que diga que el cliente llegó por nosotros.
 
 ### Lo que sigue en el sitio

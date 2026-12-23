@@ -82,11 +82,15 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
   const outKeys = linksForPlace({ slug: place.slug, name: place.name, category: place.category.key, destination: place.destination, links: place.links });
   const zone = dest?.name ?? 'Puerto Vallarta';
   const outText =
-    place.category.key === 'renta-de-autos'
-      ? { title: t('Compara precios de renta', 'Compare rental prices'), lead: t('Autos en el aeropuerto de Puerto Vallarta y traslados, con reserva en línea.', 'Cars at the Puerto Vallarta airport and transfers you can book online.') }
-      : place.category.key === 'restaurantes' || place.category.key === 'bares'
-        ? { title: t('También puedes reservar', 'You can also book'), lead: t(`Recorridos con guía en ${zone} y sus alrededores, con reserva en línea.`, `Guided tours in and around ${zone} you can book online.`) }
-        : { title: t('Más tours para reservar en línea', 'More tours to book online'), lead: t(`Otras opciones en ${zone}, con pago y cancelación en línea.`, `Other options in ${zone}, with online payment and cancellation.`) };
+    place.category.key === 'hoteles'
+      ? { title: t('¿Necesitas transporte?', 'Need a ride?'), lead: t('Acuérdalo por Messenger antes de tu viaje.', 'Arrange it on Messenger before your trip.') }
+      : place.category.key === 'renta-de-autos'
+        ? { title: t('Compara precios de renta', 'Compare rental prices'), lead: t('Autos en el aeropuerto de Puerto Vallarta y traslados, con reserva en línea.', 'Cars at the Puerto Vallarta airport and transfers you can book online.') }
+        : place.category.key === 'bares'
+          ? { title: t('Tu regreso y otros planes', 'Your ride back and other plans'), lead: t(`Transporte para volver y recorridos con guía en ${zone} y sus alrededores.`, `A ride back and guided tours in and around ${zone}.`) }
+          : place.category.key === 'restaurantes'
+            ? { title: t('También puedes reservar', 'You can also book'), lead: t(`Recorridos con guía en ${zone} y sus alrededores, con reserva en línea.`, `Guided tours in and around ${zone} you can book online.`) }
+            : { title: t('Más tours para reservar en línea', 'More tours to book online'), lead: t(`Otras opciones en ${zone}, con pago y cancelación en línea.`, `Other options in ${zone}, with online payment and cancellation.`) };
   const fallback = photo(dest?.photo ?? 'bahia-de-banderas', lang);
   const description = placeDescription(place, lang);
   const credits = place.photoCredits.filter((c) => place.photos.includes(c.url));

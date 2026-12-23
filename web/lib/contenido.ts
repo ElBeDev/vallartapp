@@ -3,12 +3,12 @@
 //
 // Regla: dentro de v1 solo se AGREGAN campos. Quitar o cambiar uno rompe las apps ya instaladas; eso es v2.
 // Las URLs de las plataformas no van aquí: la app sale siempre por /ir/x/<clave>.
-import { HOTEL_DESTINATIONS, hotelSearchFor, PLATFORM_LABELS } from './afiliados';
+import { HOTEL_DESTINATIONS, hotelSearchFor } from './afiliados';
 import { ARTICLES, articlesAbout, articlesIn, climateFor, FEATURED_GUIDES, type Article } from './articles';
 import { getPlaces, zonesOf } from './data';
 import { destinationsFor, DESTINATIONS, regionsFor, TOP_DESTINATIONS } from './destinations';
 import { destinationSeo } from './destination-faqs';
-import { EXPEDIA_BY_DESTINATION, LINKS, LINKS_BY_ARTICLE, outLink, TOUR_CATALOGS, TOURS_BY_DESTINATION } from './enlaces';
+import { EXPEDIA_BY_DESTINATION, LINKS, LINKS_BY_ARTICLE, OUT_LABELS, outLink, TOUR_CATALOGS, TOURS_BY_DESTINATION } from './enlaces';
 import { href, tr, type Lang } from './i18n';
 import { photo, PHOTOS, type PhotoKey } from './photos';
 import { relatedPlaces } from './relacionados';
@@ -71,7 +71,7 @@ export async function appContent(lang: Lang) {
       Object.keys(LINKS).flatMap((key) => {
         const l = outLink(key, lang);
         if (!l) return []; // sin versión en inglés: la app ignora las claves que no están
-        const platform = PLATFORM_LABELS[l.platform];
+        const platform = OUT_LABELS[l.platform];
         return [[key, { platform: l.platform, kicker: l.kicker ?? platform, label: l.label, note: l.note ?? null, cta: l.cta ?? `${t('Ver en', 'See on')} ${platform}` }]];
       }),
     ),

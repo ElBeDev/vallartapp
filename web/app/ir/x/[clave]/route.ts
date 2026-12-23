@@ -6,7 +6,7 @@ import { leave, OUT_HEADERS } from '@/lib/salida';
 import { SITE_URL } from '@/lib/site';
 
 // GET /ir/x/<clave>?src=<página>&lang=en
-// Enlaces de afiliado que no son de un lugar de la base: tours, traslados, renta de autos (lib/enlaces.ts).
+// Enlaces que no son de un lugar de la base: tours, traslados, renta de autos y el transporte propio (lib/enlaces.ts).
 // Igual que /go/x/ de Tequis: redirige con 302 y la plantilla AFFILIATE_<PLATAFORMA> si existe. Es más
 // específica que /ir/[slug]/[canal], así que Next la resuelve primero.
 
@@ -19,5 +19,9 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/ir/x/[clave]
   const src = cleanSrc(request.nextUrl.searchParams.get('src'));
   const sid = clickSid(clave, src);
   logClick(request, { kind: 'enlace', target: clave, channel: link.platform, src, lang });
+  if (link.platform === 'messenger') {
+    const mobile = /android|iphone|ipad|ipod|mobile/i.test(request.headers.get('user-agent') ?? '');
+    return leave((!mobile && link.desktopUrl) || link.url, link.platform, src, lang);
+  }
   return leave(affiliateUrl(link.platform, link.url, sid), link.platform, src, lang);
 }

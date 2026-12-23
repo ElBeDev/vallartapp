@@ -26,6 +26,7 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
   const s = SECTION_LABEL[article.section];
   const section = { label: lang === 'en' ? s.en : s.label, href: s.href };
   const outLinks = LINKS_BY_ARTICLE[article.slug] ?? [];
+  const ride = outLinks.includes('vc-regreso');
   const rel = article.related;
   // Fichas que nombra el texto (blocks[].places): solo se enlazan las que siguen abiertas.
   const open = article.blocks.some((b) => b.places?.length) ? new Set((await getPlaces()).map((p) => p.slug)) : new Set<string>();
@@ -140,8 +141,8 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
             lang={lang}
             keys={outLinks}
             src={`${article.section}-${article.slug}`}
-            title={article.section === 'planea' ? t('Reserva antes de llegar', 'Book before you arrive') : t('Resérvalo con un tour', 'Book it as a tour')}
-            lead={article.section === 'planea' ? t('Traslados y autos que puedes dejar listos desde ahora.', 'Transfers and rental cars you can sort out right now.') : t('Tours en español con reserva en línea, de operadores que trabajan en la bahía.', 'Tours you can book online, run by operators who work the bay.')}
+            title={article.section === 'planea' ? t('Reserva antes de llegar', 'Book before you arrive') : ride ? t('Tu regreso y otros planes', 'Your ride back and other plans') : t('Resérvalo con un tour', 'Book it as a tour')}
+            lead={article.section === 'planea' ? t('Traslados y autos que puedes dejar listos desde ahora.', 'Transfers and rental cars you can sort out right now.') : ride ? t('Transporte para volver y recorridos con guía por la bahía.', 'A ride back and guided tours around the bay.') : t('Tours en español con reserva en línea, de operadores que trabajan en la bahía.', 'Tours you can book online, run by operators who work the bay.')}
           />
         </div>
       )}

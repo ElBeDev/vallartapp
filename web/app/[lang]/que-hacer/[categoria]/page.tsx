@@ -70,13 +70,15 @@ export default async function CategoryPage({ params }: PageProps<'/[lang]/que-ha
               lang={lang}
               keys={LINKS_BY_CATEGORY[c.key]}
               src={`que-hacer-${c.key}`}
-              title={t('Reserva en línea', 'Book online')}
+              title={c.key === 'bares' ? t('Tu regreso y otros planes', 'Your ride back and other plans') : t('Reserva en línea', 'Book online')}
               lead={
                 c.key === 'tours'
                   ? t('Los catálogos completos de tours en Puerto Vallarta y la Riviera Nayarit, con pago y cancelación en línea.', 'The full tour catalogs for Puerto Vallarta and the Riviera Nayarit, with online payment and cancellation.')
                   : c.key === 'renta-de-autos'
                     ? t('Compara autos en el aeropuerto o deja listo tu traslado.', 'Compare cars at the airport or sort out your transfer.')
-                    : t('Actividades de la bahía que puedes reservar en línea.', 'Activities around the bay you can book online.')
+                    : c.key === 'bares'
+                      ? t('Transporte para volver y recorridos con guía por la bahía.', 'A ride back and guided tours around the bay.')
+                      : t('Actividades de la bahía que puedes reservar en línea.', 'Activities around the bay you can book online.')
               }
             />
           </div>
