@@ -78,7 +78,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 
 ### Lo que decide o hace el dueño
 
-- [ ] **Discover Cars:** su botón sale, pero no paga. Darse de alta directo en https://www.discovercars.com/es/affiliate o esperar a CJ. Con el código, se pone `AFFILIATE_DISCOVERCARS`.
+- [ ] **Discover Cars:** su botón sale, pero no paga. Hay dos solicitudes en revisión: la de CJ (29 nov) y el alta directa (23 dic 2026). El 25 dic se le escribió al programa desde el correo de Tequis para que las revise; falta su respuesta. Con el código, se pone `AFFILIATE_DISCOVERCARS`.
 - [ ] **Transporte propio (VC Escudo Vallarta):** ya está en el sitio, por Messenger (ver [Transporte propio](#transporte-propio-vc-escudo-vallarta)). Falta que el dueño confirme zonas, precios, horario y si puede recoger en el aeropuerto, para poder decirlo en los botones. Los irá pasando.
 - [ ] **Sistema de reservas de transporte (después):** el dueño quiere uno propio para VC Escudo Vallarta. Mientras tanto se queda Messenger. Sin diseñar todavía; empezar cuando él lo pida.
 - [ ] **Tratos directos** con quien no está en ninguna plataforma: pesca, Diana Boat Tours, Rancho El Charro, Act2PV. Con un código o un WhatsApp que diga que el cliente llegó por nosotros.
