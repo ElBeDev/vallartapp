@@ -88,4 +88,4 @@ El viejo se conserva al menos 14 días. **Borrarlo lo decide el dueño.** Sus ce
 - [ ] Los respaldos diarios se guardan en el mismo VPS: hace falta una copia automática fuera (la de la Mac del 23 dic es manual).
 - [ ] No se ha reiniciado el servidor nuevo para probar que todo vuelve solo. Docker, PM2 y Caddy están configurados para arrancar con el sistema.
 - [ ] A partir del 6 ene 2027, si todo va bien: decidir si se borra lo de Vallarta en el servidor de Suki (`/var/www/vallarta`, `/opt/vallarta-*`, `/etc/vallarta`, `/var/backups/vallarta`, `/root/mudanza-2026-12-23`, imágenes de Docker, sitio de nginx y sus certificados). Antes de febrero, para que certbot no intente renovar dominios que ya no apuntan ahí.
-- [ ] Antes de sumar un tercer sitio, ampliar el VPS (hoy 1 núcleo y 4 GB).
+- [ ] **Ampliar el VPS** (hoy 1 núcleo y 4 GB). El tercer sitio, Valle de Bravo, ya entró el 25 dic 2026 sin ampliarlo. La memoria va justa: PM2 reinició `vallarta-web` varias veces entre el 23 y el 25 dic por pasar de 700 MB (`max_memory_restart`). Falta ver si con Next 16.5.3 sigue pasando: `pm2 ls` en el servidor.

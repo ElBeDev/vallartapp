@@ -1,6 +1,6 @@
 # VallartApp / Vallarta Mágico — Registro del proyecto
 
-Última actualización: 23 de diciembre de 2026.
+Última actualización: 25 de diciembre de 2026 (Next 16.5.3 por seguridad; registro en [`infra/vps.md`](infra/vps.md) §7).
 
 Este archivo es el registro de todo lo que hay en el proyecto: qué piezas lo forman, dónde vive cada una, cómo se conectan, qué está hecho, qué falta y las decisiones tomadas. Si algo cambia, se actualiza aquí.
 
@@ -33,12 +33,12 @@ VallartApp/
 │   ├── scripts/            # ios_upload.sh, screenshots.sh, app_store.py (App Store Connect)
 │   ├── build/              # Salida de los scripts (ignorado por git)
 │   └── add_files.rb        # Utilidad vieja del .pbxproj (generate_pbxproj.py está suelto, sin commit)
-├── web-admin/              # Panel Next.js 16.1 (Vercel)
+├── web-admin/              # Panel Next.js 16.5 (VPS)
 │   ├── src/app/(admin)/    # dashboard, listings, events, notifications, business-owners
 │   ├── src/app/business/   # Portal de negocios (login, mi ficha, fotos, reseñas, analítica)
 │   ├── src/app/(legal)/    # privacy, terms, support  ← la app enlaza aquí, NO MOVER
 │   └── scripts/            # Seeds y utilidades de datos (.mjs, usan el node_modules del panel)
-├── web/                    # Sitio público Next.js 16.3 (ver sección 4)
+├── web/                    # Sitio público Next.js 16.5 (ver sección 4)
 ├── scripts/                # deploy-vps.sh (publicar en el VPS) y vps/ (Caddy, PM2 y backend del VPS)
 ├── supabase/               # schema/vps-schema.sql (esquema completo, el que se usa) y sus migraciones sueltas (2026-12-07-fichas.sql); migrations/ y seed.sql (historia), functions/ (la original de push)
 ├── data/fichas/            # Lugares de la carga inicial, por categoría y lote (JSON): la base se llena desde aquí (LEEME.md)
