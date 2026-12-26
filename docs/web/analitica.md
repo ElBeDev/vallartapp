@@ -7,6 +7,10 @@ Desde el 10 dic 2026 puertovallartamagico.com cuenta dos cosas, las dos en nuest
 
 Por qué así y no Google Analytics: no hace falta banner de cookies, no se guarda la IP y los datos se quedan en nuestro servidor. Está explicado en el aviso de privacidad (`/privacidad`, ES y EN).
 
+> **Desde el 25 dic 2026 las visitas entran al Umami único del panel de todos los sitios**, `https://stats.elbedev.cloud` (proyecto `Turismo/panel`), con toda la historia de aquí y el mismo `website_id`. Caddy manda `/stats/script.js` y `/stats/api/send` de `panel.puertovallartamagico.com` a `127.0.0.1:3310`; la web no cambió. El tablero de abajo sigue abierto, pero **solo tiene lo anterior al cambio**. El contenedor `vallarta-umami` se apaga después de dos semanas de comparar.
+>
+> El panel también copia los clics de salida, con el usuario `stats_lectura` de la base, que solo puede leer `clicks` (`supabase/schema/2026-12-25-stats-lectura.sql`).
+
 ## Visitas: Umami
 
 | Qué | Dónde |

@@ -38,7 +38,14 @@ panel.puertovallartamagico.com {
 	request_body {
 		max_size 20MB
 	}
-	# Analítica (Umami, docs/web/analitica.md): contenedor vallarta-umami, compilado con BASE_PATH=/stats.
+	# Analítica (docs/web/analitica.md): desde el 25 dic 2026 las visitas entran al Umami único del panel de todos los
+	# sitios (stats.elbedev.cloud). El tablero viejo sigue abierto para consultar lo anterior.
+	@visitas path /stats/script.js /stats/api/send
+	handle @visitas {
+		reverse_proxy 127.0.0.1:3310 {
+			header_up X-Real-IP {remote_host}
+		}
+	}
 	handle /stats* {
 		reverse_proxy 127.0.0.1:3020 {
 			header_up X-Real-IP {remote_host}
