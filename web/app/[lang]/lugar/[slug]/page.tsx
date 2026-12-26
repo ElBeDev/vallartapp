@@ -7,16 +7,16 @@ import { PlaceGrid } from '@/components/Cards';
 import { PlacesMap } from '@/components/PlacesMap';
 import { SectionTitle } from '@/components/PageHero';
 import { placeCtas, type Channel } from '@/lib/cta';
-import { catText, getPlace, getPlaces, getPlacesBy, placeDescription, priceLabel } from '@/lib/data';
-import { alternates, href, langOf, tr } from '@/lib/i18n';
-import { destinationBySlug } from '@/lib/destinations';
+import { catText, getPlace, getPlaces, getPlacesBy, placeDescription, priceLabel, type CategoryKey, type Place } from '@/lib/data';
+import { alternates, href, langOf, tr, type Lang } from '@/lib/i18n';
+import { destinationBySlug, type Destination } from '@/lib/destinations';
 import { photo } from '@/lib/photos';
 import { linksForPlace } from '@/lib/enlaces';
 import { TourLinks } from '@/components/TourLinks';
 import { StayDates } from '@/components/StayDates';
 import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
-import { SITE_URL } from '@/lib/site';
-import { excerpt } from '@/lib/text';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { excerpt, slugify } from '@/lib/text';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -31,13 +31,36 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
   if (!p) return { title: lang === 'en' ? 'Place not found' : 'Lugar no encontrado' };
   const dest = p.destination ? destinationBySlug(p.destination, lang) : undefined;
   return {
-    title: `${p.name}${dest ? `, ${dest.name}` : ''}`,
+    title: placeTitle(p, dest, lang),
     description: excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`,
     alternates: alternates(lang, `/lugar/${p.slug}`),
     openGraph: p.photos[0] ? { images: [p.photos[0]] } : undefined,
     // Solo las fichas corroboradas van a Google (plan de fichas): las demás se ven, pero no se indexan.
     robots: p.verified ? undefined : { index: false, follow: true },
   };
+}
+
+// Search Console (dic 2026): fichas con cientos de apariciones y casi ningún clic ("tuna azul", "la santa puerto
+// vallarta", "colibri cocktail bar"). El título solo decía "Tuna Azul, Zona Romántica": ni qué es ni la ciudad que
+// la gente escribe. Ahora dice las dos cosas y, si la ficha está corroborada y lo trae, teléfono y horario.
+// Google corta cerca de los 60 caracteres: si con la marca no cabe, va sin ella; si tampoco, sin los extras.
+const MAX_TITLE = 62;
+const TITLE_KIND: CategoryKey[] = ['hoteles', 'restaurantes', 'bares', 'spas', 'compras'];
+function placeTitle(p: Place, dest: Destination | undefined, lang: Lang): string | { absolute: string } {
+  const en = lang === 'en';
+  const city = !dest || dest.region === 'puerto-vallarta' ? 'Puerto Vallarta' : dest.name;
+  const kind = catText(p.category, lang).singular;
+  const saysKind = slugify(p.name).split('-').includes(slugify(kind));
+  const saysCity = slugify(p.name).includes(slugify(city));
+  const at = saysCity ? '' : ` ${en ? 'in' : 'en'} ${city}`;
+  // "Hotel Mousai en Puerto Vallarta", "Tuna Azul · Restaurante en Puerto Vallarta", "Playa Camarones, Puerto Vallarta".
+  const base = saysCity ? p.name : saysKind ? `${p.name}${at}` : TITLE_KIND.includes(p.category.key) ? `${p.name} · ${kind}${at}` : `${p.name}, ${city}`;
+  const extras = p.verified ? ([p.phone && (en ? 'phone' : 'teléfono'), p.openHours && (en ? 'hours' : 'horario')].filter(Boolean) as string[]) : [];
+  for (const text of extras.length ? [`${base}: ${extras.join(en ? ' and ' : ' y ')}`, base] : [base]) {
+    if (`${text} · ${SITE_NAME}`.length <= MAX_TITLE) return text;
+    if (text.length <= MAX_TITLE) return { absolute: text };
+  }
+  return { absolute: base };
 }
 
 const ICONS: Record<Channel, typeof Globe> = {

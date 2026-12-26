@@ -42,9 +42,11 @@ export function Carousel({ title, lead, children, labels = ['Anteriores', 'Sigui
           </button>
         </div>
       </div>
+      {/* scroll-px igual a px: sin él, el ajuste (snap) mueve la fila solo al abrir y Chrome deja de medir
+          el LCP, así que PageSpeed no podía calificar la portada (25 dic 2026). */}
       <div
         ref={track}
-        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-2 sm:px-[max(2rem,calc((100vw-1240px)/2+2rem))]"
+        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth scroll-px-5 px-5 pb-2 sm:scroll-px-[max(2rem,calc((100vw-1240px)/2+2rem))] sm:px-[max(2rem,calc((100vw-1240px)/2+2rem))]"
       >
         {children}
       </div>

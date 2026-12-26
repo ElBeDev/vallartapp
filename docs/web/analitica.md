@@ -59,3 +59,18 @@ No se cuentan los clics sin JavaScript ni "Abrir en pestaña nueva" desde el men
 ## Respaldo
 
 El respaldo diario del backend (`/var/backups/vallarta`) incluye la tabla `clicks` porque está en la base `postgres`. Desde el 10 dic 2026 también guarda la base `umami` (`umami-<fecha>.dump`).
+
+## Revisión con los datos del panel (25 dic 2026)
+
+Lo que marcaba el panel y cómo quedó:
+
+| Qué pasaba | Por qué | Arreglo |
+| --- | --- | --- |
+| La portada en español pedía `/rutas`, `/creditos`, `/privacidad` y `/para-negocios` sin parar (410 peticiones en 17 s, con 404) | Next adivina la forma de las rutas por su URL y aquí `proxy.ts` las reescribe: el botón EN (`/en`) le enseñaba que `/algo` es una portada | `experimental.optimisticRouting: false` en `web/next.config.ts`. No lo quites mientras haya rewrites |
+| PageSpeed no podía calificar la portada (`NO_LCP`) | El carrusel se movía solo 20 px al abrir por el ajuste (snap), y Chrome deja de medir cuando algo se desplaza | `scroll-px` igual al `px` en `web/components/Carousel.tsx` |
+| 502 de unos segundos, casi a diario | La web pasaba de 700 MB y PM2 la reiniciaba | `NODE_OPTIONS=--max-old-space-size=384` en `scripts/vps/ecosystem.config.cjs`, y Caddy espera hasta 15 s a que vuelva (`lb_try_duration` en `scripts/vps/vallarta.caddy`) |
+| Google visitaba `/eventos/thursday-night-art-walk` y daba 404 | Ese evento cambió de dirección | Redirección 308 en `web/next.config.ts` |
+| Fichas y eventos con cientos de apariciones y casi ningún clic ("tuna azul", "life fest puerto vallarta") | El título no decía qué era, la ciudad ni la fecha | `placeTitle` y `eventTitle`: tipo de lugar, ciudad, teléfono y horario; en eventos, fecha y boletos. Solo lo que la ficha sí trae |
+| `/favicon.ico` daba 404 | Solo había `icon.svg` | `web/app/favicon.ico`, hecho a partir del SVG |
+
+Para saber si los títulos sirvieron, compara los clics de Google en el panel a partir del 10 de enero de 2027.

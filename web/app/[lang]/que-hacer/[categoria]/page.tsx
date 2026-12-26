@@ -35,9 +35,16 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/que-hacer/
   const c = categoryByKey(p.categoria);
   if (!c) return {};
   const ct = catText(c, lang);
+  // Google muestra unos 150 caracteres: la frase corta del listado se quedaba en 45 y no decía ni la ciudad.
+  const description =
+    ct.blurb.length >= 70
+      ? ct.blurb
+      : lang === 'en'
+        ? `${ct.name} in Puerto Vallarta and the Riviera Nayarit. ${ct.blurb} What each place offers, where it is and how to get in touch.`
+        : `${ct.name} en Puerto Vallarta y la Riviera Nayarit. ${ct.blurb} Qué ofrece cada lugar, dónde está y cómo contactarlo.`;
   return {
     title: lang === 'en' ? `${ct.name} in Puerto Vallarta and the Riviera Nayarit` : `${ct.name} en Puerto Vallarta y la Riviera Nayarit`,
-    description: ct.blurb,
+    description,
     alternates: alternates(lang, `/que-hacer/${c.key}`),
   };
 }

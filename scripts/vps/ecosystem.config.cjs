@@ -8,7 +8,9 @@ module.exports = {
       cwd: '/var/www/vallarta/web',
       script: 'node_modules/next/dist/bin/next',
       args: 'start -p 3010 -H 127.0.0.1',
-      env: { NODE_ENV: 'production', NEXT_TELEMETRY_DISABLED: '1' },
+      // max-old-space-size: sin tope, Node deja crecer la memoria antes de limpiar y PM2 lo reiniciaba al pasar de
+      // 700 MB, casi a diario; en esos segundos la gente veía un 502 (25 dic 2026). Mismo valor que Valle.
+      env: { NODE_ENV: 'production', NEXT_TELEMETRY_DISABLED: '1', NODE_OPTIONS: '--max-old-space-size=384' },
       max_memory_restart: '700M',
       time: true,
     },

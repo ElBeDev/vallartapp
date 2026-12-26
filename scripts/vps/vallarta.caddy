@@ -21,6 +21,9 @@
 		header_up -X-Forwarded-Proto
 		header_up -X-Forwarded-Host
 		header_up X-Real-IP {remote_host}
+		# Si la app se está reiniciando (al publicar o por memoria), espera a que vuelva en lugar de dar 502.
+		lb_try_duration 15s
+		lb_try_interval 250ms
 	}
 }
 
