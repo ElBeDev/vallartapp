@@ -172,6 +172,8 @@ Sin plantilla los enlaces funcionan pero no pagan comisión.
 
 36 fotos de Wikimedia Commons con licencia libre (CC BY, CC BY-SA, CC0, dominio público), bajadas a `web/public/fotos/` a 1600 px (12 MB en total). Cada una tiene autor, licencia y enlace en `lib/photos.ts`, y todas se listan en `/creditos`. Misma regla que Tequis: nada de Google Maps ni fotos de terceros sin licencia. Las fotos de los lugares salen de la base (las mismas de la app).
 
+**Tamaños (28 dic 2026):** el servidor no achica fotos. `web/scripts/hacer-fotos.mjs` deja cada una en 6 anchos (`web/lib/anchos.json`), en WebP y AVIF, en `web/public/fotos-web/` (no va a git). Corre solo antes de `dev`, `build` y `deploy-vps.sh web`, y rehace nada más las que cambiaron. La página pide el `.webp` y `next.config.ts` da el `.avif` al navegador que lo entiende. Para agregar una foto basta con ponerla en `public/fotos/` y sumarla a `lib/photos.ts`. `next/image` solo sirve con fotos `.jpg` de `/fotos/`; las demás van con `<img>`.
+
 ### Variables de entorno (`web/.env.example`)
 
 | Variable | Para qué |

@@ -86,7 +86,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 ### Lo que sigue en el sitio
 
 - [ ] Buscador de hoteles en los eventos que atraen viajeros (UTMB, regatas, torneos), menos en los de fiesta.
-- [ ] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria. Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
+- [x] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria (28 dic 2026). Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
 - [ ] Horarios de los 12 eventos que no los tienen, cuando los organizadores los publiquen. Primero Life Fest (31 de enero), el que más aparece en Google.
 - [ ] Descripciones para Google que terminen en una frase completa, en fichas y eventos.
 - [ ] La app trae la copia vieja de los enlaces para cuando no hay internet; se renueva con `ios/scripts/contenido.sh` en la próxima versión.
@@ -95,6 +95,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 
 | Cuándo | Qué |
 |---|---|
+| 4 ene 2027 | Confirmar que la web no se ha reiniciado sola (`pm2 list`: 26 al publicar el 28 dic) |
 | Enero de 2027 | Ver si los seis tours sin fechas de Civitatis volvieron |
 | 31 ene 2027 | Civitatis deja de pagar 12 % en traslados |
 | Marzo de 2027 | Volver a abrir todos los enlaces; revisar Casa Kimberly en Booking |
