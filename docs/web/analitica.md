@@ -74,3 +74,16 @@ Lo que marcaba el panel y cómo quedó:
 | `/favicon.ico` daba 404 | Solo había `icon.svg` | `web/app/favicon.ico`, hecho a partir del SVG |
 
 Para saber si los títulos sirvieron, compara los clics de Google en el panel a partir del 10 de enero de 2027.
+
+## Revisión del 28 dic 2026
+
+Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace interno está roto.
+
+| Qué pasaba | Por qué | Cómo quedó |
+| --- | --- | --- |
+| 12 de los 30 eventos decían "12:00 a.m." (Año Nuevo en el Malecón parecía ser la noche anterior) y Google recibía esa hora | Un evento sin hora se guarda de 00:00 a 23:59 y la web enseñaba esa medianoche | ✅ Publicado el 28 dic. `isAllDay` y `eventIso` en `web/lib/text.ts`: sin hora, solo se dice el día, y Google recibe solo la fecha |
+| Los eventos de varios días solo decían el primero | La página usaba nada más `start` | ✅ Publicado el 28 dic. `eventWhen`: "Del 4 al 6 de marzo", en la página del evento y en las tarjetas |
+| La web se reinicia sola: 6 veces entre el 26 y el 28 dic. El 27, una visita se fue después de esperar 8 segundos | Pasa del tope de 700 MB de PM2 (confirmado en `/root/.pm2/pm2.log`). El arreglo del 25 dic (`max-old-space-size`) no bastó. Causa probable, sin comprobar: las fotos que el servidor achica al vuelo; en el reinicio del 26 a las 13:16 (UTC) se estaban pidiendo varias a la vez | ⬜ Pendiente. Propuesta: subir las fotos ya hechas en varios tamaños, como en Valle (`ValleDeBravoMagico/docs/AVANCES.md`, punto 37) |
+| 574 páginas (514 fichas y 60 de eventos) mandan a Google una descripción cortada con "…" | `excerpt` corta a 155 letras sin buscar el final de una frase | ⬜ Pendiente. Menos urgente |
+
+**Al cargar un evento sin hora conocida:** guardarlo de 00:00 a 23:59, hora de Puerto Vallarta. La web ya entiende que no hay hora. La app de iOS lee las mismas fechas y no se revisó.
