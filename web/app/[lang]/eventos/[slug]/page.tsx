@@ -6,7 +6,7 @@ import { eventText, getEvents, type EventItem } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { alternates, href, langOf, LOCALE, tr, type Lang } from '@/lib/i18n';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { excerpt, formatDate, slugify } from '@/lib/text';
+import { eventDates, eventIso, eventWhen, excerpt, slugify } from '@/lib/text';
 import { TourLinks } from '@/components/TourLinks';
 import { linksForEvent } from '@/lib/enlaces';
 
@@ -39,14 +39,7 @@ function eventTitle(e: EventItem, lang: Lang): string | { absolute: string } {
     full = recurrence && /\d/.test(recurrence) ? `${place}: ${en ? 'days and hours' : 'días y horario'}` : place;
     if (full.length > MAX_TITLE) full = place;
   } else {
-    const from = formatDate(e.start, undefined, lang);
-    const to = e.end ? formatDate(e.end, undefined, lang) : from;
-    // Lo que termina de madrugada (hasta las 6) es de la noche anterior: no cuenta como otro día.
-    const oneDay = from === to || (!!e.end && Date.parse(e.end) - Date.parse(e.start) < 18 * 3600_000);
-    const [d1, m1] = [formatDate(e.start, { day: 'numeric' }, lang), formatDate(e.start, { month: 'long' }, lang)];
-    const [d2, m2] = e.end ? [formatDate(e.end, { day: 'numeric' }, lang), formatDate(e.end, { month: 'long' }, lang)] : [d1, m1];
-    const dates = oneDay ? from : en ? (m1 === m2 ? `${m1} ${d1}–${d2}` : `${m1} ${d1} – ${m2} ${d2}`) : m1 === m2 ? `${d1} al ${d2} de ${m1}` : `${d1} de ${m1} al ${d2} de ${m2}`;
-    full = `${title}: ${dates}`;
+    full = `${title}: ${eventDates(e, lang)}`;
     const tickets = `${full}${en ? ' and tickets' : ' y boletos'}`;
     if (e.ticketUrl && e.isFree === false && tickets.length <= MAX_TITLE) full = tickets;
     if (full.length > MAX_TITLE + 8) full = title;
@@ -62,7 +55,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
   if (!e) notFound();
   const dest = e.destination ? destinationBySlug(e.destination, lang) : undefined;
   const text = eventText(e, lang);
-  const when = text.recurrence ?? formatDate(e.start, { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }, lang);
+  const when = text.recurrence ?? eventWhen(e, lang);
+  const iso = eventIso(e);
 
   return (
     <>
@@ -74,8 +68,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             '@type': 'Event',
             name: text.title,
             description: text.description || undefined,
-            startDate: e.start,
-            endDate: e.end ?? undefined,
+            startDate: iso.start,
+            endDate: iso.end ?? undefined,
             url: `${SITE_URL}${href(lang, `/eventos/${e.slug}`)}`,
             image: e.photos.length ? e.photos : undefined,
             location: { '@type': 'Place', name: dest?.name ?? 'Puerto Vallarta', address: e.address ?? dest?.name ?? 'Puerto Vallarta, Jalisco' },

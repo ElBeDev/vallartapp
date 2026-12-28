@@ -5,7 +5,7 @@ import { catText, eventText, placeDescription, priceLabel, type EventItem, type 
 import { destinationBySlug, type Destination } from '@/lib/destinations';
 import { href, tr, type Lang } from '@/lib/i18n';
 import { photo, type PhotoKey } from '@/lib/photos';
-import { dayBadge, excerpt, formatDate } from '@/lib/text';
+import { dayBadge, eventWhen, excerpt } from '@/lib/text';
 
 /** Tarjeta de foto con título encima (destinos, rutas, guías). */
 export function PhotoCard({
@@ -115,7 +115,7 @@ export function EventRow({ event, lang = 'es' }: { event: EventItem; lang?: Lang
       <span className="min-w-0">
         <span className="block font-display text-lg font-bold leading-snug group-hover:text-mango-2">{text.title}</span>
         <span className="mt-1 block text-sm text-tinta">
-          {text.recurrence ?? formatDate(event.start, { weekday: 'long', hour: 'numeric', minute: '2-digit' }, lang)}
+          {text.recurrence ?? eventWhen(event, lang, true)}
           {dest ? ` · ${dest.name}` : ''}
           {event.isFree ? (lang === 'en' ? ' · Free' : ' · Gratis') : ''}
         </span>
