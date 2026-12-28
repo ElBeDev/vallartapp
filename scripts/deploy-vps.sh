@@ -21,6 +21,9 @@ STAMP=$(date +%Y%m%d-%H%M%S)
 REL="$BASE/releases/$APP-$STAMP"
 cd "$(dirname "$0")/.."
 
+# Las fotos en varios tamaños se hacen aquí y suben ya listas (web/scripts/hacer-fotos.mjs).
+if [ "$APP" = web ]; then (cd web && npm run --silent fotos); fi
+
 echo "→ Subiendo $SRC/ a $HOST:$BASE/src/$APP/"
 rsync -az --delete \
   --exclude node_modules --exclude .next --exclude '.env*' --exclude .vercel \

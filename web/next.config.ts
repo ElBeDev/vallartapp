@@ -1,5 +1,6 @@
 import path from 'node:path';
 import type { NextConfig } from 'next';
+import anchos from './lib/anchos.json';
 
 const nextConfig: NextConfig = {
   // El repo tiene varias apps con su propio package-lock.json (web/, web-admin/): sin esto Turbopack
@@ -10,11 +11,9 @@ const nextConfig: NextConfig = {
   // portada en español, el botón EN (/en) le enseñaba que "/algo" es una portada y pedía /rutas, /creditos,
   // /privacidad y /para-negocios sin parar, con 404 (25 dic 2026).
   experimental: { globalNotFound: true, optimisticRouting: false },
-  images: {
-    // Las fotos locales (public/fotos) pasan por el optimizador; las de la base se usan como <img>.
-    formats: ['image/avif', 'image/webp'],
-    minimumCacheTTL: 2592000,
-  },
+  // Las fotos ya vienen hechas en estos tamaños (scripts/hacer-fotos.mjs): el servidor no achica nada. Las de la base se usan
+  // como <img>. Con el optimizador de Next la memoria pasaba del tope y la web se reiniciaba (28 dic 2026).
+  images: { loader: 'custom', loaderFile: './lib/cargar-foto.ts', imageSizes: anchos.filter((a) => a < 640), deviceSizes: anchos.filter((a) => a >= 640) },
   // Eventos que cambiaron de dirección y que Google todavía visita. Solo si es el mismo evento.
   async redirects() {
     return [
@@ -22,8 +21,13 @@ const nextConfig: NextConfig = {
       { source: '/en/events/thursday-night-art-walk', destination: '/en/events/art-walk-puerto-vallarta-2026-2027', permanent: true },
     ];
   },
+  // Mismo archivo en AVIF, que pesa la mitad, para el navegador que lo entiende. Los demás se quedan con el .webp.
+  async rewrites() {
+    const avif = { source: '/fotos-web/:foto(.+)\\.webp', has: [{ type: 'header' as const, key: 'accept', value: '.*image/avif.*' }], destination: '/fotos-web/:foto.avif' };
+    return { beforeFiles: [avif], afterFiles: [], fallback: [] };
+  },
   async headers() {
-    return [{ source: '/fotos/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }] }];
+    return ['/fotos/:path*', '/fotos-web/:path*'].map((source) => ({ source, headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }, ...(source.startsWith('/fotos-web') ? [{ key: 'Vary', value: 'Accept' }] : [])] }));
   },
 };
 

@@ -3,9 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node -e \"const fs=require('fs');fs.copyFileSync(require.resolve('maplibre-gl/dist/maplibre-gl-worker.mjs'),'public/maplibre-gl-worker.mjs')\"",
+    "fotos": "node scripts/hacer-fotos.mjs",
+    "predev": "node -e \"const fs=require('fs');fs.copyFileSync(require.resolve('maplibre-gl/dist/maplibre-gl-worker.mjs'),'public/maplibre-gl-worker.mjs')\" && npm run --silent fotos",
     "dev": "next dev --port 3001",
-    "prebuild": "node -e \"const fs=require('fs');fs.copyFileSync(require.resolve('maplibre-gl/dist/maplibre-gl-worker.mjs'),'public/maplibre-gl-worker.mjs')\"",
+    "prebuild": "node -e \"const fs=require('fs');fs.copyFileSync(require.resolve('maplibre-gl/dist/maplibre-gl-worker.mjs'),'public/maplibre-gl-worker.mjs')\" && npm run --silent fotos",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

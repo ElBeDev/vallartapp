@@ -39,3 +39,6 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+
+# fotos en varios tamaños: las hace web/scripts/hacer-fotos.mjs
+/web/public/fotos-web/
