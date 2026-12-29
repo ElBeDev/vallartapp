@@ -16,7 +16,8 @@ const BOT = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|wge
 // Muchos bots se disfrazan de navegador normal (del 10 al 19 dic 2026 fueron 6.096 de 6.099 salidas), así
 // que el user agent no basta: solo cuenta el clic que trae la marca h=1, que pone components/ClickMark.tsx
 // al hacer clic de verdad, o el que viene de la app (src=app o src=app-…, ios/VallartApp/Models.swift).
-function isPerson(request: Request, src?: string | null): boolean {
+// También decide si el enlace lleva nuestro código de afiliado (affiliateUrl, lib/afiliados.ts).
+export function isPerson(request: Request, src?: string | null): boolean {
   return isApp(src) || new URL(request.url).searchParams.get('h') === '1';
 }
 

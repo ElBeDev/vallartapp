@@ -3,7 +3,8 @@
 
 Uso: python3 scripts/afiliados/revisar_botones.py [https://puertovallartamagico.com]
 Revisa /ir/x/<clave> (web/lib/enlaces.ts) y /ir/<lugar>/<plataforma> (data/fichas), en español e inglés.
-Lee la redirección sin seguirla: no llega a la plataforma ni cuenta como clic. No prueba que la página de la
+Pide cada botón con h=1, como un clic de persona: sin esa marca sale sin código (web/lib/clics.ts). No cuenta porque
+se anuncia como bot. Lee la redirección sin seguirla: no llega a la plataforma ni cuenta como clic. No prueba que la página de la
 plataforma exista; eso se ve abriéndola en el navegador (docs/web/plan-afiliados.md).
 """
 import concurrent.futures as cf, glob, http.client, json, os, re, sys
@@ -27,7 +28,7 @@ for f in glob.glob(os.path.join(RAIZ, "data/fichas/*/lote-*.json")):
 def revisar(ruta):
     con = (http.client.HTTPSConnection if BASE.scheme == "https" else http.client.HTTPConnection)(BASE.netloc, timeout=20)
     try:
-        con.request("GET", ruta, headers={"User-Agent": "revision-enlaces-bot/1.0"})
+        con.request("GET", ruta + "&h=1", headers={"User-Agent": "revision-enlaces-bot/1.0"})
         r = con.getresponse()
         destino = r.getheader("location") or ""
     except OSError as e:

@@ -1,6 +1,6 @@
 import { type NextRequest } from 'next/server';
 import { affiliateUrl, bookingSearchUrl, clickSid, cleanSrc, HOTEL_DESTINATIONS } from '@/lib/afiliados';
-import { logClick } from '@/lib/clics';
+import { isPerson, logClick } from '@/lib/clics';
 import { leave } from '@/lib/salida';
 
 // GET /reservar?destino=Sayulita&llegada=2026-12-20&salida=2026-12-23&adultos=2&ninos=0&cuartos=1&src=portada
@@ -22,5 +22,5 @@ export function GET(request: NextRequest) {
   const src = cleanSrc(q.get('src'));
   const sid = clickSid(`buscador-${destino}`, src);
   logClick(request, { kind: 'buscador', target: destino, channel: 'booking', src, lang });
-  return leave(affiliateUrl('booking', url, sid), 'booking', src, lang);
+  return leave(affiliateUrl('booking', url, sid, isPerson(request, src)), 'booking', src, lang);
 }

@@ -91,8 +91,9 @@ function stayText(stay: Stay, lang: Lang): string {
     : ` del ${fmt(stay.checkin)} al ${fmt(stay.checkout)}, ${stay.adults} ${stay.adults === 1 ? 'persona' : 'personas'}`;
 }
 
-/** A dónde manda cada canal. null = ese lugar no tiene ese canal. `stay`: fechas del viaje (solo hoteles). */
-export function channelTarget(place: Place, channel: string, src: string, lang: Lang = 'es', stay: Stay | null = null): string | null {
+/** A dónde manda cada canal. null = ese lugar no tiene ese canal. `stay`: fechas del viaje (solo hoteles).
+ *  `person`: solo entonces lleva nuestro código de afiliado. */
+export function channelTarget(place: Place, channel: string, src: string, lang: Lang, stay: Stay | null, person: boolean): string | null {
   if (place.category.key !== 'hoteles') stay = null;
   const dest = place.destination ? destinationBySlug(place.destination) : undefined;
   const search = `${place.name}, ${dest?.name ?? 'Puerto Vallarta'}`;
@@ -102,10 +103,10 @@ export function channelTarget(place: Place, channel: string, src: string, lang: 
     if (!hasPlatform(place, platform)) return null;
     const page = place.links[platform];
     // En inglés, la página en inglés de la plataforma (si la hay).
-    if (page) return affiliateUrl(platform, withStay(platform, lang === 'en' ? englishUrl(platform, page) : page, stay, lang), sid);
+    if (page) return affiliateUrl(platform, withStay(platform, lang === 'en' ? englishUrl(platform, page) : page, stay, lang), sid, person);
     const dates = stay ? { checkin: stay.checkin, checkout: stay.checkout, adults: stay.adults } : {};
-    if (platform === 'booking') return affiliateUrl('booking', bookingSearchUrl({ ss: search, lang, ...dates }), sid);
-    if (platform === 'expedia') return affiliateUrl('expedia', expediaSearchUrl({ ss: search, lang, ...dates }), sid);
+    if (platform === 'booking') return affiliateUrl('booking', bookingSearchUrl({ ss: search, lang, ...dates }), sid, person);
+    if (platform === 'expedia') return affiliateUrl('expedia', expediaSearchUrl({ ss: search, lang, ...dates }), sid, person);
     return null;
   }
   switch (channel) {

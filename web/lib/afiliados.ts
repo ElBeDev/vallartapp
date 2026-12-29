@@ -35,9 +35,10 @@ export function hasAffiliate(platform: Platform): boolean {
   return template(platform) !== null;
 }
 
-/** La URL de la plataforma con nuestro afiliado (o tal cual, si todavía no hay plantilla). */
-export function affiliateUrl(platform: Platform, url: string, sid: string): string {
-  const t = template(platform);
+/** La URL de la plataforma con nuestro afiliado. Sale tal cual si todavía no hay plantilla o si el clic no es de una
+ *  persona (`person`, lib/clics.ts): los robots con nuestro código son clics falsos y pueden cerrar la cuenta. */
+export function affiliateUrl(platform: Platform, url: string, sid: string, person: boolean): string {
+  const t = person ? template(platform) : null;
   if (!t) return url;
   if (t.startsWith('+')) {
     const params = t.slice(1).replace('{sid}', encodeURIComponent(sid));

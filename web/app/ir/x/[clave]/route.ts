@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { affiliateUrl, clickSid, cleanSrc } from '@/lib/afiliados';
-import { logClick } from '@/lib/clics';
+import { isPerson, logClick } from '@/lib/clics';
 import { outLink } from '@/lib/enlaces';
 import { leave, OUT_HEADERS } from '@/lib/salida';
 import { SITE_URL } from '@/lib/site';
@@ -23,5 +23,5 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/ir/x/[clave]
     const mobile = /android|iphone|ipad|ipod|mobile/i.test(request.headers.get('user-agent') ?? '');
     return leave((!mobile && link.desktopUrl) || link.url, link.platform, src, lang);
   }
-  return leave(affiliateUrl(link.platform, link.url, sid), link.platform, src, lang);
+  return leave(affiliateUrl(link.platform, link.url, sid, isPerson(request, src)), link.platform, src, lang);
 }
