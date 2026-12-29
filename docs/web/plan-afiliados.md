@@ -66,7 +66,7 @@ Lo que se agregó después de la revisión y lo que falta está en [`plan-tempor
 - **Clics de personas** a plataformas desde el 19 de diciembre: 3 (Booking, Expedia y Civitatis, uno cada una).
 - **Civitatis:** 0 reservas en diciembre. **Viator:** 0 en los últimos 30 días. CJ, Expedia y GetYourGuide no se pudieron revisar: la sesión estaba cerrada.
 - **Falta (dueño):** datos de pago en Viator y en Civitatis.
-- [ ] **Por corregir:** los robots salen con nuestra etiqueta de afiliado. El sitio no los cuenta (falta la marca `h=1`), pero igual los manda con el código. Riesgo: que la plataforma los tome como clics inválidos y revise la cuenta, que es la misma para todos los sitios. Tequis ya lo resuelve: sin marca, redirige sin afiliado (`isGenuine` en `tequisMagico/web-admin/lib/go.ts`). Del 23 al 29 de diciembre hubo miles de estas salidas; una parte fueron nuestras propias revisiones de enlaces. Cuidado con la app: sus clics traen `src=app` y no `h=1`, y sí deben llevar afiliado.
+- [x] **Los robots ya no llevan nuestro código** (publicado el 29 dic). Antes salían miles a la semana con la etiqueta de afiliado, y eso son clics falsos para las plataformas. Ahora solo la llevan los clics con la marca `h=1` y los de la app (`isPerson` en `web/lib/clics.ts`, `affiliateUrl` en `web/lib/afiliados.ts`). Comprobado en línea con `scripts/afiliados/revisar_botones.py`: 597 botones; solo Discover Cars sale sin código, porque sigue sin aprobarse.
 
 ---
 
