@@ -87,3 +87,10 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 | 574 páginas (514 fichas y 60 de eventos) mandan a Google una descripción cortada con "…" | `excerpt` corta a 155 letras sin buscar el final de una frase | ⬜ Pendiente. Menos urgente |
 
 **Al cargar un evento sin hora conocida:** guardarlo de 00:00 a 23:59, hora de Puerto Vallarta. La web ya entiende que no hay hora. La app de iOS lee las mismas fechas y no se revisó.
+
+## Semana del 22 al 28 dic 2026
+
+- **Personas:** unas 53, contra 49 la semana anterior, ya sin robots probables. El panel dice 80 y 63: todavía cuenta robots de Ashburn y Varsovia.
+- **Google (21 al 27 contra 14 al 20):** 33 clics las dos semanas; apariciones, de 7,203 a 7,724; posición media, de 17.8 a 19.1.
+- **Lo más visto:** la portada y Año Nuevo en el Malecón.
+- **Oportunidad:** Life Fest (31 de enero de 2027). Entre el 14 y el 27, "life fest puerto vallarta" salió 411 veces y "life fest 2027 puerto vallarta" 239, en posición 8 a 9, sin clics.
