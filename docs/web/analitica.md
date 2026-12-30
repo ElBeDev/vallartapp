@@ -105,7 +105,7 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Medir el 12 de enero:** clics de "life fest…" en Google (van 6 en total desde el 8 dic) y páginas guardadas en Bing.
 - Se pidió a Google volver a leer la página de Life Fest en los dos idiomas (Search Console, 29 dic).
 
-## Páginas con apariciones y sin clics (29 dic 2026, sin publicar)
+## Páginas con apariciones y sin clics (publicado el 29 dic 2026)
 
 Primer paso del plan de visibilidad. Se midieron las búsquedas en Search Console y se cambió lo que cada página contesta:
 
@@ -116,6 +116,6 @@ Primer paso del plan de visibilidad. Se midieron las búsquedas en Search Consol
 | Tuna Azul y Pancho's Takos | Menú, horario, sucursales | Título y preguntas (`web/lib/lugares-detalle.ts`) |
 | Restaurantes | Tipo de comida | Preguntas armadas con los lugares verificados |
 
-Al revisar los eventos en sus páginas oficiales se corrigieron datos en `data/eventos/2026-12-temporada.json`. **Ese archivo se carga en la base al publicar**: `node scripts/cargar_eventos.mjs ../data/eventos/2026-12-temporada.json --aplicar`, desde `web-admin/`.
+Al revisar los eventos en sus páginas oficiales se corrigieron datos en `data/eventos/2026-12-temporada.json`. Ya se cargó en la base el 29 dic. Para repetirlo: `node scripts/cargar_eventos.mjs ../data/eventos/2026-12-temporada.json --aplicar`, desde `web-admin/`.
 
 Medir el 12 ene 2027: clics y posición de estas páginas contra el 29 dic.

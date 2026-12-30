@@ -85,7 +85,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 
 ### Lo que sigue en el sitio
 
-- [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026, sin publicar): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`.
+- [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`.
 - [x] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria (28 dic 2026). Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
 - [ ] Horarios de los 12 eventos que no los tienen, cuando los organizadores los publiquen. Primero Life Fest (31 de enero), el que más aparece en Google.
 - [ ] Descripciones para Google que terminen en una frase completa, en fichas y eventos.
