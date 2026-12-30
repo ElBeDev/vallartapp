@@ -94,3 +94,13 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Google (21 al 27 contra 14 al 20):** 33 clics las dos semanas; apariciones, de 7,203 a 7,724; posición media, de 17.8 a 19.1.
 - **Lo más visto:** la portada y Año Nuevo en el Malecón.
 - **Oportunidad:** Life Fest (31 de enero de 2027). Entre el 14 y el 27, "life fest puerto vallarta" salió 411 veces y "life fest 2027 puerto vallarta" 239, en posición 8 a 9, sin clics.
+
+### Lo que se hizo con eso (29 dic 2026, publicado)
+
+- **Life Fest:** la página ya trae el cartel de 16 artistas, precios, sede, cómo llegar, dónde dormir y preguntas frecuentes, en los dos idiomas (`web/lib/eventos-detalle.ts`), y el título dice "cartel, boletos y dónde es". Está enlazada desde la portada. El botón lleva a `tickets.vallartalifefest.com`, el enlace del perfil @lifefestmx. No lleva Booking: es un evento de fiesta.
+- **La hora no se puso:** `lifefestvallarta.com` dice 14:00, pero ni el perfil oficial ni la página de boletos enlazan ese dominio. Hay que ponerla cuando la publique @lifefestmx.
+- **Todos los eventos** enlazan a los cuatro de fecha más cercana.
+- **Bing** solo tenía 15 de las 718 páginas (Webmaster Tools, 29 dic), 0 citas en Copilot. Desde hoy `scripts/deploy-vps.sh web` termina avisándole con `scripts/indexnow.mjs`; aceptó las 718. La llave es pública: `web/public/fdac76e402e96021596d9c1a81634827.txt`.
+- **Para Google, Gemini y los asistentes:** migas en datos estructurados en todas las páginas y fecha de revisión en el sitemap (fichas y Life Fest). `robots.txt` ya dejaba entrar a todos.
+- **Medir el 12 de enero:** clics de "life fest…" en Google (van 6 en total desde el 8 dic) y páginas guardadas en Bing.
+- Se pidió a Google volver a leer la página de Life Fest en los dos idiomas (Search Console, 29 dic).
