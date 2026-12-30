@@ -1,12 +1,15 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CalendarDays, MapPin, Ticket, User } from 'lucide-react';
-import { PageHero } from '@/components/PageHero';
+import Link from 'next/link';
+import { EventRow } from '@/components/Cards';
+import { PageHero, SectionTitle } from '@/components/PageHero';
 import { eventText, getEvents, type EventItem } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
+import { eventDetail } from '@/lib/eventos-detalle';
 import { alternates, href, langOf, LOCALE, tr, type Lang } from '@/lib/i18n';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { eventDates, eventIso, eventWhen, excerpt, slugify } from '@/lib/text';
+import { eventDates, eventIso, eventWhen, excerpt, formatDate, slugify } from '@/lib/text';
 import { TourLinks } from '@/components/TourLinks';
 import { linksForEvent } from '@/lib/enlaces';
 
@@ -22,7 +25,8 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/eventos/[s
   const e = await getEvent(p.slug);
   if (!e) return { title: lang === 'en' ? 'Event not found' : 'Evento no encontrado' };
   const text = eventText(e, lang);
-  return { title: eventTitle(e, lang), description: excerpt(text.description, 155), alternates: alternates(lang, `/eventos/${e.slug}`) };
+  const seo = eventDetail(e.slug, lang)?.seo;
+  return { title: seo ? { absolute: seo.title } : eventTitle(e, lang), description: seo?.description ?? excerpt(text.description, 155), alternates: alternates(lang, `/eventos/${e.slug}`) };
 }
 
 // Search Console (dic 2026): "life fest puerto vallarta" salió 800 veces en el lugar 8 y casi nadie entró. Quien busca un
@@ -51,8 +55,16 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
   const p = await params;
   const lang = langOf(p);
   const t = tr(lang);
-  const e = await getEvent(p.slug);
+  const all = await getEvents();
+  const e = all.find((x) => x.slug === p.slug);
   if (!e) notFound();
+  const detail = eventDetail(e.slug, lang);
+  // Los de fecha más cercana a este: la gente que viaja por un evento ve qué más hay, y Google y Bing llegan a todos.
+  const near = all
+    .filter((x) => x.id !== e.id && !x.isRecurring)
+    .sort((a, b) => Math.abs(Date.parse(a.start) - Date.parse(e.start)) - Math.abs(Date.parse(b.start) - Date.parse(e.start)))
+    .slice(0, 4)
+    .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
   const dest = e.destination ? destinationBySlug(e.destination, lang) : undefined;
   const text = eventText(e, lang);
   const when = text.recurrence ?? eventWhen(e, lang);
@@ -75,9 +87,23 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             location: { '@type': 'Place', name: dest?.name ?? 'Puerto Vallarta', address: e.address ?? dest?.name ?? 'Puerto Vallarta, Jalisco' },
             organizer: e.organizer ? { '@type': 'Organization', name: e.organizer } : undefined,
             isAccessibleForFree: e.isFree ?? undefined,
+            performer: detail?.lineup?.names.map((name) => ({ '@type': 'MusicGroup', name })),
+            offers: e.ticketUrl && e.ticketPrice ? { '@type': 'Offer', url: e.ticketUrl, price: e.ticketPrice, priceCurrency: 'MXN', availability: 'https://schema.org/InStock' } : undefined,
           }),
         }}
       />
+      {detail && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: detail.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+            }),
+          }}
+        />
+      )}
       <PageHero lang={lang} photoKey={dest?.photo ?? 'malecon-atardecer'} kicker={t('Evento', 'Event')} title={text.title} crumbs={[{ label: t('Eventos', 'Events'), href: '/eventos' }]} />
       <div className="wrap grid gap-12 py-14 lg:grid-cols-[1fr_360px]">
         <div>
@@ -92,6 +118,41 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
               </p>
             ))}
           </div>
+          {detail?.lineup && (
+            <section className="mt-12">
+              <h2 className="mb-5 text-3xl font-extrabold">{detail.lineup.title}</h2>
+              <ul className="flex flex-wrap gap-2">
+                {detail.lineup.names.map((n) => (
+                  <li key={n} className="rounded-full bg-white px-4 py-2 font-bold ring-1 ring-linea">
+                    {n}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+          {detail && (
+            <section className="mt-12">
+              <h2 className="mb-5 text-3xl font-extrabold">{t('Lo que más preguntan', 'What people ask')}</h2>
+              <dl className="space-y-3">
+                {detail.faqs.map((f) => (
+                  <div key={f.q} className="rounded-2xl bg-white p-5 ring-1 ring-linea">
+                    <dt className="font-display text-lg font-bold">{f.q}</dt>
+                    <dd className="mt-2 leading-relaxed text-tinta">{f.a}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+                {detail.links.map((l) => (
+                  <Link key={l.href} href={href(lang, l.href)} className="font-bold underline">
+                    {l.label}
+                  </Link>
+                ))}
+              </p>
+              <p className="mt-4 text-sm text-tinta">
+                {t('Datos revisados el', 'Details checked on')} {formatDate(`${detail.reviewed}T12:00:00-06:00`, { day: 'numeric', month: 'long', year: 'numeric' }, lang)}.
+              </p>
+            </section>
+          )}
         </div>
         <aside className="space-y-4 rounded-[var(--radius-xl2)] bg-white p-6 ring-1 ring-linea lg:self-start">
           <p className="flex gap-3">
@@ -123,6 +184,16 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
           )}
         </aside>
       </div>
+      {near.length > 0 && (
+        <section className="wrap mb-16">
+          <SectionTitle title={t('Otros eventos por esas fechas', 'Other events around those dates')} />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {near.map((x) => (
+              <EventRow key={x.id} event={x} lang={lang} />
+            ))}
+          </div>
+        </section>
+      )}
       <div className="wrap mb-16">
         <TourLinks lang={lang} keys={linksForEvent(e.destination)} src={`evento-${e.slug}`} title={t('Qué más hacer esos días', 'What else to do while you’re here')} lead={t('Tours de la zona con reserva en línea.', 'Local tours you can book online.')} />
       </div>

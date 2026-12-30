@@ -528,8 +528,8 @@
     "slug": "life-fest-puerto-vallarta-2027",
     "title": "Life Fest Puerto Vallarta 2027",
     "title_en": "Life Fest Puerto Vallarta 2027",
-    "description": "Festival de música urbana frente al mar en la Zona Hotelera de Puerto Vallarta, en el terreno de Pensiones del Estado (IPEJAL), frente a la Unidad Deportiva Agustín Flores Contreras. El cartel anunciado por la oficina de turismo incluye a Luis R. Conriquez, Netón Vega, Víctor Mendivil y El Bogueto. Boletos en preventa en el sitio oficial.",
-    "description_en": "A beachfront urban music festival in Puerto Vallarta's Hotel Zone, held on the state pension fund (IPEJAL) grounds across from the Agustín Flores Contreras sports complex. The lineup announced by the tourism board includes Luis R. Conriquez, Netón Vega, Víctor Mendivil and El Bogueto. Presale tickets on the official website.",
+    "description": "Festival de música urbana frente al mar en la Zona Hotelera de Puerto Vallarta, el domingo 31 de enero de 2027. Son 16 artistas en un solo día, con Anuel AA, Luis R Conriquez, Neton Vega, Víctor Mendivil, Gera MX y El Bogueto. Se hace en el Terreno de Pensiones del Estado (IPEJAL), entre Playa Camarones y Playa Las Glorias. Los boletos ya están a la venta: General desde $1,600 y VIP desde $2,400.",
+    "description_en": "A beachfront urban music festival in Puerto Vallarta's Hotel Zone on Sunday, January 31, 2027. Sixteen artists play in a single day, including Anuel AA, Luis R Conriquez, Neton Vega, Víctor Mendivil, Gera MX and El Bogueto. The venue is the Terreno de Pensiones del Estado (IPEJAL), between Playa Camarones and Playa Las Glorias. Tickets are on sale: General from $1,600 MXN and VIP from $2,400 MXN.",
     "neighborhood": "hotelZone",
     "address": "Terreno de Pensiones del Estado (IPEJAL), entre Playa Camarones y Playa Las Glorias, Zona Hotelera, Puerto Vallarta, Jal.",
     "latitude": null,
@@ -539,7 +539,7 @@
     "hora_conocida": false,
     "is_free": false,
     "ticket_price": 1600,
-    "ticket_url": "https://vallartalifefest.com/",
+    "ticket_url": "https://tickets.vallartalifefest.com/",
     "organizer": "Life Fest",
     "instagram": "@lifefestmx",
     "tags": [
@@ -559,11 +559,23 @@
         "url": "https://vallartalifefest.com/",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "venta oficial (es el enlace del perfil @lifefestmx): General $1,600 fase 1, VIP $2,400 fase 2, más cargo por servicio",
+        "url": "https://tickets.vallartalifefest.com/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "cartel de 16 artistas y qué incluye cada boleto",
+        "url": "https://tribunadelabahia.com.mx/anuel-aa-puerto-vallarta-life-fest-2027-boletos/",
+        "fecha_publicacion": "2026-12-07",
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
-    "verified_at": "2026-12-10",
-    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio 1600 es preventa fase 1 y el sitio no dice la moneda (se asume MXN). · El sitio oficial dice que el cartel 'llega pronto'; el de la oficina de turismo podría cambiar. · Hora de puertas no publicada. · Sin coordenadas OSM del terreno."
+    "verified_at": "2026-12-29",
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio 1600 es preventa fase 1 y el sitio no dice la moneda (se asume MXN). · El sitio oficial dice que el cartel 'llega pronto'; el de la oficina de turismo podría cambiar. · Hora: lifefestvallarta.com dice 14:00, pero ese dominio no está enlazado desde el perfil oficial ni desde su página de boletos; no se da por buena. 29 dic 2026: cartel, precios y enlace de boletos al día. · Sin coordenadas OSM del terreno."
   },
   {
     "slug": "festival-ceviche-aguachile-2027",

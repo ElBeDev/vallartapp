@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { ARTICLES } from '@/lib/articles';
 import { CATEGORIES, getEvents, getPlaces } from '@/lib/data';
 import { DESTINATIONS } from '@/lib/destinations';
+import { eventDetail } from '@/lib/eventos-detalle';
 import { href } from '@/lib/i18n';
 import { SITE_URL } from '@/lib/site';
 
@@ -29,12 +30,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...places.filter((p) => p.verified).map((p) => `/lugar/${p.slug}`),
     ...events.map((e) => `/eventos/${e.slug}`),
   ];
+  // Cuándo se revisó de verdad cada página. Bing y Google lo usan para decidir qué volver a leer; sin fecha cierta, no se pone.
+  const revised = new Map<string, string>();
+  for (const p of places) if (p.verified && p.verifiedAt) revised.set(`/lugar/${p.slug}`, p.verifiedAt);
+  for (const e of events) {
+    const d = eventDetail(e.slug, 'es')?.reviewed;
+    if (d) revised.set(`/eventos/${e.slug}`, d);
+  }
   const url = (p: string) => `${SITE_URL}${p === '/' ? '' : p}`;
   return paths.flatMap((p) => {
     const languages = { 'es-MX': url(p), en: url(href('en', p)) };
+    const lastModified = revised.get(p);
     return [
-      { url: url(p), alternates: { languages } },
-      { url: url(href('en', p)), alternates: { languages } },
+      { url: url(p), lastModified, alternates: { languages } },
+      { url: url(href('en', p)), lastModified, alternates: { languages } },
     ];
   });
 }

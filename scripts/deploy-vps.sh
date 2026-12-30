@@ -68,3 +68,6 @@ pm2 save >/dev/null
 ls -1dt "$BASE/releases/$APP-"* | tail -n +4 | xargs -r rm -rf
 echo "✓ vallarta-$APP en línea con $(basename "$REL")"
 REMOTE
+
+# Avisa a Bing y compañía de las páginas del sitemap (IndexNow). Si falla no importa: la web ya quedó publicada.
+if [ "$APP" = web ]; then node scripts/indexnow.mjs || echo "IndexNow no respondió; córrelo luego con: node scripts/indexnow.mjs"; fi

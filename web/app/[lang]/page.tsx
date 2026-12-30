@@ -12,6 +12,7 @@ import { Reveal } from '@/components/motion/Reveal';
 import { SectionTitle } from '@/components/PageHero';
 import { FEATURED_GUIDES, articleBy } from '@/lib/articles';
 import { getEvents, getPlaces } from '@/lib/data';
+import { eventDetail } from '@/lib/eventos-detalle';
 import { destinationBySlug, TOP_DESTINATIONS } from '@/lib/destinations';
 import { photo } from '@/lib/photos';
 import { href, langOf, LOCALE, tr } from '@/lib/i18n';
@@ -32,7 +33,10 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const lang = langOf(await params);
   const t = tr(lang);
   const h = (p: string) => href(lang, p);
-  const [places, events] = await Promise.all([getPlaces(), getEvents(4)]);
+  const [places, upcoming] = await Promise.all([getPlaces(), getEvents()]);
+  // Los tres más próximos y el que más se busca en Google (lib/eventos-detalle.ts), para que tenga un enlace desde la portada.
+  const wanted = upcoming.slice(3).find((e) => eventDetail(e.slug, lang));
+  const events = wanted ? [...upcoming.slice(0, 3), wanted] : upcoming.slice(0, 4);
   // "Recomendados": solo fichas corroboradas (plan de fichas); si no hay, el bloque no sale.
   const verified = places.filter((p) => p.verified);
   const featured = verified.filter((p) => p.isPremium || p.isFeatured).slice(0, 8);
