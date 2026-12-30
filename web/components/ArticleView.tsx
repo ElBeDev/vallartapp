@@ -10,6 +10,7 @@ import { relatedPlaces } from '@/lib/relacionados';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { BookingWidget } from './BookingWidget';
 import { PlaceGrid } from './Cards';
+import { FaqBlock } from './FaqBlock';
 import { PageHero, SectionTitle } from './PageHero';
 import { Reveal } from './motion/Reveal';
 import { TourLinks } from './TourLinks';
@@ -144,6 +145,12 @@ export async function ArticleView({ article, lang }: { article: Article; lang: L
             title={article.section === 'planea' ? t('Reserva antes de llegar', 'Book before you arrive') : ride ? t('Tu regreso y otros planes', 'Your ride back and other plans') : t('Resérvalo con un tour', 'Book it as a tour')}
             lead={article.section === 'planea' ? t('Traslados y autos que puedes dejar listos desde ahora.', 'Transfers and rental cars you can sort out right now.') : ride ? t('Transporte para volver y recorridos con guía por la bahía.', 'A ride back and guided tours around the bay.') : t('Tours en español con reserva en línea, de operadores que trabajan en la bahía.', 'Tours you can book online, run by operators who work the bay.')}
           />
+        </div>
+      )}
+
+      {article.faqs && (
+        <div className="wrap mb-16">
+          <FaqBlock title={t('Preguntas frecuentes', 'Frequently asked questions')} faqs={article.faqs} />
         </div>
       )}
 

@@ -9,6 +9,8 @@ import { DESTINATION_SEO_EN } from './en/destination-faqs-en';
 
 export type Faq = { q: string; a: string };
 export type DestinationSeo = {
+  /** Título para Google, si el general ("qué hacer, dónde dormir y cómo llegar") no dice lo que la gente busca. */
+  title?: string;
   /** Descripción para Google (140–160 caracteres). */
   description: string;
   faqs: Faq[];
@@ -16,6 +18,7 @@ export type DestinationSeo = {
 
 export const DESTINATION_SEO: Record<string, DestinationSeo> = {
   'islas-marietas': {
+    title: 'Islas Marietas: tours, Playa Escondida y hoteles cerca',
     description: 'Cómo visitar las Islas Marietas: desde dónde salen los tours, cómo se entra a la Playa Escondida, cupo, qué llevar y dónde hospedarte cerca.',
     faqs: [
       {

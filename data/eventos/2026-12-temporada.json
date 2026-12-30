@@ -351,10 +351,10 @@
     "address": "Centro Cultural Biblioteca Los Mangos, Av. Francisco Villa 1001, Los Mangos, Puerto Vallarta, Jal.",
     "latitude": 20.6382167,
     "longitude": -105.2229358,
-    "start_date": "2027-01-16T00:00:00-06:00",
-    "end_date": "2027-01-16T23:59:00-06:00",
-    "hora_conocida": false,
-    "is_free": null,
+    "start_date": "2027-01-16T11:00:00-06:00",
+    "end_date": "2027-01-16T20:00:00-06:00",
+    "hora_conocida": true,
+    "is_free": true,
     "ticket_price": null,
     "ticket_url": null,
     "organizer": "La Central Casa Creativa",
@@ -370,6 +370,12 @@
         "url": "https://visitpuertovallarta.com/events/creactiva-fest",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "horario 11:00-20:00, entrada libre, talleres, charlas y bazar",
+        "url": "https://www.vallartahoy.com/historias-destacadas/creactiva-vallarta-2027/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -380,10 +386,10 @@
     "slug": "beefdip-bear-week-2027",
     "title": "BeefDip Bear Week 2027",
     "title_en": "BeefDip Bear Week 2027",
-    "description": "Una semana de fiestas, paseos y convivencia para la comunidad bear y sus amigos, que cada enero llena bares y clubes de playa de la Zona Romántica de Puerto Vallarta. En 2027 la sede oficial de las noches es Eagle PV, con siete fiestas incluidas en la placa (dog tag) del evento. Es uno de los encuentros LGBT+ más grandes del año en la ciudad.",
-    "description_en": "A week of parties, outings and socializing for the bear community and friends that fills Romantic Zone bars and beach clubs in Puerto Vallarta every January. For 2027 the official nighttime venue is Eagle PV, with seven parties included in the event's dog tag. It is one of the city's biggest LGBTQ+ gatherings of the year.",
+    "description": "Una semana de fiestas, paseos y convivencia para la comunidad bear y sus amigos, que cada enero llena bares y clubes de playa de la Zona Romántica de Puerto Vallarta. De día hay fiestas de alberca y un paseo en barco; de noche, clubes, y en 2027 se suma Eagle PV con siete fiestas incluidas en la placa (dog tag) del evento. Es uno de los encuentros LGBT+ más grandes del año en la ciudad.",
+    "description_en": "A week of parties, outings and socializing for the bear community and friends that fills Romantic Zone bars and beach clubs in Puerto Vallarta every January. Days bring pool parties and a boat cruise; nights bring the clubs, and for 2027 Eagle PV joins in with seven parties included in the event's dog tag. It is one of the city's biggest LGBTQ+ gatherings of the year.",
     "neighborhood": "zonaRomantica",
-    "address": "Varias sedes; sede nocturna oficial: Eagle PV, Zona Romántica, Puerto Vallarta, Jal.",
+    "address": "Varias sedes en la Zona Romántica: Blue Chairs, Hotel Delfin, CC Slaughters y Eagle PV, Puerto Vallarta, Jal.",
     "latitude": null,
     "longitude": null,
     "start_date": "2027-01-24T00:00:00-06:00",
@@ -405,6 +411,24 @@
         "url": "https://beefdip.com",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "precio de los pases (Silver y Gold, CAD), mayores de 18, se recoge en Puerto Vallarta",
+        "url": "https://beefdip.com/shop/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "sedes y programa (guía de terceros)",
+        "url": "https://www.gaytravel4u.com/event/beef-dip-puerto-vallarta/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "dirección de Eagle PV: Lázaro Cárdenas 525",
+        "url": "https://www.gayguidevallarta.com//info/News/listinfo_3665.html",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -451,7 +475,7 @@
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-10",
-    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible en Eventbrite."
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Precio no visible en Eventbrite. · 29 dic 2026: Eventbrite muestra \"From $136.60\" (USD, con cargos), mayores de 18, sin reembolso y \"few tickets left\"."
   },
   {
     "slug": "campeonato-internacional-charro-vallarta-2027",
@@ -459,8 +483,8 @@
     "title_en": "Charro Vallarta International Championship 2027",
     "description": "Cuatro días de charrería, el deporte nacional de México, con equipos de charros de México y Estados Unidos y escaramuzas que montan a galope en coreografías sincronizadas. Se celebra en el Lienzo Charro Miguel \"Prieto\" Ibarría de Puerto Vallarta, con mariachi y trajes tradicionales. Una gran oportunidad para ver de cerca esta tradición ecuestre.",
     "description_en": "Four days of charrería, Mexico's national sport, with charro teams from Mexico and the United States plus escaramuza teams riding at full gallop in synchronized routines. It takes place at the Lienzo Charro Miguel \"Prieto\" Ibarría in Puerto Vallarta, with mariachi music and traditional dress. A rare chance to see this equestrian tradition up close.",
-    "neighborhood": "hotelZone",
-    "address": "Lienzo Charro Miguel \"Prieto\" Ibarría, Puerto Vallarta, Jal.",
+    "neighborhood": "sierra",
+    "address": "Lienzo Charro Miguel \"Prieto\" Ibarría, Villa Las Flores, 48317 Puerto Vallarta, Jal.",
     "latitude": null,
     "longitude": null,
     "start_date": "2027-01-28T00:00:00-06:00",
@@ -470,7 +494,7 @@
     "ticket_price": null,
     "ticket_url": null,
     "organizer": "Charro Vallarta",
-    "instagram": null,
+    "instagram": "@campeonatocharropv",
     "tags": [
       "cultura",
       "deporte",
@@ -483,11 +507,29 @@
         "url": "https://visitpuertovallarta.com/events/campeonato-internacional-charro-vallarta-2027",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "fechas 28 al 31 ene 2027, sede, dirección e Instagram (página del organizador, abierta en el navegador)",
+        "url": "https://www.facebook.com/profile.php?id=61569356758777",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "precios de 2026: 200 y 250 pesos",
+        "url": "https://www.vallartahoy.com/puerto-vallarta/este-jueves-campeonato-charro-vallarta-2026/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "horarios de 2026",
+        "url": "https://banderasnews.com/?p=40780",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-10",
-    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios y precios solo en Facebook del organizador (no consultable). · No se pudo identificar en OSM cuál lienzo es el Miguel 'Prieto' Ibarría; zona y coordenadas por confirmar."
+    "notes": "Corroborado en el navegador el 10 dic 2026: la ficha de visitpuertovallarta.com/events (oficina de turismo de Puerto Vallarta) da las mismas fechas de inicio y fin. Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: Horarios y precios solo en Facebook del organizador (no consultable). · No se pudo identificar en OSM cuál lienzo es el Miguel 'Prieto' Ibarría; zona y coordenadas por confirmar. · 29 dic 2026: el lienzo NO está en la Zona Hotelera, sino tierra adentro (Villa Las Flores, cerca del Centro de Convenciones); se cambió la zona. Promovisión dice 28-30: vale la página del organizador."
   },
   {
     "slug": "music-in-the-park-kim-archer-2027",
@@ -584,7 +626,7 @@
     "description": "Festival gastronómico al aire libre con más de 40 ceviches y aguachiles preparados por restaurantes y cocineros de Puerto Vallarta, además de bebidas regionales, música en vivo y un concurso culinario. Se celebra en el Parque Parota de 12:00 a 21:00 y la entrada es libre. Perfecto para probar la cocina del Pacífico mexicano en una sola tarde.",
     "description_en": "An open-air food festival with more than 40 ceviches and aguachiles from Puerto Vallarta restaurants and cooks, plus regional drinks, live music and a cooking contest. It runs at Parque Parota from noon to 9 pm, and entry is free. An easy way to taste Mexico's Pacific seafood in a single afternoon.",
     "neighborhood": "hotelZone",
-    "address": "Parque Parota, Puerto Vallarta, Jal.",
+    "address": "Parque Parota, Av. Francisco Medina Ascencio (lateral), Zona Hotelera, Puerto Vallarta, Jal.",
     "latitude": null,
     "longitude": null,
     "start_date": "2027-01-31T12:00:00-06:00",
@@ -607,6 +649,24 @@
         "url": "https://visitpuertovallarta.com/events/festival-del-ceviche-y-aguachile-puerto-vallarta-2027",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "domingo 31 ene 2027, 12:00-21:00, entrada libre, más de 40 variedades (página del organizador, abierta en el navegador)",
+        "url": "https://www.facebook.com/festivaldelcevicheyaguachile",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "la edición del 26 jul 2026 se canceló y pasó a 2027",
+        "url": "https://vallartaindependiente.com/2026/07/16/cancelan-el-festival-del-ceviche-y-aguachile-en-puerto-vallarta-se-pospone-hasta-2027/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "ubicación de Parque Parota",
+        "url": "https://banderasnews.com/?p=40844",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -620,7 +680,7 @@
     "description": "Torneo de softbol universitario de la División I de la NCAA en dos fines de semana, con equipos como Kansas, Purdue, Duke, Connecticut y Cal State Fullerton. Se juega en el campo Nancy Almaraz de Puerto Vallarta. Hay pase por día y pase para todo el torneo, con tarifas especiales para residentes; los menores de 12 años entran gratis.",
     "description_en": "An NCAA Division I college softball tournament over two weekends, with teams such as Kansas, Purdue, Duke, Connecticut and Cal State Fullerton. Games are played at Nancy Almaraz Field in Puerto Vallarta. Day passes and full-tournament passes are available, with special rates for residents; kids 12 and under get in free.",
     "neighborhood": "hotelZone",
-    "address": "Campo Nancy Almaraz, Ecuador 1566, Lázaro Cárdenas, Puerto Vallarta, Jal.",
+    "address": "Campo Nancy Almaraz, Unidad Deportiva Agustín Flores Contreras, Ecuador 1566, Lázaro Cárdenas, 48330 Puerto Vallarta, Jal.",
     "latitude": null,
     "longitude": null,
     "start_date": "2027-02-11T00:00:00-06:00",
@@ -654,6 +714,18 @@
         "url": "https://pvcollegechallenge.com/tickets",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "horarios de cada día",
+        "url": "https://pvcollegechallenge.com/schedule",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
+      },
+      {
+        "dato": "equipos por semana",
+        "url": "https://pvcollegechallenge.com/fan-lodging",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -664,8 +736,8 @@
     "slug": "wesmex-regata-internacional-2027",
     "title": "WesMex International Small Boat Regatta 2027",
     "title_en": "WesMex International Small Boat Regatta 2027",
-    "description": "La regata de embarcaciones pequeñas más importante de la Bahía de Banderas, que organiza el Vallarta Yacht Club desde 2006. Compiten sobre todo jóvenes en clases como Optimist e ILCA, y sirve de clasificatoria para campeonatos norteamericanos y mundiales. Avalada por la Federación Mexicana de Vela; desde la costa de Nuevo Vallarta se ven las velas.",
-    "description_en": "Banderas Bay's leading small-boat regatta, run by the Vallarta Yacht Club since 2006. Most sailors are young racers in classes such as Optimist and ILCA, and it serves as a qualifier for North American and world championships. Sanctioned by the Mexican Sailing Federation; the sails can be watched from the Nuevo Vallarta shore.",
+    "description": "La regata de embarcaciones pequeñas más importante de la Bahía de Banderas, que organiza el Vallarta Yacht Club desde 2006. Compiten sobre todo jóvenes en las clases Optimist, ILCA y 420; es etapa del circuito nacional de Optimist y campeonato nacional de ILCA. Desde la playa de Nuevo Vallarta se ven las velas.",
+    "description_en": "Banderas Bay's leading small-boat regatta, run by the Vallarta Yacht Club since 2006. Most sailors are young racers in the Optimist, ILCA and 420 classes; it is a stage of the Mexican Optimist circuit and the ILCA national championship. You can watch the sails from the beach in Nuevo Vallarta.",
     "neighborhood": "nuevaVallarta",
     "address": "Vallarta Yacht Club, Paseo de los Cocoteros 55, Local 1201, Nuevo Nayarit, Bahía de Banderas, Nay.",
     "latitude": 20.691403,
@@ -689,6 +761,12 @@
         "url": "https://www.vallartayachtclub.org/on-the-water/about-the-vyc-on-the-water-program-2/2005-wesmex-international-small-boat-regatta-otw",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "programa, clases y cuotas (aviso de regata 2027)",
+        "url": "https://www.wesmexregatta.org/index.php/en/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -736,6 +814,12 @@
         "url": "https://visitpuertovallarta.com/events/puerto-vallarta-mexico-by-utmb-2027",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "hora y lugar de salida de todas las distancias, entrega de números y meta",
+        "url": "https://puerto-vallarta.utmb.world/discover/the-event/agenda",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -778,6 +862,12 @@
         "url": "https://www.eventbrite.com/e/fairyland-music-festival-2027-tickets-1985479873750",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "precios de pases y cabañas, cartel y horario",
+        "url": "https://outandaboutpv.com/fairylands-2027-lineup-brings-a-grammy-nominated-pop-star-house-music-royalty-and-a-circuit-party-icon-to-puerto-vallarta/",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
@@ -794,7 +884,7 @@
     "address": "Vallarta Yacht Club, Paseo de los Cocoteros 55, Local 1201, Nuevo Nayarit, Bahía de Banderas, Nay.",
     "latitude": 20.691403,
     "longitude": -105.293452,
-    "start_date": "2027-03-17T00:00:00-06:00",
+    "start_date": "2027-03-16T00:00:00-06:00",
     "end_date": "2027-03-20T23:59:00-06:00",
     "hora_conocida": false,
     "is_free": null,
@@ -820,20 +910,26 @@
         "url": "https://www.vallartayachtclub.org/on-the-water/about-the-vyc-on-the-water-program-2/2006-regata-international-bahia-de-banderas",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "programa oficial: 16 al 20 de marzo; el 16, registro e inauguración",
+        "url": "https://banderasbayregatta.com/index.php/schedule",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],
     "verified_at": "2026-12-10",
-    "notes": "Corroborado en el navegador el 10 dic 2026: vallartayachtclub.org: \"17 - 20 March 2027\" (el programa de banderasbayregatta.com, que el navegador no deja abrir, pone la inauguración el 16; se usa la fecha del club). Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: El club anuncia 17-20 mar; el programa del sitio de la regata empieza el 16 con la junta e inauguración. Se usó el programa. · Coordenadas = Paradise Village Marina (OSM), junto al club. · is_free=null: inscripción para barcos; el público ve desde la costa."
+    "notes": "Corroborado en el navegador el 10 dic 2026: vallartayachtclub.org: \"17 - 20 March 2027\" (el programa de banderasbayregatta.com, que el navegador no deja abrir, pone la inauguración el 16; se usa la fecha del club). Lo aproximado (zona, coordenadas de referencia, precio) queda como lo dejó la investigación. Notas de la investigación: El club anuncia 17-20 mar; el programa del sitio de la regata empieza el 16 con la junta e inauguración. Se usó el programa. · Coordenadas = Paradise Village Marina (OSM), junto al club. · is_free=null: inscripción para barcos; el público ve desde la costa. · 29 dic 2026: las tres páginas de la regata dicen 16 al 20 de marzo; se cambió el inicio del 17 al 16."
   },
   {
     "slug": "vallarta-fest-de-voleibol-2027",
     "title": "Vallarta Fest de Voleibol 2027",
     "title_en": "Vallarta Volleyball Fest 2027",
-    "description": "Primera edición de un torneo de voleibol de sala de tres días en las instalaciones de la API, junto a la terminal marítima de Puerto Vallarta. Reúne a equipos y aficionados en una competencia de buen nivel que se suma al calendario deportivo de la temporada. Las bases de inscripción de equipos se publican en la página de Facebook del torneo, en español.",
-    "description_en": "The first edition of a three-day indoor volleyball tournament at the API port facilities next to Puerto Vallarta's cruise terminal. It brings together teams and fans for a solid level of competition, adding to the season's sports calendar. Team registration rules are posted, in Spanish, on the tournament's Facebook page.",
+    "description": "Primera edición de un torneo de voleibol de sala para categorías infantiles y juveniles, de tres días, en las instalaciones de la API, junto a la terminal marítima de Puerto Vallarta. Se juega en femenil y varonil, de Sub 13 a Sub 21, más una categoría infantil mixta, con equipos de clubes, escuelas y academias. La convocatoria está en la página de Facebook del torneo.",
+    "description_en": "The first edition of a three-day indoor volleyball tournament for children and young players, at the API port facilities next to Puerto Vallarta's cruise terminal. There are girls' and boys' categories from U13 to U21, plus a mixed children's category, with teams from clubs, schools and academies. The rules are on the tournament's Facebook page, in Spanish.",
     "neighborhood": "marina",
-    "address": "Administración Portuaria Integral (API) Puerto Vallarta, zona del puerto, Puerto Vallarta, Jal.",
+    "address": "Administración Portuaria Integral (API), Blvd. Francisco Medina Ascencio km 4.5, Zona Hotelera Norte, Puerto Vallarta, Jal.",
     "latitude": null,
     "longitude": null,
     "start_date": "2027-03-19T00:00:00-06:00",
@@ -855,6 +951,12 @@
         "url": "https://visitpuertovallarta.com/events/vallarta-fest-de-voleibol-2027",
         "fecha_publicacion": null,
         "consultado": "2026-12-10"
+      },
+      {
+        "dato": "convocatoria: sede, categorías, cuota de 1,200 pesos por equipo y cierre el 15 mar 2027 (página del organizador, abierta en el navegador)",
+        "url": "https://www.facebook.com/profile.php?id=61593739573092",
+        "fecha_publicacion": null,
+        "consultado": "2026-12-29"
       }
     ],
     "por_comprobar": [],

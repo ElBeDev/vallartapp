@@ -37,6 +37,8 @@ export type Article = {
   links?: { label: string; href: string }[];
   /** Muestra el buscador de hoteles al final. */
   booking?: boolean;
+  /** Preguntas al final, con su FAQPage para Google. */
+  faqs?: { q: string; a: string }[];
 };
 
 export const ARTICLES: Article[] = [
@@ -783,6 +785,10 @@ export const ARTICLES: Article[] = [
       {
         "label": "Centro y Malecón",
         "href": "/destinos/centro"
+      },
+      {
+        "label": "Semana Santa 2027",
+        "href": "/guias/semana-santa-en-puerto-vallarta"
       }
     ],
     "booking": true
@@ -939,6 +945,7 @@ export const ARTICLES: Article[] = [
       },
     ],
     related: { title: 'Para ir en pareja', categories: ['restaurantes', 'hoteles', 'spas', 'yates'], destinations: ['zona-romantica', 'centro', 'yelapa', 'san-pancho'] },
+    links: [{ label: 'San Valentín 2027', href: '/guias/san-valentin-en-puerto-vallarta' }],
     booking: true,
   },
   {
@@ -1503,7 +1510,11 @@ export const ARTICLES: Article[] = [
         ],
       },
     ],
-    links: [{ label: 'Temporada de ballenas', href: '/guias/temporada-de-ballenas' }],
+    links: [
+      { label: 'Temporada de ballenas', href: '/guias/temporada-de-ballenas' },
+      { label: 'San Valentín 2027', href: '/guias/san-valentin-en-puerto-vallarta' },
+      { label: 'Semana Santa 2027', href: '/guias/semana-santa-en-puerto-vallarta' },
+    ],
     booking: true,
   },
   {
@@ -1680,6 +1691,145 @@ export const ARTICLES: Article[] = [
       }
     ]
   },
+  // Datos y fuentes de estas dos: docs/web/plan-temporada-alta.md. Llevan fechas de 2027: cambiarlas cada año.
+  {
+    slug: 'san-valentin-en-puerto-vallarta',
+    section: 'guias',
+    kind: 'articulo',
+    kicker: 'Del 12 al 14 de febrero de 2027',
+    title: 'San Valentín en Puerto Vallarta 2027: planes en pareja',
+    description: 'El 14 de febrero de 2027 cae en domingo. Cenas con show, velero al atardecer, ballenas y en qué zona hospedarse en Puerto Vallarta.',
+    photo: 'atardecer-bahia',
+    blocks: [
+      {
+        p: [
+          'En 2027 el 14 de febrero cae en domingo y no es puente: el fin de semana va del viernes 12 al domingo 14. Es temporada seca, con unos 28 °C de día y 17 °C de noche, y las ballenas jorobadas siguen en la bahía.',
+          'También es temporada alta de invierno. Aparta primero el hotel y la cena del domingo; lo demás se acomoda alrededor.',
+        ],
+      },
+      {
+        h: 'Cenas con show ese fin de semana',
+        list: [
+          'Marc Dupré en Mozzamare, Nuevo Nayarit, domingo 14: puertas a las 17:30, cena a las 19:00 y concierto a las 20:00. Se vende con cena o solo el concierto.',
+          'LUDÕ, cena con espectáculo: viernes 12 a las 19:00, sábado 13 a las 17:00 y a las 20:45, y domingo 14 a las 19:00.',
+        ],
+      },
+      {
+        h: 'De día, en pareja',
+        list: [
+          'Ver ballenas: la temporada autorizada termina el 23 de marzo y febrero es de los mejores meses. Los paseos de la mañana suelen tener el mar más tranquilo.',
+          'Navegar en velero al atardecer. En esas fechas el sol se mete poco antes de las 19:00.',
+          'Pasar el día en Yelapa o Las Ánimas, playas a las que se llega en lancha.',
+          'Caminar el Malecón, del centro a la Zona Romántica, cuando baja el sol.',
+        ],
+      },
+      {
+        h: 'Un fin de semana, en orden',
+        list: [
+          'Viernes: llegada, paseo por el Malecón y cena cerca del hotel.',
+          'Sábado: ballenas en la mañana, playa en la tarde y cena con show.',
+          'Domingo: desayuno sin prisa, playa o spa, velero al atardecer y cena.',
+        ],
+      },
+      {
+        h: 'En qué zona quedarse',
+        list: [
+          'Zona Romántica: para ir a pie a la playa y a cenar. Es la más animada de noche.',
+          'Centro: calles empedradas, vistas a la bahía y el Malecón a unos pasos.',
+          'Conchas Chinas y la costa sur: más silencio y playas chicas. Vas a necesitar taxi.',
+          'Nuevo Vallarta: hoteles grandes frente a una playa larga. Es lo práctico si van al concierto de Mozzamare.',
+        ],
+      },
+      { tip: 'Si van a cenar a Nuevo Nayarit y se hospedan en Puerto Vallarta, dejen apartado el regreso: son zonas distintas y esa noche habrá más gente pidiendo auto.' },
+    ],
+    faqs: [
+      { q: '¿El 14 de febrero de 2027 es puente?', a: 'No. Cae en domingo y el lunes 15 es laborable. El puente de febrero es antes, del 30 de enero al 1 de febrero.' },
+      { q: '¿Hay ballenas en San Valentín?', a: 'Sí. La temporada autorizada para verlas en la Bahía de Banderas va del 8 de diciembre de 2026 al 23 de marzo de 2027.' },
+      { q: '¿Qué clima hace en febrero en Puerto Vallarta?', a: 'Alrededor de 28 °C de día y 17 °C de noche, casi sin lluvia. Lleven algo ligero para la noche, sobre todo si van en barco.' },
+      { q: '¿Hay un evento del Ayuntamiento por San Valentín?', a: 'Al 29 de diciembre de 2026 no encontramos ninguno anunciado para 2027. Si sale, lo agregamos aquí.' },
+    ],
+    related: { title: 'Hoteles para ese fin de semana', categories: ['hoteles'], destinations: ['zona-romantica', 'centro', 'mismaloya', 'nuevo-vallarta'] },
+    links: [
+      { label: 'Puerto Vallarta en pareja', href: '/guias/vallarta-en-pareja' },
+      { label: 'Temporada de ballenas', href: '/guias/temporada-de-ballenas' },
+      { label: 'Dónde hospedarse', href: '/guias/donde-hospedarse-en-puerto-vallarta' },
+      { label: 'Luna de miel', href: '/guias/luna-de-miel' },
+    ],
+    booking: true,
+  },
+  {
+    slug: 'semana-santa-en-puerto-vallarta',
+    section: 'guias',
+    kind: 'articulo',
+    kicker: 'Del 22 de marzo al 4 de abril de 2027',
+    title: 'Semana Santa en Puerto Vallarta 2027: fechas y playas',
+    description: 'Fechas de Semana Santa y Pascua 2027 en Puerto Vallarta: qué tan lleno se pone, qué playas escoger, reglas, viacrucis y cuándo reservar.',
+    photo: 'bahia-de-banderas',
+    blocks: [
+      {
+        p: [
+          'En 2027 la Semana Santa va del lunes 22 al domingo 28 de marzo, y la de Pascua del 29 de marzo al 4 de abril. Las escuelas vuelven el lunes 5 de abril. Los días más llenos suelen ser de Jueves Santo a Domingo de Resurrección, del 25 al 28 de marzo.',
+          'Como referencia, en 2026 Puerto Vallarta reportó entre 75 y 80 % de ocupación hotelera y Nuevo Nayarit alrededor de 92 %. Hay lugar si apartas con tiempo; lo que se acaba primero son los hoteles chicos y los que están frente al mar.',
+        ],
+      },
+      {
+        h: 'Qué días conviene ir',
+        list: [
+          'Para ver ballenas: llega antes del martes 23 de marzo, el último día de la temporada autorizada.',
+          'Para ver las procesiones: jueves 25 y viernes 26.',
+          'Para menos gente: la semana de Pascua, de lunes a jueves.',
+        ],
+      },
+      {
+        h: 'Qué playa escoger',
+        list: [
+          'Los Muertos y Camarones: las más céntricas y las que más se llenan.',
+          'Conchas Chinas y las playas de la costa sur: más chicas, con poco lugar para estacionarse. Conviene ir temprano y en camión o taxi.',
+          'Las Ánimas, Majahuitas y Yelapa: se llega en lancha. Pregunta la hora del último regreso antes de subirte.',
+          'Nuevo Vallarta y Bucerías: arena larga, con más espacio para familias.',
+          'Playa Escondida, en las Islas Marietas: solo con operador autorizado y con cupo diario. Cierra lunes y martes, así que no abre el 22 ni el 23 de marzo.',
+        ],
+      },
+      {
+        h: 'Reglas en la playa',
+        p: ['Cada año el Ayuntamiento refuerza la vigilancia; en 2026 puso 28 guardavidas en 23 playas. Las reglas de 2027 todavía no se publican. Estas son las que se han aplicado en otros años:'],
+        list: ['No acampar ni quedarse de noche en la arena.', 'No llevar envases de vidrio.', 'No hacer fogatas ni usar asadores.', 'No meter vehículos a la playa.', 'Respetar las banderas y a los guardavidas.'],
+      },
+      {
+        h: 'Viacrucis y procesiones',
+        p: ['El programa de 2027 no ha salido. En 2026 fue así, y sirve para darse una idea:'],
+        list: [
+          'Domingo de Ramos: procesión a las 19:30, del Faro a la parroquia de Guadalupe.',
+          'Jueves Santo: misa a las 19:00 en la parroquia de Guadalupe y vigilia hasta la medianoche.',
+          'Viernes Santo: viacrucis a las 10:00 en El Pitillal y en el Malecón, y a las 11:00 en el centro. Por la noche, a las 20:00, la Marcha del Silencio.',
+        ],
+      },
+      {
+        h: 'Si vienes por carretera',
+        list: [
+          'Desde Guadalajara, las filas más conocidas se hacen en las casetas de Amado Nervo y Plan de Barrancas.',
+          'Sal de madrugada o entre semana, y evita el regreso del domingo 28 de marzo y del 4 de abril.',
+          'En el centro y la Zona Romántica cuesta estacionarse. Deja el coche en el hotel y muévete a pie, en camión o en taxi.',
+        ],
+      },
+      { tip: 'Aparta hotel y tours con semanas de anticipación, y escoge una tarifa que se pueda cancelar por si cambian tus planes.' },
+    ],
+    faqs: [
+      { q: '¿Cuándo es Semana Santa en 2027?', a: 'Del lunes 22 al domingo 28 de marzo. El Jueves Santo es el 25 y el Viernes Santo, el 26. Las vacaciones escolares terminan el viernes 2 de abril y las clases vuelven el lunes 5.' },
+      { q: '¿Se llena mucho Puerto Vallarta en Semana Santa?', a: 'Sí, sobre todo de jueves a domingo y en las playas del centro. En 2026 la ocupación hotelera reportada fue de 75 a 80 %.' },
+      { q: '¿Todavía hay ballenas en Semana Santa?', a: 'En 2027, solo al principio: la temporada autorizada termina el martes 23 de marzo.' },
+      { q: '¿Qué clima hace en Semana Santa?', a: 'A finales de marzo hace unos 29 °C de día y 17 °C de noche, casi sin lluvia.' },
+      { q: '¿Se puede acampar en las playas de Puerto Vallarta?', a: 'En los operativos de otros años no se ha permitido acampar ni quedarse de noche en la arena. Las reglas de 2027 aún no se publican.' },
+    ],
+    related: { title: 'Hoteles en la bahía', categories: ['hoteles'] },
+    links: [
+      { label: 'Las mejores playas', href: '/guias/mejores-playas-de-puerto-vallarta' },
+      { label: 'Puerto Vallarta con niños', href: '/guias/vallarta-con-ninos' },
+      { label: 'Dónde hospedarse', href: '/guias/donde-hospedarse-en-puerto-vallarta' },
+      { label: 'Cómo llegar', href: '/planea/como-llegar' },
+    ],
+    booking: true,
+  },
 ];
 
 /** El artículo en el idioma pedido. El slug sigue siendo el español (la URL en inglés la arma lib/i18n.ts). */
@@ -1695,6 +1845,7 @@ function localize(a: Article, lang: Lang): Article {
     stops: a.stops?.map((s, i) => ({ ...s, ...en.stops?.[i], destination: s.destination })),
     related: a.related && { ...a.related, title: en.relatedTitle ?? a.related.title },
     links: a.links?.map((l, i) => ({ ...l, label: en.links?.[i] ?? l.label })),
+    faqs: a.faqs && (en.faqs ?? a.faqs),
   };
 }
 

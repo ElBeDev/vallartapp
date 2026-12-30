@@ -85,7 +85,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 
 ### Lo que sigue en el sitio
 
-- [ ] Buscador de hoteles en los eventos que atraen viajeros (UTMB, regatas, torneos), menos en los de fiesta.
+- [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026, sin publicar): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`.
 - [x] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria (28 dic 2026). Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
 - [ ] Horarios de los 12 eventos que no los tienen, cuando los organizadores los publiquen. Primero Life Fest (31 de enero), el que más aparece en Google.
 - [ ] Descripciones para Google que terminen en una frase completa, en fichas y eventos.
@@ -120,3 +120,23 @@ Aviso normal de `revisar_botones.py`: Discover Cars sin código.
 Reservas y comisiones de Civitatis: https://www.civitatis.com/es/afiliados/v2/ (la cuenta del dueño, la misma de Tequis; todos los botones de Vallarta salen con ella, comprobado el 23 dic 2026).
 
 En el panel, **Clics** dice qué botón se usó y desde qué página. En cada plataforma, la etiqueta (`sid`, `cmp`, `pubref` o `campaign`) dice qué ficha dejó la venta.
+
+## San Valentín y Semana Santa 2027
+
+Dos guías nuevas, en español e inglés, escritas el 29 dic 2026: `san-valentin-en-puerto-vallarta` y `semana-santa-en-puerto-vallarta`. Llevan fechas de 2027: hay que cambiarlas cada año. Las dos traen preguntas para Google (`faqs` en `web/lib/articles.ts`; la app las recibe en `/contenido/v1`, campo nuevo).
+
+| Dato | Fuente |
+|---|---|
+| Vacaciones: 22 mar al 2 abr, clases el 5 abr. Puente del 30 ene al 1 feb | Calendario SEP, DOF 5793645 |
+| Ballenas: 8 dic 2026 al 23 mar 2027 | DOF, sidof 5802601 |
+| Marc Dupré, 14 feb, Mozzamare | tickettailor.com/events/spiralpv/2292462 y puertovallarta.net |
+| LUDÕ, horarios del 12 al 14 feb | ticketspv.com/weekly/2027-02-08 |
+| Ocupación 2026: Vallarta 75 a 80 %, Nuevo Nayarit 92 % | banderasnews.com ?p=42510 y srtn.nayarit.gob.mx |
+| 28 guardavidas en 23 playas (2026) | banderasnews.com ?p=41981 |
+| Reglas de playa (2024) | informador.mx y tribunadelabahia.com.mx |
+| Viacrucis y procesiones (2026) | tribunadelabahia.com.mx y jalisco.quadratin.com.mx |
+| Playa Escondida cierra lunes y martes | Conanp, descubreanp suri=80 |
+| Clima | Tabla de "Cuándo ir" |
+
+- La guía de San Valentín no nombra los cabarets de la Zona Romántica: lleva buscador de Booking, que no puede ir junto a bares.
+- [ ] En marzo: poner las reglas de playa y el programa religioso de 2027 cuando salgan. Hoy la guía dice que son los de 2026.

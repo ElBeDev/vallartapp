@@ -104,3 +104,18 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Para Google, Gemini y los asistentes:** migas en datos estructurados en todas las páginas y fecha de revisión en el sitemap (fichas y Life Fest). `robots.txt` ya dejaba entrar a todos.
 - **Medir el 12 de enero:** clics de "life fest…" en Google (van 6 en total desde el 8 dic) y páginas guardadas en Bing.
 - Se pidió a Google volver a leer la página de Life Fest en los dos idiomas (Search Console, 29 dic).
+
+## Páginas con apariciones y sin clics (29 dic 2026, sin publicar)
+
+Primer paso del plan de visibilidad. Se midieron las búsquedas en Search Console y se cambió lo que cada página contesta:
+
+| Página | Lo que buscaban | Qué cambió |
+|---|---|---|
+| 12 eventos de enero a marzo de 2027 | Fechas, boletos y sede, también en inglés | Título propio y preguntas con respuesta (`web/lib/eventos-detalle.ts`) |
+| Islas Marietas | "hoteles islas marietas" | Título nuevo y los 6 hoteles más cercanos |
+| Tuna Azul y Pancho's Takos | Menú, horario, sucursales | Título y preguntas (`web/lib/lugares-detalle.ts`) |
+| Restaurantes | Tipo de comida | Preguntas armadas con los lugares verificados |
+
+Al revisar los eventos en sus páginas oficiales se corrigieron datos en `data/eventos/2026-12-temporada.json`. **Ese archivo se carga en la base al publicar**: `node scripts/cargar_eventos.mjs ../data/eventos/2026-12-temporada.json --aplicar`, desde `web-admin/`.
+
+Medir el 12 ene 2027: clics y posición de estas páginas contra el 29 dic.

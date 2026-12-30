@@ -10,6 +10,7 @@ export type ArticleEn = {
   stops?: Stop[]; // same count and order; `destination` copied unchanged
   relatedTitle?: string; // translation of related.title
   links?: string[]; // labels only, same order as the Spanish `links` (hrefs stay there)
+  faqs?: { q: string; a: string }[]; // same count and order as the Spanish `faqs`
 };
 
 export const ARTICLES_EN: Record<string, ArticleEn> = {
@@ -246,6 +247,7 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       },
     ],
     relatedTitle: 'For couples',
+    links: ['Valentine’s Day 2027'],
   },
   'pet-friendly': {
     slug: 'pet-friendly',
@@ -747,7 +749,7 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
         ],
       },
     ],
-    links: ['Whale season'],
+    links: ['Whale season', 'Valentine’s Day 2027', 'Easter 2027'],
   },
   traslados: {
     slug: 'airport-transfers',
@@ -1275,7 +1277,8 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       "Puerto Vallarta LGBTQ+",
       "When to go: weather by month",
       "Talpa de Allende",
-      "Downtown and the Malecón"
+      "Downtown and the Malecón",
+      "Easter 2027"
     ]
   },
   'raicilla-y-tequila': {
@@ -1354,6 +1357,126 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       "Magical Towns of the sierra route",
       "Festivals and events of the year"
     ]
+  },
+  'san-valentin-en-puerto-vallarta': {
+    slug: 'valentines-day-in-puerto-vallarta',
+    kicker: 'February 12–14, 2027',
+    title: 'Valentine’s Day in Puerto Vallarta 2027: plans for couples',
+    description: 'February 14, 2027 is a Sunday. Dinner shows, sunset sailing, whales and where to stay in Puerto Vallarta for Valentine’s weekend.',
+    blocks: [
+      {
+        p: [
+          'In 2027 February 14 falls on a Sunday, and it isn’t a long weekend in Mexico: plan for Friday 12 to Sunday 14. It’s dry season, around 28 °C (82 °F) by day and 17 °C (63 °F) at night, and the humpback whales are still in the bay.',
+          'It’s also winter high season. Book the hotel and Sunday’s dinner first; everything else fits around them.',
+        ],
+      },
+      {
+        h: 'Dinner shows that weekend',
+        list: [
+          'Marc Dupré at Mozzamare, Nuevo Nayarit, Sunday 14: doors at 5:30 pm, dinner at 7 pm and concert at 8 pm. Sold with dinner or as a concert-only ticket.',
+          'LUDÕ, a dinner show: Friday 12 at 7 pm, Saturday 13 at 5 pm and 8:45 pm, and Sunday 14 at 7 pm.',
+        ],
+      },
+      {
+        h: 'Daytime plans for two',
+        list: [
+          'Go whale watching: the authorized season ends on March 23, and February is one of the best months. The sea is usually calmer in the morning.',
+          'Sail at sunset. At that time of year the sun goes down just before 7 pm.',
+          'Spend the day in Yelapa or Las Ánimas, beaches you reach by boat.',
+          'Walk the Malecón from downtown to the Zona Romántica as the sun gets low.',
+        ],
+      },
+      {
+        h: 'A weekend, in order',
+        list: [
+          'Friday: arrive, stroll the Malecón and have dinner near the hotel.',
+          'Saturday: whales in the morning, beach in the afternoon and a dinner show.',
+          'Sunday: slow breakfast, beach or spa, sunset sail and dinner.',
+        ],
+      },
+      {
+        h: 'Where to stay',
+        list: [
+          'Zona Romántica: walk to the beach and to dinner. It’s the liveliest area at night.',
+          'Downtown (Centro): cobbled streets, bay views and the Malecón a few steps away.',
+          'Conchas Chinas and the south shore: quieter, with small beaches. You’ll need taxis.',
+          'Nuevo Vallarta: large hotels on a long beach. The practical choice if you’re going to the Mozzamare concert.',
+        ],
+      },
+      { tip: 'If you’re having dinner in Nuevo Nayarit and staying in Puerto Vallarta, arrange your ride back ahead of time: they’re different areas, and more people will be looking for a car that night.' },
+    ],
+    relatedTitle: 'Hotels for that weekend',
+    links: ['Puerto Vallarta for couples', 'Whale season', 'Where to stay', 'Honeymoon'],
+    faqs: [
+      { q: 'Is February 14, 2027 a long weekend in Mexico?', a: 'No. It’s a Sunday and Monday 15 is a working day. February’s long weekend comes earlier, from January 30 to February 1.' },
+      { q: 'Are there whales on Valentine’s Day?', a: 'Yes. The authorized whale-watching season in Banderas Bay runs from December 8, 2026 to March 23, 2027.' },
+      { q: 'What’s the weather like in Puerto Vallarta in February?', a: 'Around 28 °C (82 °F) by day and 17 °C (63 °F) at night, with almost no rain. Bring a light layer for the evening, especially on a boat.' },
+      { q: 'Is there a city event for Valentine’s Day?', a: 'As of December 29, 2026 we found none announced for 2027. If one comes up, we’ll add it here.' },
+    ],
+  },
+  'semana-santa-en-puerto-vallarta': {
+    slug: 'easter-week-in-puerto-vallarta',
+    kicker: 'March 22 to April 4, 2027',
+    title: 'Easter in Puerto Vallarta 2027: Semana Santa dates and beaches',
+    description: 'Semana Santa and Easter 2027 dates in Puerto Vallarta: how busy it gets, which beaches to choose, the rules, processions and when to book.',
+    blocks: [
+      {
+        p: [
+          'In 2027 Semana Santa (Holy Week) runs from Monday, March 22 to Easter Sunday, March 28, and Easter week from March 29 to April 4. Mexican schools go back on Monday, April 5. The busiest days are usually Holy Thursday to Easter Sunday, March 25 to 28.',
+          'For reference, in 2026 Puerto Vallarta reported hotel occupancy of 75 to 80% and Nuevo Nayarit around 92%. There’s room if you book ahead; small hotels and beachfront ones go first.',
+        ],
+      },
+      {
+        h: 'Which days to go',
+        list: [
+          'To see whales: arrive before Tuesday, March 23, the last day of the authorized season.',
+          'To see the processions: Thursday 25 and Friday 26.',
+          'For fewer people: Easter week, Monday to Thursday.',
+        ],
+      },
+      {
+        h: 'Which beach to choose',
+        list: [
+          'Los Muertos and Camarones: the most central, and the most crowded.',
+          'Conchas Chinas and the south shore beaches: smaller, with little parking. Go early, by bus or taxi.',
+          'Las Ánimas, Majahuitas and Yelapa: you get there by boat. Ask what time the last one returns before you board.',
+          'Nuevo Vallarta and Bucerías: long stretches of sand with more room for families.',
+          'Hidden Beach, in the Marieta Islands: only with an authorized operator and with a daily limit. It closes on Mondays and Tuesdays, so it won’t open on March 22 or 23.',
+        ],
+      },
+      {
+        h: 'Beach rules',
+        p: ['The city steps up beach patrols every year; in 2026 it had 28 lifeguards on 23 beaches. The 2027 rules aren’t out yet. These have applied in other years:'],
+        list: ['No camping or staying on the sand overnight.', 'No glass containers.', 'No campfires or grills.', 'No vehicles on the beach.', 'Follow the flags and the lifeguards.'],
+      },
+      {
+        h: 'Stations of the Cross and processions',
+        p: ['The 2027 program isn’t out. This is how it went in 2026, to give you an idea:'],
+        list: [
+          'Palm Sunday: procession at 7:30 pm from the lighthouse (Faro) to the Guadalupe church.',
+          'Holy Thursday: mass at 7 pm at the Guadalupe church and a vigil until midnight.',
+          'Good Friday: Stations of the Cross at 10 am in El Pitillal and on the Malecón, and at 11 am downtown. At 8 pm, the March of Silence.',
+        ],
+      },
+      {
+        h: 'If you’re driving',
+        list: [
+          'From Guadalajara, the best-known lines form at the Amado Nervo and Plan de Barrancas toll booths.',
+          'Leave before dawn or midweek, and avoid driving back on Sunday, March 28 or April 4.',
+          'Parking is hard downtown and in the Zona Romántica. Leave the car at the hotel and walk, or take a bus or taxi.',
+        ],
+      },
+      { tip: 'Book your hotel and tours weeks ahead, and choose a rate you can cancel in case your plans change.' },
+    ],
+    relatedTitle: 'Hotels around the bay',
+    links: ['The best beaches', 'Puerto Vallarta with kids', 'Where to stay', 'How to get here'],
+    faqs: [
+      { q: 'When is Semana Santa in 2027?', a: 'From Monday, March 22 to Sunday, March 28. Holy Thursday is March 25 and Good Friday is March 26. School holidays end on Friday, April 2 and classes resume on Monday, April 5.' },
+      { q: 'Does Puerto Vallarta get very crowded at Easter?', a: 'Yes, especially from Thursday to Sunday and on the downtown beaches. In 2026 reported hotel occupancy was 75 to 80%.' },
+      { q: 'Are there still whales at Easter?', a: 'In 2027, only at the start: the authorized season ends on Tuesday, March 23.' },
+      { q: 'What’s the weather like during Semana Santa?', a: 'In late March it’s around 29 °C (84 °F) by day and 17 °C (63 °F) at night, with almost no rain.' },
+      { q: 'Can you camp on the beaches in Puerto Vallarta?', a: 'In past years’ operations, camping and staying on the sand overnight have not been allowed. The 2027 rules aren’t published yet.' },
+    ],
   },
 };
 

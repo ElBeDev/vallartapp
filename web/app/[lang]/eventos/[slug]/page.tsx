@@ -2,8 +2,10 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CalendarDays, MapPin, Ticket, User } from 'lucide-react';
 import Link from 'next/link';
+import { BookingWidget } from '@/components/BookingWidget';
 import { EventRow } from '@/components/Cards';
 import { PageHero, SectionTitle } from '@/components/PageHero';
+import { hotelSearchFor } from '@/lib/afiliados';
 import { eventText, getEvents, type EventItem } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { eventDetail } from '@/lib/eventos-detalle';
@@ -66,6 +68,7 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
     .slice(0, 4)
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
   const dest = e.destination ? destinationBySlug(e.destination, lang) : undefined;
+  const hotels = detail?.stay ? hotelSearchFor(e.destination ?? 'centro', dest?.name ?? 'Puerto Vallarta') : undefined;
   const text = eventText(e, lang);
   const when = text.recurrence ?? eventWhen(e, lang);
   const iso = eventIso(e);
@@ -154,7 +157,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             </section>
           )}
         </div>
-        <aside className="space-y-4 rounded-[var(--radius-xl2)] bg-white p-6 ring-1 ring-linea lg:self-start">
+        <aside className="space-y-8 lg:self-start">
+          <div className="space-y-4 rounded-[var(--radius-xl2)] bg-white p-6 ring-1 ring-linea">
           <p className="flex gap-3">
             <CalendarDays aria-hidden className="h-5 w-5 shrink-0 text-mango-2" />
             <span className="first-letter:uppercase">{when}</span>
@@ -181,6 +185,13 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
             <a href={e.ticketUrl} target="_blank" rel="noopener" className="btn w-full">
               {t('Comprar boletos', 'Buy tickets')}
             </a>
+          )}
+          </div>
+          {hotels && (
+            <div>
+              <p className="mb-3 font-display text-lg font-bold">{t('Hoteles para esos días', 'Hotels for those dates')}</p>
+              <BookingWidget compact lang={lang} defaultDestination={hotels.value} src={`evento-${e.slug}`} />
+            </div>
           )}
         </aside>
       </div>

@@ -23,6 +23,8 @@ export const ARTICLE_SLUGS_EN: Record<'guias' | 'rutas' | 'planea', Record<strin
     'luna-de-miel': 'puerto-vallarta-honeymoon',
     'donde-comer-en-puerto-vallarta': 'where-to-eat-in-puerto-vallarta',
     'vida-nocturna-en-puerto-vallarta': 'puerto-vallarta-nightlife',
+    'san-valentin-en-puerto-vallarta': 'valentines-day-in-puerto-vallarta',
+    'semana-santa-en-puerto-vallarta': 'easter-week-in-puerto-vallarta',
   },
   rutas: {
     'puerto-vallarta-en-3-dias': 'puerto-vallarta-in-3-days',

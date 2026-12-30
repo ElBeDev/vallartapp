@@ -38,6 +38,7 @@ export async function appContent(lang: Lang) {
     /** Enlaces internos con la ruta en español: la app abre su propia pantalla. */
     links: (a.links ?? []).map((l) => ({ label: l.label, path: l.href, url: url(l.href) })),
     booking: a.booking ?? false,
+    faqs: a.faqs ?? [],
     climate: a.slug === 'cuando-ir',
     outLinks: inLang(LINKS_BY_ARTICLE[a.slug]),
     relatedTitle: a.related?.title ?? null,

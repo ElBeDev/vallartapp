@@ -17,6 +17,8 @@ import { StayDates } from '@/components/StayDates';
 import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { excerpt, slugify } from '@/lib/text';
+import { FaqBlock } from '@/components/FaqBlock';
+import { placeDetail } from '@/lib/lugares-detalle';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -30,9 +32,10 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
   const p = await getPlace(prm.slug);
   if (!p) return { title: lang === 'en' ? 'Place not found' : 'Lugar no encontrado' };
   const dest = p.destination ? destinationBySlug(p.destination, lang) : undefined;
+  const seo = p.verified ? placeDetail(p.slug, lang)?.seo : undefined;
   return {
-    title: placeTitle(p, dest, lang),
-    description: excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`,
+    title: seo ? { absolute: seo.title } : placeTitle(p, dest, lang),
+    description: seo?.description ?? (excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`),
     alternates: alternates(lang, `/lugar/${p.slug}`),
     openGraph: p.photos[0] ? { images: [p.photos[0]] } : undefined,
     // Solo las fichas corroboradas van a Google (plan de fichas): las demás se ven, pero no se indexan.
@@ -308,6 +311,12 @@ export default async function PlacePage({ params }: PageProps<'/[lang]/lugar/[sl
           </div>
         </aside>
       </div>
+
+      {place.verified && placeDetail(place.slug, lang) && (
+        <div className="wrap mb-16">
+          <FaqBlock title={t(`Lo que más preguntan de ${place.name}`, `What people ask about ${place.name}`)} faqs={placeDetail(place.slug, lang)!.faqs} />
+        </div>
+      )}
 
       {outKeys.length > 0 && (
         <div className="wrap mb-16">

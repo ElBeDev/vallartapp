@@ -7,11 +7,12 @@ import { DestinationCard, EventRow, PlaceGrid } from '@/components/Cards';
 import { PlacesMap } from '@/components/PlacesMap';
 import { PageHero, SectionTitle } from '@/components/PageHero';
 import { hotelSearchFor } from '@/lib/afiliados';
-import { CATEGORIES, catText, getEvents, getPlacesBy } from '@/lib/data';
+import { CATEGORIES, catText, getEvents, getPlaces, getPlacesBy } from '@/lib/data';
 import { destinationBySlug, DESTINATIONS, destinationsFor, regionsFor } from '@/lib/destinations';
 import { EXPEDIA_BY_DESTINATION, outLink, TOURS_BY_DESTINATION } from '@/lib/enlaces';
 import { alternates, href, langOf, tr } from '@/lib/i18n';
 import { TourLinks } from '@/components/TourLinks';
+import { StayNearby, staysNear } from '@/components/StayNearby';
 import { ArticleGrid } from '@/components/ArticleIndex';
 import { articlesAbout } from '@/lib/articles';
 import { destinationSeo } from '@/lib/destination-faqs';
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/destinos/[
   const d = destinationBySlug(p.slug, lang);
   if (!d) return {};
   return {
-    title: lang === 'en' ? `${d.name}: things to do, where to stay and how to get there` : `${d.name}: qué hacer, dónde dormir y cómo llegar`,
+    title: destinationSeo(d.slug, lang)?.title ?? (lang === 'en' ? `${d.name}: things to do, where to stay and how to get there` : `${d.name}: qué hacer, dónde dormir y cómo llegar`),
     description: destinationSeo(d.slug, lang)?.description ?? d.tagline,
     alternates: alternates(lang, `/destinos/${d.slug}`),
     openGraph: { images: [`/fotos/${d.photo}.jpg`] },
@@ -52,6 +53,9 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
   const localEvents = events.filter((e) => e.destination === d.slug).slice(0, 4);
   const byCategory = CATEGORIES.map((c) => ({ c, items: places.filter((p) => p.category.key === c.key).slice(0, 8) })).filter((g) => g.items.length > 0);
   const nearby = destinationsFor(lang).filter((x) => x.region === d.region && x.slug !== d.slug).slice(0, 4);
+  // Nadie duerme en las Marietas, pero la mitad de quien llega busca "hoteles islas marietas" (Search Console, dic 2026):
+  // los hoteles revisados más cercanos, en Punta de Mita y alrededores.
+  const stays = d.slug === 'islas-marietas' ? staysNear(await getPlaces(), { lat: d.lat, lng: d.lng }, undefined, 6) : [];
   const seo = destinationSeo(d.slug, lang);
   const guides = articlesAbout(d.slug, lang);
   const mapPoints = places.filter((p) => p.lat && p.lng).map((p) => ({ id: p.id, name: p.name, href: h(`/lugar/${p.slug}`), subtitle: catText(p.category, lang).singular, lat: p.lat!, lng: p.lng!, image: p.photos[0] ?? null }));
@@ -158,6 +162,8 @@ export default async function DestinationPage({ params }: PageProps<'/[lang]/des
           </div>
         </aside>
       </div>
+
+      <StayNearby stays={stays} src={`destino-${d.slug}`} lang={lang} />
 
       {(TOURS_BY_DESTINATION[d.slug] ?? []).length > 0 && (
         <div className="wrap mb-16">

@@ -3,6 +3,7 @@ import type { DestinationSeo } from '../destination-faqs';
 
 export const DESTINATION_SEO_EN: Record<string, DestinationSeo> = {
   'islas-marietas': {
+    title: 'Marieta Islands: tours, Hidden Beach and hotels nearby',
     description: 'How to visit the Marieta Islands: where tours leave from, how you get into the Hidden Beach, daily limits, what to bring and where to stay nearby.',
     faqs: [
       {

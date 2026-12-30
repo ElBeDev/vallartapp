@@ -235,6 +235,8 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'mejores-playas-riviera-nayarit': ['civ-sayulita', 'civ-surf-sayulita', 'civ-marietas-lancha', 'civ-riviera-nayarit'],
   'vallarta-con-ninos': ['civ-canopy-veranos', 'civ-ballenas', 'civ-marietas-catamaran', 'civ-autobus', 'civ-ludo'],
   'vallarta-en-pareja': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'civ-aguas-termales'],
+  'san-valentin-en-puerto-vallarta': ['via-velero-va', 'civ-ludo', 'civ-ballenas', 'gyg-ballenas', 'civ-caletas', 'civ-yelapa-majahuitas'],
+  'semana-santa-en-puerto-vallarta': ['civ-yelapa-majahuitas', 'civ-marietas-catamaran', 'civ-playa-amor', 'civ-snorkel-arcos', 'civ-visita-guiada', 'civ-traslados'],
   'luna-de-miel': ['via-velero-va', 'civ-caletas', 'via-ritmos-va', 'civ-playa-amor', 'civ-ludo', 'via-yate-privado'],
   'vallarta-con-poco-presupuesto': ['civ-autobus', 'civ-tacos', 'civ-visita-guiada', 'civ-panoramico', 'civ-palo-maria', 'civ-bicicleta'],
   // Hablan de bares: solo Civitatis y el transporte propio.
