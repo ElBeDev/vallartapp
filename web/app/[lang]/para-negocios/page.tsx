@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { Check } from 'lucide-react';
-import { PageHero } from '@/components/PageHero';
+import { EmbedKit } from '@/components/EmbedKit';
+import { PageHero, SectionTitle } from '@/components/PageHero';
+import { getPlaces } from '@/lib/data';
 import { alternates, langOf, tr } from '@/lib/i18n';
 import { CONTACT_EMAIL, PANEL_URL, SITE_NAME } from '@/lib/site';
 
@@ -39,6 +41,10 @@ const PLANS = [
 export default async function BusinessPage({ params }: PageProps<'/[lang]/para-negocios'>) {
   const lang = langOf(await params);
   const t = tr(lang);
+  const places = (await getPlaces())
+    .filter((p) => p.verified)
+    .map(({ name, slug }) => ({ name, slug }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'es'));
   const mail = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(lang === 'en' ? `I want to be listed on ${SITE_NAME}` : `Quiero aparecer en ${SITE_NAME}`)}`;
   return (
     <>
@@ -76,6 +82,16 @@ export default async function BusinessPage({ params }: PageProps<'/[lang]/para-n
           </a>
           .
         </p>
+        <section id="sello" className="scroll-mt-28 pt-20">
+          <SectionTitle title={t('Pon a Puerto Vallarta en tu web', 'Put Puerto Vallarta on your website')} />
+          <p className="mb-8 max-w-2xl text-lg leading-relaxed text-tinta">
+            {t(
+              'Es gratis y no hay que registrarse. Elige tu negocio, copia el código y pégalo en tu página. En Wix, WordPress o Shopify va en un bloque de HTML.',
+              'It’s free and there’s no sign-up. Pick your business, copy the code and paste it on your page. In Wix, WordPress or Shopify it goes in an HTML block.',
+            )}
+          </p>
+          <EmbedKit places={places} lang={lang} />
+        </section>
       </div>
     </>
   );
