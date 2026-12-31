@@ -23,6 +23,8 @@ cd "$(dirname "$0")/.."
 
 # Las fotos en varios tamaños se hacen aquí y suben ya listas (web/scripts/hacer-fotos.mjs).
 if [ "$APP" = web ]; then (cd web && npm run --silent fotos); fi
+# Fechas del sitemap: salen de git, que en el servidor no está.
+if [ "$APP" = web ]; then node scripts/lastmod.mjs; fi
 
 echo "→ Subiendo $SRC/ a $HOST:$BASE/src/$APP/"
 rsync -az --delete \

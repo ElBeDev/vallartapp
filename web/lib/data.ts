@@ -156,6 +156,8 @@ export type EventItem = {
   titleEn: string | null;
   descriptionEn: string | null;
   recurrenceEn: string | null;
+  /** Cuándo se comprobaron sus datos. */
+  verifiedAt: string | null;
   /** Se repite (cada semana o cada temporada): la página de eventos los junta aparte. */
   isRecurring: boolean;
 };
@@ -224,6 +226,7 @@ type EventRow = {
   is_featured: boolean | null;
   is_recurring: boolean | null;
   recurrence_label: string | null;
+  verified_at?: string | null;
 };
 
 // ── Lectura ───────────────────────────────────────────────────────────────────
@@ -371,6 +374,7 @@ export async function getEvents(limit?: number): Promise<EventItem[]> {
             descriptionEn: r.description_en?.trim() || null,
             recurrenceEn: r.is_recurring ? r.recurrence_label_en?.trim() || null : null,
             isRecurring: !!r.is_recurring,
+            verifiedAt: r.verified_at ?? null,
           },
         ]
       : [],

@@ -4,6 +4,7 @@ import { CATEGORIES, getEvents, getPlaces } from '@/lib/data';
 import { DESTINATIONS } from '@/lib/destinations';
 import { eventDetail } from '@/lib/eventos-detalle';
 import { href } from '@/lib/i18n';
+import EDITED from '@/lib/lastmod.json';
 import { photo } from '@/lib/photos';
 import { SITE_URL } from '@/lib/site';
 
@@ -34,10 +35,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Cuándo se revisó de verdad cada página. Bing y Google lo usan para decidir qué volver a leer; sin fecha cierta, no se pone.
   const revised = new Map<string, string>();
   for (const p of places) if (p.verified && p.verifiedAt) revised.set(`/lugar/${p.slug}`, p.verifiedAt);
-  for (const e of events) {
-    const d = eventDetail(e.slug, 'es')?.reviewed;
-    if (d) revised.set(`/eventos/${e.slug}`, d);
-  }
+  // Guías, destinos y páginas fijas: su último cambio en git (scripts/lastmod.mjs). Un listado cambia también cuando cambia lo que enseña.
+  const latest = (...dates: (string | null | undefined)[]) => dates.filter((d): d is string => !!d).map((d) => d.slice(0, 10)).sort().at(-1);
+  const put = (path: string, ...dates: (string | null | undefined)[]) => {
+    const d = latest(...dates);
+    if (d) revised.set(path, d);
+  };
+  const seen = (list: typeof places) => list.filter((p) => p.verified).map((p) => p.verifiedAt);
+  const articles: Record<string, string> = EDITED.articulos;
+  const destinations: Record<string, string> = EDITED.destinos;
+  for (const [path, date] of Object.entries(EDITED.paginas)) put(path, date);
+  for (const a of ARTICLES) put(`/${a.section}/${a.slug}`, articles[a.slug]);
+  for (const s of ['guias', 'rutas', 'planea'] as const) put(`/${s}`, EDITED.paginas[`/${s}`], ...ARTICLES.filter((a) => a.section === s).map((a) => articles[a.slug]));
+  for (const d of DESTINATIONS) put(`/destinos/${d.slug}`, destinations[d.slug], ...seen(places.filter((p) => p.destination === d.slug)));
+  put('/destinos', EDITED.paginas['/destinos'], ...Object.values(destinations));
+  for (const c of CATEGORIES) put(`/que-hacer/${c.key}`, ...seen(places.filter((p) => p.category.key === c.key)));
+  put('/que-hacer', EDITED.paginas['/que-hacer'], ...seen(places));
+  put('/mapa', EDITED.paginas['/mapa'], ...seen(places));
+  for (const e of events) put(`/eventos/${e.slug}`, eventDetail(e.slug, 'es')?.reviewed, e.verifiedAt);
+  put('/eventos', EDITED.paginas['/eventos'], ...events.map((e) => revised.get(`/eventos/${e.slug}`)));
   // Fotos de cada página, para Google Imágenes: hasta 5 propias del lugar o evento, o la que abre el destino o la guía.
   const images = new Map<string, string[]>();
   const editorial = (key: Parameters<typeof photo>[0]) => [`${SITE_URL}${photo(key).src}`];
