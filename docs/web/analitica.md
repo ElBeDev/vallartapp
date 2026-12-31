@@ -112,6 +112,16 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Clics de salida:** 4, dos de ellos a reservar (Civitatis y Expedia).
 - Lo publicado el 29 todavía no se puede medir: Google va hasta el 28.
 
+## Fotos y títulos para Google (publicado el 30 dic 2026)
+
+- **Google no podía guardar ninguna foto de las fichas:** el almacén manda `X-Robots-Tag: none` en todo. Caddy ya lo quita en `/storage/v1/object/public/listings/` (`scripts/vps/vallarta.caddy`). Si se cambia de carpeta o de almacén, hay que revisarlo con `curl -sI <foto>`.
+- **Fotos en el sitemap:** 572 (antes 0). Van las propias de cada ficha y evento, y la que abre cada destino y guía.
+- **Permiso de fotos grandes** (`max-image-preview:large`) en las 722 páginas. Va en el layout: una página que ponga `robots: undefined` lo borra.
+- **Foto al compartir:** 53 fichas (106 páginas) no tenían. Sin foto propia, sale la de su destino.
+- **Títulos distintos por idioma** en 39 fichas y 5 mercados: `web/lib/titulos.ts`. Una ficha nueva con nombre igual en los dos idiomas se agrega ahí.
+- **Enlace a Tequis Mágico y Valle de Bravo Mágico** en `/guias`. No va en el pie: Google pone los enlaces repartidos en pies de página como ejemplo de spam.
+- Se revisaron las 722 páginas y las 253 fotos en línea: ninguna falla.
+
 ## Páginas con apariciones y sin clics (publicado el 29 dic 2026)
 
 Primer paso del plan de visibilidad. Se midieron las búsquedas en Search Console y se cambió lo que cada página contesta:
