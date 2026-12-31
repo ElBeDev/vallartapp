@@ -4,6 +4,7 @@ import { CATEGORIES, getEvents, getPlaces } from '@/lib/data';
 import { DESTINATIONS } from '@/lib/destinations';
 import { eventDetail } from '@/lib/eventos-detalle';
 import { href } from '@/lib/i18n';
+import { photo } from '@/lib/photos';
 import { SITE_URL } from '@/lib/site';
 
 export const revalidate = 3600;
@@ -37,13 +38,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const d = eventDetail(e.slug, 'es')?.reviewed;
     if (d) revised.set(`/eventos/${e.slug}`, d);
   }
+  // Fotos de cada página, para Google Imágenes: hasta 5 propias del lugar o evento, o la que abre el destino o la guía.
+  const images = new Map<string, string[]>();
+  const editorial = (key: Parameters<typeof photo>[0]) => [`${SITE_URL}${photo(key).src}`];
+  for (const d of DESTINATIONS) images.set(`/destinos/${d.slug}`, editorial(d.photo));
+  for (const a of ARTICLES) images.set(`/${a.section}/${a.slug}`, editorial(a.photo));
+  for (const p of places) images.set(`/lugar/${p.slug}`, p.photos.slice(0, 5));
+  for (const e of events) images.set(`/eventos/${e.slug}`, e.photos.slice(0, 5));
+  // Next escribe las direcciones tal cual: un & suelto rompería el XML.
+  const xml = (u: string) => u.replace(/&(?!amp;)/g, '&amp;');
   const url = (p: string) => `${SITE_URL}${p === '/' ? '' : p}`;
   return paths.flatMap((p) => {
     const languages = { 'es-MX': url(p), en: url(href('en', p)) };
     const lastModified = revised.get(p);
+    const own = images.get(p);
+    const extra = own?.length ? { images: own.map(xml) } : {};
     return [
-      { url: url(p), lastModified, alternates: { languages } },
-      { url: url(href('en', p)), lastModified, alternates: { languages } },
+      { url: url(p), lastModified, alternates: { languages }, ...extra },
+      { url: url(href('en', p)), lastModified, alternates: { languages }, ...extra },
     ];
   });
 }

@@ -66,6 +66,10 @@ api.puertovallartamagico.com {
 	request_body {
 		max_size 20MB
 	}
+	# El almacén manda "X-Robots-Tag: none" en todo y Google no podía guardar ninguna foto de las fichas (30 dic 2026).
+	# Se quita solo en las fotos públicas de fichas y eventos.
+	@fotos path /storage/v1/object/public/listings/*
+	header @fotos -X-Robots-Tag
 	handle_path /rest/v1/* {
 		reverse_proxy 127.0.0.1:54300
 	}

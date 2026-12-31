@@ -16,6 +16,7 @@ import { TourLinks } from '@/components/TourLinks';
 import { StayDates } from '@/components/StayDates';
 import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { PLACE_TITLE_EN } from '@/lib/titulos';
 import { excerpt, slugify } from '@/lib/text';
 import { FaqBlock } from '@/components/FaqBlock';
 import { placeDetail } from '@/lib/lugares-detalle';
@@ -37,9 +38,10 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
     title: seo ? { absolute: seo.title } : placeTitle(p, dest, lang),
     description: seo?.description ?? (excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`),
     alternates: alternates(lang, `/lugar/${p.slug}`),
-    openGraph: p.photos[0] ? { images: [p.photos[0]] } : undefined,
+    // Sin foto propia, la misma del destino que abre la ficha. `openGraph: undefined` borraría la del layout.
+    openGraph: { images: [p.photos[0] ?? photo(dest?.photo ?? 'bahia-de-banderas', lang).src] },
     // Solo las fichas corroboradas van a Google (plan de fichas): las demás se ven, pero no se indexan.
-    robots: p.verified ? undefined : { index: false, follow: true },
+    ...(!p.verified && { robots: { index: false, follow: true } }),
   };
 }
 
@@ -57,7 +59,8 @@ function placeTitle(p: Place, dest: Destination | undefined, lang: Lang): string
   const saysCity = slugify(p.name).includes(slugify(city));
   const at = saysCity ? '' : ` ${en ? 'in' : 'en'} ${city}`;
   // "Hotel Mousai en Puerto Vallarta", "Tuna Azul · Restaurante en Puerto Vallarta", "Playa Camarones, Puerto Vallarta".
-  const base = saysCity ? p.name : saysKind ? `${p.name}${at}` : TITLE_KIND.includes(p.category.key) ? `${p.name} · ${kind}${at}` : `${p.name}, ${city}`;
+  const own = en ? PLACE_TITLE_EN[p.slug] : undefined;
+  const base = own ? own : saysCity ? p.name : saysKind ? `${p.name}${at}` : TITLE_KIND.includes(p.category.key) ? `${p.name} · ${kind}${at}` : `${p.name}, ${city}`;
   const extras = p.verified ? ([p.phone && (en ? 'phone' : 'teléfono'), p.openHours && (en ? 'hours' : 'horario')].filter(Boolean) as string[]) : [];
   for (const text of extras.length ? [`${base}: ${extras.join(en ? ' and ' : ' y ')}`, base] : [base]) {
     if (`${text} · ${SITE_NAME}`.length <= MAX_TITLE) return text;

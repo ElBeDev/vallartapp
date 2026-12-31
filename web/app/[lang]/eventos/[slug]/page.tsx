@@ -14,6 +14,7 @@ import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { eventDates, eventIso, eventWhen, excerpt, formatDate, slugify } from '@/lib/text';
 import { TourLinks } from '@/components/TourLinks';
 import { linksForEvent } from '@/lib/enlaces';
+import { EVENT_TITLE_ES } from '@/lib/titulos';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
@@ -37,8 +38,11 @@ const MAX_TITLE = 65;
 function eventTitle(e: EventItem, lang: Lang): string | { absolute: string } {
   const en = lang === 'en';
   const { title, recurrence } = eventText(e, lang);
-  let full = title;
-  if (e.isRecurring) {
+  const own = en ? undefined : EVENT_TITLE_ES[e.slug];
+  let full = own ?? title;
+  if (own) {
+    // Mercado con nombre en inglés: el título en español ya dice qué es y qué día (lib/titulos.ts).
+  } else if (e.isRecurring) {
     const zone = (e.destination && destinationBySlug(e.destination, lang)) || undefined;
     const city = !zone || zone.region === 'puerto-vallarta' ? 'Puerto Vallarta' : zone.name;
     const place = slugify(title).includes(slugify(city)) ? title : `${title}, ${city}`;
