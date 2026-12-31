@@ -105,6 +105,13 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Medir el 12 de enero:** clics de "life fest…" en Google (van 6 en total desde el 8 dic) y páginas guardadas en Bing.
 - Se pidió a Google volver a leer la página de Life Fest en los dos idiomas (Search Console, 29 dic).
 
+## Revisión del 30 dic 2026
+
+- **Personas (24 al 30 contra 17 al 23):** 43, contra 54. 29 llegaron de Google (antes 33) y ninguna de asistentes de IA.
+- **Google (22 al 28 contra 15 al 21):** 32 clics las dos semanas; apariciones, de 7,220 a 7,878; posición media 19.5 (celular 11.4, computadora 34.8).
+- **Clics de salida:** 4, dos de ellos a reservar (Civitatis y Expedia).
+- Lo publicado el 29 todavía no se puede medir: Google va hasta el 28.
+
 ## Páginas con apariciones y sin clics (publicado el 29 dic 2026)
 
 Primer paso del plan de visibilidad. Se midieron las búsquedas en Search Console y se cambió lo que cada página contesta:
