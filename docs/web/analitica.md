@@ -122,7 +122,7 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Enlace a Tequis Mágico y Valle de Bravo Mágico** en `/guias`. No va en el pie: Google pone los enlaces repartidos en pies de página como ejemplo de spam.
 - Se revisaron las 722 páginas y las 253 fotos en línea: ninguna falla.
 
-## Fecha de cada página en el sitemap (listo el 30 dic 2026, sin publicar)
+## Fecha de cada página en el sitemap (publicado el 30 dic 2026)
 
 - 182 páginas no decían cuándo cambiaron; ahora las 722 lo dicen. Google solo usa esa fecha si es verdad, así que ninguna lleva "hoy" por sistema.
 - **Guías, rutas y destinos:** el último cambio de su propio texto en git. Lo calcula `scripts/lastmod.mjs`, que corre solo al publicar, y queda en `web/lib/lastmod.json`.
