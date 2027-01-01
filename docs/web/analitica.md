@@ -117,7 +117,7 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Personas (últimos 7 días contra los 7 anteriores, misma hora):** 42, contra 66.
 - **Google (23 al 29 contra 16 al 22):** 25 clics, contra 36; apariciones, de 7,585 a 7,786.
 - **Life Fest explica parte de la baja:** sus apariciones pasaron de 1,187 a 513, en la misma posición (8 a 9). Parece que se buscó menos, no que bajamos de lugar.
-- **El 30 hubo una señal buena, todavía de un solo día:** 1,251 apariciones y 5 clics, la posición media más alta desde el 18 (16.8). Confirmar el 12 de enero.
+- **El 30 hubo una señal buena, todavía de un solo día:** 1,251 apariciones y 5 clics, la mejor posición media desde el 22 (16.8). Confirmar el 12 de enero.
 
 ## Fotos y títulos para Google (publicado el 30 dic 2026)
 
