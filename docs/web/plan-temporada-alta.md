@@ -88,7 +88,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 - [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`.
 - [x] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria (28 dic 2026). Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
 - [ ] Horarios de los 12 eventos que no los tienen, cuando los organizadores los publiquen. Primero Life Fest (31 de enero), el que más aparece en Google. Revisado el 31 dic: el festival todavía no anuncia horario. Ojo con `lifefestvallarta.com`, que dice 14:00: el festival no lo enlaza. Su Instagram (@lifefestmx) manda a `tickets.vallartalifefest.com`, el mismo que usamos.
-- [x] Descripciones para Google que terminen en una frase completa, en fichas y eventos (31 dic 2026, falta publicar).
+- [x] Descripciones para Google que terminen en una frase completa, en fichas y eventos (publicado el 31 dic 2026).
 - [ ] La app trae la copia vieja de los enlaces para cuando no hay internet; se renueva con `ios/scripts/contenido.sh` en la próxima versión.
 
 ### Fechas
