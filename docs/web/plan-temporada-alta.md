@@ -141,7 +141,7 @@ Dos guías nuevas, en español e inglés, escritas el 29 dic 2026: `san-valentin
 - La guía de San Valentín no nombra los cabarets de la Zona Romántica: lleva buscador de Booking, que no puede ir junto a bares.
 - [ ] En marzo: poner las reglas de playa y el programa religioso de 2027 cuando salgan. Hoy la guía dice que son los de 2026.
 
-## Eventos y guías del 31 dic 2026
+## Eventos y guías del 31 dic 2026 (publicado)
 
 | Página | Fuente | Qué falta |
 |---|---|---|
