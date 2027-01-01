@@ -17,7 +17,7 @@ import { StayDates } from '@/components/StayDates';
 import { STAY_NEARBY_CATEGORIES, StayNearby, staysNear } from '@/components/StayNearby';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { PLACE_TITLE_EN } from '@/lib/titulos';
-import { excerpt, slugify } from '@/lib/text';
+import { metaDescription, slugify } from '@/lib/text';
 import { FaqBlock } from '@/components/FaqBlock';
 import { placeDetail } from '@/lib/lugares-detalle';
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
   const seo = p.verified ? placeDetail(p.slug, lang)?.seo : undefined;
   return {
     title: seo ? { absolute: seo.title } : placeTitle(p, dest, lang),
-    description: seo?.description ?? (excerpt(placeDescription(p, lang), 155) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`),
+    description: seo?.description ?? (metaDescription(placeDescription(p, lang)) || `${catText(p.category, lang).singular} ${lang === 'en' ? 'in' : 'en'} ${dest?.name ?? 'Puerto Vallarta'}.`),
     alternates: alternates(lang, `/lugar/${p.slug}`),
     // Sin foto propia, la misma del destino que abre la ficha. `openGraph: undefined` borraría la del layout.
     openGraph: { images: [p.photos[0] ?? photo(dest?.photo ?? 'bahia-de-banderas', lang).src] },

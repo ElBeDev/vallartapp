@@ -11,7 +11,7 @@ import { destinationBySlug } from '@/lib/destinations';
 import { eventDetail } from '@/lib/eventos-detalle';
 import { alternates, href, langOf, LOCALE, tr, type Lang } from '@/lib/i18n';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { eventDates, eventIso, eventWhen, excerpt, formatDate, slugify } from '@/lib/text';
+import { eventDates, eventIso, eventWhen, formatDate, metaDescription, slugify } from '@/lib/text';
 import { TourLinks } from '@/components/TourLinks';
 import { linksForEvent } from '@/lib/enlaces';
 import { EVENT_TITLE_ES } from '@/lib/titulos';
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/eventos/[s
   if (!e) return { title: lang === 'en' ? 'Event not found' : 'Evento no encontrado' };
   const text = eventText(e, lang);
   const seo = eventDetail(e.slug, lang)?.seo;
-  return { title: seo ? { absolute: seo.title } : eventTitle(e, lang), description: seo?.description ?? excerpt(text.description, 155), alternates: alternates(lang, `/eventos/${e.slug}`) };
+  return { title: seo ? { absolute: seo.title } : eventTitle(e, lang), description: seo?.description ?? metaDescription(text.description), alternates: alternates(lang, `/eventos/${e.slug}`) };
 }
 
 // Search Console (dic 2026): "life fest puerto vallarta" salió 800 veces en el lugar 8 y casi nadie entró. Quien busca un

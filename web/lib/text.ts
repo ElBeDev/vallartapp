@@ -18,6 +18,17 @@ export function excerpt(text: string, max = 150): string {
   return `${first.slice(0, max).replace(/\s+\S*$/, '')}…`;
 }
 
+const ABBR = /(?:^|\s)(?:av|blvd|calz|col|dr|dra|esq|ing|km|lic|mr|mrs|no|núm|sr|sra|sta|sto|st|aprox|\p{Lu})\.$/iu;
+
+/** Descripción para Google: siempre frases completas. Google no pone límite de largo; si sobra, él la corta al enseñarla. */
+export function metaDescription(text: string, max = 158): string {
+  const first = text.split(/\n+/)[0]?.trim() ?? '';
+  if (first.length <= max) return first;
+  const ends = [...first.matchAll(/[.!?](?=\s+[\p{Lu}¿¡"“\d])/gu)].map((m) => m.index + 1).filter((i) => i >= 40 && !ABBR.test(first.slice(0, i)));
+  const end = ends.filter((i) => i >= 70 && i <= max).pop() ?? [...ends, first.length].find((i) => i >= 70 && i <= 320) ?? ends[0];
+  return end ? first.slice(0, end) : excerpt(first, max);
+}
+
 const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const MONTHS_EN = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
