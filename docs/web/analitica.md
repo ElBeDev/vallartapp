@@ -112,6 +112,13 @@ Se recorrieron las 718 páginas del sitemap: todas abren y ningún enlace intern
 - **Clics de salida:** 4, dos de ellos a reservar (Civitatis y Expedia).
 - Lo publicado el 29 todavía no se puede medir: Google va hasta el 28.
 
+## Revisión del 31 dic 2026 (19:35)
+
+- **Personas (últimos 7 días contra los 7 anteriores, misma hora):** 42, contra 66.
+- **Google (23 al 29 contra 16 al 22):** 25 clics, contra 36; apariciones, de 7,585 a 7,786.
+- **Life Fest explica parte de la baja:** sus apariciones pasaron de 1,187 a 513, en la misma posición (8 a 9). Parece que se buscó menos, no que bajamos de lugar.
+- **El 30 hubo una señal buena, todavía de un solo día:** 1,251 apariciones y 5 clics, la posición media más alta desde el 18 (16.8). Confirmar el 12 de enero.
+
 ## Fotos y títulos para Google (publicado el 30 dic 2026)
 
 - **Google no podía guardar ninguna foto de las fichas:** el almacén manda `X-Robots-Tag: none` en todo. Caddy ya lo quita en `/storage/v1/object/public/listings/` (`scripts/vps/vallarta.caddy`). Si se cambia de carpeta o de almacén, hay que revisarlo con `curl -sI <foto>`.
