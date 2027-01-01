@@ -589,6 +589,134 @@ const DETAILS: Record<string, Record<Lang, EventDetail>> = {
       reviewed: '2026-12-29',
     },
   },
+  'banderas-bay-music-festival-2027': {
+    es: {
+      seo: {
+        title: 'Banderas Bay Music Festival 2027: horario, boletos y bandas',
+        description: 'Del 4 al 6 de febrero de 2027 en Los Arroyos Verdes, Bucerías. A qué hora toca cada banda, cuánto cuesta el boleto por día y cómo llegar.',
+      },
+      lineup: { title: 'Bandas de 2027', names: ['The Paperboys', 'Locarno', 'David Jacobs-Strain & Bob Beach', 'The Blue Sky Iguanas'] },
+      faqs: [
+        { q: '¿Cuándo es el Banderas Bay Music Festival 2027?', a: 'Del jueves 4 al sábado 6 de febrero de 2027. Las puertas abren a las 15:30 y la música va de 17:00 a 22:00.' },
+        { q: '¿A qué hora toca cada banda?', a: 'Igual los tres días: The Blue Sky Iguanas de 17:00 a 17:50, The Paperboys de 18:05 a 19:15, David Jacobs-Strain con Bob Beach de 19:30 a 20:30 y Locarno de 20:45 a 22:00. Cada día cambian de canciones.' },
+        { q: '¿Cuánto cuesta el boleto?', a: 'En línea, 43 dólares por día. El boleto impreso, que se vende en Bucerías, cuesta 800 pesos por día. No hay pase de tres días ni reembolsos. Son los precios publicados al 31 de diciembre de 2026.' },
+        { q: '¿Se puede comprar en la entrada?', a: 'Solo si quedan, desde las 16:00. El festival avisa que casi siempre se agotan: son 300 asientos.' },
+        { q: '¿Dónde es y cómo se llega?', a: 'En Los Arroyos Verdes, avenida Estaciones 1099, en Bucerías. El festival no pone transporte: se llega en taxi, en auto por aplicación o en coche.' },
+        { q: '¿Pueden ir niños?', a: 'Desde los 12 años. No se permiten perros ni comida de fuera, y la alberca está cerrada porque ahí se monta el escenario.' },
+      ],
+      links: [
+        { label: 'Bucerías', href: '/destinos/bucerias' },
+        { label: 'Cómo moverse', href: '/planea/moverse' },
+        { label: 'Cómo llegar a Puerto Vallarta', href: '/planea/como-llegar' },
+      ],
+      reviewed: '2026-12-31',
+    },
+    en: {
+      seo: {
+        title: 'Banderas Bay Music Festival 2027: set times and tickets',
+        description: 'February 4–6, 2027 at Los Arroyos Verdes in Bucerías. Set times for each band, ticket price per day and how to get there.',
+      },
+      lineup: { title: '2027 bands', names: ['The Paperboys', 'Locarno', 'David Jacobs-Strain & Bob Beach', 'The Blue Sky Iguanas'] },
+      faqs: [
+        { q: 'When is the Banderas Bay Music Festival 2027?', a: 'Thursday, February 4 to Saturday, February 6, 2027. Gates open at 3:30 pm and music runs from 5 to 10 pm.' },
+        { q: 'What time does each band play?', a: 'The same on all three days: The Blue Sky Iguanas 5:00–5:50 pm, The Paperboys 6:05–7:15 pm, David Jacobs-Strain and Bob Beach 7:30–8:30 pm, and Locarno 8:45–10:00 pm. Set lists change each day.' },
+        { q: 'How much are tickets?', a: 'US$43 per day online. Printed tickets sold in Bucerías are 800 pesos per day. There is no three-day pass and no refunds. Prices as published on December 31, 2026.' },
+        { q: 'Can I buy tickets at the gate?', a: 'Only if any are left, from 4 pm. The festival says it generally sells out: there are 300 seats.' },
+        { q: 'Where is it and how do I get there?', a: 'At Los Arroyos Verdes, Avenida Estaciones 1099, Bucerías. The festival does not run a shuttle, so come by taxi, ride app or car.' },
+        { q: 'Can kids go?', a: 'From age 12. Dogs and outside food are not allowed, and the pool is closed because the stage is set up there.' },
+      ],
+      links: [
+        { label: 'Bucerías', href: '/destinos/bucerias' },
+        { label: 'Getting around', href: '/planea/moverse' },
+        { label: 'Getting to Puerto Vallarta', href: '/planea/como-llegar' },
+      ],
+      reviewed: '2026-12-31',
+    },
+  },
+  'soleita-festival-2027': {
+    es: {
+      seo: {
+        title: 'Soleita Festival 2027 en Sayulita: fechas, pases y sede',
+        description: 'Soleita es del 22 al 25 de abril de 2027, en Sayulita y Monkey Mountain. Horario, transporte oficial, edad mínima y qué falta por anunciar.',
+      },
+      faqs: [
+        { q: '¿Cuándo es Soleita Festival 2027?', a: 'Del jueves 22 al domingo 25 de abril de 2027. Como la música termina a las 6:00, la última noche acaba el lunes 26 por la mañana.' },
+        { q: '¿Dónde es?', a: 'El jueves en Sayulita, en una sede que se confirma más cerca de la fecha. De viernes a domingo, en Monkey Mountain, en Litibú, a unos 25 minutos en coche de Sayulita.' },
+        { q: '¿Quién toca?', a: 'El cartel de 2027 no se ha anunciado. El programa completo sale dos semanas antes del festival.' },
+        { q: '¿Cómo se compran los pases?', a: 'En soleitafestival.com o en su página de Ticket Tailor, en dólares. El hospedaje se paga aparte. No hay reembolsos y el cupo es de 400 personas.' },
+        { q: '¿Hay transporte a Monkey Mountain?', a: 'Sí, entre Sayulita y la sede: 10 dólares por día o 30 por los tres días. Se puede salir y volver a entrar con la pulsera.' },
+        { q: '¿Hay edad mínima?', a: 'Sí, 18 años, con identificación oficial.' },
+      ],
+      links: [
+        { label: 'Sayulita', href: '/destinos/sayulita' },
+        { label: 'Del aeropuerto a tu hotel', href: '/planea/traslados' },
+        { label: 'Playas de la Riviera Nayarit', href: '/guias/mejores-playas-riviera-nayarit' },
+      ],
+      reviewed: '2026-12-31',
+    },
+    en: {
+      seo: {
+        title: 'Soleita Festival 2027, Sayulita: dates, passes and venues',
+        description: 'Soleita runs April 22–25, 2027 in Sayulita and at Monkey Mountain. Hours, official shuttle, minimum age and what is still to be announced.',
+      },
+      faqs: [
+        { q: 'When is Soleita Festival 2027?', a: 'Thursday, April 22 to Sunday, April 25, 2027. Music ends at 6 am, so the last night finishes on Monday morning, April 26.' },
+        { q: 'Where is it?', a: 'Thursday is in Sayulita, at a venue to be confirmed closer to the date. Friday to Sunday is at Monkey Mountain in Litibú, about 25 minutes by car from Sayulita.' },
+        { q: 'Who is playing?', a: 'The 2027 lineup has not been announced. The full schedule comes out two weeks before the festival.' },
+        { q: 'How do I buy a pass?', a: 'At soleitafestival.com or on its Ticket Tailor page, in US dollars. Lodging is sold separately. There are no refunds, and capacity is 400 people.' },
+        { q: 'Is there a shuttle to Monkey Mountain?', a: 'Yes, from Sayulita: US$10 per day or US$30 for all three days. You can leave and come back in with your wristband.' },
+        { q: 'Is there a minimum age?', a: 'Yes, 18, with government-issued ID.' },
+      ],
+      links: [
+        { label: 'Sayulita', href: '/destinos/sayulita' },
+        { label: 'Airport to your hotel', href: '/planea/traslados' },
+        { label: 'Riviera Nayarit beaches', href: '/guias/mejores-playas-riviera-nayarit' },
+      ],
+      reviewed: '2026-12-31',
+    },
+  },
+  'three-hens-and-a-rooster-market-2026-2027': {
+    es: {
+      seo: {
+        title: 'Three Hens and a Rooster: el mercado de los sábados en Isla Cuale',
+        description: 'Cada sábado de 9:00 a 13:00 en la Isla del Río Cuale, Puerto Vallarta, hasta finales de febrero de 2027. Qué venden y cómo combinarlo.',
+      },
+      faqs: [
+        { q: '¿Qué días abre?', a: 'Los sábados de 9:00 a 13:00. La temporada va del 5 de diciembre de 2026 a finales de febrero de 2027.' },
+        { q: '¿Dónde está?', a: 'En la Isla del Río Cuale, entre el Centro y la Zona Romántica. Se llega a pie desde el Malecón.' },
+        { q: '¿Qué se vende?', a: 'Pan y repostería, textiles mexicanos hechos a mano, plantas tropicales y artesanía de la región.' },
+        { q: '¿Se puede ir con perro?', a: 'Sí, aceptan mascotas.' },
+        { q: '¿Hay otro mercado el sábado?', a: 'Sí, el Olas Altas Farmers Market, en el Parque Lázaro Cárdenas de la Zona Romántica, también los sábados por la mañana. Se pueden visitar los dos a pie.' },
+      ],
+      links: [
+        { label: 'Centro y Malecón', href: '/destinos/centro' },
+        { label: 'Zona Romántica', href: '/destinos/zona-romantica' },
+        { label: 'Puerto Vallarta pet friendly', href: '/guias/pet-friendly' },
+      ],
+      stay: true,
+      reviewed: '2026-12-31',
+    },
+    en: {
+      seo: {
+        title: 'Three Hens and a Rooster Market, Puerto Vallarta: Saturday hours',
+        description: 'Every Saturday, 9 am to 1 pm, on Isla Cuale in Puerto Vallarta, through late February 2027. What is for sale and what to pair it with.',
+      },
+      faqs: [
+        { q: 'When is it open?', a: 'Saturdays, 9 am to 1 pm. The season runs from December 5, 2026 to late February 2027.' },
+        { q: 'Where is it?', a: 'On Isla del Río Cuale, between downtown and the Zona Romántica. You can walk there from the Malecón.' },
+        { q: 'What is for sale?', a: 'Bread and baked goods, handmade Mexican textiles, tropical plants and regional crafts.' },
+        { q: 'Can I bring my dog?', a: 'Yes, pets are welcome.' },
+        { q: 'Is there another Saturday market?', a: 'Yes, the Olas Altas Farmers Market at Lázaro Cárdenas Park in the Zona Romántica, also on Saturday mornings. You can do both on foot.' },
+      ],
+      links: [
+        { label: 'Downtown and the Malecón', href: '/destinos/centro' },
+        { label: 'The Romantic Zone', href: '/destinos/zona-romantica' },
+        { label: 'Pet-friendly Puerto Vallarta', href: '/guias/pet-friendly' },
+      ],
+      stay: true,
+      reviewed: '2026-12-31',
+    },
+  },
 };
 
 export const eventDetail = (slug: string, lang: Lang): EventDetail | undefined => DETAILS[slug]?.[lang];

@@ -140,3 +140,17 @@ Dos guías nuevas, en español e inglés, escritas el 29 dic 2026: `san-valentin
 
 - La guía de San Valentín no nombra los cabarets de la Zona Romántica: lleva buscador de Booking, que no puede ir junto a bares.
 - [ ] En marzo: poner las reglas de playa y el programa religioso de 2027 cuando salgan. Hoy la guía dice que son los de 2026.
+
+## Eventos y guías del 31 dic 2026
+
+| Página | Fuente | Qué falta |
+|---|---|---|
+| Banderas Bay Music Festival, 4 al 6 feb 2027 | banderasbaymusicfestival.org (sede, horario, boletos y preguntas) | Nada |
+| Soleita Festival, 22 al 25 abr 2027 | soleitafestival.com y su Ticket Tailor | Cartel, sede del jueves y precio del pase: revisar en marzo y a inicios de abril |
+| Three Hens and a Rooster, sábados hasta finales de febrero | visitpuertovallarta.com | El 26 feb 2027, último día publicado, es viernes: confirmar el último sábado |
+| `/guias/vallarta-pride` | vallartapride.org (calendario y desfile de 2026) y visitpuertovallarta.com | **Fecha de 2027:** revisar cada mes. Al salir, cambiar título, primer bloque y preguntas, y cargar el evento |
+| `/guias/restaurant-week-puerto-vallarta` | restaurantweekpv.com y visitpuertovallarta.com | **Fecha de 2027:** revisar cada mes desde marzo. Al salir, lo mismo, más precios y restaurantes |
+
+- Las dos guías no llevan el año en la dirección, para usarlas cada vez. No llevan Booking: hablan de fiestas o de restaurantes con alcohol. Tampoco los dos festivales. El mercado sí.
+- Sayulita Days quedó en `data/eventos/pendientes.json`: la fecha de 2027 solo la da un tercero.
+- **Vista previa en la Mac:** la llave de `web/.env.local` es de la base vieja y responde 401, así que el sitio sale sin lugares ni eventos. Usar la `anon` de la app (`ios/VallartApp/`).

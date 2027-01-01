@@ -25,6 +25,8 @@ export const ARTICLE_SLUGS_EN: Record<'guias' | 'rutas' | 'planea', Record<strin
     'vida-nocturna-en-puerto-vallarta': 'puerto-vallarta-nightlife',
     'san-valentin-en-puerto-vallarta': 'valentines-day-in-puerto-vallarta',
     'semana-santa-en-puerto-vallarta': 'easter-week-in-puerto-vallarta',
+    'vallarta-pride': 'vallarta-pride',
+    'restaurant-week-puerto-vallarta': 'puerto-vallarta-restaurant-week',
   },
   rutas: {
     'puerto-vallarta-en-3-dias': 'puerto-vallarta-in-3-days',

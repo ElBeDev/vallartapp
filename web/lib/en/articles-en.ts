@@ -280,7 +280,7 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       },
     ],
     relatedTitle: 'LGBT+ friendly places',
-    links: ['Zona Romántica'],
+    links: ['Zona Romántica', 'Vallarta Pride 2027'],
   },
   'vallarta-con-poco-presupuesto': {
     slug: 'puerto-vallarta-on-a-budget',
@@ -530,7 +530,7 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
     "links": [
       "Taco trail",
       "All restaurants",
-      "Zona Romántica"
+      "Zona Romántica", "Restaurant Week 2027"
     ]
   },
   'vida-nocturna-en-puerto-vallarta': {
@@ -1278,7 +1278,9 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       "When to go: weather by month",
       "Talpa de Allende",
       "Downtown and the Malecón",
-      "Easter 2027"
+      "Easter 2027",
+      "Vallarta Pride 2027",
+      "Restaurant Week 2027"
     ]
   },
   'raicilla-y-tequila': {
@@ -1476,6 +1478,111 @@ export const ARTICLES_EN: Record<string, ArticleEn> = {
       { q: 'Are there still whales at Easter?', a: 'In 2027, only at the start: the authorized season ends on Tuesday, March 23.' },
       { q: 'What’s the weather like during Semana Santa?', a: 'In late March it’s around 29 °C (84 °F) by day and 17 °C (63 °F) at night, with almost no rain.' },
       { q: 'Can you camp on the beaches in Puerto Vallarta?', a: 'In past years’ operations, camping and staying on the sand overnight have not been allowed. The 2027 rules aren’t published yet.' },
+    ],
+  },
+  'vallarta-pride': {
+    slug: 'vallarta-pride',
+    kicker: 'May 2027, dates to be announced',
+    title: 'Vallarta Pride 2027: what we know and how the week works',
+    description: 'Vallarta Pride 2027 dates are not official yet. See the 2026 program, where the parade goes and which part of Puerto Vallarta to stay in.',
+    blocks: [
+      {
+        p: [
+          'Vallarta Pride is Puerto Vallarta’s LGBT+ pride week. It takes place every May, with a parade, street and beach activities, and parties at night. The 2026 edition was the 13th, from May 17 to 24.',
+          'As of December 31, 2026 the organizer has not announced the 2027 dates. Other sites already list some, but they don’t agree with each other and none of them is official. We’ll add the dates here as soon as they’re out.',
+        ],
+      },
+      {
+        h: 'How the week went in 2026',
+        list: [
+          'Sunday 17: flag raising and march against homophobia.',
+          'Monday 18: Pet Parade.',
+          'Tuesday 19: art walk.',
+          'Wednesday 20: Pink Dinner, the gala dinner.',
+          'Thursday 21: afternoon parade and Block Party on Lázaro Cárdenas street.',
+          'Friday 22: Drag Derby on Púlpito street.',
+          'Saturday 23: games on the beach and a kermés (street fair) at Lázaro Cárdenas Park.',
+          'Sunday 24: Rainbow Run on the Malecón.',
+        ],
+      },
+      {
+        h: 'The parade',
+        p: [
+          'In 2026 it was on Thursday at 4 pm. It set off from outside the stadium in the Hotel Zone and continued along the Malecón. Watching from the sidewalk is free.',
+          'It’s best to get around on foot that day. Bring water and a hat: May days are around 30 °C (86 °F).',
+        ],
+      },
+      {
+        h: 'Where to stay',
+        list: [
+          'Zona Romántica: almost everything is within walking distance. It’s also the noisiest area at night.',
+          'Downtown (Centro): a few minutes’ walk away and on the parade route.',
+          'Conchas Chinas: quieter, to the south. You’ll need a taxi.',
+          'Hotel Zone: beach hotels, close to where the 2026 parade started.',
+        ],
+      },
+      { tip: 'If you buy flights before the dates are announced, look for a fare that allows changes. Same with the hotel: choose one you can cancel.' },
+    ],
+    relatedTitle: 'LGBT+ friendly places',
+    links: ['LGBT+ Puerto Vallarta', 'Zona Romántica', 'Events calendar'],
+    faqs: [
+      { q: 'When is Vallarta Pride 2027?', a: 'There is no official date yet. It takes place in May; in 2026 it ran from May 17 to 24. Checked on December 31, 2026 at vallartapride.org.' },
+      { q: 'How much does it cost?', a: 'The organizer says many activities are free. Dinners and parties at bars and clubs usually have their own ticket.' },
+      { q: 'Where is the official schedule published?', a: 'At vallartapride.org and on Instagram, @vallartaprideofficial.' },
+      { q: 'Are there LGBT+ events before May?', a: 'Yes. BeefDip is January 24–31 and FairyLand is March 11–14, 2027. Both are in our events calendar.' },
+    ],
+  },
+  'restaurant-week-puerto-vallarta': {
+    slug: 'puerto-vallarta-restaurant-week',
+    kicker: 'May and June, dates to be announced',
+    title: 'Puerto Vallarta Restaurant Week 2027: what we know',
+    description: 'Restaurant Week 2027 dates have not been announced. How it works, what it cost in 2026, which restaurants took part and how to book.',
+    blocks: [
+      {
+        p: [
+          'During Restaurant Week, restaurants in Puerto Vallarta and the Riviera Nayarit offer a three-course menu at a set price. It’s a way to try several of the bay’s well-known kitchens for less. Vallarta Lifestyles magazine organizes it.',
+          'In 2026 it ran from May 15 to June 10 with 51 restaurants. As of December 31, 2026 the 2027 dates have not been announced.',
+        ],
+      },
+      {
+        h: 'How it works',
+        list: [
+          'Each restaurant puts together a starter, main and dessert, with three choices for each course.',
+          'In 2026 there were three prices per person, depending on the restaurant: 495, 575 and 690 pesos.',
+          'Drinks and tip are not included.',
+          'There’s no ticket or sign-up: you book directly with each restaurant.',
+        ],
+      },
+      {
+        h: 'Some of the 2026 restaurants',
+        places: [
+          { slug: 'cafe-des-artistes', name: 'Café des Artistes', text: 'French-Mexican fine dining downtown, open since 1990.' },
+          { slug: 'trio-restaurante', name: 'Trio', text: 'Mediterranean cooking on three floors, a few blocks from the Malecón.' },
+          { slug: 'barcelona-tapas', name: 'Barcelona Tapas', text: 'Tapas and paella on the hill above downtown, with bay views.' },
+          { slug: 'daiquiri-dicks', name: 'Daiquiri Dick’s', text: 'On Los Muertos Beach, in the Zona Romántica.' },
+          { slug: 'joe-jacks-fish-shack', name: 'Joe Jack’s Fish Shack', text: 'Fish and seafood on Basilio Badillo, with a terrace.' },
+          { slug: 'raices-resto-bar', name: 'Raíces', text: 'Wood-fired cooking in an old house in the Zona Romántica.' },
+          { slug: 'la-leche', name: 'La Leche', text: 'Chef-driven cooking in the Hotel Zone, with a menu that follows local produce.' },
+          { slug: 'la-casa-by-thierry-blouet', name: 'La Casa by Thierry Blouet', text: 'French-Mexican cooking in Bucerías.' },
+        ],
+      },
+      {
+        h: 'How to choose',
+        list: [
+          'Compare the set menu with the regular one: it pays off most where dinner normally costs well above the set price.',
+          'Book a few days ahead, especially for Friday and Saturday, and say you want the Restaurant Week menu.',
+          'If you’re going to Bucerías or Nuevo Vallarta from Puerto Vallarta, count the taxi back too.',
+        ],
+      },
+      { tip: 'The list of restaurants changes every year. The 2027 one will be at restaurantweekpv.com, with each menu.' },
+    ],
+    relatedTitle: 'More restaurants around the bay',
+    links: ['Where to eat', 'Taco trail', 'Events calendar'],
+    faqs: [
+      { q: 'When is Restaurant Week 2027?', a: 'It hasn’t been announced yet. In 2026 it ran from May 15 to June 10. Checked on December 31, 2026 at restaurantweekpv.com.' },
+      { q: 'How much is the menu?', a: 'In 2026 it was 495, 575 or 690 pesos per person, without drinks or tip. The 2027 prices have not been published.' },
+      { q: 'Do I need a ticket?', a: 'No. You book directly with the restaurant and pay there.' },
+      { q: 'Are there restaurants in Nayarit too?', a: 'Yes. In 2026 there were some on both sides of the bay, including Bucerías.' },
     ],
   },
 };

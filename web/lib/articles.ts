@@ -789,6 +789,14 @@ export const ARTICLES: Article[] = [
       {
         "label": "Semana Santa 2027",
         "href": "/guias/semana-santa-en-puerto-vallarta"
+      },
+      {
+        "label": "Vallarta Pride 2027",
+        "href": "/guias/vallarta-pride"
+      },
+      {
+        "label": "Restaurant Week 2027",
+        "href": "/guias/restaurant-week-puerto-vallarta"
       }
     ],
     "booking": true
@@ -986,7 +994,7 @@ export const ARTICLES: Article[] = [
       },
     ],
     related: { title: 'Lugares LGBT+ friendly', lgbt: true },
-    links: [{ label: 'Zona Romántica', href: '/destinos/zona-romantica' }],
+    links: [{ label: 'Zona Romántica', href: '/destinos/zona-romantica' }, { label: 'Vallarta Pride 2027', href: '/guias/vallarta-pride' }],
     booking: false, // habla de bares y cabarets: Booking prohíbe aparecer junto a contenido de alcohol,
   },
   {
@@ -1207,6 +1215,10 @@ export const ARTICLES: Article[] = [
       {
         "label": "Zona Romántica",
         "href": "/destinos/zona-romantica"
+      },
+      {
+        "label": "Restaurant Week 2027",
+        "href": "/guias/restaurant-week-puerto-vallarta"
       }
     ],
     "booking": false
@@ -1829,6 +1841,128 @@ export const ARTICLES: Article[] = [
       { label: 'Cómo llegar', href: '/planea/como-llegar' },
     ],
     booking: true,
+  },
+  // Estas dos no llevan el año en la dirección: se actualizan cada vez. Fuentes y cuándo revisarlas: docs/web/plan-temporada-alta.md.
+  {
+    slug: 'vallarta-pride',
+    section: 'guias',
+    kind: 'articulo',
+    kicker: 'Mayo de 2027, fecha por anunciarse',
+    title: 'Vallarta Pride 2027: qué se sabe y cómo es la semana',
+    description: 'La fecha de Vallarta Pride 2027 aún no es oficial. Cómo fue el programa de 2026, por dónde pasa el desfile y en qué zona quedarse en Puerto Vallarta.',
+    photo: 'arcos-malecon',
+    blocks: [
+      {
+        p: [
+          'Vallarta Pride es la semana del orgullo LGBT+ de Puerto Vallarta. Se hace cada mayo, con desfile, actividades en la calle y en la playa, y fiestas por la noche. La de 2026 fue la edición 13, del 17 al 24 de mayo.',
+          'Al 31 de diciembre de 2026 el organizador no ha anunciado las fechas de 2027. Otras páginas ya ponen días, pero no coinciden entre ellas y ninguna es la oficial. En cuanto salga, la ponemos aquí.',
+        ],
+      },
+      {
+        h: 'Cómo fue la semana en 2026',
+        list: [
+          'Domingo 17: izamiento de la bandera y marcha contra la homofobia.',
+          'Lunes 18: Pet Parade, el desfile con mascotas.',
+          'Martes 19: recorrido de arte.',
+          'Miércoles 20: Pink Dinner, la cena de gala.',
+          'Jueves 21: desfile en la tarde y Block Party en la calle Lázaro Cárdenas.',
+          'Viernes 22: Drag Derby en la calle Púlpito.',
+          'Sábado 23: juegos en la playa y kermés en el Parque Lázaro Cárdenas.',
+          'Domingo 24: carrera Rainbow Run en el Malecón.',
+        ],
+      },
+      {
+        h: 'El desfile',
+        p: [
+          'En 2026 fue el jueves a las 16:00. Salió de frente al estadio, en la Zona Hotelera, y siguió por el Malecón. Es gratis verlo desde la banqueta.',
+          'Ese día es mejor moverse a pie. Lleva agua y gorra: en mayo el día ronda los 30 °C.',
+        ],
+      },
+      {
+        h: 'En qué zona quedarse',
+        list: [
+          'Zona Romántica: casi todo queda a pie. También es donde hay más ruido de noche.',
+          'Centro: a unos minutos caminando y sobre la ruta del desfile.',
+          'Conchas Chinas: más tranquila, hacia el sur. Se llega en taxi.',
+          'Zona Hotelera: hoteles de playa, cerca de donde salió el desfile en 2026.',
+        ],
+      },
+      { tip: 'Si compras el vuelo antes de que se anuncie la fecha, busca una tarifa que permita cambios. Con el hotel, igual: que se pueda cancelar.' },
+    ],
+    faqs: [
+      { q: '¿Cuándo es Vallarta Pride 2027?', a: 'Todavía no hay fecha oficial. Se hace en mayo; en 2026 fue del 17 al 24. Revisado el 31 de diciembre de 2026 en vallartapride.org.' },
+      { q: '¿Cuánto cuesta?', a: 'El organizador dice que muchas actividades son gratuitas. Las cenas y las fiestas en bares y clubes suelen llevar boleto aparte.' },
+      { q: '¿Dónde sale el programa oficial?', a: 'En vallartapride.org y en su Instagram, @vallartaprideofficial.' },
+      { q: '¿Hay algo LGBT+ antes de mayo?', a: 'Sí. BeefDip es del 24 al 31 de enero y FairyLand, del 11 al 14 de marzo de 2027. Los dos están en nuestro calendario de eventos.' },
+    ],
+    related: { title: 'Lugares LGBT+ friendly', lgbt: true },
+    links: [
+      { label: 'Puerto Vallarta LGBT+', href: '/guias/vallarta-lgbt' },
+      { label: 'Zona Romántica', href: '/destinos/zona-romantica' },
+      { label: 'Calendario de eventos', href: '/eventos' },
+    ],
+    booking: false, // habla de fiestas y bares
+  },
+  {
+    slug: 'restaurant-week-puerto-vallarta',
+    section: 'guias',
+    kind: 'articulo',
+    kicker: 'Mayo y junio, fecha por anunciarse',
+    title: 'Restaurant Week 2027 en Puerto Vallarta: qué se sabe',
+    description: 'Las fechas de Restaurant Week 2027 aún no se anuncian. Cómo funciona, qué precios tuvo en 2026, qué restaurantes participaron y cómo reservar.',
+    photo: 'pescado-zarandeado',
+    blocks: [
+      {
+        p: [
+          'Restaurant Week reúne a restaurantes de Puerto Vallarta y la Riviera Nayarit con un menú de tres tiempos a precio fijo. Sirve para probar varias de las cocinas conocidas de la bahía gastando menos. La organiza la revista Vallarta Lifestyles.',
+          'En 2026 fue del 15 de mayo al 10 de junio, con 51 restaurantes. Al 31 de diciembre de 2026 las fechas de 2027 no se han anunciado.',
+        ],
+      },
+      {
+        h: 'Cómo funciona',
+        list: [
+          'Cada restaurante arma un menú con entrada, plato fuerte y postre, y tres opciones en cada tiempo.',
+          'En 2026 hubo tres precios por persona, según el restaurante: 495, 575 y 690 pesos.',
+          'El precio no incluye bebidas ni propina.',
+          'No hay boleto ni registro: se reserva directo con cada restaurante.',
+        ],
+      },
+      {
+        h: 'Algunos que participaron en 2026',
+        places: [
+          { slug: 'cafe-des-artistes', name: 'Café des Artistes', text: 'Alta cocina franco-mexicana en el Centro, abierta desde 1990.' },
+          { slug: 'trio-restaurante', name: 'Trio', text: 'Cocina mediterránea en tres niveles, a unas cuadras del Malecón.' },
+          { slug: 'barcelona-tapas', name: 'Barcelona Tapas', text: 'Tapas y paella en la loma del Centro, con vista a la bahía.' },
+          { slug: 'daiquiri-dicks', name: 'Daiquiri Dick’s', text: 'Frente a Playa Los Muertos, en la Zona Romántica.' },
+          { slug: 'joe-jacks-fish-shack', name: 'Joe Jack’s Fish Shack', text: 'Pescados y mariscos en Basilio Badillo, con terraza.' },
+          { slug: 'raices-resto-bar', name: 'Raíces', text: 'Cocina a la leña en una casa antigua de la Zona Romántica.' },
+          { slug: 'la-leche', name: 'La Leche', text: 'Cocina de autor en la Zona Hotelera, con carta que cambia según el producto.' },
+          { slug: 'la-casa-by-thierry-blouet', name: 'La Casa by Thierry Blouet', text: 'Cocina franco-mexicana en Bucerías.' },
+        ],
+      },
+      {
+        h: 'Para escoger bien',
+        list: [
+          'Compara el menú con la carta: conviene más donde cenar normalmente cuesta bastante más que el precio fijo.',
+          'Reserva con días de anticipación, sobre todo viernes y sábado, y di que vas por el menú de Restaurant Week.',
+          'Si vas a Bucerías o a Nuevo Vallarta desde Puerto Vallarta, calcula también el taxi de regreso.',
+        ],
+      },
+      { tip: 'La lista de restaurantes cambia cada año. La de 2027 saldrá en restaurantweekpv.com, con el menú de cada uno.' },
+    ],
+    faqs: [
+      { q: '¿Cuándo es Restaurant Week 2027?', a: 'Todavía no se anuncia. En 2026 fue del 15 de mayo al 10 de junio. Revisado el 31 de diciembre de 2026 en restaurantweekpv.com.' },
+      { q: '¿Cuánto cuesta el menú?', a: 'En 2026 costó 495, 575 o 690 pesos por persona, sin bebidas ni propina. Los precios de 2027 no se han publicado.' },
+      { q: '¿Hay que comprar boleto?', a: 'No. Se reserva directo con el restaurante y se paga ahí.' },
+      { q: '¿Participan restaurantes de Nayarit?', a: 'Sí. En 2026 hubo de los dos lados de la bahía, también en Bucerías.' },
+    ],
+    related: { title: 'Más restaurantes de la bahía', categories: ['restaurantes'] },
+    links: [
+      { label: 'Dónde comer', href: '/guias/donde-comer-en-puerto-vallarta' },
+      { label: 'Ruta del taco', href: '/rutas/ruta-del-taco' },
+      { label: 'Calendario de eventos', href: '/eventos' },
+    ],
+    booking: false, // restaurantes que sirven alcohol
   },
 ];
 

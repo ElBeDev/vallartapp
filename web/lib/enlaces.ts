@@ -241,8 +241,10 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'vallarta-con-poco-presupuesto': ['civ-autobus', 'civ-tacos', 'civ-visita-guiada', 'civ-panoramico', 'civ-palo-maria', 'civ-bicicleta'],
   // Hablan de bares: solo Civitatis y el transporte propio.
   'vallarta-lgbt': ['civ-yelapa-majahuitas', 'civ-visita-guiada', 'civ-degustacion-tequila', 'civ-ludo'],
+  'vallarta-pride': ['vc-regreso', 'civ-yelapa-majahuitas', 'civ-visita-guiada', 'civ-ludo'],
   'vida-nocturna-en-puerto-vallarta': ['vc-regreso', ...NIGHT_TOURS],
   'donde-comer-en-puerto-vallarta': FOOD_TOURS,
+  'restaurant-week-puerto-vallarta': FOOD_TOURS,
   consejos: ['vc-transporte', 'civ-traslados', 'sun-pvr', 'expedia-autos-pvr'],
   'puerto-vallarta-en-3-dias': ['civ-visita-guiada', 'civ-yelapa-majahuitas', 'civ-sayulita', 'civ-autobus'],
   'playas-escondidas': ['civ-yelapa-majahuitas', 'civ-caletas', 'gyg-yelapa'],

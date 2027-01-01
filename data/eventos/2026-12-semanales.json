@@ -619,5 +619,41 @@
     ],
     "por_comprobar": [],
     "notes": "Corroborado en el navegador el 10 dic 2026: solmexiconews.com (Riviera Nayarit Community News & Events, publicado el 8 nov 2026) lo lista con el mismo día y horario en la semana del 15 al 21 nov 2026; la temporada (noviembre a abril) es la de la página municipal de turismo. Notas de la investigación: Ubicación poco clara ('Villa 5' en Nuevo Nayarit): confirmar en el navegador que sea Nuevo Vallarta y no otra localidad. · Fecha de apertura 2026 no publicada; start_date = próximo sábado. Fin: último sábado de abril 2027. · Evidencia 2026 solo por mención en Sol Mexico News; sin redes propias encontradas."
+  },
+  {
+    "is_recurring": true,
+    "verified_at": "2026-12-31",
+    "ticket_price": null,
+    "ticket_url": null,
+    "instagram": null,
+    "latitude": 20.6058542,
+    "longitude": -105.233492,
+    "is_lgbt_friendly": false,
+    "is_free": true,
+    "slug": "three-hens-and-a-rooster-market-2026-2027",
+    "title": "Three Hens and a Rooster Farmers Market",
+    "title_en": "Three Hens and a Rooster Farmers Market",
+    "description": "Mercado de los sábados por la mañana en la Isla del Río Cuale, entre el Centro y la Zona Romántica. Hay pan y repostería, textiles mexicanos hechos a mano, plantas tropicales y artesanía de la región, todo al aire libre. Se puede ir con perro. Abre de 9:00 a 13:00, de diciembre a finales de febrero.",
+    "description_en": "A Saturday-morning market on Isla del Río Cuale, between downtown and the Romantic Zone. Stalls sell bread and baked goods, handmade Mexican textiles, tropical plants and regional crafts, all outdoors. Dogs are welcome. Open 9 am to 1 pm, December through late February.",
+    "neighborhood": "centro",
+    "address": "Isla del Río Cuale, Puerto Vallarta, Jal.",
+    "start_date": "2026-12-05T09:00:00-06:00",
+    "end_date": "2027-02-26T13:00:00-06:00",
+    "recurrence_label": "Cada sábado, de diciembre a febrero",
+    "recurrence_label_en": "Every Saturday, December to February",
+    "organizer": "Three Hens and a Rooster",
+    "tags": [
+      "mercado",
+      "comida"
+    ],
+    "sources": [
+      {
+        "dato": "Del 5 dic 2026 al 26 feb 2027, cada sábado de 9:00 a 13:00, Isla Cuale, se aceptan mascotas (Fideicomiso de Turismo)",
+        "url": "https://visitpuertovallarta.com/events/three-hens-and-a-rooster-farmers-market",
+        "fecha": "consultado 2026-12-31"
+      }
+    ],
+    "por_comprobar": [],
+    "notes": "El 26 feb 2027, último día según el Fideicomiso, cae en viernes: por eso los textos dicen 'finales de febrero'. Coordenadas: las de la isla, no las del puesto. Su Facebook es 'Three Hens and a Rooster - Tres Gallinas y un Gallo'."
   }
 ]

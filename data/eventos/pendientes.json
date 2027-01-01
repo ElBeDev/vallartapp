@@ -1,48 +1,8 @@
 [
   {
-    "slug": "soleita-festival-2027",
-    "title": "Soleita Festival 2027",
-    "title_en": "Soleita Festival 2027",
-    "description": "Festival de cuatro días que mezcla música electrónica, bienestar y arte. Abre el jueves con una fiesta en un lugar secreto de Sayulita y de viernes a domingo se muda a una colina privada en la selva de Litibú, con tres escenarios, bailarines de fuego, yoga, meditación y artesanos. Solo para mayores de 18 años, con cupo limitado y transporte desde Sayulita.",
-    "description_en": "A four-day festival blending electronic music, wellness and art. It opens Thursday with a party at a secret spot in Sayulita, then moves Friday to Sunday to a private jungle hilltop in Litibú with three stages, fire dancers, yoga, meditation and artisans. Adults 18+ only, with limited capacity and shuttles from Sayulita.",
-    "neighborhood": "sayulita",
-    "address": "Jueves: lugar secreto en Sayulita; viernes a domingo: predio privado en Litibú, Bahía de Banderas, Nay.",
-    "latitude": null,
-    "longitude": null,
-    "start_date": "2027-04-22T00:00:00-06:00",
-    "end_date": "2027-04-25T00:00:00-06:00",
-    "hora_conocida": false,
-    "is_free": false,
-    "ticket_price": null,
-    "ticket_url": "https://www.tickettailor.com/events/soleitafestival/2454109",
-    "organizer": "Soleita Festival",
-    "instagram": "@soleitafestival",
-    "tags": [
-      "música",
-      "fiesta",
-      "naturaleza"
-    ],
-    "is_lgbt_friendly": false,
-    "sources": [
-      {
-        "dato": "fechas 22-25 abr 2027, sedes, horarios vie-dom 17:30-06:00, transporte y estacionamiento en USD",
-        "url": "https://www.tickettailor.com/events/soleitafestival/2454109",
-        "fecha_publicacion": null,
-        "consultado": "2026-12-10"
-      }
-    ],
-    "por_comprobar": [
-      "Precio de la entrada no visible (solo transporte 10/30 USD y estacionamiento 15/45 USD).",
-      "De viernes a domingo la música va de 17:30 a 06:00 del día siguiente, así que la última sesión acaba la mañana del lunes 26.",
-      "La sede principal (Litibú) queda más cerca de Punta de Mita que de Sayulita; se puso sayulita por ser punto de salida y sede del jueves."
-    ],
-    "verified_at": null,
-    "notes": "PENDIENTE (10 dic 2026): la fecha sale solo de su página de Ticket Tailor, que el navegador no deja abrir. "
-  },
-  {
     "nombre": "Vallarta Pride 2027",
     "fecha_tipica": "segunda mitad de mayo",
-    "razon": "El sitio oficial (vallartapride.org, IG @vallartaprideofficial) solo muestra la edición 2026 (desfile 21 may 2026). Los listados de terceros se contradicen: misterb&b 16-23 may 2027 'por confirmar', GayOut/Gaytravel4u 23-31 may 2027.",
+    "razon": "El sitio oficial (vallartapride.org, IG @vallartaprideofficial) solo muestra la edición 2026 (desfile 21 may 2026). Los listados de terceros se contradicen: misterb&b 16-23 may 2027 'por confirmar', GayOut/Gaytravel4u 23-31 may 2027. Revisado otra vez el 31 dic 2026: sigue igual. Tiene guía propia, sin fecha: /guias/vallarta-pride.",
     "fuentes": [
       "https://vallartapride.org/",
       "https://www.gayout.com/usa-canada/mexico/puerto-vallarta/mega-events/puerto-vallarta-pride"
@@ -98,9 +58,10 @@
   {
     "nombre": "Restaurant Week Puerto Vallarta y Riviera Nayarit 2027",
     "fecha_tipica": "mediados de mayo a principios de junio",
-    "razon": "La edición 2026 fue del 15 may al 10 jun; aún no hay anuncio 2027 (organiza Vallarta Lifestyles, IG @restaurantweekpv).",
+    "razon": "La edición 2026 fue del 15 may al 10 jun; aún no hay anuncio 2027 (organiza Vallarta Lifestyles, IG @restaurantweekpv). Revisado el 31 dic 2026: restaurantweekpv.com sigue en 2026. Tiene guía propia, sin fecha: /guias/restaurant-week-puerto-vallarta.",
     "fuentes": [
-      "https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/"
+      "https://outandaboutpv.com/restaurant-week-2026-51-venues-3-course-menus-special-prices/",
+      "https://restaurantweekpv.com/"
     ]
   },
   {
@@ -463,11 +424,11 @@
     ]
   },
   {
-    "nombre": "Banderas Bay Music Festival 2027, Bucerías",
-    "fecha_tipica": "febrero o marzo, Los Arroyos Verdes",
-    "razon": "Un calendario de terceros lo pone el 4-6 feb 2027, pero no hay anuncio del festival (su página de boletos y las notas son de 2020-2022). Revisado el 17 dic 2026.",
+    "nombre": "Sayulita Days 2027",
+    "fecha_tipica": "segunda quincena de febrero, alrededor del 24",
+    "razon": "Solo un tercero (nayarit.es) da 15-24 feb 2027. El calendario de Sayulita Life solo llega a la edición 2026 (15-26 feb). Revisado el 31 dic 2026.",
     "fuentes": [
-      "https://banderas-bay-music-festival.ticketleap.com/banderas-bay-music-festival/details"
+      "https://www.sayulitalife.com/sayulero/sayulita-days/"
     ]
   }
 ]
