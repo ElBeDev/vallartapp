@@ -9,6 +9,7 @@ import { hotelSearchFor } from '@/lib/afiliados';
 import { eventText, getEvents, type EventItem } from '@/lib/data';
 import { destinationBySlug } from '@/lib/destinations';
 import { eventDetail } from '@/lib/eventos-detalle';
+import { eventHotels } from '@/lib/hoteles-evento';
 import { alternates, href, langOf, LOCALE, tr, type Lang } from '@/lib/i18n';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { eventDates, eventIso, eventWhen, formatDate, metaDescription, slugify } from '@/lib/text';
@@ -72,7 +73,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
     .slice(0, 4)
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
   const dest = e.destination ? destinationBySlug(e.destination, lang) : undefined;
-  const hotels = detail?.stay ? hotelSearchFor(e.destination ?? 'centro', dest?.name ?? 'Puerto Vallarta') : undefined;
+  const stayOn = eventHotels(e);
+  const hotels = stayOn ? hotelSearchFor(e.destination ?? 'centro', dest?.name ?? 'Puerto Vallarta') : undefined;
   const text = eventText(e, lang);
   const when = text.recurrence ?? eventWhen(e, lang);
   const iso = eventIso(e);
@@ -193,8 +195,8 @@ export default async function EventPage({ params }: PageProps<'/[lang]/eventos/[
           </div>
           {hotels && (
             <div>
-              <p className="mb-3 font-display text-lg font-bold">{t('Hoteles para esos días', 'Hotels for those dates')}</p>
-              <BookingWidget compact lang={lang} defaultDestination={hotels.value} src={`evento-${e.slug}`} />
+              <p className="mb-3 font-display text-lg font-bold">{e.isRecurring ? t('Hoteles cerca', 'Hotels nearby') : t('Hoteles para esos días', 'Hotels for those dates')}</p>
+              <BookingWidget compact lang={lang} defaultDestination={hotels.value} src={`evento-${e.slug}`} platform={stayOn!} />
             </div>
           )}
         </aside>

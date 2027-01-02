@@ -5,8 +5,9 @@ import { useState } from 'react';
 import { HOTEL_DESTINATIONS } from '@/lib/afiliados';
 import { tr, type Lang } from '@/lib/i18n';
 
-/** Buscador de hoteles. Manda a /reservar, que arma el enlace de Booking con el id de afiliado. */
-export function BookingWidget({ defaultDestination = 'Puerto Vallarta', compact = false, src = 'web', lang = 'es' }: { defaultDestination?: string; compact?: boolean; src?: string; lang?: Lang }) {
+/** Buscador de hoteles. Manda a /reservar, que arma el enlace con el id de afiliado. Abre Booking, o Expedia con
+ *  `platform="expedia"`: para páginas de fiesta, donde Booking no puede ir (lib/hoteles-evento.ts). */
+export function BookingWidget({ defaultDestination = 'Puerto Vallarta', compact = false, src = 'web', lang = 'es', platform = 'booking' }: { defaultDestination?: string; compact?: boolean; src?: string; lang?: Lang; platform?: 'booking' | 'expedia' }) {
   const t = tr(lang);
   const [adults, setAdults] = useState(2);
   const [children, setChildren] = useState(0);
@@ -20,6 +21,7 @@ export function BookingWidget({ defaultDestination = 'Puerto Vallarta', compact 
     <form action="/reservar" method="get" target="_blank" rel="sponsored nofollow noopener" className={`rounded-[var(--radius-xl2)] bg-white text-noche shadow-xl ${compact ? 'p-5' : 'p-6 sm:p-8'}`}>
       <input type="hidden" name="src" value={src} />
       {lang === 'en' && <input type="hidden" name="lang" value="en" />}
+      {platform === 'expedia' && <input type="hidden" name="en" value="expedia" />}
       <label className="block">
         <span className="sr-only">{t('¿A dónde vas?', 'Where to?')}</span>
         <select name="destino" defaultValue={defaultDestination} className={field}>
@@ -51,7 +53,7 @@ export function BookingWidget({ defaultDestination = 'Puerto Vallarta', compact 
         {t('Puerto Vallarta, allá voy', 'Find hotels in Puerto Vallarta')}
       </button>
       <p className="mt-3 text-center text-xs text-tinta">
-        {t('Precios y disponibilidad en', 'Prices and availability on')} <strong className="text-mar">Booking.com</strong>
+        {t('Precios y disponibilidad en', 'Prices and availability on')} <strong className="text-mar">{platform === 'expedia' ? 'Expedia' : 'Booking.com'}</strong>
       </p>
     </form>
   );

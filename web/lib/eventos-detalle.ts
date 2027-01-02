@@ -10,7 +10,8 @@ export type EventDetail = {
   faqs: { q: string; a: string }[];
   /** Rutas en español; el enlace sale en el idioma de la página. */
   links: { label: string; href: string }[];
-  /** Buscador de hoteles en la página. Solo si ni el evento ni sus textos hablan de fiesta o alcohol (regla de Booking). */
+  /** El buscador de hoteles abre Booking. Solo si ni el evento ni sus textos hablan de fiesta o alcohol (regla de Booking);
+   *  sin él, abre Expedia o no sale (lib/hoteles-evento.ts). */
   stay?: boolean;
   /** Día en que se revisaron los datos (AAAA-MM-DD). Va en la página y en el sitemap. */
   reviewed: string;
