@@ -5,10 +5,10 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 ## Convenciones
 - Cada app tiene su propio `package.json` y `node_modules`: corre los comandos dentro de `web/` o `web-admin/`, nunca en la raíz.
 - La documentación va en `docs/`, en español.
-- **Todo corre en el VPS de turismo** (`ssh root@72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco y el panel de números: no tocar lo de ellos). Caddy hace la entrada y el HTTPS (`scripts/vps/vallarta.caddy`). El alias `ssh vps` es el servidor viejo, el de Suki: ahí ya no vive nada de Vallarta. Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
+- **Todo corre en el VPS de turismo** (`ssh root@72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco, Guanajuato y el panel de números: no tocar lo de ellos). Caddy hace la entrada y el HTTPS (`scripts/vps/vallarta.caddy`). El alias `ssh vps` es el servidor viejo, el de Suki: ahí ya no vive nada de Vallarta. Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
 
 ## La familia de sitios
-- Son cuatro: Tequis, Vallarta, Valle de Bravo y Huatulco. Lo común (cómo se publica cada uno, quién enlaza a quién, renta de autos) está en [`../agent/SITIOS.md`](../agent/SITIOS.md). Léelo antes de tocar la portada, los enlaces entre sitios o los afiliados.
+- Son cinco: Tequis, Vallarta, Valle de Bravo, Huatulco y Guanajuato (con San Miguel de Allende). Lo común (cómo se publica cada uno, quién enlaza a quién, renta de autos) está en [`../agent/SITIOS.md`](../agent/SITIOS.md). Léelo antes de tocar la portada, los enlaces entre sitios o los afiliados.
 - **Portada:** abajo también van fotos grandes y poco texto (lo pidió el dueño el 1 ene 2027). El bloque es "Planea tu viaje" (`web/app/[lang]/page.tsx`).
 - **Discover Cars:** la cuenta está registrada con este sitio y cobra desde el 1 ene 2027. No quites de la portada la tarjeta "Renta un auto" (`/ir/x/dc-pvr?src=portada`): la comisión depende de ese enlace.
 

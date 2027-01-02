@@ -215,7 +215,7 @@ Verificado el 6 dic 2026 después de reorganizar: `web-admin` compila (`next bui
 
 ## 6. Despliegue
 
-**Desde el 23 dic 2026 todo corre en el VPS de turismo** (`72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco y el panel de números). Del 7 al 23 de diciembre estuvo en el de Suki App, y antes en Vercel. Mudanza, pruebas y cómo regresar: **[`infra/mudanza-vps-turismo.md`](infra/mudanza-vps-turismo.md)**. Carpetas y uso diario: [`infra/vps.md`](infra/vps.md).
+**Desde el 23 dic 2026 todo corre en el VPS de turismo** (`72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco, Guanajuato y el panel de números). Del 7 al 23 de diciembre estuvo en el de Suki App, y antes en Vercel. Mudanza, pruebas y cómo regresar: **[`infra/mudanza-vps-turismo.md`](infra/mudanza-vps-turismo.md)**. Carpetas y uso diario: [`infra/vps.md`](infra/vps.md).
 
 | Pieza | Dónde | Cómo se publica |
 | --- | --- | --- |

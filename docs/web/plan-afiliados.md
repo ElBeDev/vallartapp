@@ -74,7 +74,7 @@ Lo que se agregó después de la revisión y lo que falta está en [`plan-tempor
 
 - **Oferta temporal:** 80 % por un enlace en la portada (vence el 3 de enero) o 75 % por uno en el sitio (vence el 6). Cuenta solo el enlace, no el widget, y hay que avisar por correo a la encargada de afiliados. No dicen cuánto dura la comisión subida: **no quitar la tarjeta de la portada sin revisar eso.**
 - **Cómo sale:** `/ir/x/dc-pvr`, con nuestro identificador y la etiqueta de la página en `data1`. Se ve en su panel, en los reportes de clics y comisiones.
-- **Reglas:** nada de anuncios pagados, ni con su marca. Hay que identificarse como afiliado. Los sitios se declaran en la cuenta: Tequis, Valle y Huatulco no llevan el código hasta que contesten.
+- **Reglas:** nada de anuncios pagados, ni con su marca. Hay que identificarse como afiliado. Los sitios se declaran en la cuenta: Tequis, Valle, Huatulco y Guanajuato no llevan el código hasta que contesten.
 - **Correo a la encargada de afiliados,** enviado el 1 de enero a las 18:57 desde el buzón de Tequis: pide el 80 %, cuánto dura, si la cuenta vale para los otros tres sitios y si pagan a un banco en México. Esperar respuesta.
 - **Comprobado:** un clic de prueba desde la portada salió en su panel con la etiqueta `dc-pvr_portada` y nuestro sitio como origen. Su contador de la portada tarda; ver Reports → Clicks list.
 - **Más visible (1 ene, tarde):** el dueño pidió que se viera más y que abajo la portada no fuera puro texto. El auto abre "Planea tu viaje" en grande y con foto; las otras cinco tarjetas, los eventos y el bloque del mapa también llevan foto. El enlace y la etiqueta son los mismos.

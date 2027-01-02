@@ -1,6 +1,6 @@
 # Backend propio en el VPS: fuera de Supabase
 
-> **Desde el 23 dic 2026 esto corre en el VPS de turismo** (`root@72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco y el panel de números), con las mismas carpetas, puertos, PM2 y contenedores. Lo que cambió: la entrada es **Caddy** (`/etc/caddy/sites/vallarta.caddy`), sin nginx ni certbot, y Node es el 24. Donde abajo diga nginx, certbot, Suki o `72.61.127.60`, es historia. Mudanza: [`mudanza-vps-turismo.md`](mudanza-vps-turismo.md).
+> **Desde el 23 dic 2026 esto corre en el VPS de turismo** (`root@72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco, Guanajuato y el panel de números), con las mismas carpetas, puertos, PM2 y contenedores. Lo que cambió: la entrada es **Caddy** (`/etc/caddy/sites/vallarta.caddy`), sin nginx ni certbot, y Node es el 24. Donde abajo diga nginx, certbot, Suki o `72.61.127.60`, es historia. Mudanza: [`mudanza-vps-turismo.md`](mudanza-vps-turismo.md).
 
 Fecha: 7 de diciembre de 2026. Decisión del dueño: **no más Supabase hospedado**. El proyecto `nvubaobivraevlnlpsjr.supabase.co` dejó de responder (NXDOMAIN desde el 6 dic) y con él la app, el panel y las fichas de la web. La base, el login y las fotos pasan al VPS (ver [`vps.md`](vps.md)).
 
