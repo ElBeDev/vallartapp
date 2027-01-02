@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { BookingWidget } from '@/components/BookingWidget';
+import { StayBanner } from '@/components/StayBanner';
 import { FaqBlock } from '@/components/FaqBlock';
 import { FilteredPlaces } from '@/components/FilteredPlaces';
 import { PageHero } from '@/components/PageHero';
@@ -65,12 +65,8 @@ export default async function CategoryPage({ params }: PageProps<'/[lang]/que-ha
       <PageHero lang={lang} photoKey={HERO[c.key]} kicker={t('Qué hacer', 'Things to do')} title={`${ct.name} ${t('en la bahía', 'around the bay')}`} lead={ct.blurb} crumbs={[{ label: t('Qué hacer', 'Things to do'), href: '/que-hacer' }, { label: ct.name, href: `/que-hacer/${c.key}` }]} />
       <div className="wrap py-16">
         {c.key === 'hoteles' && (
-          <div className="mb-14 grid items-center gap-8 rounded-[var(--radius-hero)] bg-noche p-8 text-white sm:p-12 lg:grid-cols-[1fr_420px]">
-            <div>
-              <h2 className="text-3xl font-extrabold sm:text-4xl">{t('Compara precios por fecha', 'Compare prices by date')}</h2>
-              <p className="mt-3 max-w-md text-white/80">{t('Escoge el destino y tus fechas: te mostramos la disponibilidad de toda la zona.', 'Pick a destination and your dates to see availability across the area.')}</p>
-            </div>
-            <BookingWidget compact lang={lang} src="que-hacer-hoteles" />
+          <div className="mb-14">
+            <StayBanner src="que-hacer-hoteles" lang={lang} />
           </div>
         )}
         {LINKS_BY_CATEGORY[c.key] && (

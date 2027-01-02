@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { ArticleGrid } from '@/components/ArticleIndex';
 import { PageHero } from '@/components/PageHero';
+import { StayBanner } from '@/components/StayBanner';
 import { articleBy, articlesIn } from '@/lib/articles';
 import { alternates, langOf, tr } from '@/lib/i18n';
 
@@ -31,8 +32,9 @@ export default async function PlanPage({ params }: PageProps<'/[lang]/planea'>) 
         lead={t('Lo práctico, en un solo lugar.', 'The practical stuff, all in one place.')}
         crumbs={[{ label: t('Planea tu viaje', 'Plan your trip'), href: '/planea' }]}
       />
-      <div className="wrap py-20">
+      <div className="wrap space-y-20 py-20">
         <ArticleGrid lang={lang} articles={[...articlesIn('planea', lang), ...extra]} />
+        <StayBanner src="planea" lang={lang} />
       </div>
     </>
   );

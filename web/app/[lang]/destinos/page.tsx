@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { DestinationCard } from '@/components/Cards';
 import { PageHero } from '@/components/PageHero';
+import { StayBanner } from '@/components/StayBanner';
 import { Reveal } from '@/components/motion/Reveal';
 import { destinationsIn, regionsFor } from '@/lib/destinations';
 import { alternates, langOf, tr } from '@/lib/i18n';
@@ -48,6 +49,7 @@ export default async function DestinationsPage({ params }: PageProps<'/[lang]/de
             </div>
           </section>
         ))}
+        <StayBanner src="destinos" lang={lang} />
       </div>
     </>
   );

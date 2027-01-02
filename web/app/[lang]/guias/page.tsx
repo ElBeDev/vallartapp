@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { ArticleGrid } from '@/components/ArticleIndex';
 import { PageHero, SectionTitle } from '@/components/PageHero';
+import { TourLinks } from '@/components/TourLinks';
 import { articlesIn } from '@/lib/articles';
+import { LINKS_BY_INDEX } from '@/lib/enlaces';
 import { alternates, langOf, tr } from '@/lib/i18n';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/guias'>): Promise<Metadata> {
@@ -44,6 +46,7 @@ export default async function GuidesPage({ params }: PageProps<'/[lang]/guias'>)
           <SectionTitle title={t('Rutas', 'Routes')} />
           <ArticleGrid lang={lang} articles={articlesIn('rutas', lang)} />
         </section>
+        <TourLinks lang={lang} keys={LINKS_BY_INDEX.guias} src="guias" title={t('Reserva en línea', 'Book online')} lead={t('Tours de los que hablan estas guías.', 'Tours covered in these guides.')} />
         <section>
           <SectionTitle title={t('Nuestras otras guías', 'Our other guides')} />
           {/* Los otros cuatro sitios de la casa. Solo aquí y con su nombre: en el pie de todas las páginas, Google lo toma como spam. */}

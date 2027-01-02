@@ -215,6 +215,12 @@ export const LINKS_BY_CATEGORY: Record<string, string[]> = {
   'renta-de-autos': ['vc-transporte', 'expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'sun-pvr'],
 };
 
+/** En los índices de guías y de rutas. El de guías nombra bares: solo Civitatis. */
+export const LINKS_BY_INDEX = {
+  guias: ['civ-marietas-catamaran', 'civ-ballenas', 'civ-yelapa-majahuitas', 'civ-visita-guiada', 'civ-tacos', 'civ-sayulita'],
+  rutas: ['civ-visita-guiada', 'civ-yelapa-majahuitas', 'civ-tacos', 'civ-san-sebastian', 'dc-pvr', 'expedia-pv'],
+};
+
 /** Hoteles en Expedia por destino (abajo del buscador de Booking). */
 export const EXPEDIA_BY_DESTINATION: Record<string, string> = {
   'nuevo-vallarta': 'expedia-nuevo-vallarta',
@@ -250,6 +256,7 @@ export const LINKS_BY_ARTICLE: Record<string, string[]> = {
   'playas-escondidas': ['civ-yelapa-majahuitas', 'civ-caletas', 'gyg-yelapa'],
   'pueblos-magicos-de-la-sierra': ['civ-san-sebastian', 'civ-mascota-talpa', 'gyg-san-sebastian', 'expedia-autos-pvr', 'dc-pvr'],
   'ruta-del-taco': ['civ-tacos', 'gyg-tacos', 'civ-gastronomico', 'civ-pitillal', 'civ-bici-comida'],
+  'supermercados-farmacias-y-emergencias': ['vc-transporte', 'civ-traslados', 'dc-pvr'],
   'como-llegar': ['vc-transporte', 'civ-traslados', 'sun-pvr', 'dc-pvr'],
   traslados: ['vc-transporte', 'civ-traslados', 'sun-pvr', 'booking-traslados', 'dc-pvr', 'expedia-autos-pvr'],
   moverse: ['vc-transporte', 'expedia-autos-pvr', 'dc-pvr', 'civ-traslados', 'civ-autobus'],
