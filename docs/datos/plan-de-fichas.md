@@ -22,7 +22,7 @@ Relacionados: [`../web/plan-afiliados.md`](../web/plan-afiliados.md) (programas 
 | `Bars & Nightlife` | Bares | 36 | 43 (33) | **36** ✅ | Igual que restaurantes. **Nunca Booking** |
 | `Spas & Wellness` | Spas | 5 | 17 (8) | **15** ✅ | GetYourGuide y Viator (temazcal, masajes); hoteles con spa por Booking |
 | `Shopping` | Compras | 5 | 16 (11) | **15** ✅ | No paga directo |
-| `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (pendiente en CJ), Expedia autos |
+| `Car & Moto Rental` | Renta de autos | 5 | 8 (7) | **8** ✅ | Discover Cars (cobra desde el 1 ene 2027), Expedia autos |
 | **Total** | | **122** | **296 (246)** | **~255** | |
 
 Los 122 de antes salían de los scripts del repo (ver `../infra/backend-vps.md`). **Se auditaron todos antes de sumar** (sección 9; los 79 restaurantes y bares, el 8 dic 2026). Lo que se encontró:

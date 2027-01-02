@@ -136,7 +136,7 @@ Estado al 17 dic 2026. El detalle de cada punto está en [`PROYECTO.md`](../PROY
 - [x] Decidir dominio: **puertovallartamagico.com** (7 dic 2026); `vallartamagico.tech` redirige ahí. Ver [`cambio-de-dominio.md`](cambio-de-dominio.md)
 - [ ] Revisar la marca "Vallarta Mágico" en el IMPI (antes del logo definitivo)
 - [x] ~~Hablar con la operadora Vallarta Mágico: socio fundador o compra del dominio~~ Ya no hace falta: el dominio `.com` propio no choca con `vallartamagico.com`. Sigue en pie el riesgo de marca (punto anterior)
-- [x] Afiliados: Booking (CJ), Expedia, Suntransfers, Civitatis, GetYourGuide y Viator cobrando (7 dic 2026). Falta Discover Cars (pendiente en CJ). Impact (Vallarta Adventures directo) es opcional, FareHarbor de baja prioridad y Awin ya no aplica. Ver [`plan-afiliados.md`](plan-afiliados.md)
+- [x] Afiliados: Booking (CJ), Expedia, Suntransfers, Civitatis, GetYourGuide y Viator cobrando (7 dic 2026). Discover Cars, con cuenta directa, desde el 1 ene 2027. Impact (Vallarta Adventures directo) es opcional, FareHarbor de baja prioridad y Awin ya no aplica. Ver [`plan-afiliados.md`](plan-afiliados.md)
 - [x] Montar la web sobre la misma base de VallartApp (6 dic 2026; desde el 7 dic, en el VPS)
 - [x] Publicar las 12 páginas de Google con botones de afiliado (más LGBT+, presupuesto bajo, luna de miel, dónde comer, vida nocturna y súper/farmacias)
 - [x] Search Console y Bing verificados, sitemap enviado y leído (9 y 10 dic 2026)

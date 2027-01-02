@@ -7,6 +7,11 @@ App iOS (`ios/`), panel Next.js (`web-admin/`) y sitio público Next.js (`web/`)
 - La documentación va en `docs/`, en español.
 - **Todo corre en el VPS de turismo** (`ssh root@72.60.173.175`, compartido con Tequis Mágico: no tocar lo de Tequis). Caddy hace la entrada y el HTTPS (`scripts/vps/vallarta.caddy`). El alias `ssh vps` es el servidor viejo, el de Suki: ahí ya no vive nada de Vallarta. Se publican con `scripts/deploy-vps.sh web|panel`; un push a `main` ya **no** publica nada. Variables en `/etc/vallarta/*.env` del VPS. Detalle en `docs/infra/vps.md`.
 
+## La familia de sitios
+- Son cuatro: Tequis, Vallarta, Valle de Bravo y Huatulco. Lo común (cómo se publica cada uno, quién enlaza a quién, renta de autos) está en [`../agent/SITIOS.md`](../agent/SITIOS.md). Léelo antes de tocar la portada, los enlaces entre sitios o los afiliados.
+- **Portada:** abajo también van fotos grandes y poco texto (lo pidió el dueño el 1 ene 2027). El bloque es "Planea tu viaje" (`web/app/[lang]/page.tsx`).
+- **Discover Cars:** la cuenta está registrada con este sitio y cobra desde el 1 ene 2027. No quites de la portada la tarjeta "Renta un auto" (`/ir/x/dc-pvr?src=portada`): la comisión depende de ese enlace.
+
 ## Puntos no obvios
 - `web-admin` sirve `/privacy`, `/terms`, `/support` y `/business/login`, y la app (`ios/VallartApp/AppConfig.swift`) enlaza ahí con `vallartapp.vercel.app`: Apple revisa esas URLs. Ese proyecto de Vercel ahora solo redirige (308, misma ruta) a `panel.puertovallartamagico.com`; no lo borres.
 - La web (`web/`) solo lee la API con la llave `anon`. Si no responde, `lib/data.ts` devuelve listas vacías y el sitio sale con el contenido editorial; no lances errores desde ahí.
