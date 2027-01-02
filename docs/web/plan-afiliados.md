@@ -21,7 +21,7 @@
 |---|---|---|---|---|
 | **Booking.com LATAM** (por CJ) | 4 % de la estancia cumplida, solo si reservan **en la misma sesión** | ✅ La de Tequis (aprobada el 1 dic 2026) | ✅ **Hecho el 7 dic 2026:** propiedad **"Vallarta Mágico – Puerto Vallarta travel guide", PID 101953269** en CJ (Cuenta → Sitios promocionales), con el enlace "Evergreen" (AID 17293137). Plantilla puesta y comprobada | `AFFILIATE_BOOKING="https://www.anrdoezrs.net/click-101953269-17293137?url={url}&sid={sid}"` |
 | **Suntransfers** (por CJ) | 4 % por viaje cumplido, cookie de 30 días | ✅ La de Tequis (aprobada el 1 dic) | ✅ **Hecho el 7 dic 2026:** mismo PID 101953269, AID 17183471. Plantilla puesta y comprobada | `AFFILIATE_SUNTRANSFERS="https://www.anrdoezrs.net/click-101953269-17183471?url={url}&sid={sid}"` |
-| **Discover Cars** (por CJ) | 54 % de lo que gana DiscoverCars, cookie de 120 días | ⏳ Solicitud de Tequis pendiente | Esperar la aprobación y usar el PID nuevo. Si tarda, hay alta directa: https://www.discovercars.com/es/affiliate | `AFFILIATE_DISCOVERCARS` |
+| **Discover Cars** (directo) | 70 % de lo que gana Discover Cars por la renta y 30 % del seguro, cookie de 365 días. Paga por PayPal o transferencia, desde 200 USD | ✅ Aprobada el 28 dic 2026, registrada con puertovallartamagico.com | ✅ **Hecho el 1 ene 2027:** código puesto y tarjeta "Rentar un auto" en la portada. Ver [la revisión del 1 de enero](#discover-cars-1-ene-2027). La solicitud por CJ ya no hace falta | `AFFILIATE_DISCOVERCARS` |
 | **Expedia Group** (Travel Creator: Expedia, Hoteles.com, Vrbo) | 4 % hoteles, ~1.5 % autos; cuenta cualquier reserva de la marca hasta 7 días | ✅ La de Tequis | ✅ **Hecho el 7 dic 2026:** `camref` 1101l6zosF y `creativeref` 1101l87520 sacados del Link builder con "Shorten links" apagado. Plantilla puesta y comprobada. El Creator Hub no tiene lista de sitios: no hubo que registrar nada | `AFFILIATE_EXPEDIA="https://expedia.com/affiliate?siteid=1&landingPage={url}&camref=1101l6zosF&creativeref=1101l87520&pubref={sid}"` |
 | **Civitatis** | 8 %; **12 % en traslados hasta el 31 ene 2027** | ✅ La de Tequis (aid 117003) | ✅ **Hecho el 7 dic 2026:** `https://puertovallartamagico.com` agregado como "Web 2" en Civitatis Pro → Mi cuenta → Mis datos, y plantilla puesta. Comprobado: los botones salen con `aid=117003&cmp=<clave>_<página>`. Opcional: marcar "Inglés" en "Idioma servicios", ahora que el sitio tiene versión en inglés | `AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"` |
 | **GetYourGuide** | 8 % | ✅ La de Tequis (partner MWFKQ4L) | ✅ **Hecho el 7 dic 2026:** plantilla puesta y comprobada. El panel solo admite **una** página web y ahí está tequismagico.com: no se cambió. El `partner_id` paga igual desde cualquier sitio, y el `cmp` (`gyg-…_<página>`) separa las ventas de Vallarta en los reportes | `AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"` |
@@ -53,7 +53,7 @@ No se abrieron las versiones en inglés de Viator, GetYourGuide, Expedia, Discov
 **Botones que salían sin comisión:**
 
 - **Hoteles.com** (41 hoteles): faltaba `AFFILIATE_HOTELSCOM` en `/etc/vallarta/web.env`. Se usa la plantilla de Tequis, que es de la misma cuenta de Expedia Group.
-- **Discover Cars**: sigue sin afiliado hasta que CJ apruebe la solicitud, o hasta hacer el alta directa.
+- **Discover Cars**: resuelto el 1 ene 2027 con el alta directa.
 
 Lo que se agregó después de la revisión y lo que falta está en [`plan-temporada-alta.md`](plan-temporada-alta.md).
 
@@ -67,6 +67,15 @@ Lo que se agregó después de la revisión y lo que falta está en [`plan-tempor
 - **Civitatis:** 0 reservas en diciembre. **Viator:** 0 en los últimos 30 días. En CJ (Booking) y Expedia, ninguna reserva de Vallarta. GetYourGuide, sin revisar.
 - **Falta (dueño):** datos de pago en Viator y en Civitatis.
 - [x] **Los robots ya no llevan nuestro código** (publicado el 29 dic). Antes salían miles a la semana con la etiqueta de afiliado, y eso son clics falsos para las plataformas. Ahora solo la llevan los clics con la marca `h=1` y los de la app (`isPerson` en `web/lib/clics.ts`, `affiliateUrl` en `web/lib/afiliados.ts`). Comprobado en línea con `scripts/afiliados/revisar_botones.py`: 597 botones; solo Discover Cars sale sin código, porque sigue sin aprobarse.
+
+---
+
+## Discover Cars (1 ene 2027)
+
+- **Oferta temporal:** 80 % por un enlace en la portada (vence el 3 de enero) o 75 % por uno en el sitio (vence el 6). Cuenta solo el enlace, no el widget, y hay que avisar por correo a la encargada de afiliados. No dicen cuánto dura la comisión subida: **no quitar la tarjeta de la portada sin revisar eso.**
+- **Cómo sale:** `/ir/x/dc-pvr`, con nuestro identificador y la etiqueta de la página en `data1`. Se ve en su panel, en los reportes de clics y comisiones.
+- **Reglas:** nada de anuncios pagados, ni con su marca. Hay que identificarse como afiliado. Los sitios se declaran en la cuenta: Tequis, Valle y Huatulco no llevan el código hasta que contesten.
+- **Falta (dueño):** poner PayPal o banco y la moneda en My profile → Payment details.
 
 ---
 

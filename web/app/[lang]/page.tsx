@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, BedDouble, Bus, CalendarDays, Lightbulb, Map, Plane } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BedDouble, Bus, CalendarDays, Car, Lightbulb, Map, Plane } from 'lucide-react';
 import { BookingWidget } from '@/components/BookingWidget';
 import { DestinationCard, EventRow, PlaceGrid } from '@/components/Cards';
 import { Carousel, CarouselItem } from '@/components/Carousel';
@@ -188,6 +188,21 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
               </Link>
             );
           })}
+          {/* Discover Cars: su comisión subida pide un enlace en la portada (docs/web/plan-afiliados.md). No lo quites sin revisar eso. */}
+          <a
+            href={`/ir/x/dc-pvr?src=portada${lang === 'en' ? '&lang=en' : ''}`}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            className="flex w-full items-center gap-5 rounded-[var(--radius-xl2)] bg-white px-6 py-5 ring-1 ring-linea transition-shadow hover:shadow-lg sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-0.85rem)]"
+          >
+            <Car aria-hidden strokeWidth={1.4} className="h-12 w-12 shrink-0 text-selva" />
+            <span>
+              <span className="flex items-center gap-1.5 font-display text-xl font-bold text-selva">
+                {t('Rentar un auto', 'Rent a car')} <ArrowUpRight aria-hidden className="h-4 w-4 text-mango" />
+              </span>
+              <span className="mt-0.5 block text-xs text-tinta">{t('En el aeropuerto, con Discover Cars. Enlace de afiliado.', 'At the airport, with Discover Cars. Affiliate link.')}</span>
+            </span>
+          </a>
         </div>
       </section>
 

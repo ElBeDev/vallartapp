@@ -14,7 +14,7 @@ export function TourLinks({ keys, src, title, lead, dark = false, lang }: { keys
     const l = outLink(k, lang);
     return l ? [{ key: k, ...l } as OutLink & { key: string }] : [];
   });
-  // Primero el transporte propio, luego lo que paga comisión (Discover Cars todavía no tiene plantilla).
+  // Primero el transporte propio, luego lo que paga comisión.
   const rank = (l: OutLink) => (l.platform === 'messenger' ? 0 : hasAffiliate(l.platform) ? 1 : 2);
   const links = found.sort((a, b) => rank(a) - rank(b));
   const own = links.some((l) => l.platform === 'messenger');

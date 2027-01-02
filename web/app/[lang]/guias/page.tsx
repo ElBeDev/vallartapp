@@ -46,12 +46,14 @@ export default async function GuidesPage({ params }: PageProps<'/[lang]/guias'>)
         </section>
         <section>
           <SectionTitle title={t('Nuestras otras guías', 'Our other guides')} />
-          {/* Los otros dos sitios de la casa. Solo aquí y con su nombre: en el pie de todas las páginas, Google lo toma como spam. */}
+          {/* Los otros tres sitios de la casa. Solo aquí y con su nombre: en el pie de todas las páginas, Google lo toma como spam. */}
           <p className="max-w-2xl text-lg leading-relaxed text-tinta">
             {t('También hacemos la guía de Tequisquiapan, en Querétaro,', 'We also make a guide to Tequisquiapan, in Querétaro,')}{' '}
             <a href={t('https://tequismagico.com', 'https://tequismagico.com/en')} className="font-bold text-noche underline">Tequis Mágico</a>
-            {t(', y la de Valle de Bravo, en el Estado de México, ', ', and one to Valle de Bravo, in the State of Mexico (in Spanish), ')}
-            <a href="https://valledebravomagico.com" className="font-bold text-noche underline">Valle de Bravo Mágico</a>.
+            {t('; la de Valle de Bravo, en el Estado de México, ', '; one to Valle de Bravo, in the State of Mexico (in Spanish), ')}
+            <a href="https://valledebravomagico.com" className="font-bold text-noche underline">Valle de Bravo Mágico</a>
+            {t('; y la de Huatulco y la costa de Oaxaca, ', '; and one to Huatulco and the Oaxaca coast, ')}
+            <a href={t('https://huatulcomagico.com', 'https://huatulcomagico.com/en')} className="font-bold text-noche underline">Huatulco Mágico</a>.
           </p>
         </section>
       </div>
