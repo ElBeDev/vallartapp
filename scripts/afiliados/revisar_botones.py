@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 BASE = urlsplit(sys.argv[1] if len(sys.argv) > 1 else "https://puertovallartamagico.com")
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 CHAT = {"https://m.me/61581006451963", "https://www.facebook.com/messages/t/61581006451963"}
-CODIGO = {"aid", "pid", "partner_id", "camref", "sid"}
+CODIGO = {"aid", "pid", "partner_id", "camref", "sid", "a_aid"}  # a_aid: Discover Cars
 
 botones = []
 ts = open(os.path.join(RAIZ, "web/lib/enlaces.ts")).read()

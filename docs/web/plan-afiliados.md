@@ -81,6 +81,16 @@ Lo que se agregó después de la revisión y lo que falta está en [`plan-tempor
 
 ---
 
+## Revisión del 2 ene 2027
+
+- **Botones:** 597, todos salen con código, Discover Cars incluido (`scripts/afiliados/revisar_botones.py`).
+- El script marcaba a Discover Cars como "sin código" por error: no conocía su parámetro `a_aid`. Corregido.
+- **Analítica:** el script de Umami está en las 733 páginas.
+- **Páginas sin botón que pague:** 19 de 733, todas de índice, app, mapa, negocios y privacidad.
+- La revisión de los cinco sitios está en `../agent/SITIOS.md`.
+
+---
+
 ## 3. Enlaces para darte de alta (comprobados el 6 dic 2026)
 
 | # | Qué | Enlace | Para qué |
