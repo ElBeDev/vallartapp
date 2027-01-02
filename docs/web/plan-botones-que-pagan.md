@@ -20,6 +20,7 @@ En español y en inglés:
 | `/planea` | Buscador de hoteles (Booking) | ✅ 2 ene 2027 |
 | `/guias` | Seis tours de Civitatis | ✅ 2 ene 2027 |
 | `/rutas` | Cuatro tours, renta de auto y hoteles en Expedia | ✅ 2 ene 2027 |
+| 28 de 32 eventos (antes, siete) | Buscador de hoteles: 22 abren Booking; los seis de fiesta, Expedia | ✅ 2 ene 2027 |
 | `/planea/supermercados-farmacias-y-emergencias` | Transporte propio, traslado del aeropuerto y renta de auto | ✅ 2 ene 2027 |
 
 ## Lo que ya tenían
@@ -28,7 +29,7 @@ En español y en inglés:
 |---|---|
 | Portada | Buscador de hoteles, tarjeta grande de Discover Cars y tours |
 | Destinos | Buscador de hoteles y tours de la zona |
-| Eventos | Tours de la zona; siete de 32 llevan además el buscador de hoteles |
+| Eventos | Tours de la zona |
 | Fichas de hotel | Booking, Expedia y Hoteles.com |
 | Fichas de tours, playas y yates | Su plataforma y tours de la zona |
 | Restaurantes | Tours de comida o de la zona |
@@ -37,7 +38,8 @@ En español y en inglés:
 
 ## Las que no llevan, a propósito
 
-`/app`, `/para-negocios`, `/privacidad` y `/mapa` (sus puntos llevan a las fichas, que sí tienen).
+- `/app`, `/para-negocios`, `/privacidad` y `/mapa` (sus puntos llevan a las fichas, que sí tienen).
+- **Cuatro eventos sin buscador de hoteles:** BeefDip, los dos de Mantamar y la Peacock Gala. Son en bares o con barra libre. Llevan sus tours.
 
 ## Reglas
 
@@ -45,7 +47,7 @@ En español y en inglés:
 - **No quitar la tarjeta de Discover Cars de la portada.**
 - Antes de poner un tour, ver que tenga fechas a la venta (`scripts/afiliados/fechas_civitatis.js`).
 
-**En el código:** los tours de cada página están en `web/lib/enlaces.ts` (`LINKS_BY_INDEX`, `LINKS_BY_ARTICLE`, `LINKS_BY_CATEGORY`). El buscador en banda azul es `web/components/StayBanner.tsx`.
+**En el código:** los tours de cada página están en `web/lib/enlaces.ts` (`LINKS_BY_INDEX`, `LINKS_BY_ARTICLE`, `LINKS_BY_CATEGORY`). El buscador en banda azul es `web/components/StayBanner.tsx`. Qué plataforma abre cada evento lo decide `web/lib/hoteles-evento.ts`: un evento nuevo que hable de alcohol se queda sin buscador solo.
 
 ## Cómo revisarlo
 
@@ -54,7 +56,7 @@ En español y en inglés:
 
 ## Después
 
-- [ ] Buscador de hoteles en los 25 eventos en español que no lo tienen, menos los que hablen de alcohol.
+- [ ] Renta de autos en los eventos de fuera de la ciudad (Sayulita, San Pancho, Punta de Mita).
 
 ## Fechas
 

@@ -115,7 +115,7 @@ Paleta (`web/app/globals.css`): arena `#f6f4ef` (fondo), noche `#0e1a2b` (texto/
 | `/privacidad` | Aviso de privacidad del sitio, con la sección de enlaces de afiliado que pide CJ | Editorial |
 | `/planea/traslados` | Del aeropuerto al hotel, con traslados y autos de afiliado | Editorial + `lib/enlaces.ts` |
 | `/ir/x/[clave]` | Redirige tours, traslados y autos de `lib/enlaces.ts` con afiliado | — |
-| `/reservar` | Redirige a Booking con afiliado (lo usa el buscador) | — |
+| `/reservar` | Redirige a Booking con afiliado (lo usa el buscador). Con `en=expedia`, a Expedia: eventos de fiesta | — |
 | `/ir/[lugar]/[canal]` | Redirige cada botón de una ficha (booking, whatsapp, web, instagram, mapa) | — |
 | `/sitemap.xml`, `/robots.txt` | SEO | — |
 
@@ -159,7 +159,8 @@ Mismo esquema que Tequis Mágico. Desde el 6 dic 2026 todo el sitio está en los
 
 Plan completo, estado de cada programa y enlaces para darse de alta: **[`web/plan-afiliados.md`](web/plan-afiliados.md)**. Lo que falta para la temporada alta: **[`web/plan-temporada-alta.md`](web/plan-temporada-alta.md)**.
 
-- **Hoteles:** buscador de Booking (portada, destinos, guías, categoría hoteles) y en cada ficha de hotel "Ver precios en Booking.com" + "Comparar en Expedia". En cada destino, "compara hoteles en Expedia".
+- **Qué botón que paga lleva cada página:** [`web/plan-botones-que-pagan.md`](web/plan-botones-que-pagan.md).
+- **Hoteles:** buscador de Booking (portada, destinos, guías, planea, categoría hoteles y eventos; en los de fiesta abre Expedia) y en cada ficha de hotel "Ver precios en Booking.com" + "Comparar en Expedia". En cada destino, "compara hoteles en Expedia".
 - **Tours:** 38 enlaces verificados de Civitatis, GetYourGuide y Viator, por destino, guía, ruta y en las fichas de tours, lanchas y playas.
 - **Traslados y autos:** `/planea/traslados` con Civitatis (12 % hasta el 31 ene 2027), Suntransfers, Booking, Discover Cars y Expedia.
 - **Negocios:** WhatsApp con un mensaje que dice que llegaron por la guía, sitio web y Maps.

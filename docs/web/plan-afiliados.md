@@ -88,6 +88,7 @@ Lo que se agregó después de la revisión y lo que falta está en [`plan-tempor
 - **Analítica:** el script de Umami está en las 733 páginas.
 - **Páginas sin botón que pague:** 19 de 733, todas de índice, app, mapa, negocios y privacidad.
 - La revisión de los cinco sitios está en `../agent/SITIOS.md`.
+- **Ese mismo día** se pusieron botones en los índices, en un artículo y en 21 eventos más: [`plan-botones-que-pagan.md`](plan-botones-que-pagan.md). Ya solo quedan nueve páginas sin ninguno, a propósito.
 
 ---
 

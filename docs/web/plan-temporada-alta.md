@@ -33,7 +33,7 @@ Qué se ofrece, qué paga y qué falta. Empezó el 23 dic 2026. Programas y plan
 | Restaurante | En la ciudad, tours de comida; fuera, tours de la zona |
 | Renta de autos | VC Escudo Vallarta (transporte propio), autos en Expedia, Discover Cars y traslados |
 | Spa y compras | "Dónde dormir cerca" |
-| Evento | Tours de la zona del evento |
+| Evento | Tours de la zona y, desde el 2 ene 2027, buscador de hoteles, menos en los de bares o barra libre ([detalle](plan-botones-que-pagan.md)) |
 | Bar y vida nocturna | VC Escudo Vallarta para el regreso y, de afiliado, solo Civitatis: tequila, tacos, LUDÕ, bioluminiscencia, vinos (ver [Bares](#bares-solo-civitatis)) |
 
 Las reglas están en `linksForPlace`, `linksForEvent` y `LINKS_BY_CATEGORY`, en `web/lib/enlaces.ts`.
@@ -85,7 +85,7 @@ Si vuelven a venderse, se ponen otra vez. Para revisarlo: `scripts/afiliados/fec
 
 ### Lo que sigue en el sitio
 
-- [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`.
+- [x] Buscador de hoteles en los eventos que atraen viajeros, menos en los de fiesta (29 dic 2026): CreActiva, charro, College Challenge, WesMex, UTMB y voleibol. Se enciende con `stay: true` en `web/lib/eventos-detalle.ts`. **Desde el 2 ene 2027** lo llevan 28 de 32: los de fiesta abren Expedia (`web/lib/hoteles-evento.ts`).
 - [x] Fotos ya hechas en varios tamaños, para que la web deje de reiniciarse por memoria (28 dic 2026). Detalle: [`analitica.md`](analitica.md), revisión del 28 dic 2026.
 - [ ] Horarios de los 12 eventos que no los tienen, cuando los organizadores los publiquen. Primero Life Fest (31 de enero), el que más aparece en Google. Revisado el 31 dic: el festival todavía no anuncia horario. Ojo con `lifefestvallarta.com`, que dice 14:00: el festival no lo enlaza. Su Instagram (@lifefestmx) manda a `tickets.vallartalifefest.com`, el mismo que usamos.
 - [x] Descripciones para Google que terminen en una frase completa, en fichas y eventos (publicado el 31 dic 2026).
