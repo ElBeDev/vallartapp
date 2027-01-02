@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, BedDouble, Bus, CalendarDays, Car, Lightbulb, Map, Plane } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Car, Map } from 'lucide-react';
 import { BookingWidget } from '@/components/BookingWidget';
 import { DestinationCard, EventRow, PlaceGrid } from '@/components/Cards';
 import { Carousel, CarouselItem } from '@/components/Carousel';
@@ -11,23 +11,34 @@ import { InterestTabs } from '@/components/home/InterestTabs';
 import { Reveal } from '@/components/motion/Reveal';
 import { SectionTitle } from '@/components/PageHero';
 import { FEATURED_GUIDES, articleBy } from '@/lib/articles';
-import { getEvents, getPlaces } from '@/lib/data';
+import { getEvents, getPlaces, type EventItem } from '@/lib/data';
 import { eventDetail } from '@/lib/eventos-detalle';
 import { destinationBySlug, TOP_DESTINATIONS } from '@/lib/destinations';
-import { photo } from '@/lib/photos';
+import { photo, type PhotoKey } from '@/lib/photos';
 import { href, langOf, LOCALE, tr } from '@/lib/i18n';
 import { APP_NAME, APP_STORE_URL, SITE_NAME, SITE_URL, siteDescription } from '@/lib/site';
 
 export const revalidate = 300; // = REVALIDATE_SECONDS (lib/data.ts); Next exige un número literal
 
-const PLAN = [
-  { label: 'Cómo llegar', en: 'Getting there', href: '/planea/como-llegar', icon: Plane, color: 'text-bugambilia' },
-  { label: 'Cuándo ir', en: 'When to go', href: '/planea/cuando-ir', icon: CalendarDays, color: 'text-selva' },
-  { label: 'Cómo moverse', en: 'Getting around', href: '/planea/moverse', icon: Bus, color: 'text-mar' },
-  { label: 'Consejos', en: 'Travel tips', href: '/planea/consejos', icon: Lightbulb, color: 'text-bugambilia' },
-  { label: 'Dónde hospedarse', en: 'Where to stay', href: '/guias/donde-hospedarse-en-puerto-vallarta', icon: BedDouble, color: 'text-mango-2' },
+const PLAN: { label: string; en: string; href: string; photo: PhotoKey }[] = [
+  { label: 'Cómo llegar', en: 'Getting there', href: '/planea/como-llegar', photo: 'bahia-de-banderas' },
+  { label: 'Dónde hospedarse', en: 'Where to stay', href: '/guias/donde-hospedarse-en-puerto-vallarta', photo: 'zona-romantica' },
+  { label: 'Cuándo ir', en: 'When to go', href: '/planea/cuando-ir', photo: 'ballena-jorobada' },
+  { label: 'Cómo moverse', en: 'Getting around', href: '/planea/moverse', photo: 'sayulita-pueblo' },
+  { label: 'Consejos', en: 'Travel tips', href: '/planea/consejos', photo: 'parque-lazaro-cardenas' },
 ];
 
+/** La foto del destino de cada evento, sin repetir: dos del Centro salen con fotos distintas. */
+function eventPhotos(events: EventItem[]): PhotoKey[] {
+  const free: PhotoKey[] = ['malecon-atardecer', 'malecon-palmeras', 'atardecer-bahia', 'rio-cuale'];
+  const used = new Set<PhotoKey>();
+  return events.map((e) => {
+    const own = e.destination ? destinationBySlug(e.destination)?.photo : undefined;
+    const key = own && !used.has(own) ? own : free.find((k) => !used.has(k))!;
+    used.add(key);
+    return key;
+  });
+}
 
 export default async function Home({ params }: PageProps<'/[lang]'>) {
   const lang = langOf(await params);
@@ -41,6 +52,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const verified = places.filter((p) => p.verified);
   const featured = verified.filter((p) => p.isPremium || p.isFeatured).slice(0, 8);
   const picks = (featured.length >= 4 ? featured : verified).slice(0, 8);
+  const shots = eventPhotos(events);
   const banner = photo('arcos-malecon', lang);
 
   return (
@@ -150,60 +162,62 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
             }
           />
           <div className="grid gap-4 md:grid-cols-2">
-            {events.map((e) => (
-              <EventRow key={e.id} event={e} lang={lang} />
+            {events.map((e, i) => (
+              <EventRow key={e.id} event={e} lang={lang} photoKey={shots[i]} />
             ))}
           </div>
         </section>
       )}
 
-      {/* Mapa. */}
-      <section className="wrap py-12">
-        <Reveal className="relative overflow-hidden rounded-[var(--radius-hero)] bg-selva px-6 py-20 text-center text-white">
-          <svg aria-hidden viewBox="0 0 1200 300" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 h-1/2 w-full text-noche/25">
-            <path d="M0 220C180 140 320 260 520 200s360-150 560-90 120 40 120 40V300H0Z" fill="currentColor" />
-            <path d="M0 260c220-60 380 30 600-20s420-80 600-20V300H0Z" fill="currentColor" />
-          </svg>
-          <div className="relative">
-            <Map aria-hidden className="mx-auto h-10 w-10 text-mango" />
-            <h2 className="mx-auto mt-5 max-w-2xl text-4xl font-extrabold sm:text-5xl">{t('Explora la bahía en el mapa', 'Explore the bay on the map')}</h2>
-            <p className="mx-auto mt-4 max-w-xl text-white/85">{t('Todos los destinos y lugares de la guía, de Guayabitos a El Tuito, para armar tu viaje a tu manera.', 'Every destination and place in the guide, from Guayabitos to El Tuito, so you can plan your trip your way.')}</p>
-            <Link href={h('/mapa')} className="btn mt-8">
-              {t('Abrir el mapa', 'Open the map')} <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </Reveal>
-      </section>
-
-      {/* Planea tu viaje. */}
+      {/* Planea tu viaje: el auto en grande y lo demás alrededor, todo con foto. */}
       <section className="wrap py-16">
-        <div className="flex flex-wrap justify-center gap-5">
-          {PLAN.map((item) => {
-            const Icon = item.icon;
-            const t = { ...item, label: lang === 'en' ? item.en : item.label };
-            return (
-              <Link key={t.href} href={h(t.href)} className="flex w-full items-center gap-5 rounded-[var(--radius-xl2)] bg-white px-6 py-5 ring-1 ring-linea transition-shadow hover:shadow-lg sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-0.85rem)]">
-                <Icon aria-hidden strokeWidth={1.4} className={`h-12 w-12 shrink-0 ${t.color}`} />
-                <span className={`font-display text-xl font-bold ${t.color}`}>{t.label}</span>
-              </Link>
-            );
-          })}
+        <SectionTitle title={t('Planea tu viaje', 'Plan your trip')} />
+        <div className="grid auto-rows-[10.5rem] grid-cols-2 gap-4 sm:auto-rows-[15rem] lg:grid-cols-3">
           {/* Discover Cars: su comisión subida pide un enlace en la portada (docs/web/plan-afiliados.md). No lo quites sin revisar eso. */}
           <a
             href={`/ir/x/dc-pvr?src=portada${lang === 'en' ? '&lang=en' : ''}`}
             target="_blank"
             rel="sponsored nofollow noopener"
-            className="flex w-full items-center gap-5 rounded-[var(--radius-xl2)] bg-white px-6 py-5 ring-1 ring-linea transition-shadow hover:shadow-lg sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-0.85rem)]"
+            className="group relative isolate col-span-2 row-span-2 flex flex-col justify-end overflow-hidden rounded-[var(--radius-xl2)] bg-noche p-6 text-white sm:p-9"
           >
-            <Car aria-hidden strokeWidth={1.4} className="h-12 w-12 shrink-0 text-selva" />
-            <span>
-              <span className="flex items-center gap-1.5 font-display text-xl font-bold text-selva">
-                {t('Rentar un auto', 'Rent a car')} <ArrowUpRight aria-hidden className="h-4 w-4 text-mango" />
+            <Image src={photo('punta-de-mita').src} alt={photo('punta-de-mita', lang).alt} fill sizes="(min-width: 1024px) 800px, 100vw" className="-z-10 object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span className="absolute inset-0 -z-10 bg-gradient-to-t from-noche/90 via-noche/40 to-transparent" />
+            <h3 className="max-w-lg text-3xl font-extrabold leading-[1.05] sm:text-5xl">{t('Renta un auto y recorre la costa', 'Rent a car and drive the coast')}</h3>
+            <p className="mt-3 max-w-md text-white/90">{t('Sayulita, Punta de Mita, El Tuito y los pueblos de la sierra, a tu ritmo.', 'Sayulita, Punta de Mita, El Tuito and the mountain towns, at your own pace.')}</p>
+            <span className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <span className="btn group-hover:bg-mango-2">
+                <Car aria-hidden className="h-5 w-5" /> {t('Ver autos y precios', 'See cars and prices')} <ArrowUpRight aria-hidden className="h-4 w-4" />
               </span>
-              <span className="mt-0.5 block text-xs text-tinta">{t('En el aeropuerto, con Discover Cars. Enlace de afiliado.', 'At the airport, with Discover Cars. Affiliate link.')}</span>
+              <span className="text-xs text-white/85">{t('En el aeropuerto, con Discover Cars. Enlace de afiliado.', 'At the airport, with Discover Cars. Affiliate link.')}</span>
             </span>
           </a>
+          {PLAN.map((item, i) => {
+            const p = photo(item.photo, lang);
+            return (
+              <Link key={item.href} href={h(item.href)} className={`group relative isolate flex items-end overflow-hidden rounded-[var(--radius-xl2)] bg-noche p-4 text-white sm:p-6 ${i === PLAN.length - 1 ? 'col-span-2 lg:col-span-1' : ''}`}>
+                <Image src={p.src} alt={p.alt} fill sizes="(min-width: 1024px) 400px, 50vw" className="-z-10 object-cover transition-transform duration-700 group-hover:scale-105" />
+                <span className="absolute inset-0 -z-10 bg-gradient-to-t from-noche/85 via-noche/20 to-transparent" />
+                <h3 className="text-xl font-bold leading-tight sm:text-2xl">{lang === 'en' ? item.en : item.label}</h3>
+              </Link>
+            );
+          })}
         </div>
+      </section>
+
+      {/* Mapa. */}
+      <section className="wrap py-12">
+        <Reveal className="relative isolate overflow-hidden rounded-[var(--radius-hero)] bg-noche px-6 py-24 text-center text-white">
+          <Image src={photo('rio-ameca').src} alt={photo('rio-ameca', lang).alt} fill sizes="(min-width: 1240px) 1180px, 100vw" className="-z-10 object-cover" />
+          <span className="absolute inset-0 -z-10 bg-noche/55" />
+          <div className="relative">
+            <Map aria-hidden className="mx-auto h-10 w-10 text-mango" />
+            <h2 className="mx-auto mt-5 max-w-2xl text-4xl font-extrabold sm:text-5xl">{t('Explora la bahía en el mapa', 'Explore the bay on the map')}</h2>
+            <p className="mx-auto mt-4 max-w-xl text-white">{t('Todos los destinos y lugares de la guía, de Guayabitos a El Tuito, para armar tu viaje a tu manera.', 'Every destination and place in the guide, from Guayabitos to El Tuito, so you can plan your trip your way.')}</p>
+            <Link href={h('/mapa')} className="btn mt-8">
+              {t('Abrir el mapa', 'Open the map')} <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </Reveal>
       </section>
 
       {/* La app. */}
