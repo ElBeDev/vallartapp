@@ -1,6 +1,6 @@
 # Mudanza a VPS: sitio y panel fuera de Vercel
 
-> **Desde el 23 dic 2026 esto corre en el VPS de turismo** (`root@72.60.173.175`, compartido con Tequis Mágico), con las mismas carpetas, puertos, PM2 y contenedores. Lo que cambió: la entrada es **Caddy** (`/etc/caddy/sites/vallarta.caddy`), sin nginx ni certbot, y Node es el 24. Donde abajo diga nginx, certbot, Suki o `72.61.127.60`, es historia. Mudanza: [`mudanza-vps-turismo.md`](mudanza-vps-turismo.md).
+> **Desde el 23 dic 2026 esto corre en el VPS de turismo** (`root@72.60.173.175`, compartido con Tequis, Valle de Bravo, Huatulco y el panel de números), con las mismas carpetas, puertos, PM2 y contenedores. Lo que cambió: la entrada es **Caddy** (`/etc/caddy/sites/vallarta.caddy`), sin nginx ni certbot, y Node es el 24. Donde abajo diga nginx, certbot, Suki o `72.61.127.60`, es historia. Mudanza: [`mudanza-vps-turismo.md`](mudanza-vps-turismo.md).
 
 Fecha: 7 de diciembre de 2026. Plan y registro de la mudanza del sitio público (`web/`) y del panel (`web-admin/`) de Vercel al VPS de Hostinger donde ya corre **Suki App**.
 
@@ -122,6 +122,7 @@ Regresar a la versión anterior: `ssh vps 'ln -sfn /var/www/vallarta/releases/<a
 | 28 dic 2026 | **Fotos ya hechas en varios tamaños.** La web pasaba de 700 MB al achicarlas y PM2 la reiniciaba. Ahora se hacen en la Mac y `deploy-vps.sh web` las sube listas. Detalle: [`../web/analitica.md`](../web/analitica.md), revisión del 28 dic. |
 | 25 dic 2026 | **Next 16.5.3 en el sitio y el panel, por seguridad.** El sitio usaba la 16.3.4 y el panel la 16.1.6, con fallas críticas publicadas (ejecución de código en el optimizador de imágenes, entre otras). También React 19.2.8 y dependencias del panel; `npm audit` queda en cero. Se compiló en la Mac, se comparó página por página con lo que estaba en línea y se publicó con `scripts/deploy-vps.sh panel` y `web` (versiones `panel-20261225-142838` y `web-20261225-142955`). Comprobado: 718 de 718 páginas del sitemap, `/contenido/v1/`, API, login, las páginas que revisa Apple y que el panel pide sesión. No se probó entrar al panel con una cuenta. Para regresar, la versión anterior sigue en `releases/` |
 | 25 dic 2026 | El servidor recibió un tercer sitio, Valle de Bravo Mágico (`valle-web`, puerto 3030, `/etc/caddy/sites/valle.caddy`). No se tocó nada de Vallarta |
+| 2 ene 2027 (UTC) | Revisión: en el mismo servidor ya están también Huatulco Mágico (`huatulco-web`, `/etc/caddy/sites/huatulco.caddy`) y el panel de números (`stats-web`, `/etc/caddy/sites/stats.caddy`) |
 
 ### Lo que se aprendió (para no repetirlo)
 
